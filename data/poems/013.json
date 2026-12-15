@@ -1,0 +1,261 @@
+{
+  "id": "013",
+  "num": 13,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "采蘩",
+    "t": "采蘩"
+  },
+  "themes": [
+    "农事",
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "采蘩",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%87%E8%98%A9"
+  },
+  "background": {
+    "s": "记祭祀前采蘩和参与礼仪的劳作。",
+    "t": "記祭祀前采蘩和參與禮儀的勞作。"
+  },
+  "appreciation": {
+    "s": "先问地点和用途，末章才转写早出晚归的人。",
+    "t": "先問地點和用途，末章才轉寫早出晚歸的人。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "采蘩夫人不失職也夫人可以奉祭祀則不失職",
+      "s": "采蘩夫人不失职也夫人可以奉祭祀则不失职"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "于以采蘩，于沼于沚，于以用之，公侯之事。",
+          "s": "于以采蘩，于沼于沚，于以用之，公侯之事。",
+          "pinyin": [
+            "yú",
+            "yǐ",
+            "cǎi",
+            "fán",
+            "",
+            "yú",
+            "zhǎo",
+            "yú",
+            "zhǐ",
+            "",
+            "yú",
+            "yǐ",
+            "yòng",
+            "zhī",
+            "",
+            "gōng",
+            "hóu",
+            "zhī",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "到池沼和水中小洲采蘩，用于公侯的祭事。",
+        "t": "到池沼和水中小洲采蘩，用於公侯的祭事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沚",
+            "t": "沚"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhǐ",
+          "meaning": {
+            "s": "水中小块陆地",
+            "t": "水中小塊陸地"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蘩皤蒿也于於沼池沚渚也公侯夫人執蘩菜以助祭神饗徳與信不求備焉沼沚谿澗之草猶可以薦王后則荇菜也",
+          "s": "蘩皤蒿也于于沼池沚渚也公侯夫人执蘩菜以助祭神飨徳与信不求备焉沼沚溪涧之草犹可以荐王后则荇菜也"
+        },
+        "zhengJian": {
+          "t": "于以猶言徃以也執蘩菜者以豆薦蘩葅",
+          "s": "于以犹言徃以也执蘩菜者以豆荐蘩葅"
+        },
+        "zhuXi": {
+          "t": "賦也山夾水曰澗宫廟也或曰即記所謂公桑",
+          "s": "赋也山夹水曰涧宫庙也或曰即记所谓公桑"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "于以采蘩，于澗之中，于以用之，公侯之宮。",
+          "s": "于以采蘩，于涧之中，于以用之，公侯之宫。",
+          "pinyin": [
+            "yú",
+            "yǐ",
+            "cǎi",
+            "fán",
+            "",
+            "yú",
+            "jiàn",
+            "zhī",
+            "zhōng",
+            "",
+            "yú",
+            "yǐ",
+            "yòng",
+            "zhī",
+            "",
+            "gōng",
+            "hóu",
+            "zhī",
+            "gōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "到山涧采蘩，把它拿到公侯的宫室使用。",
+        "t": "到山澗采蘩，把它拿到公侯的宮室使用。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蘩",
+            "t": "蘩"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "fán",
+          "meaning": {
+            "s": "白蒿一类的植物",
+            "t": "白蒿一類的植物"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "山夾水曰澗",
+          "s": "山夹水曰涧"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "被之僮僮，夙夜在公，被之祁祁，薄言還歸。",
+          "s": "被之僮僮，夙夜在公，被之祁祁，薄言还归。",
+          "pinyin": [
+            "bèi",
+            "zhī",
+            "tóng",
+            "tóng",
+            "",
+            "sù",
+            "yè",
+            "zài",
+            "gōng",
+            "",
+            "bèi",
+            "zhī",
+            "qí",
+            "qí",
+            "",
+            "báo",
+            "yán",
+            "hái",
+            "guī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "戴着整齐的首饰，早晚都忙于公事。礼毕方才舒缓地回去。",
+        "t": "戴着整齊的首飾，早晚都忙於公事。禮畢方纔舒緩地回去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "夙夜",
+            "t": "夙夜"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "sù yè",
+          "meaning": {
+            "s": "早晚",
+            "t": "早晚"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "被首飾也僮僮竦敬也夙早也",
+          "s": "被首饰也僮僮竦敬也夙早也"
+        },
+        "zhengJian": {
+          "t": "公事也早夜在事謂視濯溉饎爨之事禮記主婦髲髢",
+          "s": "公事也早夜在事谓视濯溉饎爨之事礼记主妇髲髢"
+        },
+        "zhuXi": {
+          "t": "賦也被首飾也編髮為之僮僮竦敬也夙早也公公所也祁祁舒遲貎去事有儀也祭義曰及祭之後陶",
+          "s": "赋也被首饰也编发为之僮僮竦敬也夙早也公公所也祁祁舒迟貎去事有仪也祭义曰及祭之后陶"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "fan"
+  ]
+}

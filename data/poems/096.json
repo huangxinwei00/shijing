@@ -1,0 +1,287 @@
+{
+  "id": "096",
+  "num": 96,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "鸡鸣",
+    "t": "雞鳴"
+  },
+  "themes": [
+    "婚姻",
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "雞鳴",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9B%9E%E9%B3%B4"
+  },
+  "background": {
+    "s": "齐风以一对人的对话写将晓时各有心事。诗中“朝”通常理解为宫廷早朝。",
+    "t": "齊風以一對人的對話寫將曉時各有心事。詩中“朝”通常理解爲宮廷早朝。"
+  },
+  "appreciation": {
+    "s": "鸡声与蝇声、朝日与月光在交替答话中相互纠正。末章既想同梦又怕因误朝招怨，场景颇为生动。",
+    "t": "雞聲與蠅聲、朝日與月光在交替答話中相互糾正。末章既想同夢又怕因誤朝招怨，場景頗爲生動。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "雞鳴思賢妃也哀公荒淫怠慢故陳賢妃貞女夙",
+      "s": "鸡鸣思贤妃也哀公荒淫怠慢故陈贤妃贞女夙"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "雞既鳴矣，朝既盈矣。",
+          "s": "鸡既鸣矣，朝既盈矣。",
+          "pinyin": [
+            "jī",
+            "jì",
+            "míng",
+            "yǐ",
+            "",
+            "cháo",
+            "jì",
+            "yíng",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "匪雞則鳴，蒼蠅之聲。",
+          "s": "匪鸡则鸣，苍蝇之声。",
+          "pinyin": [
+            "fěi",
+            "jī",
+            "zé",
+            "míng",
+            "",
+            "cāng",
+            "yíng",
+            "zhī",
+            "shēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸡已经啼了，朝廷应该坐满了。那不是鸡在叫，是苍蝇在飞。",
+        "t": "雞已經啼了，朝廷應該坐滿了。那不是雞在叫，是蒼蠅在飛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朝",
+            "t": "朝"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "cháo",
+          "meaning": {
+            "s": "早朝。",
+            "t": "早朝。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "雞鳴而夫人作朝盈而君作",
+          "s": "鸡鸣而夫人作朝盈而君作"
+        },
+        "zhengJian": {
+          "t": "雞鳴朝盈夫人也君也可以起之常禮",
+          "s": "鸡鸣朝盈夫人也君也可以起之常礼"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "東方明矣，朝既昌矣。",
+          "s": "东方明矣，朝既昌矣。",
+          "pinyin": [
+            "dōng",
+            "fāng",
+            "míng",
+            "yǐ",
+            "",
+            "cháo",
+            "jì",
+            "chāng",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "匪東方則明，月出之光。",
+          "s": "匪东方则明，月出之光。",
+          "pinyin": [
+            "fěi",
+            "dōng",
+            "fāng",
+            "zé",
+            "míng",
+            "",
+            "yuè",
+            "chū",
+            "zhī",
+            "guāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东方已经发亮，朝中该正热闹。不是东方亮了，是月亮升起的光。",
+        "t": "東方已經發亮，朝中該正熱鬧。不是東方亮了，是月亮升起的光。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "昌",
+            "t": "昌"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "chāng",
+          "meaning": {
+            "s": "旺盛、人多。",
+            "t": "旺盛、人多。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "見月出之光以爲東方明",
+          "s": "见月出之光以为东方明"
+        },
+        "zhengJian": {
+          "t": "夫人以月光爲東方明則朝亦敬也",
+          "s": "夫人以月光为东方明则朝亦敬也"
+        },
+        "zhuXi": {
+          "t": "賦也東方明則日將出矣昌盛也此再告也",
+          "s": "赋也东方明则日将出矣昌盛也此再告也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "蟲飛薨薨，甘與子同夢。",
+          "s": "虫飞薨薨，甘与子同梦。",
+          "pinyin": [
+            "chóng",
+            "fēi",
+            "hōng",
+            "hōng",
+            "",
+            "gān",
+            "yǔ",
+            "zǐ",
+            "tóng",
+            "mèng",
+            ""
+          ]
+        },
+        {
+          "t": "會且歸矣，無庶予子憎！",
+          "s": "会且归矣，无庶予子憎！",
+          "pinyin": [
+            "huì",
+            "qiě",
+            "guī",
+            "yǐ",
+            "",
+            "wú",
+            "shù",
+            "yǔ",
+            "zǐ",
+            "zēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "虫儿正嗡嗡飞，我甘愿和你一同睡梦。不过朝会恐怕都快散了，别叫人因此怪我和你。",
+        "t": "蟲兒正嗡嗡飛，我甘願和你一同睡夢。不過朝會恐怕都快散了，別叫人因此怪我和你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "薨薨",
+            "t": "薨薨"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "hōng hōng",
+          "meaning": {
+            "s": "众虫飞声。",
+            "t": "衆蟲飛聲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "古之夫人配其君子亦不忘其敬",
+          "s": "古之夫人配其君子亦不忘其敬"
+        },
+        "zhengJian": {
+          "t": "蟲飛薨薨東方早明之時我猶樂與子臥而同夢言親愛之無已",
+          "s": "虫飞薨薨东方早明之时我犹乐与子卧而同梦言亲爱之无已"
+        },
+        "zhuXi": {
+          "t": "賦也蟲飛夜將旦而百蟲作也甘樂",
+          "s": "赋也虫飞夜将旦而百虫作也甘乐"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

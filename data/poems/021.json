@@ -1,0 +1,206 @@
+{
+  "id": "021",
+  "num": 21,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "小星",
+    "t": "小星"
+  },
+  "themes": [
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "小星",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B0%8F%E6%98%9F"
+  },
+  "background": {
+    "s": "写星夜赶路、夙夜在公。",
+    "t": "寫星夜趕路、夙夜在公。"
+  },
+  "appreciation": {
+    "s": "仰看疏星，低头抱起衾裯，两个动作把夜行者的命运落到眼前。",
+    "t": "仰看疏星，低頭抱起衾裯，兩個動作把夜行者的命運落到眼前。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "小星恵及下也夫人無妬忌之行恵及賤妾進御",
+      "s": "小星恵及下也夫人无妬忌之行恵及贱妾进御"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "嘒彼小星，三五在東，肅肅宵征，夙夜在公，寔命不同。",
+          "s": "嘒彼小星，三五在东，肃肃宵征，夙夜在公，寔命不同。",
+          "pinyin": [
+            "huì",
+            "bǐ",
+            "xiǎo",
+            "xīng",
+            "",
+            "sān",
+            "wǔ",
+            "zài",
+            "dōng",
+            "",
+            "sù",
+            "sù",
+            "xiāo",
+            "zhēng",
+            "",
+            "sù",
+            "yè",
+            "zài",
+            "gōng",
+            "",
+            "shí",
+            "mìng",
+            "bù",
+            "tóng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小星闪闪，三五点在东。连夜赶路，早晚忙于公事，命实在不同。",
+        "t": "小星閃閃，三五點在東。連夜趕路，早晚忙於公事，命實在不同。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "寔",
+            "t": "寔"
+          },
+          "lineIndex": 0,
+          "start": 20,
+          "length": 1,
+          "pinyin": "shí",
+          "meaning": {
+            "s": "实在",
+            "t": "實在"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "嘒微貌小星衆無名者三心五噣四時更見",
+          "s": "嘒微貌小星众无名者三心五噣四时更见"
+        },
+        "zhengJian": {
+          "t": "衆無名之星隨心噣在天猶諸妾隨夫人以次序進御於君也心在東方三月時也噣在東方正月時也如是終歳列宿更見",
+          "s": "众无名之星随心噣在天犹诸妾随夫人以次序进御于君也心在东方三月时也噣在东方正月时也如是终歳列宿更见"
+        },
+        "zhuXi": {
+          "t": "興也嘒微貌三五言其稀蓋初昏或將旦時也肅肅齊遫貌宵夜征行也寔與實同命謂天所賦之分也○南",
+          "s": "兴也嘒微貌三五言其稀盖初昏或将旦时也肃肃齐遫貌宵夜征行也寔与实同命谓天所赋之分也○南"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "嘒彼小星，維參與昴，肅肅宵征，抱衾與裯，寔命不猶。",
+          "s": "嘒彼小星，维参与昴，肃肃宵征，抱衾与裯，寔命不犹。",
+          "pinyin": [
+            "huì",
+            "bǐ",
+            "xiǎo",
+            "xīng",
+            "",
+            "wéi",
+            "cān",
+            "yù",
+            "mǎo",
+            "",
+            "sù",
+            "sù",
+            "xiāo",
+            "zhēng",
+            "",
+            "bào",
+            "qīn",
+            "yǔ",
+            "dāo",
+            "",
+            "shí",
+            "mìng",
+            "bù",
+            "yóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小星微闪，是参星和昴星。赶夜路时抱着被子和床帐，命确是不一样。",
+        "t": "小星微閃，是參星和昴星。趕夜路時抱着被子和牀帳，命確是不一樣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "裯",
+            "t": "裯"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "dāo",
+          "meaning": {
+            "s": "床帐",
+            "t": "牀帳"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "參伐也昴畱也",
+          "s": "参伐也昴畱也"
+        },
+        "zhengJian": {
+          "t": "此言衆無名之星亦隨伐畱在天",
+          "s": "此言众无名之星亦随伐畱在天"
+        },
+        "zhuXi": {
+          "t": "興也參昴",
+          "s": "兴也参昴"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

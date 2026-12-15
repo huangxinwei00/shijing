@@ -1,0 +1,364 @@
+{
+  "id": "034",
+  "num": 34,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "匏有苦叶",
+    "t": "匏有苦葉"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "匏有苦葉",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8C%8F%E6%9C%89%E8%8B%A6%E8%91%89"
+  },
+  "background": {
+    "s": "渡河场景与迎婚时令交织。诗中女子候友的信誓和深浅进退，也有人视作礼法寓意。",
+    "t": "渡河場景與迎婚時令交織。詩中女子候友的信誓和深淺進退，也有人視作禮法寓意。"
+  },
+  "appreciation": {
+    "s": "水的深浅一再变换，末章偏写别人渡而我不渡。雉、雁的声音与船夫招手都催人行动，说话者却有自己的等待。",
+    "t": "水的深淺一再變換，末章偏寫別人渡而我不渡。雉、雁的聲音與船伕招手都催人行動，說話者卻有自己的等待。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "匏有苦葉刺衞宣公也公與夫人並為淫亂",
+      "s": "匏有苦叶刺衞宣公也公与夫人并为淫乱"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "匏有苦葉，濟有深涉，深則厲，淺則揭。",
+          "s": "匏有苦叶，济有深涉，深则厉，浅则揭。",
+          "pinyin": [
+            "páo",
+            "yǒu",
+            "kǔ",
+            "yè",
+            "",
+            "jì",
+            "yǒu",
+            "shēn",
+            "shè",
+            "",
+            "shēn",
+            "zé",
+            "lì",
+            "",
+            "qiǎn",
+            "zé",
+            "qì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "葫芦长着苦叶，渡口有深深的水。水深就连衣涉过，浅些就提衣渡河。",
+        "t": "葫蘆長着苦葉，渡口有深深的水。水深就連衣涉過，淺些就提衣渡河。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "匏",
+            "t": "匏"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "páo",
+          "meaning": {
+            "s": "葫芦。",
+            "t": "葫蘆。"
+          }
+        },
+        {
+          "word": {
+            "s": "揭",
+            "t": "揭"
+          },
+          "lineIndex": 0,
+          "start": 16,
+          "length": 1,
+          "pinyin": "qì",
+          "meaning": {
+            "s": "提起衣裳。",
+            "t": "提起衣裳。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也匏謂之瓠瓠葉苦不可食也濟渡也由膝以上為渉",
+          "s": "兴也匏谓之瓠瓠叶苦不可食也济渡也由膝以上为渉"
+        },
+        "zhengJian": {
+          "t": "瓠葉苦而渡處深謂八月之時陰陽交會始可以為昏禮納采問名深則厲淺則揭",
+          "s": "瓠叶苦而渡处深谓八月之时阴阳交会始可以为昏礼纳采问名深则厉浅则揭"
+        },
+        "zhuXi": {
+          "t": "比也瀰水滿貌鷕雌雉聲軌車轍也飛曰雌雄走曰牝牡○夫濟盈",
+          "s": "比也弥水满貌鷕雌雉声轨车辙也飞曰雌雄走曰牝牡○夫济盈"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有瀰濟盈，有鷕雉鳴，濟盈不濡軌，雉鳴求其牡。",
+          "s": "有弥济盈，有鷕雉鸣，济盈不濡轨，雉鸣求其牡。",
+          "pinyin": [
+            "yǒu",
+            "mí",
+            "jì",
+            "yíng",
+            "",
+            "yǒu",
+            "yǎo",
+            "zhì",
+            "míng",
+            "",
+            "jì",
+            "yíng",
+            "bù",
+            "rú",
+            "guǐ",
+            "",
+            "zhì",
+            "míng",
+            "qiú",
+            "qí",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "渡口涨起满水，雌雉在鸣叫。说是水满，连车轴都还没浸湿；雉鸣是在寻找雄鸟。",
+        "t": "渡口漲起滿水，雌雉在鳴叫。說是水滿，連車軸都還沒浸溼；雉鳴是在尋找雄鳥。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鷕",
+            "t": "鷕"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yǎo",
+          "meaning": {
+            "s": "雌雉鸣叫。",
+            "t": "雌雉鳴叫。"
+          }
+        },
+        {
+          "word": {
+            "s": "轨",
+            "t": "軌"
+          },
+          "lineIndex": 0,
+          "start": 14,
+          "length": 1,
+          "pinyin": "guǐ",
+          "meaning": {
+            "s": "车轴端。",
+            "t": "車軸端。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "濡漬也由輈以上為軌違禮義不由其道猶雉鳴而求其牡矣飛曰雌雄走曰牝牡",
+          "s": "濡渍也由辀以上为轨违礼义不由其道犹雉鸣而求其牡矣飞曰雌雄走曰牝牡"
+        },
+        "zhengJian": {
+          "t": "渡深水者必濡其軌言不濡者喻夫人犯禮而不自知雉鳴反求其牡喻夫人所求非所求",
+          "s": "渡深水者必濡其轨言不濡者喻夫人犯礼而不自知雉鸣反求其牡喻夫人所求非所求"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "雝雝鳴鴈，旭日始旦，士如歸妻，迨冰未泮。",
+          "s": "雝雝鸣鴈，旭日始旦，士如归妻，迨冰未泮。",
+          "pinyin": [
+            "yōng",
+            "yōng",
+            "míng",
+            "yàn",
+            "",
+            "xù",
+            "rì",
+            "shǐ",
+            "dàn",
+            "",
+            "shì",
+            "rú",
+            "guī",
+            "qī",
+            "",
+            "dài",
+            "bīng",
+            "wèi",
+            "pàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雁和鸣，初升的太阳照出晨光。男子若要娶妻，要赶在冰未融的时候。",
+        "t": "大雁和鳴，初升的太陽照出晨光。男子若要娶妻，要趕在冰未融的時候。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "泮",
+            "t": "泮"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "pàn",
+          "meaning": {
+            "s": "冰消解。",
+            "t": "冰消解。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "雝雝鴈聲和也納采用鴈旭日始出謂大昕之時",
+          "s": "雝雝鴈声和也纳采用鴈旭日始出谓大昕之时"
+        },
+        "zhengJian": {
+          "t": "鴈者随陽而處似婦人從夫故昏禮用焉自納采至請期用昕親迎用昏",
+          "s": "鴈者随阳而处似妇人从夫故昏礼用焉自纳采至请期用昕亲迎用昏"
+        },
+        "zhuXi": {
+          "t": "賦也雝雝聲之和也鴈鳥名似鵝畏寒秋南春北旭日初出貌昏禮納采用鴈親迎以昏",
+          "s": "赋也雝雝声之和也鴈鸟名似鹅畏寒秋南春北旭日初出貌昏礼纳采用鴈亲迎以昏"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "招招舟子，人涉卬否，人涉卬否，卬須我友。",
+          "s": "招招舟子，人涉卬否，人涉卬否，卬须我友。",
+          "pinyin": [
+            "zhāo",
+            "zhāo",
+            "zhōu",
+            "zǐ",
+            "",
+            "rén",
+            "shè",
+            "áng",
+            "fǒu",
+            "",
+            "rén",
+            "shè",
+            "áng",
+            "fǒu",
+            "",
+            "áng",
+            "xū",
+            "wǒ",
+            "yǒu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "船夫频频招手，别人渡河，我却不渡。别人去渡吧，我还要等我的同伴。",
+        "t": "船伕頻頻招手，別人渡河，我卻不渡。別人去渡吧，我還要等我的同伴。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "卬",
+            "t": "卬"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "áng",
+          "meaning": {
+            "s": "我。",
+            "t": "我。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "人皆渉我友未至我獨待之而不渉以言室家之道非得所適貞女不行非得禮義昏姻不成",
+          "s": "人皆渉我友未至我独待之而不渉以言室家之道非得所适贞女不行非得礼义昏姻不成"
+        },
+        "zhuXi": {
+          "t": "比也招招號召之貌舟子舟人主濟渡者卬我也○舟",
+          "s": "比也招招号召之貌舟子舟人主济渡者卬我也○舟"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "zhou"
+  ]
+}

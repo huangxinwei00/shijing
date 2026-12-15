@@ -1,0 +1,424 @@
+{
+  "id": "186",
+  "num": 186,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "白驹",
+    "t": "白駒"
+  },
+  "themes": [
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "白駒",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%99%BD%E9%A7%92"
+  },
+  "background": {
+    "s": "设想留住贵客，最终请他离去后仍保持联系。",
+    "t": "設想留住貴客，最終請他離去後仍保持聯繫。"
+  },
+  "appreciation": {
+    "s": "系马延长相聚是可见的动作，末章空谷中只剩白驹和草束，人已不可挽留。",
+    "t": "繫馬延長相聚是可見的動作，末章空谷中只剩白駒和草束，人已不可挽留。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "白駒大夫刺宣王也",
+      "s": "白驹大夫刺宣王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "皎皎白駒，食我場苗。",
+          "s": "皎皎白驹，食我场苗。",
+          "pinyin": [
+            "jiǎo",
+            "jiǎo",
+            "bái",
+            "jū",
+            "",
+            "shí",
+            "wǒ",
+            "chǎng",
+            "miáo",
+            ""
+          ]
+        },
+        {
+          "t": "縶之維之，以永今朝。",
+          "s": "絷之维之，以永今朝。",
+          "pinyin": [
+            "zhí",
+            "zhī",
+            "wéi",
+            "zhī",
+            "",
+            "yǐ",
+            "yǒng",
+            "jīn",
+            "cháo",
+            ""
+          ]
+        },
+        {
+          "t": "所謂伊人，於焉逍遙。",
+          "s": "所谓伊人，于焉逍遥。",
+          "pinyin": [
+            "suǒ",
+            "wèi",
+            "yī",
+            "rén",
+            "",
+            "yú",
+            "yān",
+            "xiāo",
+            "yáo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白马吃我场圃的苗。拴住它延长这个早晨，所念的人可以在此从容盘桓。",
+        "t": "白馬喫我場圃的苗。拴住它延長這個早晨，所念的人可以在此從容盤桓。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "絷",
+            "t": "縶"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "zhí",
+          "meaning": {
+            "s": "系住马足",
+            "t": "繫住馬足"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "宣王之末不能用賢賢者有乗白駒而去者縶絆維繫也",
+          "s": "宣王之末不能用贤贤者有乗白驹而去者絷绊维系也"
+        },
+        "zhengJian": {
+          "t": "永久也願此去者乗其白駒而來使食我場中之苗我則絆之繫之",
+          "s": "永久也愿此去者乗其白驹而来使食我场中之苗我则绊之系之"
+        },
+        "zhuXi": {
+          "t": "賦也皎皎潔白也駒馬之未壯者謂賢者所乘也場圃也縶絆其足維繫其靷也永乆也",
+          "s": "赋也皎皎洁白也驹马之未壮者谓贤者所乘也场圃也絷绊其足维系其靷也永乆也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "皎皎白駒，食我場藿。",
+          "s": "皎皎白驹，食我场藿。",
+          "pinyin": [
+            "jiǎo",
+            "jiǎo",
+            "bái",
+            "jū",
+            "",
+            "shí",
+            "wǒ",
+            "chǎng",
+            "huò",
+            ""
+          ]
+        },
+        {
+          "t": "縶之維之，以永今夕。",
+          "s": "絷之维之，以永今夕。",
+          "pinyin": [
+            "zhí",
+            "zhī",
+            "wéi",
+            "zhī",
+            "",
+            "yǐ",
+            "yǒng",
+            "jīn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "所謂伊人，於焉嘉客。",
+          "s": "所谓伊人，于焉嘉客。",
+          "pinyin": [
+            "suǒ",
+            "wèi",
+            "yī",
+            "rén",
+            "",
+            "yú",
+            "yān",
+            "jiā",
+            "kè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白马吃场里的豆叶，想把它拴住延长今夜，请那个人留下作嘉客。",
+        "t": "白馬喫場裏的豆葉，想把它拴住延長今夜，請那個人留下作嘉客。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "藿",
+            "t": "藿"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "huò",
+          "meaning": {
+            "s": "豆叶",
+            "t": "豆葉"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "藿猶苗也夕猶朝也",
+          "s": "藿犹苗也夕犹朝也"
+        },
+        "zhuXi": {
+          "t": "賦也藿猶苖也夕猶朝也嘉客猶逍遥也",
+          "s": "赋也藿犹苖也夕犹朝也嘉客犹逍遥也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "皎皎白駒，賁然來思。",
+          "s": "皎皎白驹，贲然来思。",
+          "pinyin": [
+            "jiǎo",
+            "jiǎo",
+            "bái",
+            "jū",
+            "",
+            "bēn",
+            "rán",
+            "lái",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "爾公爾侯，逸豫無期。",
+          "s": "尔公尔侯，逸豫无期。",
+          "pinyin": [
+            "ěr",
+            "gōng",
+            "ěr",
+            "hóu",
+            "",
+            "yì",
+            "yù",
+            "wú",
+            "qī",
+            ""
+          ]
+        },
+        {
+          "t": "慎爾優游，勉爾遁思。",
+          "s": "慎尔优游，勉尔遁思。",
+          "pinyin": [
+            "shèn",
+            "ěr",
+            "yōu",
+            "yóu",
+            "",
+            "miǎn",
+            "ěr",
+            "dùn",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白马光彩地来到。你或为公侯，闲游可以无期，也请慎重安逸与退隐的心思。",
+        "t": "白馬光彩地來到。你或爲公侯，閒遊可以無期，也請慎重安逸與退隱的心思。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "逸豫",
+            "t": "逸豫"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yì yù",
+          "meaning": {
+            "s": "安闲游乐",
+            "t": "安閒遊樂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "願其來而得見之易卦曰山下有火賁賁黄白色也",
+          "s": "愿其来而得见之易卦曰山下有火贲贲黄白色也"
+        },
+        "maoZhuan": {
+          "t": "爾公爾侯邪何為逸樂無期以反也",
+          "s": "尔公尔侯邪何为逸乐无期以反也"
+        },
+        "zhuXi": {
+          "t": "賦也賁然光采之貌也或以為來之疾也思語辭也爾指乗駒之賢人也慎",
+          "s": "赋也贲然光采之貌也或以为来之疾也思语辞也尔指乗驹之贤人也慎"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "皎皎白駒，在彼空谷，生芻一束。",
+          "s": "皎皎白驹，在彼空谷，生刍一束。",
+          "pinyin": [
+            "jiǎo",
+            "jiǎo",
+            "bái",
+            "jū",
+            "",
+            "zài",
+            "bǐ",
+            "kōng",
+            "gǔ",
+            "",
+            "shēng",
+            "chú",
+            "yí",
+            "shù",
+            ""
+          ]
+        },
+        {
+          "t": "其人如玉，毋金玉爾音，而有遐心。",
+          "s": "其人如玉，毋金玉尔音，而有遐心。",
+          "pinyin": [
+            "qí",
+            "rén",
+            "rú",
+            "yù",
+            "",
+            "wú",
+            "jīn",
+            "yù",
+            "ěr",
+            "yīn",
+            "",
+            "ér",
+            "yǒu",
+            "xiá",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白马在空谷，给它一束青草。那人如玉。请别把音信看得过分贵重，心思也别离得太远。",
+        "t": "白馬在空谷，給它一束青草。那人如玉。請別把音信看得過分貴重，心思也別離得太遠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "生刍",
+            "t": "生芻"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 2,
+          "pinyin": "shēng chú",
+          "meaning": {
+            "s": "青草",
+            "t": "青草"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "空大也生芻一束",
+          "s": "空大也生刍一束"
+        },
+        "zhengJian": {
+          "t": "毋愛女聲音而有逺我之心以恩責之也",
+          "s": "毋爱女声音而有逺我之心以恩责之也"
+        },
+        "zhuXi": {
+          "t": "賦也賢者必去而不可留矣於是歎其乘白駒",
+          "s": "赋也贤者必去而不可留矣于是叹其乘白驹"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

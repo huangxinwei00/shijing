@@ -1,0 +1,677 @@
+{
+  "id": "205",
+  "num": 205,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "北山",
+    "t": "北山"
+  },
+  "themes": [
+    "讽刺",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "北山",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8C%97%E5%B1%B1"
+  },
+  "background": {
+    "s": "小雅从一名服役者的视角写职责分配不公，并忧念无法奉养父母。",
+    "t": "小雅從一名服役者的視角寫職責分配不公，並憂念無法奉養父母。"
+  },
+  "appreciation": {
+    "s": "前半引“王土”“王臣”的通则，后半连列“或”字对照。人人同在一套秩序，劳逸却完全不均，讽意由排列而出。",
+    "t": "前半引“王土”“王臣”的通則，後半連列“或”字對照。人人同在一套秩序，勞逸卻完全不均，諷意由排列而出。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "北山大夫刺幽王也役使不均已勞於從事而不",
+      "s": "北山大夫刺幽王也役使不均已劳于从事而不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "陟彼北山，言采其杞。",
+          "s": "陟彼北山，言采其杞。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "běi",
+            "shān",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "qǐ",
+            ""
+          ]
+        },
+        {
+          "t": "偕偕士子，朝夕從事。",
+          "s": "偕偕士子，朝夕从事。",
+          "pinyin": [
+            "xié",
+            "xié",
+            "shì",
+            "zǐ",
+            "",
+            "zhāo",
+            "xī",
+            "cóng",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，憂我父母。",
+          "s": "王事靡盬，忧我父母。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "yōu",
+            "wǒ",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我登北山采枸杞，健壮的士子早晚从事劳役。王事常不间断，最叫我忧心的是家中父母。",
+        "t": "我登北山採枸杞，健壯的士子早晚從事勞役。王事常不間斷，最叫我憂心的是家中父母。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "偕偕",
+            "t": "偕偕"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "xié xié",
+          "meaning": {
+            "s": "健壮的样子。",
+            "t": "健壯的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "盬",
+            "t": "盬"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gǔ",
+          "meaning": {
+            "s": "此处与“靡”相连，表示不能停歇。",
+            "t": "此處與“靡”相連，表示不能停歇。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "言我也登山而采杞非可食之物喻已行役不得其事",
+          "s": "言我也登山而采杞非可食之物喻已行役不得其事"
+        },
+        "maoZhuan": {
+          "t": "偕偕强壯貌士子有王事者也",
+          "s": "偕偕强壮貌士子有王事者也"
+        },
+        "zhuXi": {
+          "t": "賦也偕偕强壯貌士子詩人自謂也○大夫行役而作此詩",
+          "s": "赋也偕偕强壮貌士子诗人自谓也○大夫行役而作此诗"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "溥天之下，莫非王土。",
+          "s": "溥天之下，莫非王土。",
+          "pinyin": [
+            "pǔ",
+            "tiān",
+            "zhī",
+            "xià",
+            "",
+            "mò",
+            "fēi",
+            "wáng",
+            "tǔ",
+            ""
+          ]
+        },
+        {
+          "t": "率土之濱，莫非王臣。",
+          "s": "率土之滨，莫非王臣。",
+          "pinyin": [
+            "lǜ",
+            "tǔ",
+            "zhī",
+            "bīn",
+            "",
+            "mò",
+            "fēi",
+            "wáng",
+            "chén",
+            ""
+          ]
+        },
+        {
+          "t": "大夫不均，我從事獨賢。",
+          "s": "大夫不均，我从事独贤。",
+          "pinyin": [
+            "dài",
+            "fu",
+            "bù",
+            "jūn",
+            "",
+            "wǒ",
+            "cóng",
+            "shì",
+            "dú",
+            "xián",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "整个天下都是王的土地，到四海边上都是王的臣民。大夫派遣劳役却不平均，偏把我当最能干的人奔走服役。",
+        "t": "整個天下都是王的土地，到四海邊上都是王的臣民。大夫派遣勞役卻不平均，偏把我當最能幹的人奔走服役。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "率土之滨",
+            "t": "率土之濱"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 4,
+          "pinyin": "lǜ tǔ zhī bīn",
+          "meaning": {
+            "s": "所有土地一直到四周的边缘。",
+            "t": "所有土地一直到四周的邊緣。"
+          }
+        },
+        {
+          "word": {
+            "s": "独贤",
+            "t": "獨賢"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 2,
+          "pinyin": "dú xián",
+          "meaning": {
+            "s": "唯独把我当能干的人。",
+            "t": "唯獨把我當能幹的人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "溥大率循濵涯也",
+          "s": "溥大率循濵涯也"
+        },
+        "zhengJian": {
+          "t": "王不均大夫之使而専以我有賢才之故獨使我従事于役自苦之辭",
+          "s": "王不均大夫之使而専以我有贤才之故独使我従事于役自苦之辞"
+        },
+        "zhuXi": {
+          "t": "賦也溥大率循濵涯也○言土之廣臣之衆而王不均",
+          "s": "赋也溥大率循濵涯也○言土之广臣之众而王不均"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "四牡彭彭，王事傍傍。",
+          "s": "四牡彭彭，王事傍傍。",
+          "pinyin": [
+            "sì",
+            "mǔ",
+            "péng",
+            "péng",
+            "",
+            "wáng",
+            "shì",
+            "bàng",
+            "bàng",
+            ""
+          ]
+        },
+        {
+          "t": "嘉我未老，鮮我方將。",
+          "s": "嘉我未老，鲜我方将。",
+          "pinyin": [
+            "jiā",
+            "wǒ",
+            "wèi",
+            "lǎo",
+            "",
+            "xiān",
+            "wǒ",
+            "fāng",
+            "jiāng",
+            ""
+          ]
+        },
+        {
+          "t": "旅力方剛，經營四方。",
+          "s": "旅力方刚，经营四方。",
+          "pinyin": [
+            "lǚ",
+            "lì",
+            "fāng",
+            "gāng",
+            "",
+            "jīng",
+            "yíng",
+            "sì",
+            "fāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "驾四匹雄马强劲奔走，王事繁忙无尽。他们夸我还年轻，正当壮年；说我气力刚强，叫我往四方经营。",
+        "t": "駕四匹雄馬強勁奔走，王事繁忙無盡。他們誇我還年輕，正當壯年；說我氣力剛強，叫我往四方經營。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "彭彭",
+            "t": "彭彭"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "péng péng",
+          "meaning": {
+            "s": "强壮有力的样子。",
+            "t": "強壯有力的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "旅力",
+            "t": "旅力"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "lǚ lì",
+          "meaning": {
+            "s": "体力。",
+            "t": "體力。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "彭彭然不得息傍傍然不得已",
+          "s": "彭彭然不得息傍傍然不得已"
+        },
+        "zhengJian": {
+          "t": "嘉鮮皆善也王善我年未老乎善我方壮乎何獨乆使我也",
+          "s": "嘉鲜皆善也王善我年未老乎善我方壮乎何独乆使我也"
+        },
+        "zhuXi": {
+          "t": "賦也彭彭然不得息也傍傍然不得已也嘉善鮮少也以為少而難得也將壯也旅與膂同○",
+          "s": "赋也彭彭然不得息也傍傍然不得已也嘉善鲜少也以为少而难得也将壮也旅与膂同○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "或燕燕居息，或盡瘁事國；",
+          "s": "或燕燕居息，或尽瘁事国；",
+          "pinyin": [
+            "huò",
+            "yàn",
+            "yàn",
+            "jū",
+            "xī",
+            "",
+            "huò",
+            "jìn",
+            "cuì",
+            "shì",
+            "guó",
+            ""
+          ]
+        },
+        {
+          "t": "或息偃在牀，或不已于行。",
+          "s": "或息偃在床，或不已于行。",
+          "pinyin": [
+            "huò",
+            "xī",
+            "yǎn",
+            "zài",
+            "chuáng",
+            "",
+            "huò",
+            "bù",
+            "yǐ",
+            "yú",
+            "xíng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有的人安闲休息，有的人竭力为国；有的人安卧床上，有的人在旅途中不曾停步。",
+        "t": "有的人安閒休息，有的人竭力爲國；有的人安臥牀上，有的人在旅途中不曾停步。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "燕燕",
+            "t": "燕燕"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 2,
+          "pinyin": "yàn yàn",
+          "meaning": {
+            "s": "安闲。",
+            "t": "安閒。"
+          }
+        },
+        {
+          "word": {
+            "s": "息偃",
+            "t": "息偃"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 2,
+          "pinyin": "xī yǎn",
+          "meaning": {
+            "s": "躺着休息。",
+            "t": "躺着休息。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "燕燕安息貌",
+          "s": "燕燕安息貌"
+        },
+        "zhengJian": {
+          "t": "不已猶不止也或不知呌號或慘慘劬勞",
+          "s": "不已犹不止也或不知呌号或惨惨劬劳"
+        },
+        "zhuXi": {
+          "t": "賦也燕燕安息貌瘁病已止也言役使之不均也下章放此",
+          "s": "赋也燕燕安息貌瘁病已止也言役使之不均也下章放此"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "或不知叫號，或慘慘劬勞；",
+          "s": "或不知叫号，或惨惨劬劳；",
+          "pinyin": [
+            "huò",
+            "bù",
+            "zhī",
+            "jiào",
+            "hào",
+            "",
+            "huò",
+            "cǎn",
+            "cǎn",
+            "qú",
+            "láo",
+            ""
+          ]
+        },
+        {
+          "t": "或棲遲偃仰，或王事鞅掌。",
+          "s": "或栖迟偃仰，或王事鞅掌。",
+          "pinyin": [
+            "huò",
+            "qī",
+            "chí",
+            "yǎn",
+            "yǎng",
+            "",
+            "huò",
+            "wáng",
+            "shì",
+            "yāng",
+            "zhǎng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有的人不知道呼号奔走的辛苦，有的人愁苦劳累；有的人从容悠闲地坐卧，有的人为王事忙得团团转。",
+        "t": "有的人不知道呼號奔走的辛苦，有的人愁苦勞累；有的人從容悠閒地坐臥，有的人爲王事忙得團團轉。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "栖迟",
+            "t": "棲遲"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 2,
+          "pinyin": "qī chí",
+          "meaning": {
+            "s": "留连悠游。",
+            "t": "留連悠遊。"
+          }
+        },
+        {
+          "word": {
+            "s": "鞅掌",
+            "t": "鞅掌"
+          },
+          "lineIndex": 1,
+          "start": 9,
+          "length": 2,
+          "pinyin": "yāng zhǎng",
+          "meaning": {
+            "s": "事务纷繁忙碌。",
+            "t": "事務紛繁忙碌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鞅掌失容也",
+          "s": "鞅掌失容也"
+        },
+        "zhengJian": {
+          "t": "鞅猶何也掌謂捧之也負何捧持以趨走言促遽也",
+          "s": "鞅犹何也掌谓捧之也负何捧持以趋走言促遽也"
+        },
+        "zhuXi": {
+          "t": "賦也不知叫號深居安逸",
+          "s": "赋也不知叫号深居安逸"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "或湛樂飲酒，或慘慘畏咎；",
+          "s": "或湛乐饮酒，或惨惨畏咎；",
+          "pinyin": [
+            "huò",
+            "dān",
+            "lè",
+            "yǐn",
+            "jiǔ",
+            "",
+            "huò",
+            "cǎn",
+            "cǎn",
+            "wèi",
+            "jiù",
+            ""
+          ]
+        },
+        {
+          "t": "或出入風議，或靡事不為。",
+          "s": "或出入风议，或靡事不为。",
+          "pinyin": [
+            "huò",
+            "chū",
+            "rù",
+            "fēng",
+            "yì",
+            "",
+            "huò",
+            "mí",
+            "shì",
+            "bú",
+            "wèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有的人只管沉湎饮酒，有的人忧惧过失；有的人进出闲议，有的人什么差事都得做。",
+        "t": "有的人只管沉湎飲酒，有的人憂懼過失；有的人進出閒議，有的人什麼差事都得做。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "湛乐",
+            "t": "湛樂"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 2,
+          "pinyin": "dān lè",
+          "meaning": {
+            "s": "沉溺享乐。",
+            "t": "沉溺享樂。"
+          }
+        },
+        {
+          "word": {
+            "s": "靡事不为",
+            "t": "靡事不為"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 4,
+          "pinyin": "mí shì bú wèi",
+          "meaning": {
+            "s": "无事不做。",
+            "t": "無事不做。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "咎猶罪過也",
+          "s": "咎犹罪过也"
+        },
+        "zhuXi": {
+          "t": "賦也咎猶罪過也出入風議言親信",
+          "s": "赋也咎犹罪过也出入风议言亲信"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "yan"
+  ]
+}

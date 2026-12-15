@@ -1,0 +1,331 @@
+{
+  "id": "132",
+  "num": 132,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "晨风",
+    "t": "晨風"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "晨風",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%99%A8%E9%A2%A8"
+  },
+  "background": {
+    "s": "《秦风》写未见所思之人时的忧愁，诗中未明说双方身份。",
+    "t": "《秦風》寫未見所思之人時的憂愁，詩中未明說雙方身份。"
+  },
+  "appreciation": {
+    "s": "首章从迅飞的鸟落到幽深的北林，后两章高山低湿地并举，忧愁由忐忑至如醉。",
+    "t": "首章從迅飛的鳥落到幽深的北林，後兩章高山低溼地並舉，憂愁由忐忑至如醉。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "晨風刺康公也忘穆公之業始棄其賢臣焉",
+      "s": "晨风刺康公也忘穆公之业始弃其贤臣焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鴥彼晨風，鬱彼北林，未見君子，憂心欽欽，如何如何，忘我實多。",
+          "s": "𫛣彼晨风，郁彼北林，未见君子，忧心钦钦，如何如何，忘我实多。",
+          "pinyin": [
+            "yù",
+            "bǐ",
+            "chén",
+            "fēng",
+            "",
+            "yù",
+            "bǐ",
+            "běi",
+            "lín",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yōu",
+            "xīn",
+            "qīn",
+            "qīn",
+            "",
+            "rú",
+            "hé",
+            "rú",
+            "hé",
+            "",
+            "wàng",
+            "wǒ",
+            "shí",
+            "duō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "晨风鸟急飞，北边林木郁郁。没见到君子，我忧心不安。为什么，为什么，你已经把我忘得这样久？",
+        "t": "晨風鳥急飛，北邊林木鬱郁。沒見到君子，我憂心不安。爲什麼，爲什麼，你已經把我忘得這樣久？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "晨风",
+            "t": "晨風"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "chén fēng",
+          "meaning": {
+            "s": "一种猛禽，古注有不同辨说。",
+            "t": "一種猛禽，古注有不同辨說。"
+          }
+        },
+        {
+          "word": {
+            "s": "钦钦",
+            "t": "欽欽"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "qīn qīn",
+          "meaning": {
+            "s": "忧思难安貌。",
+            "t": "憂思難安貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "思望之心中欽欽然",
+          "s": "思望之心中钦钦然"
+        },
+        "zhengJian": {
+          "t": "言穆公始未見賢者之時思望而憂之",
+          "s": "言穆公始未见贤者之时思望而忧之"
+        },
+        "zhuXi": {
+          "t": "興也鴥疾飛貌晨風鸇也鬱茂盛貌君子指其夫也欽欽憂而不忘之貌○婦",
+          "s": "兴也鴥疾飞貌晨风鹯也郁茂盛貌君子指其夫也钦钦忧而不忘之貌○妇"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "山有苞櫟，隰有六駮，未見君子，憂心靡樂，如何如何，忘我實多。",
+          "s": "山有苞栎，隰有六駮，未见君子，忧心靡乐，如何如何，忘我实多。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "bāo",
+            "lì",
+            "",
+            "xí",
+            "yǒu",
+            "liù",
+            "bó",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yōu",
+            "xīn",
+            "mí",
+            "lè",
+            "",
+            "rú",
+            "hé",
+            "rú",
+            "hé",
+            "",
+            "wàng",
+            "wǒ",
+            "shí",
+            "duō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上丛生栎树，低地有駮。见不到君子，我心里没有欢乐。是怎么回事，你把我忘得这样久？",
+        "t": "山上叢生櫟樹，低地有駮。見不到君子，我心裏沒有歡樂。是怎麼回事，你把我忘得這樣久？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苞栎",
+            "t": "苞櫟"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "bāo lì",
+          "meaning": {
+            "s": "丛生的栎树。",
+            "t": "叢生的櫟樹。"
+          }
+        },
+        {
+          "word": {
+            "s": "六駮",
+            "t": "六駮"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "liù bó",
+          "meaning": {
+            "s": "此处为名物，古注有木名等说。",
+            "t": "此處爲名物，古注有木名等說。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "櫟木也駮如馬倨牙食虎豹",
+          "s": "栎木也駮如马倨牙食虎豹"
+        },
+        "zhengJian": {
+          "t": "山之櫟隰之駮皆其所宜有也以言賢者亦國家所宜有之",
+          "s": "山之栎隰之駮皆其所宜有也以言贤者亦国家所宜有之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "山有苞棣，隰有樹檖，未見君子，憂心如醉，如何如何，忘我實多。",
+          "s": "山有苞棣，隰有树檖，未见君子，忧心如醉，如何如何，忘我实多。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "bāo",
+            "dì",
+            "",
+            "xí",
+            "yǒu",
+            "shù",
+            "suì",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yōu",
+            "xīn",
+            "rú",
+            "zuì",
+            "",
+            "rú",
+            "hé",
+            "rú",
+            "hé",
+            "",
+            "wàng",
+            "wǒ",
+            "shí",
+            "duō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上丛生棣树，低地有高檖。见不到君子，我忧得如同醉了一样。为什么，为什么，你把我忘得这样久？",
+        "t": "山上叢生棣樹，低地有高檖。見不到君子，我憂得如同醉了一樣。爲什麼，爲什麼，你把我忘得這樣久？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苞棣",
+            "t": "苞棣"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "bāo dì",
+          "meaning": {
+            "s": "丛生的棣树。",
+            "t": "叢生的棣樹。"
+          }
+        },
+        {
+          "word": {
+            "s": "檖",
+            "t": "檖"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "suì",
+          "meaning": {
+            "s": "山梨一类的树。",
+            "t": "山梨一類的樹。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "棣唐棣也檖赤羅也",
+          "s": "棣唐棣也檖赤罗也"
+        },
+        "zhuXi": {
+          "t": "興也棣唐棣也檖赤羅也實似梨而小酢可食如醉則憂又甚矣",
+          "s": "兴也棣唐棣也檖赤罗也实似梨而小酢可食如醉则忧又甚矣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

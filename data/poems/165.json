@@ -1,0 +1,609 @@
+{
+  "id": "165",
+  "num": 165,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "伐木",
+    "t": "伐木"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "伐木",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BC%90%E6%9C%A8"
+  },
+  "background": {
+    "s": "从鸟鸣求友写到招待亲朋的宴饮场景。",
+    "t": "從鳥鳴求友寫到招待親朋的宴飲場景。"
+  },
+  "appreciation": {
+    "s": "邀请叔伯舅亲前先自问是否招待不周，交友的诚意落在小事上。",
+    "t": "邀請叔伯舅親前先自問是否招待不周，交友的誠意落在小事上。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "伐木燕朋友故舊也自天子至于庶人未有不須",
+      "s": "伐木燕朋友故旧也自天子至于庶人未有不须"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "伐木丁丁，鳥鳴嚶嚶。",
+          "s": "伐木丁丁，鸟鸣嘤嘤。",
+          "pinyin": [
+            "fá",
+            "mù",
+            "dīng",
+            "dīng",
+            "",
+            "niǎo",
+            "míng",
+            "yīng",
+            "yīng",
+            ""
+          ]
+        },
+        {
+          "t": "出自幽谷，遷于喬木。",
+          "s": "出自幽谷，迁于乔木。",
+          "pinyin": [
+            "chū",
+            "zì",
+            "yōu",
+            "gǔ",
+            "",
+            "qiān",
+            "yú",
+            "qiáo",
+            "mù",
+            ""
+          ]
+        },
+        {
+          "t": "嚶其鳴矣，求其友聲。",
+          "s": "嘤其鸣矣，求其友声。",
+          "pinyin": [
+            "yīng",
+            "qí",
+            "míng",
+            "yǐ",
+            "",
+            "qiú",
+            "qí",
+            "yǒu",
+            "shēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "砍树丁丁响，鸟儿嘤嘤叫。从幽谷飞上高树，鸣起来求友应声。",
+        "t": "砍樹丁丁響，鳥兒嚶嚶叫。從幽谷飛上高樹，鳴起來求友應聲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "乔木",
+            "t": "喬木"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qiáo mù",
+          "meaning": {
+            "s": "高大的树",
+            "t": "高大的樹"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也丁丁伐木聲也嚶嚶驚懼也",
+          "s": "兴也丁丁伐木声也嘤嘤惊惧也"
+        },
+        "zhengJian": {
+          "t": "丁丁嚶嚶相切直也言昔日未居位在農之時與友生於山巖伐木為勤苦之事猶以道徳相切正也嚶嚶兩鳥聲也其鳴之志似於有友道然故連言之",
+          "s": "丁丁嘤嘤相切直也言昔日未居位在农之时与友生于山岩伐木为勤苦之事犹以道徳相切正也嘤嘤两鸟声也其鸣之志似于有友道然故连言之"
+        },
+        "zhuXi": {
+          "t": "興也丁丁伐木聲嚶嚶鳥聲之和也幽深遷升喬髙",
+          "s": "兴也丁丁伐木声嘤嘤鸟声之和也幽深迁升乔髙"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "相彼鳥矣，猶求友聲。",
+          "s": "相彼鸟矣，犹求友声。",
+          "pinyin": [
+            "xiāng",
+            "bǐ",
+            "niǎo",
+            "yǐ",
+            "",
+            "yóu",
+            "qiú",
+            "yǒu",
+            "shēng",
+            ""
+          ]
+        },
+        {
+          "t": "矧伊人矣，不求友生。",
+          "s": "矧伊人矣，不求友生。",
+          "pinyin": [
+            "shěn",
+            "yī",
+            "rén",
+            "yǐ",
+            "",
+            "bù",
+            "qiú",
+            "yǒu",
+            "shēng",
+            ""
+          ]
+        },
+        {
+          "t": "神之聽之，終和且平。",
+          "s": "神之听之，终和且平。",
+          "pinyin": [
+            "shén",
+            "zhī",
+            "tīng",
+            "zhī",
+            "",
+            "zhōng",
+            "hé",
+            "qiě",
+            "píng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸟尚且求友应声，人怎么能不求朋友？神灵听见，终会使人和睦平安。",
+        "t": "鳥尚且求友應聲，人怎麼能不求朋友？神靈聽見，終會使人和睦平安。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "矧",
+            "t": "矧"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "shěn",
+          "meaning": {
+            "s": "何况",
+            "t": "何況"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "相視也鳥尚知居髙木呼其友况是人乎可不求之神之聼之",
+          "s": "相视也鸟尚知居髙木呼其友况是人乎可不求之神之聼之"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "伐木許許，釃酒有藇。",
+          "s": "伐木许许，酾酒有藇。",
+          "pinyin": [
+            "fá",
+            "mù",
+            "xǔ",
+            "xǔ",
+            "",
+            "shāi",
+            "jiǔ",
+            "yǒu",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "既有肥羜，以速諸父。",
+          "s": "既有肥羜，以速诸父。",
+          "pinyin": [
+            "jì",
+            "yǒu",
+            "féi",
+            "zhù",
+            "",
+            "yǐ",
+            "sù",
+            "zhū",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "寧適不來？",
+          "s": "宁适不来？",
+          "pinyin": [
+            "níng",
+            "shì",
+            "bù",
+            "lái",
+            ""
+          ]
+        },
+        {
+          "t": "微我弗顧。",
+          "s": "微我弗顾。",
+          "pinyin": [
+            "wēi",
+            "wǒ",
+            "fú",
+            "gù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "砍树声中滤好美酒，备好肥羊，请众位叔伯。若他们不来，莫不是我照顾不周。",
+        "t": "砍樹聲中濾好美酒，備好肥羊，請衆位叔伯。若他們不來，莫不是我照顧不周。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "酾",
+            "t": "釃"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "shāi",
+          "meaning": {
+            "s": "滤酒",
+            "t": "濾酒"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "許許柹貌以筐曰釃以藪曰湑藇美貌",
+          "s": "许许柹貌以筐曰酾以薮曰湑藇美貌"
+        },
+        "zhengJian": {
+          "t": "此言前者",
+          "s": "此言前者"
+        },
+        "zhuXi": {
+          "t": "興也許許衆人共力之聲淮南子曰舉大木者呼邪許蓋舉重勸力",
+          "s": "兴也许许众人共力之声淮南子曰举大木者呼邪许盖举重劝力"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "於粲洒埽，陳饋八簋。",
+          "s": "于粲洒埽，陈馈八簋。",
+          "pinyin": [
+            "yú",
+            "càn",
+            "sǎ",
+            "sào",
+            "",
+            "chén",
+            "kuì",
+            "bā",
+            "guǐ",
+            ""
+          ]
+        },
+        {
+          "t": "既有肥牡，以速諸舅。",
+          "s": "既有肥牡，以速诸舅。",
+          "pinyin": [
+            "jì",
+            "yǒu",
+            "féi",
+            "mǔ",
+            "",
+            "yǐ",
+            "sù",
+            "zhū",
+            "jiù",
+            ""
+          ]
+        },
+        {
+          "t": "寧適不來？",
+          "s": "宁适不来？",
+          "pinyin": [
+            "níng",
+            "shì",
+            "bù",
+            "lái",
+            ""
+          ]
+        },
+        {
+          "t": "微我有咎。",
+          "s": "微我有咎。",
+          "pinyin": [
+            "wēi",
+            "wǒ",
+            "yǒu",
+            "jiù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "洒扫得明净，陈设八簋饭食，备肥牲请舅亲。若不来，莫不是我有过失。",
+        "t": "灑掃得明淨，陳設八簋飯食，備肥牲請舅親。若不來，莫不是我有過失。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "簋",
+            "t": "簋"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "guǐ",
+          "meaning": {
+            "s": "盛熟食的礼器",
+            "t": "盛熟食的禮器"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "粲鮮明貌圓曰簋天子八簋",
+          "s": "粲鲜明貌圆曰簋天子八簋"
+        },
+        "zhengJian": {
+          "t": "粲然已灑&KR2076;矣陳其黍稷矣謂為食禮",
+          "s": "粲然已洒&KR2076;矣陈其黍稷矣谓为食礼"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "伐木于阪，釃酒有衍，籩豆有踐，兄弟無遠。",
+          "s": "伐木于阪，酾酒有衍，笾豆有践，兄弟无远。",
+          "pinyin": [
+            "fá",
+            "mù",
+            "yú",
+            "bǎn",
+            "",
+            "shāi",
+            "jiǔ",
+            "yǒu",
+            "yǎn",
+            "",
+            "biān",
+            "dòu",
+            "yǒu",
+            "jiàn",
+            "",
+            "xiōng",
+            "dì",
+            "wú",
+            "yuǎn",
+            ""
+          ]
+        },
+        {
+          "t": "民之失德，乾餱以愆。",
+          "s": "民之失德，干糇以愆。",
+          "pinyin": [
+            "mín",
+            "zhī",
+            "shī",
+            "dé",
+            "",
+            "gān",
+            "hóu",
+            "yǐ",
+            "qiān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山坡伐木，酒足器具整齐，兄弟都别疏远。一点干粮的亏待，也可能使人失了情谊。",
+        "t": "山坡伐木，酒足器具整齊，兄弟都別疏遠。一點乾糧的虧待，也可能使人失了情誼。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "糇",
+            "t": "餱"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "hóu",
+          "meaning": {
+            "s": "干粮",
+            "t": "乾糧"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "此言伐木于阪亦本之也",
+          "s": "此言伐木于阪亦本之也"
+        },
+        "zhuXi": {
+          "t": "興也衍多也踐陳列貌兄弟朋友之同儕者無逺皆在也先諸舅而",
+          "s": "兴也衍多也践陈列貌兄弟朋友之同侪者无逺皆在也先诸舅而"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "有酒湑我，無酒酤我。",
+          "s": "有酒湑我，无酒酤我。",
+          "pinyin": [
+            "yǒu",
+            "jiǔ",
+            "xǔ",
+            "wǒ",
+            "",
+            "wú",
+            "jiǔ",
+            "gū",
+            "wǒ",
+            ""
+          ]
+        },
+        {
+          "t": "坎坎鼓我，蹲蹲舞我。",
+          "s": "坎坎鼓我，蹲蹲舞我。",
+          "pinyin": [
+            "kǎn",
+            "kǎn",
+            "gǔ",
+            "wǒ",
+            "",
+            "dūn",
+            "dūn",
+            "wǔ",
+            "wǒ",
+            ""
+          ]
+        },
+        {
+          "t": "迨我暇矣！",
+          "s": "迨我暇矣！",
+          "pinyin": [
+            "dài",
+            "wǒ",
+            "xiá",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "飲此湑矣！",
+          "s": "饮此湑矣！",
+          "pinyin": [
+            "yǐn",
+            "cǐ",
+            "xǔ",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有酒为我滤清，没有酒为我买来。击鼓踏舞，趁着空闲来饮清酒。",
+        "t": "有酒爲我濾清，沒有酒爲我買來。擊鼓踏舞，趁着空閒來飲清酒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "酤",
+            "t": "酤"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "gū",
+          "meaning": {
+            "s": "买酒",
+            "t": "買酒"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "湑莤之也酤一宿酒也",
+          "s": "湑莤之也酤一宿酒也"
+        },
+        "zhengJian": {
+          "t": "酤買也此族人陳王之恩也王有酒則泲莤之王無酒酤買之要欲厚於族人",
+          "s": "酤买也此族人陈王之恩也王有酒则泲莤之王无酒酤买之要欲厚于族人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

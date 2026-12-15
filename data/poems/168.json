@@ -1,0 +1,732 @@
+{
+  "id": "168",
+  "num": 168,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "出车",
+    "t": "出車"
+  },
+  "themes": [
+    "战争"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "出車",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%87%BA%E8%BB%8A"
+  },
+  "background": {
+    "s": "以出征、筑城、盼归和凯旋串起征役。",
+    "t": "以出征、築城、盼歸和凱旋串起徵役。"
+  },
+  "appreciation": {
+    "s": "借出发时黍稷开花、归来时雪覆道路写军役之长，末章转入春景。",
+    "t": "借出發時黍稷開花、歸來時雪覆道路寫軍役之長，末章轉入春景。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "出車勞還率也",
+      "s": "出车劳还率也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "我出我車，于彼牧矣。",
+          "s": "我出我车，于彼牧矣。",
+          "pinyin": [
+            "wǒ",
+            "chū",
+            "wǒ",
+            "chē",
+            "",
+            "yú",
+            "bǐ",
+            "mù",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "自天子所，謂我來矣。",
+          "s": "自天子所，谓我来矣。",
+          "pinyin": [
+            "zì",
+            "tiān",
+            "zǐ",
+            "suǒ",
+            "",
+            "wèi",
+            "wǒ",
+            "lái",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "召彼僕夫，謂之載矣。",
+          "s": "召彼仆夫，谓之载矣。",
+          "pinyin": [
+            "zhào",
+            "bǐ",
+            "pú",
+            "fū",
+            "",
+            "wèi",
+            "zhī",
+            "zǎi",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "王事多難，維其棘矣。",
+          "s": "王事多难，维其棘矣。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "duō",
+            "nán",
+            "",
+            "wéi",
+            "qí",
+            "jí",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我把车驶到郊外牧地，接天子召令，呼唤车夫上车。王事艰难而紧急。",
+        "t": "我把車駛到郊外牧地，接天子召令，呼喚車伕上車。王事艱難而緊急。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "棘",
+            "t": "棘"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "急迫",
+            "t": "急迫"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "出車就馬於牧地",
+          "s": "出车就马于牧地"
+        },
+        "zhengJian": {
+          "t": "自從也有人從王所來",
+          "s": "自从也有人从王所来"
+        },
+        "zhuXi": {
+          "t": "賦也牧郊外也",
+          "s": "赋也牧郊外也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "我出我車，于彼郊矣。",
+          "s": "我出我车，于彼郊矣。",
+          "pinyin": [
+            "wǒ",
+            "chū",
+            "wǒ",
+            "chē",
+            "",
+            "yú",
+            "bǐ",
+            "jiāo",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "設此旐矣，建彼旄矣。",
+          "s": "设此旐矣，建彼旄矣。",
+          "pinyin": [
+            "shè",
+            "cǐ",
+            "zhào",
+            "yǐ",
+            "",
+            "jiàn",
+            "bǐ",
+            "máo",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "彼旟旐斯，胡不斾斾？",
+          "s": "彼旟旐斯，胡不斾斾？",
+          "pinyin": [
+            "bǐ",
+            "yú",
+            "zhào",
+            "sī",
+            "",
+            "hú",
+            "bú",
+            "pèi",
+            "pèi",
+            ""
+          ]
+        },
+        {
+          "t": "憂心悄悄，僕夫況瘁。",
+          "s": "忧心悄悄，仆夫况瘁。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "qiāo",
+            "qiāo",
+            "",
+            "pú",
+            "fū",
+            "kuàng",
+            "cuì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "车队到郊野，竖起旐旗旄旗。旌旗飘动，人却忧心，车夫更疲顿。",
+        "t": "車隊到郊野，豎起旐旗旄旗。旌旗飄動，人卻憂心，車伕更疲頓。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "旐",
+            "t": "旐"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "zhào",
+          "meaning": {
+            "s": "古旗名",
+            "t": "古旗名"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "龜蛇曰旐旄干旄",
+          "s": "龟蛇曰旐旄干旄"
+        },
+        "zhengJian": {
+          "t": "設旐者屬之於干旄而建之戎車將帥既受命行乃乘焉牧地在逺郊",
+          "s": "设旐者属之于干旄而建之戎车将帅既受命行乃乘焉牧地在逺郊"
+        },
+        "zhuXi": {
+          "t": "賦也郊在牧内蓋前軍",
+          "s": "赋也郊在牧内盖前军"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "王命南仲，往城于方。",
+          "s": "王命南仲，往城于方。",
+          "pinyin": [
+            "wáng",
+            "mìng",
+            "nán",
+            "zhòng",
+            "",
+            "wǎng",
+            "chéng",
+            "yú",
+            "fāng",
+            ""
+          ]
+        },
+        {
+          "t": "出車彭彭，旂旐央央。",
+          "s": "出车彭彭，旗旐央央。",
+          "pinyin": [
+            "chū",
+            "chē",
+            "péng",
+            "péng",
+            "",
+            "qí",
+            "zhào",
+            "yāng",
+            "yāng",
+            ""
+          ]
+        },
+        {
+          "t": "天子命我，城彼朔方。",
+          "s": "天子命我，城彼朔方。",
+          "pinyin": [
+            "tiān",
+            "zǐ",
+            "mìng",
+            "wǒ",
+            "",
+            "chéng",
+            "bǐ",
+            "shuò",
+            "fāng",
+            ""
+          ]
+        },
+        {
+          "t": "赫赫南仲，玁狁于襄。",
+          "s": "赫赫南仲，𤞤狁于襄。",
+          "pinyin": [
+            "hè",
+            "hè",
+            "nán",
+            "zhòng",
+            "",
+            "xiǎn",
+            "yǔn",
+            "yú",
+            "xiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王命南仲筑城守边。车马旗帜浩荡而出，南仲声威显著，玁狁被遏止。",
+        "t": "王命南仲築城守邊。車馬旗幟浩蕩而出，南仲聲威顯著，玁狁被遏止。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朔方",
+            "t": "朔方"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "shuò fāng",
+          "meaning": {
+            "s": "北方",
+            "t": "北方"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "王殷王也南仲文王之屬方朔方近玁狁之國也彭彭四馬貌交龍為旂央央鮮明也",
+          "s": "王殷王也南仲文王之属方朔方近玁狁之国也彭彭四马貌交龙为旗央央鲜明也"
+        },
+        "zhengJian": {
+          "t": "王使南仲為將率徃築城于朔方為軍壘以禦北狄之難",
+          "s": "王使南仲为将率徃筑城于朔方为军垒以御北狄之难"
+        },
+        "zhuXi": {
+          "t": "賦也王周王也南仲此時大將也方朔方今靈夏等州之地彭彭衆盛貌交龍為旂此所謂左",
+          "s": "赋也王周王也南仲此时大将也方朔方今灵夏等州之地彭彭众盛貌交龙为旗此所谓左"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "昔我往矣，黍稷方華。",
+          "s": "昔我往矣，黍稷方华。",
+          "pinyin": [
+            "xī",
+            "wǒ",
+            "wǎng",
+            "yǐ",
+            "",
+            "shǔ",
+            "jì",
+            "fāng",
+            "huá",
+            ""
+          ]
+        },
+        {
+          "t": "今我來思，雨雪載塗。",
+          "s": "今我来思，雨雪载涂。",
+          "pinyin": [
+            "jīn",
+            "wǒ",
+            "lái",
+            "sī",
+            "",
+            "yù",
+            "xuě",
+            "zǎi",
+            "tú",
+            ""
+          ]
+        },
+        {
+          "t": "王事多難，不遑啟居。",
+          "s": "王事多难，不遑启居。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "duō",
+            "nán",
+            "",
+            "bù",
+            "huáng",
+            "qǐ",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "豈不懷歸？",
+          "s": "岂不怀归？",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "huái",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "畏此簡書。",
+          "s": "畏此简书。",
+          "pinyin": [
+            "wèi",
+            "cǐ",
+            "jiǎn",
+            "shū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "出门时黍稷开花，归来时雪满道路。王事忙碌，无暇休息，想家却畏惧军令。",
+        "t": "出門時黍稷開花，歸來時雪滿道路。王事忙碌，無暇休息，想家卻畏懼軍令。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "简书",
+            "t": "簡書"
+          },
+          "lineIndex": 4,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jiǎn shū",
+          "meaning": {
+            "s": "书写在简上的命令",
+            "t": "書寫在簡上的命令"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "塗凍釋也",
+          "s": "涂冻释也"
+        },
+        "zhengJian": {
+          "t": "黍稷方華朔方之地六月時也以此時始出壘征伐玁狁因伐西戎至春凍始釋而來反其間非有休息豈不懐歸",
+          "s": "黍稷方华朔方之地六月时也以此时始出垒征伐玁狁因伐西戎至春冻始释而来反其间非有休息岂不懐归"
+        },
+        "zhuXi": {
+          "t": "賦也華盛也塗凍釋而泥塗也",
+          "s": "赋也华盛也涂冻释而泥涂也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "喓喓草蟲，趯趯阜螽。",
+          "s": "喓喓草虫，趯趯阜螽。",
+          "pinyin": [
+            "yāo",
+            "yāo",
+            "cǎo",
+            "chóng",
+            "",
+            "yuè",
+            "yuè",
+            "fù",
+            "zhōng",
+            ""
+          ]
+        },
+        {
+          "t": "未見君子，憂心忡忡。",
+          "s": "未见君子，忧心忡忡。",
+          "pinyin": [
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yōu",
+            "xīn",
+            "chōng",
+            "chōng",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，我心則降。",
+          "s": "既见君子，我心则降。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "jiàng",
+            ""
+          ]
+        },
+        {
+          "t": "赫赫南仲，薄伐西戎。",
+          "s": "赫赫南仲，薄伐西戎。",
+          "pinyin": [
+            "hè",
+            "hè",
+            "nán",
+            "zhòng",
+            "",
+            "báo",
+            "fá",
+            "xī",
+            "róng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "虫鸣蚱蜢跃起，未见君子时我忧心，见了才平静。南仲声名显赫，讨伐西戎。",
+        "t": "蟲鳴蚱蜢躍起，未見君子時我憂心，見了才平靜。南仲聲名顯赫，討伐西戎。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阜螽",
+            "t": "阜螽"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "fù zhōng",
+          "meaning": {
+            "s": "跳跃的虫",
+            "t": "跳躍的蟲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "草蟲鳴阜螽躍而從之天性也喻近西戎之諸侯聞南仲既征玁狁將伐西戎之命則跳躍而鄉望之如阜螽之聞草蟲鳴焉草蟲鳴晚秋之時也此以其時所見而興之",
+          "s": "草虫鸣阜螽跃而从之天性也喻近西戎之诸侯闻南仲既征玁狁将伐西戎之命则跳跃而乡望之如阜螽之闻草虫鸣焉草虫鸣晚秋之时也此以其时所见而兴之"
+        },
+        "zhuXi": {
+          "t": "賦也此言將帥之出征也其室家感時物之變而念之以為未見而憂之如此",
+          "s": "赋也此言将帅之出征也其室家感时物之变而念之以为未见而忧之如此"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "春日遲遲，卉木萋萋。",
+          "s": "春日迟迟，卉木萋萋。",
+          "pinyin": [
+            "chūn",
+            "rì",
+            "chí",
+            "chí",
+            "",
+            "huì",
+            "mù",
+            "qī",
+            "qī",
+            ""
+          ]
+        },
+        {
+          "t": "倉庚喈喈，采蘩祁祁。",
+          "s": "仓庚喈喈，采蘩祁祁。",
+          "pinyin": [
+            "cāng",
+            "gēng",
+            "jiē",
+            "jiē",
+            "",
+            "cǎi",
+            "fán",
+            "qí",
+            "qí",
+            ""
+          ]
+        },
+        {
+          "t": "執訊獲醜，薄言還歸。",
+          "s": "执讯获丑，薄言还归。",
+          "pinyin": [
+            "zhí",
+            "xùn",
+            "huò",
+            "chǒu",
+            "",
+            "báo",
+            "yán",
+            "hái",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "赫赫南仲，玁狁于夷。",
+          "s": "赫赫南仲，𤞤狁于夷。",
+          "pinyin": [
+            "hè",
+            "hè",
+            "nán",
+            "zhòng",
+            "",
+            "xiǎn",
+            "yǔn",
+            "yú",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "春日长暖，草木茂盛，黄莺鸣叫，采蘩的人成行。俘获敌人，终于返回。南仲使玁狁平定。",
+        "t": "春日長暖，草木茂盛，黃鶯鳴叫，采蘩的人成行。俘獲敵人，終於返回。南仲使玁狁平定。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "执讯",
+            "t": "執訊"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "zhí xùn",
+          "meaning": {
+            "s": "俘获可问讯的人",
+            "t": "俘獲可問訊的人"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "卉草也訊辭也",
+          "s": "卉草也讯辞也"
+        },
+        "zhengJian": {
+          "t": "訊言醜衆也伐西戎以凍釋時反朔方之壘息戍役至此時而歸京師稱羙時物以及其事喜而詳之也執其可言問所獲之衆以歸者當獻之也",
+          "s": "讯言丑众也伐西戎以冻释时反朔方之垒息戍役至此时而归京师称羙时物以及其事喜而详之也执其可言问所获之众以归者当献之也"
+        },
+        "zhuXi": {
+          "t": "賦也卉草也萋萋盛貌倉庚黃鸝也喈喈聲之和也訊其魁首當訊問者也醜徒衆也夷平也",
+          "s": "赋也卉草也萋萋盛貌仓庚黄鹂也喈喈声之和也讯其魁首当讯问者也丑徒众也夷平也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jimu",
+    "shu",
+    "ji",
+    "fan"
+  ]
+}

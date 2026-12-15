@@ -1,0 +1,365 @@
+{
+  "id": "091",
+  "num": 91,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "子衿",
+    "t": "子衿"
+  },
+  "themes": [
+    "爱情",
+    "思念",
+    "起兴",
+    "抒情"
+  ],
+  "reviewed": true,
+  "contentStatus": "reviewed",
+  "source": {
+    "wiki": true,
+    "wikisource": "子衿",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%AD%90%E8%A1%BF"
+  },
+  "background": {
+    "s": "《郑风》中的等待之歌。前两章只出现衣领和佩饰，到第三章才点明人在城楼。",
+    "t": "《鄭風》中的等待之歌。前兩章只出現衣領和佩飾，到第三章才點明人在城樓。"
+  },
+  "appreciation": {
+    "s": "“纵我”先退一步，“子宁”随即追问。两次反问一次要音信，一次盼人来。到末章，声音退下去，读者终于看见一个徘徊的身影。",
+    "t": "“縱我”先退一步，“子寧”隨即追問。兩次反問一次要音信，一次盼人來。到末章，聲音退下去，讀者終於看見一個徘徊的身影。"
+  },
+  "variantNotes": {
+    "s": "《毛诗序》认为此篇讽刺学校荒废，毛传把青衿看作学子衣领。若按相思歌来读，衣饰便是思念对方的线索。原诗没有明说双方性别。",
+    "t": "《毛詩序》認爲此篇諷刺學校荒廢，毛傳把青衿看作學子衣領。若按相思歌來讀，衣飾便是思念對方的線索。原詩沒有明說雙方性別。"
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "子衿刺學校廢也亂世則學校不修焉",
+      "s": "子衿刺学校废也乱世则学校不修焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "青青子衿，悠悠我心。",
+          "s": "青青子衿，悠悠我心。",
+          "pinyin": [
+            "qīng",
+            "qīng",
+            "zǐ",
+            "jīn",
+            "",
+            "yōu",
+            "yōu",
+            "wǒ",
+            "xīn",
+            ""
+          ]
+        },
+        {
+          "t": "縱我不往，子寧不嗣音。",
+          "s": "纵我不往，子宁不嗣音。",
+          "pinyin": [
+            "zòng",
+            "wǒ",
+            "bù",
+            "wǎng",
+            "",
+            "zǐ",
+            "nìng",
+            "bú",
+            "sì",
+            "yīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你那青青的衣领，让我长久挂念。纵使我没有去，你难道不能捎来音信？",
+        "t": "你那青青的衣領，讓我長久掛念。縱使我沒有去，你難道不能捎來音信？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "衿",
+            "t": "衿"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jīn",
+          "meaning": {
+            "s": "衣领",
+            "t": "衣領"
+          }
+        },
+        {
+          "word": {
+            "s": "宁",
+            "t": "寧"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "nìng",
+          "meaning": {
+            "s": "难道",
+            "t": "難道"
+          }
+        },
+        {
+          "word": {
+            "s": "嗣",
+            "t": "嗣"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "sì",
+          "meaning": {
+            "s": "续",
+            "t": "續"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "青衿是学子所着的衣领，古注由此联系到学校。",
+          "t": "青衿是學子所着的衣領，古注由此聯繫到學校。"
+        },
+        "maoZhuan": {
+          "t": "青衿青領也學子之所服",
+          "s": "青衿青领也学子之所服"
+        },
+        "zhengJian": {
+          "t": "學子而俱在學校之中已畱彼去故隨而思之耳禮父母在衣純以青",
+          "s": "学子而俱在学校之中已畱彼去故随而思之耳礼父母在衣纯以青"
+        },
+        "zhuXi": {
+          "t": "賦也青青純緣",
+          "s": "赋也青青纯缘"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·首章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "衿（jīn），衣领。宁（nìng），难道。嗣（sì），续。",
+        "t": "衿（jīn），衣領。寧（nìng），難道。嗣（sì），續。"
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "青青子佩，悠悠我思。",
+          "s": "青青子佩，悠悠我思。",
+          "pinyin": [
+            "qīng",
+            "qīng",
+            "zǐ",
+            "pèi",
+            "",
+            "yōu",
+            "yōu",
+            "wǒ",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "縱我不往，子寧不來。",
+          "s": "纵我不往，子宁不来。",
+          "pinyin": [
+            "zòng",
+            "wǒ",
+            "bù",
+            "wǎng",
+            "",
+            "zǐ",
+            "níng",
+            "bù",
+            "lái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你那青青的佩带，让我的思绪绵延。即使我没去，你难道不能来？",
+        "t": "你那青青的佩帶，讓我的思緒綿延。即使我沒去，你難道不能來？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "佩",
+            "t": "佩"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "pèi",
+          "meaning": {
+            "s": "佩玉的绶带",
+            "t": "佩玉的綬帶"
+          }
+        },
+        {
+          "word": {
+            "s": "悠悠",
+            "t": "悠悠"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yōu yōu",
+          "meaning": {
+            "s": "绵长",
+            "t": "綿長"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "以佩玉所用的组带说明青佩，颜色落在系玉之物上。",
+          "t": "以佩玉所用的組帶說明青佩，顏色落在系玉之物上。"
+        },
+        "maoZhuan": {
+          "t": "佩佩玉也士佩瓀珉而青組綬",
+          "s": "佩佩玉也士佩瓀珉而青组绶"
+        },
+        "zhuXi": {
+          "t": "賦也青青組綬之色佩佩玉也",
+          "s": "赋也青青组绶之色佩佩玉也"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·二章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "佩，佩玉的绶带。悠悠，绵长。",
+        "t": "佩，佩玉的綬帶。悠悠，綿長。"
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "挑兮達兮，在城闕兮。",
+          "s": "挑兮达兮，在城阙兮。",
+          "pinyin": [
+            "tāo",
+            "xī",
+            "tà",
+            "xī",
+            "",
+            "zài",
+            "chéng",
+            "què",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "一日不見，如三月兮。",
+          "s": "一日不见，如三月兮。",
+          "pinyin": [
+            "yí",
+            "rì",
+            "bú",
+            "jiàn",
+            "",
+            "rú",
+            "sān",
+            "yuè",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我在城门楼上来回走动。一天见不到你，竟像隔了三个月。",
+        "t": "我在城門樓上來回走動。一天見不到你，竟像隔了三個月。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阙",
+            "t": "闕"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "què",
+          "meaning": {
+            "s": "城门两侧的高台",
+            "t": "城門兩側的高臺"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "以往来之貌解释挑达。动作使等待有了可见的形态。",
+          "t": "以往來之貌解釋挑達。動作使等待有了可見的形態。"
+        },
+        "maoZhuan": {
+          "t": "言禮樂不可一日而廢",
+          "s": "言礼乐不可一日而废"
+        },
+        "zhengJian": {
+          "t": "君子之學以文㑹友以友輔仁獨學而無友則孤陋而寡聞故思之甚",
+          "s": "君子之学以文㑹友以友辅仁独学而无友则孤陋而寡闻故思之甚"
+        },
+        "zhuXi": {
+          "t": "賦也挑輕儇跳躍之貌達放恣也",
+          "s": "赋也挑轻儇跳跃之貌达放恣也"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·末章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "挑达（tāo tà），往来走动。阙（què），城门两侧的高台。",
+        "t": "挑達（tāo tà），往來走動。闕（què），城門兩側的高臺。"
+      }
+    }
+  ],
+  "glossaryIds": []
+}

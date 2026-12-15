@@ -1,0 +1,228 @@
+{
+  "id": "103",
+  "num": 103,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "卢令",
+    "t": "盧令"
+  },
+  "themes": [
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "盧令",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%9B%A7%E4%BB%A4"
+  },
+  "background": {
+    "s": "全诗极短，从猎犬项下的环饰和鸣声写猎人的形貌与品性。",
+    "t": "全詩極短，從獵犬項下的環飾和鳴聲寫獵人的形貌與品性。"
+  },
+  "appreciation": {
+    "s": "犬的声、两重环和两重铃与猎人之仁、鬈、才分别相配，状人省略很多，只留行猎前最鲜明的形象。",
+    "t": "犬的聲、兩重環和兩重鈴與獵人之仁、鬈、才分別相配，狀人省略很多，只留行獵前最鮮明的形象。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "盧令刺荒也襄公好田獵畢弋而不脩民事百姓",
+      "s": "卢令刺荒也襄公好田猎毕弋而不修民事百姓"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "盧令令，其人美且仁。",
+          "s": "卢令令，其人美且仁。",
+          "pinyin": [
+            "lú",
+            "líng",
+            "líng",
+            "",
+            "qí",
+            "rén",
+            "měi",
+            "qiě",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黑猎犬的铃清脆地响，牵着它的人英美仁厚。",
+        "t": "黑獵犬的鈴清脆地響，牽着它的人英美仁厚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "卢",
+            "t": "盧"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "lú",
+          "meaning": {
+            "s": "黑犬。",
+            "t": "黑犬。"
+          }
+        },
+        {
+          "word": {
+            "s": "令令",
+            "t": "令令"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 2,
+          "pinyin": "líng líng",
+          "meaning": {
+            "s": "犬铃声。",
+            "t": "犬鈴聲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也盧田犬也令令犬頷下環聲○此詩大意與還略同",
+          "s": "赋也卢田犬也令令犬颔下环声○此诗大意与还略同"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "盧重環，其人美且鬈。",
+          "s": "卢重环，其人美且鬈。",
+          "pinyin": [
+            "lú",
+            "zhòng",
+            "huán",
+            "",
+            "qí",
+            "rén",
+            "měi",
+            "qiě",
+            "quán",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黑猎犬戴着双重环，那个人英美又健壮，头发卷曲出众。",
+        "t": "黑獵犬戴着雙重環，那個人英美又健壯，頭髮捲曲出衆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鬈",
+            "t": "鬈"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "quán",
+          "meaning": {
+            "s": "卷发，一说勇壮。",
+            "t": "捲髮，一說勇壯。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "鬈讀當爲權權勇壯也",
+          "s": "鬈读当为权权勇壮也"
+        },
+        "zhuXi": {
+          "t": "賦也重環子母環也鬈鬚鬢好貌",
+          "s": "赋也重环子母环也鬈须鬓好貌"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "盧重鋂，其人美且偲。",
+          "s": "卢重𰾄，其人美且偲。",
+          "pinyin": [
+            "lú",
+            "zhòng",
+            "méi",
+            "",
+            "qí",
+            "rén",
+            "měi",
+            "qiě",
+            "cāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黑猎犬戴着双重铃，那个人相貌好，还有才力。",
+        "t": "黑獵犬戴着雙重鈴，那個人相貌好，還有才力。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "偲",
+            "t": "偲"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "cāi",
+          "meaning": {
+            "s": "多才、有能力。",
+            "t": "多才、有能力。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "才多才也",
+          "s": "才多才也"
+        },
+        "zhuXi": {
+          "t": "賦也鋂一環貫二也偲多鬚之貌春秋傳所謂于思即此字古通用耳",
+          "s": "赋也鋂一环贯二也偲多须之貌春秋传所谓于思即此字古通用耳"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

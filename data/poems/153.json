@@ -1,0 +1,389 @@
+{
+  "id": "153",
+  "num": 153,
+  "category": "国风",
+  "section": "曹风",
+  "title": {
+    "s": "下泉",
+    "t": "下泉"
+  },
+  "themes": [
+    "讽刺",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "下泉",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%B8%8B%E6%B3%89"
+  },
+  "background": {
+    "s": "《曹风》三章写寒泉浸草与夜醒叹思，末章改写雨润黍苗。",
+    "t": "《曹風》三章寫寒泉浸草與夜醒嘆思，末章改寫雨潤黍苗。"
+  },
+  "appreciation": {
+    "s": "冷泉与滋养的雨水各有作用，从乡土的困顿诗意转到对良政的想望。",
+    "t": "冷泉與滋養的雨水各有作用，從鄉土的困頓詩意轉到對良政的想望。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "下泉思治也曹人疾共公侵刻下民不得其所憂",
+      "s": "下泉思治也曹人疾共公侵刻下民不得其所忧"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "洌彼下泉，浸彼苞稂。",
+          "s": "洌彼下泉，浸彼苞稂。",
+          "pinyin": [
+            "liè",
+            "bǐ",
+            "xià",
+            "quán",
+            "",
+            "jìn",
+            "bǐ",
+            "bāo",
+            "láng",
+            ""
+          ]
+        },
+        {
+          "t": "愾我寤嘆，念彼周京。",
+          "s": "忾我寤叹，念彼周京。",
+          "pinyin": [
+            "kài",
+            "wǒ",
+            "wù",
+            "tàn",
+            "",
+            "niàn",
+            "bǐ",
+            "zhōu",
+            "jīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "寒冷的下泉浸着丛生的稂草。我醒着长叹，想念周的都城。",
+        "t": "寒冷的下泉浸着叢生的稂草。我醒着長嘆，想念周的都城。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "洌",
+            "t": "洌"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "liè",
+          "meaning": {
+            "s": "寒冷。",
+            "t": "寒冷。"
+          }
+        },
+        {
+          "word": {
+            "s": "稂",
+            "t": "稂"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "láng",
+          "meaning": {
+            "s": "类似禾苗的野草。",
+            "t": "類似禾苗的野草。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也洌寒也下泉泉下流也苞本也稂童梁非溉草得水而病也",
+          "s": "兴也洌寒也下泉泉下流也苞本也稂童梁非溉草得水而病也"
+        },
+        "zhengJian": {
+          "t": "興者喻共公之施政教徒困病其民稂當作凉凉草蕭蓍之屬",
+          "s": "兴者喻共公之施政教徒困病其民稂当作凉凉草萧蓍之属"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "洌彼下泉，浸彼苞蕭。",
+          "s": "洌彼下泉，浸彼苞萧。",
+          "pinyin": [
+            "liè",
+            "bǐ",
+            "xià",
+            "quán",
+            "",
+            "jìn",
+            "bǐ",
+            "bāo",
+            "xiāo",
+            ""
+          ]
+        },
+        {
+          "t": "愾我寤嘆，念彼京周。",
+          "s": "忾我寤叹，念彼京周。",
+          "pinyin": [
+            "kài",
+            "wǒ",
+            "wù",
+            "tàn",
+            "",
+            "niàn",
+            "bǐ",
+            "jīng",
+            "zhōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "寒冷的下泉浸着丛生的艾蒿。我醒来叹息，念着周京。",
+        "t": "寒冷的下泉浸着叢生的艾蒿。我醒來嘆息，念着周京。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苞",
+            "t": "苞"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "bāo",
+          "meaning": {
+            "s": "丛生。",
+            "t": "叢生。"
+          }
+        },
+        {
+          "word": {
+            "s": "萧",
+            "t": "蕭"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xiāo",
+          "meaning": {
+            "s": "蒿草。",
+            "t": "蒿草。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蕭蒿也愾我寤歎念彼亰周",
+          "s": "萧蒿也忾我寤叹念彼亰周"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "洌彼下泉，浸彼苞蓍。",
+          "s": "洌彼下泉，浸彼苞蓍。",
+          "pinyin": [
+            "liè",
+            "bǐ",
+            "xià",
+            "quán",
+            "",
+            "jìn",
+            "bǐ",
+            "bāo",
+            "shī",
+            ""
+          ]
+        },
+        {
+          "t": "愾我寤嘆，念彼京師。",
+          "s": "忾我寤叹，念彼京师。",
+          "pinyin": [
+            "kài",
+            "wǒ",
+            "wù",
+            "tàn",
+            "",
+            "niàn",
+            "bǐ",
+            "jīng",
+            "shī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "寒冷的下泉浸着丛生的蓍草。我半夜醒而感叹，思念远方的京师。",
+        "t": "寒冷的下泉浸着叢生的蓍草。我半夜醒而感嘆，思念遠方的京師。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蓍",
+            "t": "蓍"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shī",
+          "meaning": {
+            "s": "可用于占筮的草本。",
+            "t": "可用於占筮的草本。"
+          }
+        },
+        {
+          "word": {
+            "s": "寤",
+            "t": "寤"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "wù",
+          "meaning": {
+            "s": "睡醒。",
+            "t": "睡醒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蓍草也愾我寤歎念彼亰師芃芃黍苖隂雨膏之",
+          "s": "蓍草也忾我寤叹念彼亰师芃芃黍苖隂雨膏之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "芃芃黍苗，陰雨膏之。",
+          "s": "芃芃黍苗，阴雨膏之。",
+          "pinyin": [
+            "péng",
+            "péng",
+            "shǔ",
+            "miáo",
+            "",
+            "yīn",
+            "yǔ",
+            "gāo",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "四國有王，郇伯勞之。",
+          "s": "四国有王，郇伯劳之。",
+          "pinyin": [
+            "sì",
+            "guó",
+            "yǒu",
+            "wáng",
+            "",
+            "huán",
+            "bó",
+            "láo",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黍苗蓬勃地生长，阴雨润泽它。四方诸国归于王，郇伯使它们得到慰劳安定。",
+        "t": "黍苗蓬勃地生長，陰雨潤澤它。四方諸國歸於王，郇伯使它們得到慰勞安定。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "膏",
+            "t": "膏"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "gāo",
+          "meaning": {
+            "s": "滋润。",
+            "t": "滋潤。"
+          }
+        },
+        {
+          "word": {
+            "s": "郇伯",
+            "t": "郇伯"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "huán bó",
+          "meaning": {
+            "s": "郇地长官或诸侯称号。",
+            "t": "郇地長官或諸侯稱號。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "郇伯郇侯也諸侯有事二伯述職",
+          "s": "郇伯郇侯也诸侯有事二伯述职"
+        },
+        "zhengJian": {
+          "t": "有王謂朝聘扵天子也郇侯文王之子為州伯有治諸侯之功",
+          "s": "有王谓朝聘扵天子也郇侯文王之子为州伯有治诸侯之功"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "shu"
+  ]
+}

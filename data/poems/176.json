@@ -1,0 +1,336 @@
+{
+  "id": "176",
+  "num": 176,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "菁菁者莪",
+    "t": "菁菁者莪"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "菁菁者莪",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%8F%81%E8%8F%81%E8%80%85%E8%8E%AA"
+  },
+  "background": {
+    "s": "写相见时的欢悦，也出现赠礼。",
+    "t": "寫相見時的歡悅，也出現贈禮。"
+  },
+  "appreciation": {
+    "s": "前三章让茂盛的莪在不同地势出现，末章换成浮沉的舟，最终都归到见人后的心境。",
+    "t": "前三章讓茂盛的莪在不同地勢出現，末章換成浮沉的舟，最終都歸到見人後的心境。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "菁菁者莪樂育材也君子能長育人材則天下喜",
+      "s": "菁菁者莪乐育材也君子能长育人材则天下喜"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "菁菁者莪，在彼中阿，既見君子，樂且有儀。",
+          "s": "菁菁者莪，在彼中阿，既见君子，乐且有仪。",
+          "pinyin": [
+            "jīng",
+            "jīng",
+            "zhě",
+            "é",
+            "",
+            "zài",
+            "bǐ",
+            "zhōng",
+            "ā",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "lè",
+            "qiě",
+            "yǒu",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "繁茂的莪草生在山坳里。见到君子，一同欢悦而守礼。",
+        "t": "繁茂的莪草生在山坳裏。見到君子，一同歡悅而守禮。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阿",
+            "t": "阿"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "ā",
+          "meaning": {
+            "s": "丘陵曲处",
+            "t": "丘陵曲處"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也菁菁盛貌莪蘿蒿也中阿阿中也大陵曰阿君子能長育人材如阿之長莪菁菁然",
+          "s": "兴也菁菁盛貌莪萝蒿也中阿阿中也大陵曰阿君子能长育人材如阿之长莪菁菁然"
+        },
+        "zhengJian": {
+          "t": "長育之者既敎學之又不征役也既見君子",
+          "s": "长育之者既教学之又不征役也既见君子"
+        },
+        "zhuXi": {
+          "t": "興也中沚沚中也喜樂也",
+          "s": "兴也中沚沚中也喜乐也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "菁菁者莪，在彼中沚，既見君子，我心則喜。",
+          "s": "菁菁者莪，在彼中沚，既见君子，我心则喜。",
+          "pinyin": [
+            "jīng",
+            "jīng",
+            "zhě",
+            "é",
+            "",
+            "zài",
+            "bǐ",
+            "zhōng",
+            "zhǐ",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "xǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "莪草茂盛，长在水中小洲。见到君子，我心欢喜。",
+        "t": "莪草茂盛，長在水中小洲。見到君子，我心歡喜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沚",
+            "t": "沚"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhǐ",
+          "meaning": {
+            "s": "水中小洲",
+            "t": "水中小洲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "中沚沚中也",
+          "s": "中沚沚中也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "菁菁者莪，在彼中陵，既見君子，錫我百朋。",
+          "s": "菁菁者莪，在彼中陵，既见君子，锡我百朋。",
+          "pinyin": [
+            "jīng",
+            "jīng",
+            "zhě",
+            "é",
+            "",
+            "zài",
+            "bǐ",
+            "zhōng",
+            "líng",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "xī",
+            "wǒ",
+            "bǎi",
+            "péng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "莪草繁茂，长在丘上。见到君子，他赐我许多成串的贝。",
+        "t": "莪草繁茂，長在丘上。見到君子，他賜我許多成串的貝。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朋",
+            "t": "朋"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "péng",
+          "meaning": {
+            "s": "贝的计量单位",
+            "t": "貝的計量單位"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "中陵陵中也",
+          "s": "中陵陵中也"
+        },
+        "zhengJian": {
+          "t": "古者貨貝五貝為朋賜我百朋得祿多言得意也",
+          "s": "古者货贝五贝为朋赐我百朋得禄多言得意也"
+        },
+        "zhuXi": {
+          "t": "興也中陵陵中也古",
+          "s": "兴也中陵陵中也古"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "汎汎楊舟，載沈載浮，既見君子，我心則休。",
+          "s": "泛泛杨舟，载沈载浮，既见君子，我心则休。",
+          "pinyin": [
+            "fàn",
+            "fàn",
+            "yáng",
+            "zhōu",
+            "",
+            "zǎi",
+            "shěn",
+            "zǎi",
+            "fú",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "xiū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "杨木舟荡漾，随水浮沉。见到君子，我心舒畅。",
+        "t": "楊木舟盪漾，隨水浮沉。見到君子，我心舒暢。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "休",
+            "t": "休"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "xiū",
+          "meaning": {
+            "s": "喜悦舒畅",
+            "t": "喜悅舒暢"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "楊木爲舟載沉亦浮載浮亦浮",
+          "s": "杨木为舟载沉亦浮载浮亦浮"
+        },
+        "zhengJian": {
+          "t": "舟者沉物亦載浮物亦載喻人君用人文亦用武亦用於人之才無所廢",
+          "s": "舟者沉物亦载浮物亦载喻人君用人文亦用武亦用于人之才无所废"
+        },
+        "zhuXi": {
+          "t": "比也楊舟楊木為舟也載則也",
+          "s": "比也杨舟杨木为舟也载则也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "zhou"
+  ]
+}

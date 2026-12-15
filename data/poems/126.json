@@ -1,0 +1,301 @@
+{
+  "id": "126",
+  "num": 126,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "车邻",
+    "t": "車鄰"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "車鄰",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%BB%8A%E9%84%B0"
+  },
+  "background": {
+    "s": "写访君子时车马入庭、通报与共乐。",
+    "t": "寫訪君子時車馬入庭、通報與共樂。"
+  },
+  "appreciation": {
+    "s": "未见时只听车马和通报，相见后并坐奏乐。末两章以衰老和死亡催人珍惜当下。",
+    "t": "未見時只聽車馬和通報，相見後並坐奏樂。末兩章以衰老和死亡催人珍惜當下。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "車鄰美秦仲也秦仲始大有車馬禮樂侍御之好",
+      "s": "车邻美秦仲也秦仲始大有车马礼乐侍御之好"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有車鄰鄰，有馬白顛。",
+          "s": "有车邻邻，有马白颠。",
+          "pinyin": [
+            "yǒu",
+            "chē",
+            "lín",
+            "lín",
+            "",
+            "yǒu",
+            "mǎ",
+            "bái",
+            "diān",
+            ""
+          ]
+        },
+        {
+          "t": "未見君子，寺人之令。",
+          "s": "未见君子，寺人之令。",
+          "pinyin": [
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "sì",
+            "rén",
+            "zhī",
+            "lìng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "车声辚辚，马额有一块白毛。尚未见君子，要等寺人传令通报。",
+        "t": "車聲轔轔，馬額有一塊白毛。尚未見君子，要等寺人傳令通報。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "白颠",
+            "t": "白顛"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "bái diān",
+          "meaning": {
+            "s": "马的白额",
+            "t": "馬的白額"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鄰鄰衆車聲也白顛的顙也",
+          "s": "邻邻众车声也白颠的颡也"
+        },
+        "zhengJian": {
+          "t": "欲見國君者必先令寺人使",
+          "s": "欲见国君者必先令寺人使"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "阪有漆，隰有栗。",
+          "s": "阪有漆，隰有栗。",
+          "pinyin": [
+            "bǎn",
+            "yǒu",
+            "qī",
+            "",
+            "xí",
+            "yǒu",
+            "lì",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，並坐鼓瑟。",
+          "s": "既见君子，并坐鼓瑟。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "bìng",
+            "zuò",
+            "gǔ",
+            "sè",
+            ""
+          ]
+        },
+        {
+          "t": "今者不樂，逝者其耋。",
+          "s": "今者不乐，逝者其耋。",
+          "pinyin": [
+            "jīn",
+            "zhě",
+            "bú",
+            "lè",
+            "",
+            "shì",
+            "zhě",
+            "qí",
+            "dié",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山坡有漆树，低处有栗。见到君子，并坐弹瑟。今日再不欢聚，转眼便老。",
+        "t": "山坡有漆樹，低處有栗。見到君子，並坐彈瑟。今日再不歡聚，轉眼便老。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "耋",
+            "t": "耋"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "dié",
+          "meaning": {
+            "s": "高龄",
+            "t": "高齡"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "又見其禮樂焉",
+          "s": "又见其礼乐焉"
+        },
+        "zhengJian": {
+          "t": "既見既見秦仲也",
+          "s": "既见既见秦仲也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "阪有桑，隰有楊。",
+          "s": "阪有桑，隰有杨。",
+          "pinyin": [
+            "bǎn",
+            "yǒu",
+            "sāng",
+            "",
+            "xí",
+            "yǒu",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，並坐鼓簧。",
+          "s": "既见君子，并坐鼓簧。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "bìng",
+            "zuò",
+            "gǔ",
+            "huáng",
+            ""
+          ]
+        },
+        {
+          "t": "今者不樂，逝者其亡。",
+          "s": "今者不乐，逝者其亡。",
+          "pinyin": [
+            "jīn",
+            "zhě",
+            "bú",
+            "lè",
+            "",
+            "shì",
+            "zhě",
+            "qí",
+            "wáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山坡有桑树，低处有杨。见到君子，并坐吹奏簧乐。今天不欢乐，转眼人就不在。",
+        "t": "山坡有桑樹，低處有楊。見到君子，並坐吹奏簧樂。今天不歡樂，轉眼人就不在。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "簧",
+            "t": "簧"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "huáng",
+          "meaning": {
+            "s": "簧管乐器的发声簧片",
+            "t": "簧管樂器的發聲簧片"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "簧笙也今者不樂",
+          "s": "簧笙也今者不乐"
+        },
+        "zhuXi": {
+          "t": "興也簧笙",
+          "s": "兴也簧笙"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou",
+    "se",
+    "sang"
+  ]
+}

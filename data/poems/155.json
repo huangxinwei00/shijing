@@ -1,0 +1,476 @@
+{
+  "id": "155",
+  "num": 155,
+  "category": "国风",
+  "section": "豳风",
+  "title": {
+    "s": "鸱鸮",
+    "t": "鴟鴞"
+  },
+  "themes": [
+    "亲情",
+    "比喻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鴟鴞",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B4%9F%E9%B4%9E"
+  },
+  "background": {
+    "s": "《豳风》让护巢的鸟自陈艰辛，后人也常从周公自辩的传统理解它。",
+    "t": "《豳風》讓護巢的鳥自陳艱辛，後人也常從周公自辯的傳統理解它。"
+  },
+  "appreciation": {
+    "s": "用鸟喙、双爪、羽尾的损伤写劳动，再用摇摇欲坠的巢表现处境。",
+    "t": "用鳥喙、雙爪、羽尾的損傷寫勞動，再用搖搖欲墜的巢表現處境。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鴟鴞周公救亂也成王未知周公之志公乃為詩",
+      "s": "鸱鸮周公救乱也成王未知周公之志公乃为诗"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鴟鴞鴟鴞，既取我子，無毀我室！",
+          "s": "鸱鸮鸱鸮，既取我子，无毁我室！",
+          "pinyin": [
+            "chī",
+            "xiāo",
+            "chī",
+            "xiāo",
+            "",
+            "jì",
+            "qǔ",
+            "wǒ",
+            "zǐ",
+            "",
+            "wú",
+            "huǐ",
+            "wǒ",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "恩斯勤斯，鬻子之閔斯。",
+          "s": "恩斯勤斯，鬻子之闵斯。",
+          "pinyin": [
+            "ēn",
+            "sī",
+            "qín",
+            "sī",
+            "",
+            "yù",
+            "zǐ",
+            "zhī",
+            "mǐn",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "猫头鹰啊，你已抓走我的小鸟，不要再拆毁我的窝。疼爱和勤劳都用在养育子女上，我为它们受尽艰难。",
+        "t": "貓頭鷹啊，你已抓走我的小鳥，不要再拆毀我的窩。疼愛和勤勞都用在養育子女上，我爲它們受盡艱難。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鸱鸮",
+            "t": "鴟鴞"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "chī xiāo",
+          "meaning": {
+            "s": "猫头鹰一类。",
+            "t": "貓頭鷹一類。"
+          }
+        },
+        {
+          "word": {
+            "s": "鬻",
+            "t": "鬻"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "养育。",
+            "t": "養育。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "恩愛鬻稚閔病也稚子成王也",
+          "s": "恩爱鬻稚闵病也稚子成王也"
+        },
+        "zhengJian": {
+          "t": "鴟鴞之意殷勤於此稚子當哀閔之此取鴟鴞子者言稚子也以喻諸臣之先臣亦殷勤於此成王亦宜哀閔之",
+          "s": "鸱鸮之意殷勤于此稚子当哀闵之此取鸱鸮子者言稚子也以喻诸臣之先臣亦殷勤于此成王亦宜哀闵之"
+        },
+        "zhuXi": {
+          "t": "比也為鳥言以自比也鴟鴞鵂鶹惡鳥攫鳥子而食者也室鳥自名其巢",
+          "s": "比也为鸟言以自比也鸱鸮鸺鹠恶鸟攫鸟子而食者也室鸟自名其巢"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "迨天之未陰雨，徹彼桑土。",
+          "s": "迨天之未阴雨，彻彼桑土。",
+          "pinyin": [
+            "dài",
+            "tiān",
+            "zhī",
+            "wèi",
+            "yīn",
+            "yǔ",
+            "",
+            "chè",
+            "bǐ",
+            "sāng",
+            "tǔ",
+            ""
+          ]
+        },
+        {
+          "t": "綢繆牖戶。",
+          "s": "绸缪牖户。",
+          "pinyin": [
+            "chóu",
+            "móu",
+            "yǒu",
+            "hù",
+            ""
+          ]
+        },
+        {
+          "t": "今女下民，或敢侮予。",
+          "s": "今女下民，或敢侮予。",
+          "pinyin": [
+            "jīn",
+            "nǚ",
+            "xià",
+            "mín",
+            "",
+            "huò",
+            "gǎn",
+            "wǔ",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "趁天还没下雨，剥取桑根的皮，把窗和门缠紧。如今你们在下面的人，谁还敢欺负我？",
+        "t": "趁天還沒下雨，剝取桑根的皮，把窗和門纏緊。如今你們在下面的人，誰還敢欺負我？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "桑土",
+            "t": "桑土"
+          },
+          "lineIndex": 0,
+          "start": 9,
+          "length": 2,
+          "pinyin": "sāng tǔ",
+          "meaning": {
+            "s": "桑树根。",
+            "t": "桑樹根。"
+          }
+        },
+        {
+          "word": {
+            "s": "绸缪",
+            "t": "綢繆"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "chóu móu",
+          "meaning": {
+            "s": "缠束紧密。",
+            "t": "纏束緊密。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "迨及徹剝也桑土桑根也",
+          "s": "迨及彻剥也桑土桑根也"
+        },
+        "zhengJian": {
+          "t": "我至苦矣今女我巢下之民寧有敢侮慢欲毁之者乎意欲恚怒之以喻諸臣之先臣固定此官位土地亦不欲見其絶奪",
+          "s": "我至苦矣今女我巢下之民宁有敢侮慢欲毁之者乎意欲恚怒之以喻诸臣之先臣固定此官位土地亦不欲见其绝夺"
+        },
+        "zhuXi": {
+          "t": "比也迨及徹取也桑土桑根",
+          "s": "比也迨及彻取也桑土桑根"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "予手拮据，予所捋荼。",
+          "s": "予手拮据，予所捋荼。",
+          "pinyin": [
+            "yǔ",
+            "shǒu",
+            "jié",
+            "jū",
+            "",
+            "yǔ",
+            "suǒ",
+            "lǚ",
+            "tú",
+            ""
+          ]
+        },
+        {
+          "t": "予所蓄租，予口卒瘏。",
+          "s": "予所蓄租，予口卒瘏。",
+          "pinyin": [
+            "yǔ",
+            "suǒ",
+            "xù",
+            "zū",
+            "",
+            "yǔ",
+            "kǒu",
+            "zú",
+            "tú",
+            ""
+          ]
+        },
+        {
+          "t": "曰予未有室家。",
+          "s": "曰予未有室家。",
+          "pinyin": [
+            "yuē",
+            "yǔ",
+            "wèi",
+            "yǒu",
+            "shì",
+            "jiā",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我的爪已劳病，捋茅花、积茅草，嘴也磨坏了，只因为还没有安稳的巢室。",
+        "t": "我的爪已勞病，捋茅花、積茅草，嘴也磨壞了，只因爲還沒有安穩的巢室。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "拮据",
+            "t": "拮据"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jié jū",
+          "meaning": {
+            "s": "操劳而手病。",
+            "t": "操勞而手病。"
+          }
+        },
+        {
+          "word": {
+            "s": "瘏",
+            "t": "瘏"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tú",
+          "meaning": {
+            "s": "疲病。",
+            "t": "疲病。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "拮据橶梮也荼萑苕也租為瘏病也手病口病故能免乎大鳥之難",
+          "s": "拮据橶梮也荼萑苕也租为瘏病也手病口病故能免乎大鸟之难"
+        },
+        "zhengJian": {
+          "t": "此言作之至苦故能攻堅人不得取其子",
+          "s": "此言作之至苦故能攻坚人不得取其子"
+        },
+        "zhuXi": {
+          "t": "比也拮据手口共作之貌捋取也荼萑苕可藉巢者也蓄積租聚卒盡瘏病也室家巢也○亦為鳥言作巢",
+          "s": "比也拮据手口共作之貌捋取也荼萑苕可藉巢者也蓄积租聚卒尽瘏病也室家巢也○亦为鸟言作巢"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "予羽譙譙，予尾翛翛。",
+          "s": "予羽谯谯，予尾翛翛。",
+          "pinyin": [
+            "yǔ",
+            "yǔ",
+            "qiáo",
+            "qiáo",
+            "",
+            "yǔ",
+            "wěi",
+            "xiāo",
+            "xiāo",
+            ""
+          ]
+        },
+        {
+          "t": "予室翹翹，風雨所漂搖。",
+          "s": "予室翘翘，风雨所漂摇。",
+          "pinyin": [
+            "yǔ",
+            "shì",
+            "qiào",
+            "qiào",
+            "",
+            "fēng",
+            "yǔ",
+            "suǒ",
+            "piāo",
+            "yáo",
+            ""
+          ]
+        },
+        {
+          "t": "予維音嘵嘵。",
+          "s": "予维音哓哓。",
+          "pinyin": [
+            "yǔ",
+            "wéi",
+            "yīn",
+            "xiāo",
+            "xiāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我的羽毛稀疏，尾羽残落，巢高高悬着，在风雨里摇摆，只剩我惊惧的叫声。",
+        "t": "我的羽毛稀疏，尾羽殘落，巢高高懸着，在風雨裏搖擺，只剩我驚懼的叫聲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翛翛",
+            "t": "翛翛"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xiāo xiāo",
+          "meaning": {
+            "s": "羽毛破敝貌。",
+            "t": "羽毛破敝貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "哓哓",
+            "t": "嘵嘵"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 2,
+          "pinyin": "xiāo xiāo",
+          "meaning": {
+            "s": "恐惧的呼叫。",
+            "t": "恐懼的呼叫。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "翹翹危也嘵嘵懼也",
+          "s": "翘翘危也哓哓惧也"
+        },
+        "zhengJian": {
+          "t": "巢之翹翹而危以其所託枝條弱也以喻今我子孫不肖故使我家道危也風兩喻成王也音嘵嘵然恐懼告愬之意",
+          "s": "巢之翘翘而危以其所托枝条弱也以喻今我子孙不肖故使我家道危也风两喻成王也音哓哓然恐惧告愬之意"
+        },
+        "zhuXi": {
+          "t": "比也譙譙殺也翛翛敝也翹翹危也嘵嘵急也○亦為鳥言",
+          "s": "比也谯谯杀也翛翛敝也翘翘危也哓哓急也○亦为鸟言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

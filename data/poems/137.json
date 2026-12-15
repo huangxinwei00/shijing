@@ -1,0 +1,319 @@
+{
+  "id": "137",
+  "num": 137,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "东门之枌",
+    "t": "東門之枌"
+  },
+  "themes": [
+    "爱情",
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "東門之枌",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%B1%E9%96%80%E4%B9%8B%E6%9E%8C"
+  },
+  "background": {
+    "s": "《陈风》描写择日聚集而歌舞的场景，末章有相赠之事。",
+    "t": "《陳風》描寫擇日聚集而歌舞的場景，末章有相贈之事。"
+  },
+  "appreciation": {
+    "s": "以树下的舞开始，最后让目光落在一个人和一把香椒上，群体热闹里有私人情意。",
+    "t": "以樹下的舞開始，最後讓目光落在一個人和一把香椒上，羣體熱鬧裏有私人情意。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "東門之枌疾亂也幽公淫荒風化之所行男女棄",
+      "s": "东门之枌疾乱也幽公淫荒风化之所行男女弃"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "東門之枌，宛丘之栩。",
+          "s": "东门之枌，宛丘之栩。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "fén",
+            "",
+            "wǎn",
+            "qiū",
+            "zhī",
+            "xǔ",
+            ""
+          ]
+        },
+        {
+          "t": "子仲之子，婆娑其下。",
+          "s": "子仲之子，婆娑其下。",
+          "pinyin": [
+            "zǐ",
+            "zhòng",
+            "zhī",
+            "zǐ",
+            "",
+            "pó",
+            "suō",
+            "qí",
+            "xià",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门有白榆，宛丘有栎树。子仲家的女子，在树下盘旋起舞。",
+        "t": "東門有白榆，宛丘有櫟樹。子仲家的女子，在樹下盤旋起舞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "枌",
+            "t": "枌"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "fén",
+          "meaning": {
+            "s": "白榆。",
+            "t": "白榆。"
+          }
+        },
+        {
+          "word": {
+            "s": "婆娑",
+            "t": "婆娑"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "pó suō",
+          "meaning": {
+            "s": "盘旋舞动。",
+            "t": "盤旋舞動。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "枌白榆也栩杼也國之交㑹男女之所聚",
+          "s": "枌白榆也栩杼也国之交㑹男女之所聚"
+        },
+        "zhengJian": {
+          "t": "之子男子也",
+          "s": "之子男子也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "穀旦于差，南方之原。",
+          "s": "谷旦于差，南方之原。",
+          "pinyin": [
+            "gǔ",
+            "dàn",
+            "yú",
+            "chà",
+            "",
+            "nán",
+            "fāng",
+            "zhī",
+            "yuán",
+            ""
+          ]
+        },
+        {
+          "t": "不績其麻，市也婆娑。",
+          "s": "不绩其麻，市也婆娑。",
+          "pinyin": [
+            "bú",
+            "jì",
+            "qí",
+            "má",
+            "",
+            "shì",
+            "yě",
+            "pó",
+            "suō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "选择一个好日子，在城南的原野相聚。女子先放下纺麻的活，到集市上起舞。",
+        "t": "選擇一個好日子，在城南的原野相聚。女子先放下紡麻的活，到集市上起舞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谷旦",
+            "t": "穀旦"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "gǔ dàn",
+          "meaning": {
+            "s": "好日子。",
+            "t": "好日子。"
+          }
+        },
+        {
+          "word": {
+            "s": "绩",
+            "t": "績"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "jì",
+          "meaning": {
+            "s": "把麻搓成线。",
+            "t": "把麻搓成線。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "榖善也原大夫氏",
+          "s": "榖善也原大夫氏"
+        },
+        "zhengJian": {
+          "t": "績麻者婦人之事也疾其今不為",
+          "s": "绩麻者妇人之事也疾其今不为"
+        },
+        "zhuXi": {
+          "t": "賦也穀善差擇也○既差擇善旦以㑹于",
+          "s": "赋也谷善差择也○既差择善旦以㑹于"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "穀旦于逝，越以鬷邁。",
+          "s": "谷旦于逝，越以鬷迈。",
+          "pinyin": [
+            "gǔ",
+            "dàn",
+            "yú",
+            "shì",
+            "",
+            "yuè",
+            "yǐ",
+            "zōng",
+            "mài",
+            ""
+          ]
+        },
+        {
+          "t": "視爾如荍，貽我握椒。",
+          "s": "视尔如荍，贻我握椒。",
+          "pinyin": [
+            "shì",
+            "ěr",
+            "rú",
+            "qiáo",
+            "",
+            "yí",
+            "wǒ",
+            "wò",
+            "jiāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "良辰出发，大家相携同往。看你美如荍花，你送给我一把香椒。",
+        "t": "良辰出發，大家相攜同往。看你美如荍花，你送給我一把香椒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "荍",
+            "t": "荍"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "qiáo",
+          "meaning": {
+            "s": "锦葵一类的花。",
+            "t": "錦葵一類的花。"
+          }
+        },
+        {
+          "word": {
+            "s": "贻",
+            "t": "貽"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "赠送。",
+            "t": "贈送。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "荍芘芣也椒芬香也",
+          "s": "荍芘芣也椒芬香也"
+        },
+        "zhengJian": {
+          "t": "男女交㑹而相説曰我視女之顏色羙如芘芣之華然女乃遺我一握之椒交情好也此本淫亂之所由",
+          "s": "男女交㑹而相说曰我视女之颜色羙如芘芣之华然女乃遗我一握之椒交情好也此本淫乱之所由"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

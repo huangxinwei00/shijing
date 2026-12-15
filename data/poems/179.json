@@ -1,0 +1,676 @@
+{
+  "id": "179",
+  "num": 179,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "车攻",
+    "t": "車攻"
+  },
+  "themes": [
+    "礼乐",
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "車攻",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%BB%8A%E6%94%BB"
+  },
+  "background": {
+    "s": "写向东会同诸侯并田猎。",
+    "t": "寫向東會同諸侯並田獵。"
+  },
+  "appreciation": {
+    "s": "车马、旌旗、弓韘依次出现。结尾以静写军众纪律，宴厨亦不过量。",
+    "t": "車馬、旌旗、弓韘依次出現。結尾以靜寫軍衆紀律，宴廚亦不過量。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "車攻宣王復古也宣王能内脩政事外攘夷狄復",
+      "s": "车攻宣王复古也宣王能内修政事外攘夷狄复"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "我車既攻，我馬既同。",
+          "s": "我车既攻，我马既同。",
+          "pinyin": [
+            "wǒ",
+            "chē",
+            "jì",
+            "gōng",
+            "",
+            "wǒ",
+            "mǎ",
+            "jì",
+            "tóng",
+            ""
+          ]
+        },
+        {
+          "t": "四牡龐龐，駕言徂東。",
+          "s": "四牡庞庞，驾言徂东。",
+          "pinyin": [
+            "sì",
+            "mǔ",
+            "páng",
+            "páng",
+            "",
+            "jià",
+            "yán",
+            "cú",
+            "dōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "车已坚牢，马匹齐整。四雄马壮盛，驾车向东。",
+        "t": "車已堅牢，馬匹齊整。四雄馬壯盛，駕車向東。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "攻",
+            "t": "攻"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gōng",
+          "meaning": {
+            "s": "坚固",
+            "t": "堅固"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "攻堅同齊也宗廟齊豪尚純也戎事齊力尚強也田獵齊足尚疾也",
+          "s": "攻坚同齐也宗庙齐豪尚纯也戎事齐力尚强也田猎齐足尚疾也"
+        },
+        "zhuXi": {
+          "t": "賦也攻堅同齊也傳",
+          "s": "赋也攻坚同齐也传"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "田車既好，四牡孔阜。",
+          "s": "田车既好，四牡孔阜。",
+          "pinyin": [
+            "tián",
+            "chē",
+            "jì",
+            "hǎo",
+            "",
+            "sì",
+            "mǔ",
+            "kǒng",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "東有甫草，駕言行狩。",
+          "s": "东有甫草，驾言行狩。",
+          "pinyin": [
+            "dōng",
+            "yǒu",
+            "fǔ",
+            "cǎo",
+            "",
+            "jià",
+            "yán",
+            "xíng",
+            "shòu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "猎车完备，四马高大。东方草地宽广，驾车去田猎。",
+        "t": "獵車完備，四馬高大。東方草地寬廣，駕車去田獵。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阜",
+            "t": "阜"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "fù",
+          "meaning": {
+            "s": "壮大",
+            "t": "壯大"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "甫大也田者大芟草以為防或舍其中褐纒旃以為門裘纒質以為槸間容握驅而入轚則不得入左者之左右者之右然後焚而射焉天子發然後諸侯發諸侯發然後大夫士發天子發抗大綏諸侯發抗小綏獻禽於其下故戰不出頃田不出防不逐奔走古之道也",
+          "s": "甫大也田者大芟草以为防或舍其中褐纒旃以为门裘纒质以为槸间容握驱而入轚则不得入左者之左右者之右然后焚而射焉天子发然后诸侯发诸侯发然后大夫士发天子发抗大绥诸侯发抗小绥献禽于其下故战不出顷田不出防不逐奔走古之道也"
+        },
+        "zhengJian": {
+          "t": "甫草者甫田之草也鄭有圃田",
+          "s": "甫草者甫田之草也郑有圃田"
+        },
+        "zhuXi": {
+          "t": "賦也田車田獵之",
+          "s": "赋也田车田猎之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "之子于苗，選徒嚻嚻。",
+          "s": "之子于苗，选徒嚻嚻。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "yú",
+            "miáo",
+            "",
+            "xuǎn",
+            "tú",
+            "xiāo",
+            "xiāo",
+            ""
+          ]
+        },
+        {
+          "t": "建旐設旄，搏獸于敖。",
+          "s": "建旐设旄，搏兽于敖。",
+          "pinyin": [
+            "jiàn",
+            "zhào",
+            "shè",
+            "máo",
+            "",
+            "bó",
+            "shòu",
+            "yú",
+            "áo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君子夏猎，选集猎众。树起旐旄，去敖地围捕野兽。",
+        "t": "君子夏獵，選集獵衆。樹起旐旄，去敖地圍捕野獸。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苗",
+            "t": "苗"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "miáo",
+          "meaning": {
+            "s": "夏季田猎",
+            "t": "夏季田獵"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "之子有司也夏獵曰苗嚻嚻聲也維數車徒者為有聲也",
+          "s": "之子有司也夏猎曰苗嚻嚻声也维数车徒者为有声也"
+        },
+        "zhengJian": {
+          "t": "于曰也建旐設旄",
+          "s": "于曰也建旐设旄"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "駕彼四牡，四牡奕奕。",
+          "s": "驾彼四牡，四牡奕奕。",
+          "pinyin": [
+            "jià",
+            "bǐ",
+            "sì",
+            "mǔ",
+            "",
+            "sì",
+            "mǔ",
+            "yì",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "赤芾金舄，會同有繹。",
+          "s": "赤芾金舄，会同有绎。",
+          "pinyin": [
+            "chì",
+            "fèi",
+            "jīn",
+            "xì",
+            "",
+            "huì",
+            "tóng",
+            "yǒu",
+            "yì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四匹雄马驾得整肃。诸侯系赤色蔽膝、穿金饰鞋，接续来会。",
+        "t": "四匹雄馬駕得整肅。諸侯系赤色蔽膝、穿金飾鞋，接續來會。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "金舄",
+            "t": "金舄"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jīn xì",
+          "meaning": {
+            "s": "金饰礼鞋",
+            "t": "金飾禮鞋"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言諸侯來會也",
+          "s": "言诸侯来会也"
+        },
+        "zhengJian": {
+          "t": "金舄黄朱色也",
+          "s": "金舄黄朱色也"
+        },
+        "zhuXi": {
+          "t": "賦也奕奕連絡布散之貌赤芾諸侯之服金舄赤舄而加金飾亦諸侯之服也時見曰㑹殷見曰同",
+          "s": "赋也奕奕连络布散之貌赤芾诸侯之服金舄赤舄而加金饰亦诸侯之服也时见曰㑹殷见曰同"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "決拾既佽，弓矢既調。",
+          "s": "决拾既佽，弓矢既调。",
+          "pinyin": [
+            "jué",
+            "shí",
+            "jì",
+            "cì",
+            "",
+            "gōng",
+            "shǐ",
+            "jì",
+            "tiáo",
+            ""
+          ]
+        },
+        {
+          "t": "射夫既同，助我舉柴。",
+          "s": "射夫既同，助我举柴。",
+          "pinyin": [
+            "shè",
+            "fū",
+            "jì",
+            "tóng",
+            "",
+            "zhù",
+            "wǒ",
+            "jǔ",
+            "chái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "套好射具，弓矢调整妥帖。射手到齐，一起猎取禽兽。",
+        "t": "套好射具，弓矢調整妥帖。射手到齊，一起獵取禽獸。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "决拾",
+            "t": "決拾"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jué shí",
+          "meaning": {
+            "s": "射箭用的扳指和护臂",
+            "t": "射箭用的扳指和護臂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "決鉤弦也拾遂也佽利也",
+          "s": "决钩弦也拾遂也佽利也"
+        },
+        "zhengJian": {
+          "t": "佽謂手指相次比也調謂弓强弱與矢輕重相得",
+          "s": "佽谓手指相次比也调谓弓强弱与矢轻重相得"
+        },
+        "zhuXi": {
+          "t": "賦也決以象骨為之著於右手大",
+          "s": "赋也决以象骨为之著于右手大"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "四黃既駕，兩驂不猗。",
+          "s": "四黄既驾，两骖不猗。",
+          "pinyin": [
+            "sì",
+            "huáng",
+            "jì",
+            "jià",
+            "",
+            "liǎng",
+            "cān",
+            "bù",
+            "yī",
+            ""
+          ]
+        },
+        {
+          "t": "不失其馳，舍矢如破。",
+          "s": "不失其驰，舍矢如破。",
+          "pinyin": [
+            "bù",
+            "shī",
+            "qí",
+            "chí",
+            "",
+            "shè",
+            "shǐ",
+            "rú",
+            "pò",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "驾起四匹黄马，两旁骖马不偏。奔驰中也能保持准头，放箭势如破竹。",
+        "t": "駕起四匹黃馬，兩旁驂馬不偏。奔馳中也能保持準頭，放箭勢如破竹。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骖",
+            "t": "驂"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "cān",
+          "meaning": {
+            "s": "驾车两侧的马",
+            "t": "駕車兩側的馬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言御者之良也",
+          "s": "言御者之良也"
+        },
+        "zhengJian": {
+          "t": "御者之良得舒疾之中射者之工矢發則中如椎破物也",
+          "s": "御者之良得舒疾之中射者之工矢发则中如椎破物也"
+        },
+        "zhuXi": {
+          "t": "賦也猗偏倚不正也馳馳驅之法也",
+          "s": "赋也猗偏倚不正也驰驰驱之法也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "蕭蕭馬鳴，悠悠斾旌。",
+          "s": "萧萧马鸣，悠悠斾旌。",
+          "pinyin": [
+            "xiāo",
+            "xiāo",
+            "mǎ",
+            "míng",
+            "",
+            "yōu",
+            "yōu",
+            "pèi",
+            "jīng",
+            ""
+          ]
+        },
+        {
+          "t": "徒御不驚，大庖不盈。",
+          "s": "徒御不惊，大庖不盈。",
+          "pinyin": [
+            "tú",
+            "yù",
+            "bù",
+            "jīng",
+            "",
+            "dà",
+            "páo",
+            "bù",
+            "yíng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "马鸣萧萧，旗旌舒展。徒卒车夫不慌乱，厨房所得也不过量。",
+        "t": "馬鳴蕭蕭，旗旌舒展。徒卒車伕不慌亂，廚房所得也不過量。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "庖",
+            "t": "庖"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "páo",
+          "meaning": {
+            "s": "厨房",
+            "t": "廚房"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言不讙譁也",
+          "s": "言不讙哗也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "之子于征，有聞無聲。",
+          "s": "之子于征，有闻无声。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "yú",
+            "zhēng",
+            "",
+            "yǒu",
+            "wén",
+            "wú",
+            "shēng",
+            ""
+          ]
+        },
+        {
+          "t": "允矣君子，展也大成。",
+          "s": "允矣君子，展也大成。",
+          "pinyin": [
+            "yǔn",
+            "yǐ",
+            "jūn",
+            "zǐ",
+            "",
+            "zhǎn",
+            "yě",
+            "dà",
+            "chéng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君子出行，只闻其名而军列安静。确是可信的君子，田猎成功。",
+        "t": "君子出行，只聞其名而軍列安靜。確是可信的君子，田獵成功。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "展",
+            "t": "展"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "zhǎn",
+          "meaning": {
+            "s": "诚然",
+            "t": "誠然"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "有善聞而無諠譁之聲",
+          "s": "有善闻而无諠哗之声"
+        },
+        "zhengJian": {
+          "t": "晉人伐鄭陳成子救之舍於桞舒之上去穀七里穀人不知可謂",
+          "s": "晋人伐郑陈成子救之舍于桞舒之上去谷七里谷人不知可谓"
+        },
+        "zhuXi": {
+          "t": "賦也允信展誠也聞",
+          "s": "赋也允信展诚也闻"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou",
+    "gong"
+  ]
+}

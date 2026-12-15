@@ -1,0 +1,271 @@
+{
+  "id": "184",
+  "num": 184,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "鹤鸣",
+    "t": "鶴鳴"
+  },
+  "themes": [
+    "劝诫",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鶴鳴",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B6%B4%E9%B3%B4"
+  },
+  "background": {
+    "s": "借鹤、鱼与园林景物引出外来之石可以琢玉。",
+    "t": "借鶴、魚與園林景物引出外來之石可以琢玉。"
+  },
+  "appreciation": {
+    "s": "山泽之物多次在显隐之间转换。末句的他山之石可用于砥磨，常被读作向外取益。",
+    "t": "山澤之物多次在顯隱之間轉換。末句的他山之石可用於砥磨，常被讀作向外取益。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鶴鳴誨宣王也",
+      "s": "鹤鸣诲宣王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鶴鳴于九皐，聲聞于野。",
+          "s": "鹤鸣于九皐，声闻于野。",
+          "pinyin": [
+            "hè",
+            "míng",
+            "yú",
+            "jiǔ",
+            "gāo",
+            "",
+            "shēng",
+            "wén",
+            "yú",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "魚潛在淵，或在于渚。",
+          "s": "鱼潜在渊，或在于渚。",
+          "pinyin": [
+            "yú",
+            "qián",
+            "zài",
+            "yuān",
+            "",
+            "huò",
+            "zài",
+            "yú",
+            "zhǔ",
+            ""
+          ]
+        },
+        {
+          "t": "樂彼之園，爰有樹檀，其下維蘀。",
+          "s": "乐彼之园，爰有树檀，其下维萚。",
+          "pinyin": [
+            "lè",
+            "bǐ",
+            "zhī",
+            "yuán",
+            "",
+            "yuán",
+            "yǒu",
+            "shù",
+            "tán",
+            "",
+            "qí",
+            "xià",
+            "wéi",
+            "tuò",
+            ""
+          ]
+        },
+        {
+          "t": "它山之石，可以為錯。",
+          "s": "它山之石，可以为错。",
+          "pinyin": [
+            "tā",
+            "shān",
+            "zhī",
+            "shí",
+            "",
+            "kě",
+            "yǐ",
+            "wéi",
+            "cuò",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹤在深泽鸣叫，声音传到原野。鱼潜在深潭，有时到小洲旁。园里有檀树，下面都是落叶。别处山上的石头可以作磨石。",
+        "t": "鶴在深澤鳴叫，聲音傳到原野。魚潛在深潭，有時到小洲旁。園裏有檀樹，下面都是落葉。別處山上的石頭可以作磨石。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "错",
+            "t": "錯"
+          },
+          "lineIndex": 3,
+          "start": 8,
+          "length": 1,
+          "pinyin": "cuò",
+          "meaning": {
+            "s": "磨石",
+            "t": "磨石"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "良魚在淵小魚在渚",
+          "s": "良鱼在渊小鱼在渚"
+        },
+        "zhengJian": {
+          "t": "此言魚之性寒則逃於淵溫則見於渚喻賢者世亂則隐治平則出在時君也",
+          "s": "此言鱼之性寒则逃于渊温则见于渚喻贤者世乱则隐治平则出在时君也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鶴鳴于九皐，聲聞于天。",
+          "s": "鹤鸣于九皐，声闻于天。",
+          "pinyin": [
+            "hè",
+            "míng",
+            "yú",
+            "jiǔ",
+            "gāo",
+            "",
+            "shēng",
+            "wén",
+            "yú",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "魚在于渚，或潛在淵。",
+          "s": "鱼在于渚，或潜在渊。",
+          "pinyin": [
+            "yú",
+            "zài",
+            "yú",
+            "zhǔ",
+            "",
+            "huò",
+            "qián",
+            "zài",
+            "yuān",
+            ""
+          ]
+        },
+        {
+          "t": "樂彼之園，爰有樹檀，其下維榖。",
+          "s": "乐彼之园，爰有树檀，其下维榖。",
+          "pinyin": [
+            "lè",
+            "bǐ",
+            "zhī",
+            "yuán",
+            "",
+            "yuán",
+            "yǒu",
+            "shù",
+            "tán",
+            "",
+            "qí",
+            "xià",
+            "wéi",
+            "gǔ",
+            ""
+          ]
+        },
+        {
+          "t": "它山之石，可以攻玉。",
+          "s": "它山之石，可以攻玉。",
+          "pinyin": [
+            "tā",
+            "shān",
+            "zhī",
+            "shí",
+            "",
+            "kě",
+            "yǐ",
+            "gōng",
+            "yù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹤鸣深泽，声音传上天空。鱼在洲边，也会潜下深潭。园有檀树，下生构树。他山之石可用来琢玉。",
+        "t": "鶴鳴深澤，聲音傳上天空。魚在洲邊，也會潛下深潭。園有檀樹，下生構樹。他山之石可用來琢玉。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "攻",
+            "t": "攻"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 1,
+          "pinyin": "gōng",
+          "meaning": {
+            "s": "加工琢治",
+            "t": "加工琢治"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "時寒則魚去渚逃於淵",
+          "s": "时寒则鱼去渚逃于渊"
+        },
+        "maoZhuan": {
+          "t": "榖惡木也他山之石",
+          "s": "榖恶木也他山之石"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,304 @@
+{
+  "id": "073",
+  "num": 73,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "大车",
+    "t": "大車"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "大車",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%A4%A7%E8%BB%8A"
+  },
+  "background": {
+    "s": "这首王风诗以车马与礼服写对某人的思念和畏惧。是否因惧执政者而不敢私奔，是其中一种解释。",
+    "t": "這首王風詩以車馬與禮服寫對某人的思念和畏懼。是否因懼執政者而不敢私奔，是其中一種解釋。"
+  },
+  "appreciation": {
+    "s": "车声响在每章开头，阻力来自可见的制度或身份。末章把异室与同穴相对，让誓言越过生前隔绝。",
+    "t": "車聲響在每章開頭，阻力來自可見的制度或身份。末章把異室與同穴相對，讓誓言越過生前隔絕。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "大車刺周大夫也禮義陵遲男女淫奔故陳古以",
+      "s": "大车刺周大夫也礼义陵迟男女淫奔故陈古以"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "大車檻檻，毳衣如菼。",
+          "s": "大车槛槛，毳衣如菼。",
+          "pinyin": [
+            "dà",
+            "chē",
+            "kǎn",
+            "kǎn",
+            "",
+            "cuì",
+            "yī",
+            "rú",
+            "tǎn",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾思，畏子不敢。",
+          "s": "岂不尔思，畏子不敢。",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            "",
+            "wèi",
+            "zǐ",
+            "bù",
+            "gǎn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大车轰隆，车中毳衣浅青如初生的荻。我怎么不想念你？只是畏惧，不能迈这一步。",
+        "t": "大車轟隆，車中毳衣淺青如初生的荻。我怎麼不想念你？只是畏懼，不能邁這一步。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "槛槛",
+            "t": "檻檻"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "kǎn kǎn",
+          "meaning": {
+            "s": "车行的响声。",
+            "t": "車行的響聲。"
+          }
+        },
+        {
+          "word": {
+            "s": "菼",
+            "t": "菼"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tǎn",
+          "meaning": {
+            "s": "初生的荻。",
+            "t": "初生的荻。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "大車大夫之車檻檻車行聲也毳衣大夫之服菼鵻也蘆之初生者也天子大夫四命其出封五命如子男之服乗其",
+          "s": "大车大夫之车槛槛车行声也毳衣大夫之服菼鵻也芦之初生者也天子大夫四命其出封五命如子男之服乗其"
+        },
+        "zhengJian": {
+          "t": "菼薍也古者天子大夫服毳冕以巡行邦國而決男女之訟則是子男入為大夫者毳衣之屬衣繢而裳繡皆有五色焉其青者如鵻",
+          "s": "菼薍也古者天子大夫服毳冕以巡行邦国而决男女之讼则是子男入为大夫者毳衣之属衣缋而裳绣皆有五色焉其青者如鵻"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "大車啍啍，毳衣如璊。",
+          "s": "大车啍啍，毳衣如𫞩。",
+          "pinyin": [
+            "dà",
+            "chē",
+            "tūn",
+            "tūn",
+            "",
+            "cuì",
+            "yī",
+            "rú",
+            "mén",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾思，畏子不奔。",
+          "s": "岂不尔思，畏子不奔。",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            "",
+            "wèi",
+            "zǐ",
+            "bù",
+            "bēn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大车缓缓滚动，毳衣红如浅赤之色。我怎么不想念你？只是畏惧，不敢和你出走。",
+        "t": "大車緩緩滾動，毳衣紅如淺赤之色。我怎麼不想念你？只是畏懼，不敢和你出走。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "啍啍",
+            "t": "啍啍"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "tūn tūn",
+          "meaning": {
+            "s": "车行缓重貌。",
+            "t": "車行緩重貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "啍啍重遲之貌璊赬也豈",
+          "s": "啍啍重迟之貌𫞩赪也岂"
+        },
+        "zhuXi": {
+          "t": "賦也啍啍重遲之貌璊玉赤色五色備則有赤",
+          "s": "赋也啍啍重迟之貌𫞩玉赤色五色备则有赤"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "穀則異室，死則同穴。",
+          "s": "谷则异室，死则同穴。",
+          "pinyin": [
+            "gǔ",
+            "zé",
+            "yì",
+            "shì",
+            "",
+            "sǐ",
+            "zé",
+            "tóng",
+            "xué",
+            ""
+          ]
+        },
+        {
+          "t": "謂予不信，有如皦日。",
+          "s": "谓予不信，有如皦日。",
+          "pinyin": [
+            "wèi",
+            "yú",
+            "bú",
+            "xìn",
+            "",
+            "yǒu",
+            "rú",
+            "jiǎo",
+            "rì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "活着各居一室，死后愿同在一穴。你若疑我不真诚，明亮的太阳为证。",
+        "t": "活着各居一室，死後願同在一穴。你若疑我不真誠，明亮的太陽爲證。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谷",
+            "t": "穀"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "gǔ",
+          "meaning": {
+            "s": "生存。",
+            "t": "生存。"
+          }
+        },
+        {
+          "word": {
+            "s": "皦日",
+            "t": "皦日"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiǎo rì",
+          "meaning": {
+            "s": "明亮的太阳。",
+            "t": "明亮的太陽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "穀生皦白也生在於室則外内異死則神合同為一也",
+          "s": "谷生皦白也生在于室则外内异死则神合同为一也"
+        },
+        "zhengJian": {
+          "t": "穴謂塜壙中也此章言古之大夫聽訟之政非但不敢淫奔乃使夫婦之禮有别今之大夫不能然反謂我言不信我言之信如白日也刺其闇於古禮",
+          "s": "穴谓塜圹中也此章言古之大夫听讼之政非但不敢淫奔乃使夫妇之礼有别今之大夫不能然反谓我言不信我言之信如白日也刺其暗于古礼"
+        },
+        "zhuXi": {
+          "t": "賦也穀生穴壙皦白",
+          "s": "赋也谷生穴圹皦白"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

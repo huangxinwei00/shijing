@@ -1,0 +1,313 @@
+{
+  "id": "014",
+  "num": 14,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "草虫",
+    "t": "草蟲"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "草蟲",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%8D%89%E8%9F%B2"
+  },
+  "background": {
+    "s": "借虫鸣和采山菜写思念。",
+    "t": "借蟲鳴和採山菜寫思念。"
+  },
+  "appreciation": {
+    "s": "各章先写久候，再写相见后的心情，每章换一个词交代忧心怎样平复。",
+    "t": "各章先寫久候，再寫相見後的心情，每章換一個詞交代憂心怎樣平復。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "草蟲大夫妻能以禮自防也",
+      "s": "草虫大夫妻能以礼自防也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "喓喓草蟲，趯趯阜螽，未見君子，憂心忡忡，亦既見止，亦既覯止，我心則降。",
+          "s": "喓喓草虫，趯趯阜螽，未见君子，忧心忡忡，亦既见止，亦既觏止，我心则降。",
+          "pinyin": [
+            "yāo",
+            "yāo",
+            "cǎo",
+            "chóng",
+            "",
+            "yuè",
+            "yuè",
+            "fù",
+            "zhōng",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yōu",
+            "xīn",
+            "chōng",
+            "chōng",
+            "",
+            "yì",
+            "jì",
+            "jiàn",
+            "zhǐ",
+            "",
+            "yì",
+            "jì",
+            "gòu",
+            "zhǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "jiàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "草虫低鸣，蚱蜢跳跃。未见君子时忧心，一见我便平静。",
+        "t": "草蟲低鳴，蚱蜢跳躍。未見君子時憂心，一見我便平靜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阜螽",
+            "t": "阜螽"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "fù zhōng",
+          "meaning": {
+            "s": "蚱蜢一类的虫",
+            "t": "蚱蜢一類的蟲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也喓喓聲也草蟲常羊也趯趯躍也阜螽蠜也卿大夫之妻待禮而行隨從君子",
+          "s": "兴也喓喓声也草虫常羊也趯趯跃也阜螽蠜也卿大夫之妻待礼而行随从君子"
+        },
+        "zhengJian": {
+          "t": "草蟲鳴阜螽躍而從之異種同類猶男女嘉時以禮相求呼",
+          "s": "草虫鸣阜螽跃而从之异种同类犹男女嘉时以礼相求呼"
+        },
+        "zhuXi": {
+          "t": "賦也喓喓聲也草蟲蝗屬竒音青色趯趯躍",
+          "s": "赋也喓喓声也草虫蝗属竒音青色趯趯跃"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "陟彼南山，言采其蕨，未見君子，憂心惙惙，亦既見止，亦既覯止，我心則說。",
+          "s": "陟彼南山，言采其蕨，未见君子，忧心惙惙，亦既见止，亦既觏止，我心则说。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "nán",
+            "shān",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "jué",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yōu",
+            "xīn",
+            "chuò",
+            "chuò",
+            "",
+            "yì",
+            "jì",
+            "jiàn",
+            "zhǐ",
+            "",
+            "yì",
+            "jì",
+            "gòu",
+            "zhǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "shuō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登南山采蕨。未见时忧愁，相逢后欢喜。",
+        "t": "登南山採蕨。未見時憂愁，相逢後歡喜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "说",
+            "t": "說"
+          },
+          "lineIndex": 0,
+          "start": 33,
+          "length": 1,
+          "pinyin": "shuō",
+          "meaning": {
+            "s": "悦",
+            "t": "悅"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "南山周南山也蕨鼈也",
+          "s": "南山周南山也蕨鼈也"
+        },
+        "zhengJian": {
+          "t": "言我也我釆者在塗而見采鼈菜者得其所欲得猶已今之行者欲得禮以自喻也",
+          "s": "言我也我釆者在涂而见采鼈菜者得其所欲得犹已今之行者欲得礼以自喻也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "陟彼南山，言采其薇，未見君子，我心傷悲，亦既見止，亦既覯止，我心則夷。",
+          "s": "陟彼南山，言采其薇，未见君子，我心伤悲，亦既见止，亦既觏止，我心则夷。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "nán",
+            "shān",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "wēi",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "shāng",
+            "bēi",
+            "",
+            "yì",
+            "jì",
+            "jiàn",
+            "zhǐ",
+            "",
+            "yì",
+            "jì",
+            "gòu",
+            "zhǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登南山采薇。未见时伤悲，相逢后心安下来。",
+        "t": "登南山采薇。未見時傷悲，相逢後心安下來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "夷",
+            "t": "夷"
+          },
+          "lineIndex": 0,
+          "start": 33,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "平静",
+            "t": "平靜"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "薇菜也未見君子",
+          "s": "薇菜也未见君子"
+        },
+        "zhengJian": {
+          "t": "維父母思已故已亦傷悲",
+          "s": "维父母思已故已亦伤悲"
+        },
+        "zhuXi": {
+          "t": "賦也薇似蕨而差大有芒而味苦山間人食之謂之迷蕨胡氏曰疑即莊子所謂迷陽者夷平也",
+          "s": "赋也薇似蕨而差大有芒而味苦山间人食之谓之迷蕨胡氏曰疑即庄子所谓迷阳者夷平也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "caiwei"
+  ]
+}

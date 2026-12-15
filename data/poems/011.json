@@ -1,0 +1,247 @@
+{
+  "id": "011",
+  "num": 11,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "麟之趾",
+    "t": "麟之趾"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "麟之趾",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%BA%9F%E4%B9%8B%E8%B6%BE"
+  },
+  "background": {
+    "s": "以麟赞美公族子弟。",
+    "t": "以麟讚美公族子弟。"
+  },
+  "appreciation": {
+    "s": "足、额、角三次更换，每章以同一声感叹收尾。",
+    "t": "足、額、角三次更換，每章以同一聲感嘆收尾。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "麟之趾關雎之應也關雎之化行則天下無犯非",
+      "s": "麟之趾关雎之应也关雎之化行则天下无犯非"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "麟之趾，振振公子，于嗟麟兮。",
+          "s": "麟之趾，振振公子，于嗟麟兮。",
+          "pinyin": [
+            "lín",
+            "zhī",
+            "zhǐ",
+            "",
+            "zhèn",
+            "zhèn",
+            "gōng",
+            "zǐ",
+            "",
+            "xū",
+            "jiē",
+            "lín",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "麟的脚啊，仁厚的公子，令人赞叹的麟！",
+        "t": "麟的腳啊，仁厚的公子，令人讚歎的麟！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "振振",
+            "t": "振振"
+          },
+          "lineIndex": 0,
+          "start": 4,
+          "length": 2,
+          "pinyin": "zhèn zhèn",
+          "meaning": {
+            "s": "仁厚貌",
+            "t": "仁厚貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也趾足也麟信而應禮以足至者也振振信厚也",
+          "s": "兴也趾足也麟信而应礼以足至者也振振信厚也"
+        },
+        "zhengJian": {
+          "t": "興者喻今公子亦信厚與禮相應有似於麟",
+          "s": "兴者喻今公子亦信厚与礼相应有似于麟"
+        },
+        "zhuXi": {
+          "t": "興也麟麕身牛尾馬蹄毛蟲之",
+          "s": "兴也麟麕身牛尾马蹄毛虫之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "麟之定，振振公姓，于嗟麟兮。",
+          "s": "麟之定，振振公姓，于嗟麟兮。",
+          "pinyin": [
+            "lín",
+            "zhī",
+            "dìng",
+            "",
+            "zhèn",
+            "zhèn",
+            "gōng",
+            "xìng",
+            "",
+            "xū",
+            "jiē",
+            "lín",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "麟的额啊，仁厚的公姓子弟，令人赞叹的麟！",
+        "t": "麟的額啊，仁厚的公姓子弟，令人讚歎的麟！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "定",
+            "t": "定"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "dìng",
+          "meaning": {
+            "s": "额顶",
+            "t": "額頂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "定題也公姓公同姓",
+          "s": "定题也公姓公同姓"
+        },
+        "zhuXi": {
+          "t": "興也定額也麟之額未聞或曰有額而不以抵也公姓公孫也姓之為言生也",
+          "s": "兴也定额也麟之额未闻或曰有额而不以抵也公姓公孙也姓之为言生也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "麟之角，振振公族，于嗟麟兮。",
+          "s": "麟之角，振振公族，于嗟麟兮。",
+          "pinyin": [
+            "lín",
+            "zhī",
+            "jiǎo",
+            "",
+            "zhèn",
+            "zhèn",
+            "gōng",
+            "zú",
+            "",
+            "xū",
+            "jiē",
+            "lín",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "麟的角啊，仁厚的公族，令人赞叹的麟！",
+        "t": "麟的角啊，仁厚的公族，令人讚歎的麟！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "公族",
+            "t": "公族"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "gōng zú",
+          "meaning": {
+            "s": "诸侯的宗族",
+            "t": "諸侯的宗族"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "麟角所以表其徳也公族公同祖也",
+          "s": "麟角所以表其徳也公族公同祖也"
+        },
+        "zhengJian": {
+          "t": "麟角之末有肉示有武而不用",
+          "s": "麟角之末有肉示有武而不用"
+        },
+        "zhuXi": {
+          "t": "興也麟一角角端有肉公族公同高祖祖",
+          "s": "兴也麟一角角端有肉公族公同高祖祖"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

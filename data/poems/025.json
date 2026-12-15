@@ -1,0 +1,181 @@
+{
+  "id": "025",
+  "num": 25,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "驺虞",
+    "t": "騶虞"
+  },
+  "themes": [
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "騶虞",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%A8%B6%E8%99%9E"
+  },
+  "background": {
+    "s": "两章写草木茁壮处的狩猎场面。",
+    "t": "兩章寫草木茁壯處的狩獵場面。"
+  },
+  "appreciation": {
+    "s": "葭、蓬和猎物随章互换，末句两次称叹。驺虞的具体所指还有异说。",
+    "t": "葭、蓬和獵物隨章互換，末句兩次稱歎。騶虞的具體所指還有異說。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "騶虞鵲巢之應也鵲巢之化行人倫既正朝廷既",
+      "s": "驺虞鹊巢之应也鹊巢之化行人伦既正朝廷既"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼茁者葭，壹發五豝，于嗟乎騶虞。",
+          "s": "彼茁者葭，壹发五豝，于嗟乎驺虞。",
+          "pinyin": [
+            "bǐ",
+            "zhuó",
+            "zhě",
+            "jiā",
+            "",
+            "yī",
+            "fā",
+            "wǔ",
+            "bā",
+            "",
+            "xū",
+            "jiē",
+            "hū",
+            "zōu",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "芦苇长得茁壮，一次发射面对五只母猪。赞叹那驺虞啊。",
+        "t": "蘆葦長得茁壯，一次發射面對五隻母豬。讚歎那騶虞啊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "豝",
+            "t": "豝"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "bā",
+          "meaning": {
+            "s": "母猪",
+            "t": "母豬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "茁出也葭蘆也",
+          "s": "茁出也葭芦也"
+        },
+        "zhengJian": {
+          "t": "記蘆始出者著春田之早晚",
+          "s": "记芦始出者着春田之早晚"
+        },
+        "zhuXi": {
+          "t": "賦也茁生",
+          "s": "赋也茁生"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彼茁者蓬，壹發五豵，于嗟乎騶虞。",
+          "s": "彼茁者蓬，壹发五𫎆，于嗟乎驺虞。",
+          "pinyin": [
+            "bǐ",
+            "zhuó",
+            "zhě",
+            "péng",
+            "",
+            "yī",
+            "fā",
+            "wǔ",
+            "zōng",
+            "",
+            "xū",
+            "jiē",
+            "hū",
+            "zōu",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蓬草长得茁壮，一次发射面对五只小猪。赞叹那驺虞啊。",
+        "t": "蓬草長得茁壯，一次發射面對五隻小豬。讚歎那騶虞啊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蓬",
+            "t": "蓬"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "péng",
+          "meaning": {
+            "s": "草名",
+            "t": "草名"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蓬草名也壹𤼵五豵",
+          "s": "蓬草名也壹𤼵五豵"
+        },
+        "zhuXi": {
+          "t": "賦也蓬草名一嵗",
+          "s": "赋也蓬草名一岁"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

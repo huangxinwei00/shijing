@@ -1,0 +1,371 @@
+{
+  "id": "068",
+  "num": 68,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "扬之水",
+    "t": "揚之水"
+  },
+  "themes": [
+    "战争",
+    "思乡",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "揚之水_(王風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%8F%9A%E4%B9%8B%E6%B0%B4_(%E7%8E%8B%E9%A2%A8)"
+  },
+  "background": {
+    "s": "这是王风《扬之水》，与郑风、唐风同名篇不同。三次旅戍地点以申、甫、许递换。",
+    "t": "這是王風《揚之水》，與鄭風、唐風同名篇不同。三次旅戍地點以申、甫、許遞換。"
+  },
+  "appreciation": {
+    "s": "连一束柴也冲不走的水，衬出行役者停滞无归。后半共同的反问又一次次把心牵回家中。",
+    "t": "連一束柴也衝不走的水，襯出行役者停滯無歸。後半共同的反問又一次次把心牽回家中。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "揚之水刺平王也不撫其民而遠屯戍于母家周",
+      "s": "扬之水刺平王也不抚其民而远屯戍于母家周"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "揚之水，不流束薪。",
+          "s": "扬之水，不流束薪。",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bù",
+            "liú",
+            "shù",
+            "xīn",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，不與我戍申。",
+          "s": "彼其之子，不与我戍申。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bù",
+            "yǔ",
+            "wǒ",
+            "shù",
+            "shēn",
+            ""
+          ]
+        },
+        {
+          "t": "懷哉懷哉！",
+          "s": "怀哉怀哉！",
+          "pinyin": [
+            "huái",
+            "zāi",
+            "huái",
+            "zāi",
+            ""
+          ]
+        },
+        {
+          "t": "曷月予還歸哉！",
+          "s": "曷月予还归哉！",
+          "pinyin": [
+            "hé",
+            "yuè",
+            "yǔ",
+            "hái",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "激起的流水，冲不走一束柴。那个人啊，没有同我来守申。真想念呀，哪个月我才能回去？",
+        "t": "激起的流水，衝不走一束柴。那個人啊，沒有同我來守申。真想念呀，哪個月我才能回去？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "薪",
+            "t": "薪"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xīn",
+          "meaning": {
+            "s": "柴草。",
+            "t": "柴草。"
+          }
+        },
+        {
+          "word": {
+            "s": "戍申",
+            "t": "戍申"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 2,
+          "pinyin": "shù shēn",
+          "meaning": {
+            "s": "到申国戍守。",
+            "t": "到申國戍守。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "戍守也申姜姓之國平王之舅",
+          "s": "戍守也申姜姓之国平王之舅"
+        },
+        "zhengJian": {
+          "t": "之子是子也彼其是子獨處鄉里不與我来守申是思之言也其或作記或作已讀聲相似",
+          "s": "之子是子也彼其是子独处乡里不与我来守申是思之言也其或作记或作已读声相似"
+        },
+        "zhuXi": {
+          "t": "興也揚悠揚也水緩流之貌",
+          "s": "兴也扬悠扬也水缓流之貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "揚之水，不流束楚。",
+          "s": "扬之水，不流束楚。",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bù",
+            "liú",
+            "shù",
+            "chǔ",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，不與我戍甫。",
+          "s": "彼其之子，不与我戍甫。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bù",
+            "yǔ",
+            "wǒ",
+            "shù",
+            "fǔ",
+            ""
+          ]
+        },
+        {
+          "t": "懷哉懷哉！",
+          "s": "怀哉怀哉！",
+          "pinyin": [
+            "huái",
+            "zāi",
+            "huái",
+            "zāi",
+            ""
+          ]
+        },
+        {
+          "t": "曷月予還歸哉！",
+          "s": "曷月予还归哉！",
+          "pinyin": [
+            "hé",
+            "yuè",
+            "yǔ",
+            "hái",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "激起的流水，冲不走一束荆条。那个人啊，没有同我来守甫。真想念呀，几月才能还家？",
+        "t": "激起的流水，衝不走一束荊條。那個人啊，沒有同我來守甫。真想念呀，幾月才能還家？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "束楚",
+            "t": "束楚"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "shù chǔ",
+          "meaning": {
+            "s": "一捆荆条。",
+            "t": "一捆荊條。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "甫諸姜也",
+          "s": "甫诸姜也"
+        },
+        "zhuXi": {
+          "t": "興也楚木也甫即呂也亦姜姓書呂刑禮記作甫刑而孔氏以為吕侯後為甫侯是也當時蓋以申故而并戍",
+          "s": "兴也楚木也甫即吕也亦姜姓书吕刑礼记作甫刑而孔氏以为吕侯后为甫侯是也当时盖以申故而并戍"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "揚之水，不流束蒲。",
+          "s": "扬之水，不流束蒲。",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bù",
+            "liú",
+            "shù",
+            "pú",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，不與我戍許。",
+          "s": "彼其之子，不与我戍许。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bù",
+            "yǔ",
+            "wǒ",
+            "shù",
+            "xǔ",
+            ""
+          ]
+        },
+        {
+          "t": "懷哉懷哉！",
+          "s": "怀哉怀哉！",
+          "pinyin": [
+            "huái",
+            "zāi",
+            "huái",
+            "zāi",
+            ""
+          ]
+        },
+        {
+          "t": "曷月予還歸哉！",
+          "s": "曷月予还归哉！",
+          "pinyin": [
+            "hé",
+            "yuè",
+            "yǔ",
+            "hái",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "激起的流水，冲不走一束蒲草。那个人啊，没有同我来守许。真想念呀，几月才能还家？",
+        "t": "激起的流水，衝不走一束蒲草。那個人啊，沒有同我來守許。真想念呀，幾月才能還家？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蒲",
+            "t": "蒲"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "pú",
+          "meaning": {
+            "s": "香蒲一类水草。",
+            "t": "香蒲一類水草。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "蒲蒲栁彼其之子",
+          "s": "蒲蒲栁彼其之子"
+        },
+        "maoZhuan": {
+          "t": "許諸姜也",
+          "s": "许诸姜也"
+        },
+        "zhuXi": {
+          "t": "興也蒲蒲柳春秋傳",
+          "s": "兴也蒲蒲柳春秋传"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

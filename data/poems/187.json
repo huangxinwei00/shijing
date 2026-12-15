@@ -1,0 +1,336 @@
+{
+  "id": "187",
+  "num": 187,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "黄鸟",
+    "t": "黃鳥"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "黃鳥_(小雅)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%BB%83%E9%B3%A5_(%E5%B0%8F%E9%9B%85)"
+  },
+  "background": {
+    "s": "旅居他邦的人伤心不被接纳，决意回乡。",
+    "t": "旅居他邦的人傷心不被接納，決意回鄉。"
+  },
+  "appreciation": {
+    "s": "鸟栖的树和啄食的谷物逐章变化，回去投靠的对象从邦族收近到兄弟和叔伯。",
+    "t": "鳥棲的樹和啄食的穀物逐章變化，回去投靠的對象從邦族收近到兄弟和叔伯。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "黄鳥刺宣王也",
+      "s": "黄鸟刺宣王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "黃鳥黃鳥，無集於榖，無啄我粟。",
+          "s": "黄鸟黄鸟，无集于榖，无啄我粟。",
+          "pinyin": [
+            "huáng",
+            "niǎo",
+            "huáng",
+            "niǎo",
+            "",
+            "wú",
+            "jí",
+            "yú",
+            "gǔ",
+            "",
+            "wú",
+            "zhuó",
+            "wǒ",
+            "sù",
+            ""
+          ]
+        },
+        {
+          "t": "此邦之人，不我肯榖。",
+          "s": "此邦之人，不我肯榖。",
+          "pinyin": [
+            "cǐ",
+            "bāng",
+            "zhī",
+            "rén",
+            "",
+            "bù",
+            "wǒ",
+            "kěn",
+            "gǔ",
+            ""
+          ]
+        },
+        {
+          "t": "言旋言歸，復我邦族。",
+          "s": "言旋言归，复我邦族。",
+          "pinyin": [
+            "yán",
+            "xuán",
+            "yán",
+            "guī",
+            "",
+            "fù",
+            "wǒ",
+            "bāng",
+            "zú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黄鸟不要停在构树，不要吃我的小米。这里的人不肯善待我，我要回归本族。",
+        "t": "黃鳥不要停在構樹，不要喫我的小米。這裏的人不肯善待我，我要回歸本族。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "榖",
+            "t": "榖"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "gǔ",
+          "meaning": {
+            "s": "前指构树，后用为善待",
+            "t": "前指構樹，後用爲善待"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "宣王之末天下室家離散妃匹相去有不以禮者",
+          "s": "宣王之末天下室家离散妃匹相去有不以礼者"
+        },
+        "zhengJian": {
+          "t": "言我復反也",
+          "s": "言我复反也"
+        },
+        "zhuXi": {
+          "t": "比也榖木名榖善旋回復反也○民適異國不得其所故作此詩託",
+          "s": "比也榖木名榖善旋回复反也○民适异国不得其所故作此诗托"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "黃鳥黃鳥，無集於桑，無啄我粱。",
+          "s": "黄鸟黄鸟，无集于桑，无啄我粱。",
+          "pinyin": [
+            "huáng",
+            "niǎo",
+            "huáng",
+            "niǎo",
+            "",
+            "wú",
+            "jí",
+            "yú",
+            "sāng",
+            "",
+            "wú",
+            "zhuó",
+            "wǒ",
+            "liáng",
+            ""
+          ]
+        },
+        {
+          "t": "此邦之人，不可與明。",
+          "s": "此邦之人，不可与明。",
+          "pinyin": [
+            "cǐ",
+            "bāng",
+            "zhī",
+            "rén",
+            "",
+            "bù",
+            "kě",
+            "yǔ",
+            "míng",
+            ""
+          ]
+        },
+        {
+          "t": "言旋言歸，復我諸兄。",
+          "s": "言旋言归，复我诸兄。",
+          "pinyin": [
+            "yán",
+            "xuán",
+            "yán",
+            "guī",
+            "",
+            "fù",
+            "wǒ",
+            "zhū",
+            "xiōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黄鸟不要落在桑上，不要啄我的粱。这里的人无法讲明情理，我要回到兄弟身边。",
+        "t": "黃鳥不要落在桑上，不要啄我的粱。這裏的人無法講明情理，我要回到兄弟身邊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "粱",
+            "t": "粱"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "liáng",
+          "meaning": {
+            "s": "优良的粟类谷物",
+            "t": "優良的粟類穀物"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不可與明夫婦之道",
+          "s": "不可与明夫妇之道"
+        },
+        "zhengJian": {
+          "t": "明當為盟盟信也",
+          "s": "明当为盟盟信也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "黃鳥黃鳥，無集於栩，無啄我黍。",
+          "s": "黄鸟黄鸟，无集于栩，无啄我黍。",
+          "pinyin": [
+            "huáng",
+            "niǎo",
+            "huáng",
+            "niǎo",
+            "",
+            "wú",
+            "jí",
+            "yú",
+            "xǔ",
+            "",
+            "wú",
+            "zhuó",
+            "wǒ",
+            "shǔ",
+            ""
+          ]
+        },
+        {
+          "t": "此邦之人，不可與處。",
+          "s": "此邦之人，不可与处。",
+          "pinyin": [
+            "cǐ",
+            "bāng",
+            "zhī",
+            "rén",
+            "",
+            "bù",
+            "kě",
+            "yǔ",
+            "chù",
+            ""
+          ]
+        },
+        {
+          "t": "言旋言歸，復我諸父。",
+          "s": "言旋言归，复我诸父。",
+          "pinyin": [
+            "yán",
+            "xuán",
+            "yán",
+            "guī",
+            "",
+            "fù",
+            "wǒ",
+            "zhū",
+            "fù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黄鸟不要落在柞树上，不要啄我的黍。这里的人不能相处，我要回到叔伯身边。",
+        "t": "黃鳥不要落在柞樹上，不要啄我的黍。這裏的人不能相處，我要回到叔伯身邊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "诸父",
+            "t": "諸父"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhū fù",
+          "meaning": {
+            "s": "同宗长辈",
+            "t": "同宗長輩"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "處居也言旋言歸",
+          "s": "处居也言旋言归"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "huangniao",
+    "sang",
+    "shu"
+  ]
+}

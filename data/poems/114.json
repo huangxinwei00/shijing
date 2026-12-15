@@ -1,0 +1,410 @@
+{
+  "id": "114",
+  "num": 114,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "蟋蟀",
+    "t": "蟋蟀"
+  },
+  "themes": [
+    "宴饮",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蟋蟀",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%9F%8B%E8%9F%80"
+  },
+  "background": {
+    "s": "诗由蟋蟀入堂、岁事将终，邀人及时欢乐，同时告诫行乐应有节制。",
+    "t": "詩由蟋蟀入堂、歲事將終，邀人及時歡樂，同時告誡行樂應有節制。"
+  },
+  "appreciation": {
+    "s": "三个末句用瞿瞿、蹶蹶、休休表示戒惧、勤敏、宽和的表现，和前半的惜时构成平衡。",
+    "t": "三個末句用瞿瞿、蹶蹶、休休表示戒懼、勤敏、寬和的表現，和前半的惜時構成平衡。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蟋蟀刺晉僖公也儉不中禮故作是詩以閔之欲",
+      "s": "蟋蟀刺晋僖公也俭不中礼故作是诗以闵之欲"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蟋蟀在堂，歲聿其莫。",
+          "s": "蟋蟀在堂，岁聿其莫。",
+          "pinyin": [
+            "xī",
+            "shuài",
+            "zài",
+            "táng",
+            "",
+            "suì",
+            "yù",
+            "qí",
+            "mù",
+            ""
+          ]
+        },
+        {
+          "t": "今我不樂，日月其除。",
+          "s": "今我不乐，日月其除。",
+          "pinyin": [
+            "jīn",
+            "wǒ",
+            "bú",
+            "lè",
+            "",
+            "rì",
+            "yuè",
+            "qí",
+            "chú",
+            ""
+          ]
+        },
+        {
+          "t": "無已大康，職思其居。",
+          "s": "无已大康，职思其居。",
+          "pinyin": [
+            "wú",
+            "yǐ",
+            "dà",
+            "kāng",
+            "",
+            "zhí",
+            "sī",
+            "qí",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "好樂無荒，良士瞿瞿。",
+          "s": "好乐无荒，良士瞿瞿。",
+          "pinyin": [
+            "hǎo",
+            "lè",
+            "wú",
+            "huāng",
+            "",
+            "liáng",
+            "shì",
+            "jù",
+            "jù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蟋蟀已入堂，年岁快到暮尾。现在若不快乐，日月就过去。可别一味安逸，多想眼下本职。爱乐而不荒废，贤士警觉谨慎。",
+        "t": "蟋蟀已入堂，年歲快到暮尾。現在若不快樂，日月就過去。可別一味安逸，多想眼下本職。愛樂而不荒廢，賢士警覺謹慎。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "莫",
+            "t": "莫"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "mù",
+          "meaning": {
+            "s": "同“暮”。",
+            "t": "同“暮”。"
+          }
+        },
+        {
+          "word": {
+            "s": "瞿瞿",
+            "t": "瞿瞿"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jù jù",
+          "meaning": {
+            "s": "警惧貌。",
+            "t": "警懼貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蟋蟀蛬也九月在堂聿遂除去也",
+          "s": "蟋蟀蛬也九月在堂聿遂除去也"
+        },
+        "zhengJian": {
+          "t": "我我僖公也蛬在堂歲時之候是時農功畢君可以自樂矣今不自樂日月且過去不復暇為之謂十二月當復命農計耦耕事",
+          "s": "我我僖公也蛬在堂岁时之候是时农功毕君可以自乐矣今不自乐日月且过去不复暇为之谓十二月当复命农计耦耕事"
+        },
+        "zhuXi": {
+          "t": "賦也逝邁皆去也外餘也其所治之事固當思之而",
+          "s": "赋也逝迈皆去也外余也其所治之事固当思之而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蟋蟀在堂，歲聿其逝。",
+          "s": "蟋蟀在堂，岁聿其逝。",
+          "pinyin": [
+            "xī",
+            "shuài",
+            "zài",
+            "táng",
+            "",
+            "suì",
+            "yù",
+            "qí",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "今我不樂，日月其邁。",
+          "s": "今我不乐，日月其迈。",
+          "pinyin": [
+            "jīn",
+            "wǒ",
+            "bú",
+            "lè",
+            "",
+            "rì",
+            "yuè",
+            "qí",
+            "mài",
+            ""
+          ]
+        },
+        {
+          "t": "無已大康，職思其外。",
+          "s": "无已大康，职思其外。",
+          "pinyin": [
+            "wú",
+            "yǐ",
+            "dà",
+            "kāng",
+            "",
+            "zhí",
+            "sī",
+            "qí",
+            "wài",
+            ""
+          ]
+        },
+        {
+          "t": "好樂無荒，良士蹶蹶。",
+          "s": "好乐无荒，良士蹶蹶。",
+          "pinyin": [
+            "hǎo",
+            "lè",
+            "wú",
+            "huāng",
+            "",
+            "liáng",
+            "shì",
+            "jué",
+            "jué",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蟋蟀进堂，年岁就要过去。现在不乐，光阴终究向前。不要总求舒服，也该想到分外之事。欢乐而不放纵，贤士勤勉不倦。",
+        "t": "蟋蟀進堂，年歲就要過去。現在不樂，光陰終究向前。不要總求舒服，也該想到分外之事。歡樂而不放縱，賢士勤勉不倦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蹶蹶",
+            "t": "蹶蹶"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jué jué",
+          "meaning": {
+            "s": "勤勉敏捷。",
+            "t": "勤勉敏捷。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "邁行也無已大康",
+          "s": "迈行也无已大康"
+        },
+        "zhengJian": {
+          "t": "外謂國外至四境",
+          "s": "外谓国外至四境"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "蟋蟀在堂，役車其休。",
+          "s": "蟋蟀在堂，役车其休。",
+          "pinyin": [
+            "xī",
+            "shuài",
+            "zài",
+            "táng",
+            "",
+            "yì",
+            "chē",
+            "qí",
+            "xiū",
+            ""
+          ]
+        },
+        {
+          "t": "今我不樂，日月其慆。",
+          "s": "今我不乐，日月其慆。",
+          "pinyin": [
+            "jīn",
+            "wǒ",
+            "bú",
+            "lè",
+            "",
+            "rì",
+            "yuè",
+            "qí",
+            "tāo",
+            ""
+          ]
+        },
+        {
+          "t": "無已大康，職思其憂。",
+          "s": "无已大康，职思其忧。",
+          "pinyin": [
+            "wú",
+            "yǐ",
+            "dà",
+            "kāng",
+            "",
+            "zhí",
+            "sī",
+            "qí",
+            "yōu",
+            ""
+          ]
+        },
+        {
+          "t": "好樂無荒，良士休休。",
+          "s": "好乐无荒，良士休休。",
+          "pinyin": [
+            "hǎo",
+            "lè",
+            "wú",
+            "huāng",
+            "",
+            "liáng",
+            "shì",
+            "xiū",
+            "xiū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蟋蟀进堂，劳作的车该停下了。如今不乐，日月又要带走时光。不可过度逸乐，须想到可能的忧患。快乐而不荒废，贤士宽和沉着。",
+        "t": "蟋蟀進堂，勞作的車該停下了。如今不樂，日月又要帶走時光。不可過度逸樂，須想到可能的憂患。快樂而不荒廢，賢士寬和沉着。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "慆",
+            "t": "慆"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tāo",
+          "meaning": {
+            "s": "流逝。",
+            "t": "流逝。"
+          }
+        },
+        {
+          "word": {
+            "s": "休休",
+            "t": "休休"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xiū xiū",
+          "meaning": {
+            "s": "宽和有容。",
+            "t": "寬和有容。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "庶人乘役車役車休農功畢無事也",
+          "s": "庶人乘役车役车休农功毕无事也"
+        },
+        "maoZhuan": {
+          "t": "慆過也無已大康",
+          "s": "慆过也无已大康"
+        },
+        "zhuXi": {
+          "t": "賦也庶人乘役車歲晚則百工皆休矣慆",
+          "s": "赋也庶人乘役车岁晚则百工皆休矣慆"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "chong"
+  ]
+}

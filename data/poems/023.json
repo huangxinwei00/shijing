@@ -1,0 +1,266 @@
+{
+  "id": "023",
+  "num": 23,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "野有死麕",
+    "t": "野有死麕"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "野有死麕",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%8E%E6%9C%89%E6%AD%BB%E9%BA%95"
+  },
+  "background": {
+    "s": "写白茅包裹的猎物与男女相遇。",
+    "t": "寫白茅包裹的獵物與男女相遇。"
+  },
+  "appreciation": {
+    "s": "前两章从林野转向女子，结尾换成女子的短促话语。狗的叫声让场景有了张力。",
+    "t": "前兩章從林野轉向女子，結尾換成女子的短促話語。狗的叫聲讓場景有了張力。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "野有死麕惡無禮也天下大亂彊暴相陵遂成淫",
+      "s": "野有死麕恶无礼也天下大乱彊暴相陵遂成淫"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "野有死麕，白茅包之，有女懷春，吉士誘之。",
+          "s": "野有死麕，白茅包之，有女怀春，吉士诱之。",
+          "pinyin": [
+            "yě",
+            "yǒu",
+            "sǐ",
+            "jūn",
+            "",
+            "bái",
+            "máo",
+            "bāo",
+            "zhī",
+            "",
+            "yǒu",
+            "nǚ",
+            "huái",
+            "chūn",
+            "",
+            "jí",
+            "shì",
+            "yòu",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野地有死獐，用白茅包起。女子怀着情思，有男子来引她。",
+        "t": "野地有死獐，用白茅包起。女子懷着情思，有男子來引她。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "麕",
+            "t": "麕"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jūn",
+          "meaning": {
+            "s": "獐",
+            "t": "獐"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "郊外曰野包裹也凶荒則殺禮猶有以将之",
+          "s": "郊外曰野包裹也凶荒则杀礼犹有以将之"
+        },
+        "zhengJian": {
+          "t": "亂世之民貧而彊暴之男多行無禮故貞女之情欲令人以白茅裹束野中田者所分麕肉為禮而來",
+          "s": "乱世之民贫而彊暴之男多行无礼故贞女之情欲令人以白茅裹束野中田者所分麕肉为礼而来"
+        },
+        "zhuXi": {
+          "t": "興也麕獐也鹿屬無角懐春當春而有懐也吉士猶美士也○南國被文王之化女子有貞潔自守不為強暴",
+          "s": "兴也麕獐也鹿属无角懐春当春而有懐也吉士犹美士也○南国被文王之化女子有贞洁自守不为强暴"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "林有樸樕，野有死鹿，白茅純束，有女如玉。",
+          "s": "林有朴樕，野有死鹿，白茅纯束，有女如玉。",
+          "pinyin": [
+            "lín",
+            "yǒu",
+            "pǔ",
+            "sù",
+            "",
+            "yě",
+            "yǒu",
+            "sǐ",
+            "lù",
+            "",
+            "bái",
+            "máo",
+            "chún",
+            "shù",
+            "",
+            "yǒu",
+            "nǚ",
+            "rú",
+            "yù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "林中有小树，野地有死鹿，用白茅捆好。有位女子如玉。",
+        "t": "林中有小樹，野地有死鹿，用白茅捆好。有位女子如玉。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朴樕",
+            "t": "樸樕"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "pǔ sù",
+          "meaning": {
+            "s": "小树",
+            "t": "小樹"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "樸樕小木也",
+          "s": "朴樕小木也"
+        },
+        "zhengJian": {
+          "t": "樸樕之中及",
+          "s": "朴樕之中及"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "舒而脫脫兮，無感我帨兮，無使尨也吠。",
+          "s": "舒而脱脱兮，无感我帨兮，无使尨也吠。",
+          "pinyin": [
+            "shū",
+            "ér",
+            "tuō",
+            "tuō",
+            "xī",
+            "",
+            "wú",
+            "gǎn",
+            "wǒ",
+            "shuì",
+            "xī",
+            "",
+            "wú",
+            "shǐ",
+            "méng",
+            "yě",
+            "fèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "慢一点、轻一点，别碰我的佩巾，别让狗叫起来。",
+        "t": "慢一點、輕一點，別碰我的佩巾，別讓狗叫起來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "帨",
+            "t": "帨"
+          },
+          "lineIndex": 0,
+          "start": 9,
+          "length": 1,
+          "pinyin": "shuì",
+          "meaning": {
+            "s": "佩巾",
+            "t": "佩巾"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "舒徐也脫脫舒遲也",
+          "s": "舒徐也脱脱舒迟也"
+        },
+        "zhengJian": {
+          "t": "貞女欲吉士以禮來脫脫然舒也又疾時無禮彊暴之男相劫脅",
+          "s": "贞女欲吉士以礼来脱脱然舒也又疾时无礼彊暴之男相劫胁"
+        },
+        "zhuXi": {
+          "t": "賦也舒遲緩也脱脱舒緩貌感動帨巾尨犬也此章乃述女子拒之之辭言",
+          "s": "赋也舒迟缓也脱脱舒缓貌感动帨巾尨犬也此章乃述女子拒之之辞言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "pu",
+    "lu"
+  ]
+}

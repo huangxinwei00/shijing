@@ -1,0 +1,794 @@
+{
+  "id": "204",
+  "num": 204,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "四月",
+    "t": "四月"
+  },
+  "themes": [
+    "思乡",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "四月",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%9B%9B%E6%9C%88"
+  },
+  "background": {
+    "s": "节令由夏转秋、冬。诗人长期在职劳瘁，无法从江汉之地逃避忧患。",
+    "t": "節令由夏轉秋、冬。詩人長期在職勞瘁，無法從江漢之地逃避憂患。"
+  },
+  "appreciation": {
+    "s": "上半每章用各季景物压近自身感受。后半想上天和入渊都办不到，最后只有作歌可以表达哀伤。",
+    "t": "上半每章用各季景物壓近自身感受。後半想上天和入淵都辦不到，最後只有作歌可以表達哀傷。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "四月大夫刺幽王也在位貪殘下國構禍怨亂並",
+      "s": "四月大夫刺幽王也在位贪残下国构祸怨乱并"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "四月維夏，六月徂暑。",
+          "s": "四月维夏，六月徂暑。",
+          "pinyin": [
+            "sì",
+            "yuè",
+            "wéi",
+            "xià",
+            "",
+            "liù",
+            "yuè",
+            "cú",
+            "shǔ",
+            ""
+          ]
+        },
+        {
+          "t": "先祖匪人？",
+          "s": "先祖匪人？",
+          "pinyin": [
+            "xiān",
+            "zǔ",
+            "fěi",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "胡寧忍予？",
+          "s": "胡宁忍予？",
+          "pinyin": [
+            "hú",
+            "níng",
+            "rěn",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四月进入夏季，六月暑热将过去。先祖难道不是人？为什么竟忍心让我遭遇这些？",
+        "t": "四月進入夏季，六月暑熱將過去。先祖難道不是人？爲什麼竟忍心讓我遭遇這些？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "徂",
+            "t": "徂"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "cú",
+          "meaning": {
+            "s": "往，指季节推移。",
+            "t": "往，指季節推移。"
+          }
+        },
+        {
+          "word": {
+            "s": "胡宁",
+            "t": "胡寧"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "hú níng",
+          "meaning": {
+            "s": "为什么竟然。",
+            "t": "爲什麼竟然。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "徂徃也六月火星中暑盛而徃矣",
+          "s": "徂徃也六月火星中暑盛而徃矣"
+        },
+        "zhengJian": {
+          "t": "徂猶始也四月立夏矣至六月乃始盛暑興人為惡亦有漸非一朝一夕",
+          "s": "徂犹始也四月立夏矣至六月乃始盛暑兴人为恶亦有渐非一朝一夕"
+        },
+        "zhuXi": {
+          "t": "興也淒淒涼風也卉草腓病離憂瘼病奚何適之也○秋日淒淒則",
+          "s": "兴也凄凄凉风也卉草腓病离忧瘼病奚何适之也○秋日凄凄则"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "秋日淒淒，百卉具腓。",
+          "s": "秋日凄凄，百卉具腓。",
+          "pinyin": [
+            "qiū",
+            "rì",
+            "qī",
+            "qī",
+            "",
+            "bǎi",
+            "huì",
+            "jù",
+            "féi",
+            ""
+          ]
+        },
+        {
+          "t": "亂離瘼矣，爰其適歸？",
+          "s": "乱离瘼矣，爰其适归？",
+          "pinyin": [
+            "luàn",
+            "lí",
+            "mò",
+            "yǐ",
+            "",
+            "yuán",
+            "qí",
+            "shì",
+            "guī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "秋天凄寒，百草一齐萎败。流离乱世又逢苦痛，究竟能到哪里归宿？",
+        "t": "秋天淒寒，百草一齊萎敗。流離亂世又逢苦痛，究竟能到哪裏歸宿？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "具腓",
+            "t": "具腓"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jù féi",
+          "meaning": {
+            "s": "一同萎败。",
+            "t": "一同萎敗。"
+          }
+        },
+        {
+          "word": {
+            "s": "瘼",
+            "t": "瘼"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "mò",
+          "meaning": {
+            "s": "疾苦。",
+            "t": "疾苦。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "凄凄凉風也卉草也腓病也",
+          "s": "凄凄凉风也卉草也腓病也"
+        },
+        "zhengJian": {
+          "t": "具猶皆也凉風用事而衆草皆病興貪殘之政行而萬民困病",
+          "s": "具犹皆也凉风用事而众草皆病兴贪残之政行而万民困病"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "冬日烈烈，飄風發發。",
+          "s": "冬日烈烈，飘风发发。",
+          "pinyin": [
+            "dōng",
+            "rì",
+            "liè",
+            "liè",
+            "",
+            "piāo",
+            "fēng",
+            "fā",
+            "fā",
+            ""
+          ]
+        },
+        {
+          "t": "民莫不穀，我獨何害？",
+          "s": "民莫不谷，我独何害？",
+          "pinyin": [
+            "mín",
+            "mò",
+            "bù",
+            "gǔ",
+            "",
+            "wǒ",
+            "dú",
+            "hé",
+            "hài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "冬日寒气凛冽，狂风呼呼作响。别人都能平安过活，为何独我遭到祸害？",
+        "t": "冬日寒氣凜冽，狂風呼呼作響。別人都能平安過活，爲何獨我遭到禍害？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "飘风",
+            "t": "飄風"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "piāo fēng",
+          "meaning": {
+            "s": "旋风、暴风。",
+            "t": "旋風、暴風。"
+          }
+        },
+        {
+          "word": {
+            "s": "谷",
+            "t": "穀"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gǔ",
+          "meaning": {
+            "s": "善、安好。",
+            "t": "善、安好。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "烈烈猶栗烈也發發疾貌言王為酷虐惨毒之政如冬日之烈烈矣其亟急行於天下如飄風之疾也民莫不榖",
+          "s": "烈烈犹栗烈也发发疾貌言王为酷虐惨毒之政如冬日之烈烈矣其亟急行于天下如飘风之疾也民莫不榖"
+        },
+        "zhuXi": {
+          "t": "興也烈烈猶栗烈也發發疾貌榖夏則暑秋則病冬則烈言禍亂日",
+          "s": "兴也烈烈犹栗烈也发发疾貌榖夏则暑秋则病冬则烈言祸乱日"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "山有嘉卉，侯栗侯梅。",
+          "s": "山有嘉卉，侯栗侯梅。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "jiā",
+            "huì",
+            "",
+            "hóu",
+            "lì",
+            "hóu",
+            "méi",
+            ""
+          ]
+        },
+        {
+          "t": "廢為殘賊，莫知其尤。",
+          "s": "废为残贼，莫知其尤。",
+          "pinyin": [
+            "fèi",
+            "wèi",
+            "cán",
+            "zéi",
+            "",
+            "mò",
+            "zhī",
+            "qí",
+            "yóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上有美好的草木，如栗树和梅树。原有好物却变得受害凋残，竟不知是谁的过错。",
+        "t": "山上有美好的草木，如栗樹和梅樹。原有好物卻變得受害凋殘，竟不知是誰的過錯。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "侯",
+            "t": "侯"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "hóu",
+          "meaning": {
+            "s": "乃，是。",
+            "t": "乃，是。"
+          }
+        },
+        {
+          "word": {
+            "s": "尤",
+            "t": "尤"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yóu",
+          "meaning": {
+            "s": "可责怪的过失。",
+            "t": "可責怪的過失。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "嘉善侯維也山有羙善之草生於梅栗之下人取其實蹂踐而害之令不得蕃茂喻上多賦歛富人財盡而弱民與受困窮",
+          "s": "嘉善侯维也山有羙善之草生于梅栗之下人取其实蹂践而害之令不得蕃茂喻上多赋歛富人财尽而弱民与受困穷"
+        },
+        "maoZhuan": {
+          "t": "廢&KR1016;也",
+          "s": "废&KR1016;也"
+        },
+        "zhuXi": {
+          "t": "興也嘉善侯維廢變尤過也○",
+          "s": "兴也嘉善侯维废变尤过也○"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "相彼泉水，載清載濁。",
+          "s": "相彼泉水，载清载浊。",
+          "pinyin": [
+            "xiāng",
+            "bǐ",
+            "quán",
+            "shuǐ",
+            "",
+            "zǎi",
+            "qīng",
+            "zǎi",
+            "zhuó",
+            ""
+          ]
+        },
+        {
+          "t": "我日構禍，曷云能穀？",
+          "s": "我日构祸，曷云能谷？",
+          "pinyin": [
+            "wǒ",
+            "rì",
+            "gòu",
+            "huò",
+            "",
+            "hé",
+            "yún",
+            "néng",
+            "gǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "试看泉水，时清时浊。我日日遇见灾祸，怎能得到安好的日子？",
+        "t": "試看泉水，時清時濁。我日日遇見災禍，怎能得到安好的日子？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "载清载浊",
+            "t": "載清載濁"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 4,
+          "pinyin": "zǎi qīng zǎi zhuó",
+          "meaning": {
+            "s": "一会儿清，一会儿浊。",
+            "t": "一會兒清，一會兒濁。"
+          }
+        },
+        {
+          "word": {
+            "s": "构祸",
+            "t": "構禍"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "gòu huò",
+          "meaning": {
+            "s": "遭逢祸患。",
+            "t": "遭逢禍患。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "相視也我視彼泉水之流一則清一則濁刺諸侯並為悪曽無一善",
+          "s": "相视也我视彼泉水之流一则清一则浊刺诸侯并为悪曽无一善"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "滔滔江漢，南國之紀。",
+          "s": "滔滔江汉，南国之纪。",
+          "pinyin": [
+            "tāo",
+            "tāo",
+            "jiāng",
+            "hàn",
+            "",
+            "nán",
+            "guó",
+            "zhī",
+            "jì",
+            ""
+          ]
+        },
+        {
+          "t": "盡瘁以仕，寧莫我有。",
+          "s": "尽瘁以仕，宁莫我有。",
+          "pinyin": [
+            "jìn",
+            "cuì",
+            "yǐ",
+            "shì",
+            "",
+            "níng",
+            "mò",
+            "wǒ",
+            "yǒu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "江汉滚滚流去，是南方地理的纲纪。我为国事竭尽辛苦，难道没人把我当作自己人？",
+        "t": "江漢滾滾流去，是南方地理的綱紀。我爲國事竭盡辛苦，難道沒人把我當作自己人？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "纪",
+            "t": "紀"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jì",
+          "meaning": {
+            "s": "纲纪，喻南方以江汉为经脉。",
+            "t": "綱紀，喻南方以江漢爲經脈。"
+          }
+        },
+        {
+          "word": {
+            "s": "尽瘁",
+            "t": "盡瘁"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jìn cuì",
+          "meaning": {
+            "s": "竭尽体力而疲瘁。",
+            "t": "竭盡體力而疲瘁。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "滔滔大水貌其神足以綱紀一方",
+          "s": "滔滔大水貌其神足以纲纪一方"
+        },
+        "zhengJian": {
+          "t": "江也漢也南國之大水紀理衆川使不壅滯喻吴楚之君能長理旁側小國使得其所",
+          "s": "江也汉也南国之大水纪理众川使不壅滞喻吴楚之君能长理旁侧小国使得其所"
+        },
+        "zhuXi": {
+          "t": "興也滔滔大水貌江漢二水",
+          "s": "兴也滔滔大水貌江汉二水"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "匪鶉匪鳶，翰飛戾天。",
+          "s": "匪鹑匪鸢，翰飞戾天。",
+          "pinyin": [
+            "fěi",
+            "chún",
+            "fěi",
+            "yuān",
+            "",
+            "hàn",
+            "fēi",
+            "lì",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "匪鱣匪鮪，濳逃于淵。",
+          "s": "匪鳣匪鲔，濳逃于渊。",
+          "pinyin": [
+            "fěi",
+            "zhān",
+            "fěi",
+            "wěi",
+            "",
+            "qián",
+            "táo",
+            "yú",
+            "yuān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我不是鹑鸢，无法高飞入天；也不是鳣鲔，无法潜逃深渊。",
+        "t": "我不是鶉鳶，無法高飛入天；也不是鱣鮪，無法潛逃深淵。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鸢",
+            "t": "鳶"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yuān",
+          "meaning": {
+            "s": "鸷鸟，古训常指老鹰一类。",
+            "t": "鷙鳥，古訓常指老鷹一類。"
+          }
+        },
+        {
+          "word": {
+            "s": "戾天",
+            "t": "戾天"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "lì tiān",
+          "meaning": {
+            "s": "到达天空。",
+            "t": "到達天空。"
+          }
+        },
+        {
+          "word": {
+            "s": "鳣",
+            "t": "鱣"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "zhān",
+          "meaning": {
+            "s": "大鱼。",
+            "t": "大魚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也鶉鵰也鳶亦鷙鳥也其飛上薄雲漢鱣鮪大魚也○鶉鳶則能翰飛戾",
+          "s": "赋也鹑雕也鸢亦鸷鸟也其飞上薄云汉鳣鲔大鱼也○鹑鸢则能翰飞戾"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "山有蕨薇，隰有杞桋。",
+          "s": "山有蕨薇，隰有杞桋。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "jué",
+            "wēi",
+            "",
+            "xí",
+            "yǒu",
+            "qǐ",
+            "yí",
+            ""
+          ]
+        },
+        {
+          "t": "君子作歌，維以告哀。",
+          "s": "君子作歌，维以告哀。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zuò",
+            "gē",
+            "",
+            "wéi",
+            "yǐ",
+            "gào",
+            "āi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上可见蕨和薇，湿地长着枸杞和桋树。作这支诗歌的君子，只想用歌说出自己的悲哀。",
+        "t": "山上可見蕨和薇，溼地長着枸杞和桋樹。作這支詩歌的君子，只想用歌說出自己的悲哀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "隰",
+            "t": "隰"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "xí",
+          "meaning": {
+            "s": "低湿之地。",
+            "t": "低溼之地。"
+          }
+        },
+        {
+          "word": {
+            "s": "桋",
+            "t": "桋"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "古木名。",
+            "t": "古木名。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "杞枸檵也桋赤梀也",
+          "s": "杞枸檵也桋赤梀也"
+        },
+        "zhengJian": {
+          "t": "此言草木尚各得其所人反不得其所傷之也",
+          "s": "此言草木尚各得其所人反不得其所伤之也"
+        },
+        "zhuXi": {
+          "t": "興也杞枸檵也桋赤栜也樹葉細而岐鋭皮理錯戾好叢生",
+          "s": "兴也杞枸檵也桋赤栜也树叶细而岐锐皮理错戾好丛生"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mei",
+    "caiwei"
+  ]
+}

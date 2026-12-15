@@ -1,0 +1,251 @@
+{
+  "id": "056",
+  "num": 56,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "考槃",
+    "t": "考槃"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "考槃",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%80%83%E6%A7%83"
+  },
+  "background": {
+    "s": "三章写一位隐居山涧、曲陵和平地的硕人，传统一说讽刺当政者不能用贤。",
+    "t": "三章寫一位隱居山澗、曲陵和平地的碩人，傳統一說諷刺當政者不能用賢。"
+  },
+  "appreciation": {
+    "s": "空间每章改变，独处始终如一。睡、言、歌把隐居写成具体的日常。",
+    "t": "空間每章改變，獨處始終如一。睡、言、歌把隱居寫成具體的日常。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "考槃刺荘公也不能繼先公之業使賢者退而窮",
+      "s": "考槃刺荘公也不能继先公之业使贤者退而穷"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "考槃在澗，碩人之寬，獨寐寤言，永矢弗諼。",
+          "s": "考槃在涧，硕人之宽，独寐寤言，永矢弗谖。",
+          "pinyin": [
+            "kǎo",
+            "pán",
+            "zài",
+            "jiàn",
+            "",
+            "shuò",
+            "rén",
+            "zhī",
+            "kuān",
+            "",
+            "dú",
+            "mèi",
+            "wù",
+            "yán",
+            "",
+            "yǒng",
+            "shǐ",
+            "fú",
+            "xuān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在山涧中筑居，贤者心境宽舒。独睡独醒自言自语，发誓长不忘这里。",
+        "t": "在山澗中築居，賢者心境寬舒。獨睡獨醒自言自語，發誓長不忘這裏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "考槃",
+            "t": "考槃"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "kǎo pán",
+          "meaning": {
+            "s": "隐居自乐，亦有筑室之说。",
+            "t": "隱居自樂，亦有築室之說。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "寤覺永長矢誓諼忘也在澗獨寐覺而獨言長自誓以不忘君之志志在窮處故云然",
+          "s": "寤觉永长矢誓谖忘也在涧独寐觉而独言长自誓以不忘君之志志在穷处故云然"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "考槃在阿，碩人之薖，獨寐寤歌，永矢弗過。",
+          "s": "考槃在阿，硕人之薖，独寐寤歌，永矢弗过。",
+          "pinyin": [
+            "kǎo",
+            "pán",
+            "zài",
+            "ā",
+            "",
+            "shuò",
+            "rén",
+            "zhī",
+            "kē",
+            "",
+            "dú",
+            "mèi",
+            "wù",
+            "gē",
+            "",
+            "yǒng",
+            "shǐ",
+            "fú",
+            "guò",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在山丘曲处筑居，贤者安居自得。独睡独醒独自唱歌，发誓从此不再出去。",
+        "t": "在山丘曲處築居，賢者安居自得。獨睡獨醒獨自唱歌，發誓從此不再出去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "薖",
+            "t": "薖"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "kē",
+          "meaning": {
+            "s": "宽大自得，一说安乐。",
+            "t": "寬大自得，一說安樂。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "弗過者不復入君之朝也",
+          "s": "弗过者不复入君之朝也"
+        },
+        "zhuXi": {
+          "t": "賦也曲陵曰阿薖義未詳或云亦寛大之意也",
+          "s": "赋也曲陵曰阿薖义未详或云亦寛大之意也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "考槃在陸，碩人之軸，獨寐寤宿，永矢弗告。",
+          "s": "考槃在陆，硕人之轴，独寐寤宿，永矢弗告。",
+          "pinyin": [
+            "kǎo",
+            "pán",
+            "zài",
+            "lù",
+            "",
+            "shuò",
+            "rén",
+            "zhī",
+            "zhóu",
+            "",
+            "dú",
+            "mèi",
+            "wù",
+            "sù",
+            "",
+            "yǒng",
+            "shǐ",
+            "fú",
+            "gào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在高平处筑居，贤者自在从容。独自睡去又醒来，发誓永不宣说这份乐趣。",
+        "t": "在高平處築居，賢者自在從容。獨自睡去又醒來，發誓永不宣說這份樂趣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "陆",
+            "t": "陸"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "lù",
+          "meaning": {
+            "s": "高平地。",
+            "t": "高平地。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "軸病也獨寐寤宿",
+          "s": "轴病也独寐寤宿"
+        },
+        "maoZhuan": {
+          "t": "無所告語也",
+          "s": "无所告语也"
+        },
+        "zhuXi": {
+          "t": "賦也高平曰陸軸盤桓不行之意寤宿已覺而猶臥也弗告者不以此樂告人也",
+          "s": "赋也高平曰陆轴盘桓不行之意寤宿已觉而犹卧也弗告者不以此乐告人也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

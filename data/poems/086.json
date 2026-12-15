@@ -1,0 +1,196 @@
+{
+  "id": "086",
+  "num": 86,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "狡童",
+    "t": "狡童"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "狡童",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%8B%A1%E7%AB%A5"
+  },
+  "background": {
+    "s": "郑风写失去往来后的苦闷，有恋爱歌与讥刺执政者等解释。",
+    "t": "鄭風寫失去往來後的苦悶，有戀愛歌與譏刺執政者等解釋。"
+  },
+  "appreciation": {
+    "s": "章句把不言换成不共食、不能餐换成不能息，从对方的拒绝移到说话者身体上的反应。",
+    "t": "章句把不言換成不共食、不能餐換成不能息，從對方的拒絕移到說話者身體上的反應。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "狡童刺忽也不能與賢人圖事權臣擅命也",
+      "s": "狡童刺忽也不能与贤人图事权臣擅命也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼狡童兮，不與我言兮，維子之故，使我不能餐兮。",
+          "s": "彼狡童兮，不与我言兮，维子之故，使我不能餐兮。",
+          "pinyin": [
+            "bǐ",
+            "jiǎo",
+            "tóng",
+            "xī",
+            "",
+            "bù",
+            "yǔ",
+            "wǒ",
+            "yán",
+            "xī",
+            "",
+            "wéi",
+            "zǐ",
+            "zhī",
+            "gù",
+            "",
+            "shǐ",
+            "wǒ",
+            "bù",
+            "néng",
+            "cān",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那个狡黠少年呀，不同我说话。就因为你，让我吃不下饭。",
+        "t": "那個狡黠少年呀，不同我說話。就因爲你，讓我喫不下飯。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "维",
+            "t": "維"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 1,
+          "pinyin": "wéi",
+          "meaning": {
+            "s": "只是、因为。",
+            "t": "只是、因爲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "憂懼不遑餐也",
+          "s": "忧惧不遑餐也"
+        },
+        "zhengJian": {
+          "t": "不與我言者賢者欲與忽圖國之政事而忽不能受之故云然",
+          "s": "不与我言者贤者欲与忽图国之政事而忽不能受之故云然"
+        },
+        "zhuXi": {
+          "t": "賦也此亦淫女是絶而戲其人之詞言悦已者衆子雖見絶未至於使我不能餐也",
+          "s": "赋也此亦淫女是绝而戏其人之词言悦已者众子虽见绝未至于使我不能餐也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彼狡童兮，不與我食兮，維子之故，使我不能息兮。",
+          "s": "彼狡童兮，不与我食兮，维子之故，使我不能息兮。",
+          "pinyin": [
+            "bǐ",
+            "jiǎo",
+            "tóng",
+            "xī",
+            "",
+            "bù",
+            "yǔ",
+            "wǒ",
+            "shí",
+            "xī",
+            "",
+            "wéi",
+            "zǐ",
+            "zhī",
+            "gù",
+            "",
+            "shǐ",
+            "wǒ",
+            "bù",
+            "néng",
+            "xī",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那个狡黠少年呀，不同我吃饭。就因为你，让我安歇不了。",
+        "t": "那個狡黠少年呀，不同我喫飯。就因爲你，讓我安歇不了。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "息",
+            "t": "息"
+          },
+          "lineIndex": 0,
+          "start": 20,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "歇息，此处也可含睡不下。",
+            "t": "歇息，此處也可含睡不下。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不與賢人共食祿",
+          "s": "不与贤人共食禄"
+        },
+        "zhuXi": {
+          "t": "賦也息安也",
+          "s": "赋也息安也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

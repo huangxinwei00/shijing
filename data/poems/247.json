@@ -1,0 +1,790 @@
+{
+  "id": "247",
+  "num": 247,
+  "category": "大雅",
+  "section": "生民之什",
+  "title": {
+    "s": "既醉",
+    "t": "既醉"
+  },
+  "themes": [
+    "祝福",
+    "祭祀",
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "既醉",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%97%A2%E9%86%89"
+  },
+  "background": {
+    "s": "《既醉》以祭宴祝福为主，由公尸传达嘉告。",
+    "t": "《既醉》以祭宴祝福爲主，由公屍傳達嘉告。"
+  },
+  "appreciation": {
+    "s": "三章以后用上章末词引出下章问答，让福泽从礼仪逐步延伸到家室与子孙。",
+    "t": "三章以後用上章末詞引出下章問答，讓福澤從禮儀逐步延伸到家室與子孫。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "既醉大平也醉酒飽徳人有士君子之行焉",
+      "s": "既醉大平也醉酒饱徳人有士君子之行焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "既醉以酒，既飽以德。",
+          "s": "既醉以酒，既饱以德。",
+          "pinyin": [
+            "jì",
+            "zuì",
+            "yǐ",
+            "jiǔ",
+            "",
+            "jì",
+            "bǎo",
+            "yǐ",
+            "dé",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，介爾景福。",
+          "s": "君子万年，介尔景福。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "jiè",
+            "ěr",
+            "jǐng",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "酒已饮醉，也饱享主人的厚德。祝君子长寿，得享广大的福泽。",
+        "t": "酒已飲醉，也飽享主人的厚德。祝君子長壽，得享廣大的福澤。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "景福",
+            "t": "景福"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jǐng fú",
+          "meaning": {
+            "s": "大福。",
+            "t": "大福。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "既者盡其禮終其事",
+          "s": "既者尽其礼终其事"
+        },
+        "zhengJian": {
+          "t": "禮謂旅酬之屬事謂施惠先後及歸俎之類",
+          "s": "礼谓旅酬之属事谓施惠先后及归俎之类"
+        },
+        "zhuXi": {
+          "t": "賦也德恩惠",
+          "s": "赋也德恩惠"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "既醉以酒，爾殽既將。",
+          "s": "既醉以酒，尔殽既将。",
+          "pinyin": [
+            "jì",
+            "zuì",
+            "yǐ",
+            "jiǔ",
+            "",
+            "ěr",
+            "yáo",
+            "jì",
+            "jiāng",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，介爾昭明。",
+          "s": "君子万年，介尔昭明。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "jiè",
+            "ěr",
+            "zhāo",
+            "míng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "酒已饮醉，筵上的菜也已经奉齐。祝君子长寿，德行光明。",
+        "t": "酒已飲醉，筵上的菜也已經奉齊。祝君子長壽，德行光明。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将",
+            "t": "將"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiāng",
+          "meaning": {
+            "s": "奉上。",
+            "t": "奉上。"
+          }
+        },
+        {
+          "word": {
+            "s": "昭明",
+            "t": "昭明"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhāo míng",
+          "meaning": {
+            "s": "显明。",
+            "t": "顯明。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "爾女也殽謂牲體也成王之為羣臣俎實以尊卑差次行之",
+          "s": "尔女也殽谓牲体也成王之为群臣俎实以尊卑差次行之"
+        },
+        "zhuXi": {
+          "t": "賦也殽俎實",
+          "s": "赋也殽俎实"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "昭明有融，高朗令終。",
+          "s": "昭明有融，高朗令终。",
+          "pinyin": [
+            "zhāo",
+            "míng",
+            "yǒu",
+            "róng",
+            "",
+            "gāo",
+            "lǎng",
+            "lìng",
+            "zhōng",
+            ""
+          ]
+        },
+        {
+          "t": "令終有俶，公屍嘉告。",
+          "s": "令终有俶，公尸嘉告。",
+          "pinyin": [
+            "lìng",
+            "zhōng",
+            "yǒu",
+            "chù",
+            "",
+            "gōng",
+            "shī",
+            "jiā",
+            "gào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "光明和畅又清朗，有善终也有好的起头。代表祖先受祭的人传来嘉告。",
+        "t": "光明和暢又清朗，有善終也有好的起頭。代表祖先受祭的人傳來嘉告。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "俶",
+            "t": "俶"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chù",
+          "meaning": {
+            "s": "开始。",
+            "t": "開始。"
+          }
+        },
+        {
+          "word": {
+            "s": "公尸",
+            "t": "公屍"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "gōng shī",
+          "meaning": {
+            "s": "祭礼中代表祖先受祭的人。",
+            "t": "祭禮中代表祖先受祭的人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "融長朗明也始於饗燕終於享祀",
+          "s": "融长朗明也始于飨燕终于享祀"
+        },
+        "zhengJian": {
+          "t": "有又令善也天既與女以光明之道又使之長有高明之譽而以善名終是其長也",
+          "s": "有又令善也天既与女以光明之道又使之长有高明之誉而以善名终是其长也"
+        },
+        "zhuXi": {
+          "t": "賦也融明之盛也春秋傳曰明而未融朗虚明也令終善終",
+          "s": "赋也融明之盛也春秋传曰明而未融朗虚明也令终善终"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "其告維何？",
+          "s": "其告维何？",
+          "pinyin": [
+            "qí",
+            "gào",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "籩豆靜嘉。",
+          "s": "笾豆静嘉。",
+          "pinyin": [
+            "biān",
+            "dòu",
+            "jìng",
+            "jiā",
+            ""
+          ]
+        },
+        {
+          "t": "朋友攸攝，攝以威儀。",
+          "s": "朋友攸摄，摄以威仪。",
+          "pinyin": [
+            "péng",
+            "yǒu",
+            "yōu",
+            "shè",
+            "",
+            "shè",
+            "yǐ",
+            "wēi",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "嘉告说的是什么？笾豆所陈的祭品洁美，亲友协助祭礼，举止庄重得体。",
+        "t": "嘉告說的是什麼？籩豆所陳的祭品潔美，親友協助祭禮，舉止莊重得體。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "笾豆",
+            "t": "籩豆"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "biān dòu",
+          "meaning": {
+            "s": "祭祀宴享所用器物。",
+            "t": "祭祀宴享所用器物。"
+          }
+        },
+        {
+          "word": {
+            "s": "摄",
+            "t": "攝"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "shè",
+          "meaning": {
+            "s": "协助。",
+            "t": "協助。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "恒豆之菹水草之和也其醢陸産之物也加豆陸産也其醢水物也籩豆之薦水土之品也不敢用常䙝味而貴多品所以交於神明者言道之徧至也",
+          "s": "恒豆之菹水草之和也其醢陆产之物也加豆陆产也其醢水物也笾豆之荐水土之品也不敢用常䙝味而贵多品所以交于神明者言道之徧至也"
+        },
+        "zhengJian": {
+          "t": "公尸所以善言告之是何故乎乃用籩豆之物潔清而美政平氣和所致故也",
+          "s": "公尸所以善言告之是何故乎乃用笾豆之物洁清而美政平气和所致故也"
+        },
+        "zhuXi": {
+          "t": "賦也靜嘉清潔而美也朋友指賓客助祭者說見楚茨篇攝檢也○公",
+          "s": "赋也静嘉清洁而美也朋友指宾客助祭者说见楚茨篇摄检也○公"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "威儀孔時，君子有孝子。",
+          "s": "威仪孔时，君子有孝子。",
+          "pinyin": [
+            "wēi",
+            "yí",
+            "kǒng",
+            "shí",
+            "",
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "xiào",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "孝子不匱，永錫爾類。",
+          "s": "孝子不匮，永锡尔类。",
+          "pinyin": [
+            "xiào",
+            "zǐ",
+            "bú",
+            "kuì",
+            "",
+            "yǒng",
+            "xī",
+            "ěr",
+            "lèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "威仪恰合礼度，君子有孝敬的儿子。孝子之心不竭，愿同类亲族久受福赐。",
+        "t": "威儀恰合禮度，君子有孝敬的兒子。孝子之心不竭，願同類親族久受福賜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "孔时",
+            "t": "孔時"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "kǒng shí",
+          "meaning": {
+            "s": "十分合宜。",
+            "t": "十分合宜。"
+          }
+        },
+        {
+          "word": {
+            "s": "锡",
+            "t": "錫"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "赐予。",
+            "t": "賜予。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "孔甚也言成王之臣威儀甚得其宜皆君子之人有孝子之行",
+          "s": "孔甚也言成王之臣威仪甚得其宜皆君子之人有孝子之行"
+        },
+        "maoZhuan": {
+          "t": "匱竭類善也箋永長也孝子之行非有竭極之時長以與女之族類謂廣之以教道天下也春秋",
+          "s": "匮竭类善也笺永长也孝子之行非有竭极之时长以与女之族类谓广之以教道天下也春秋"
+        },
+        "zhuXi": {
+          "t": "賦也孝子主人之嗣子也儀禮祭祀之終有嗣舉奠匱竭類善也○言汝之威儀既得其宜又有孝子以",
+          "s": "赋也孝子主人之嗣子也仪礼祭祀之终有嗣举奠匮竭类善也○言汝之威仪既得其宜又有孝子以"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "其類維何？",
+          "s": "其类维何？",
+          "pinyin": [
+            "qí",
+            "lèi",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "室家之壼。",
+          "s": "室家之壸。",
+          "pinyin": [
+            "shì",
+            "jiā",
+            "zhī",
+            "kǔn",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，永錫祚胤。",
+          "s": "君子万年，永锡祚胤。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "yǒng",
+            "xī",
+            "zuò",
+            "yìn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "所谓亲族怎样有继？愿家室深固，君子长久在世，福泽延及后代。",
+        "t": "所謂親族怎樣有繼？願家室深固，君子長久在世，福澤延及後代。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "祚胤",
+            "t": "祚胤"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zuò yìn",
+          "meaning": {
+            "s": "福泽和后嗣。",
+            "t": "福澤和後嗣。"
+          }
+        },
+        {
+          "word": {
+            "s": "壸",
+            "t": "壼"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "kǔn",
+          "meaning": {
+            "s": "宫室内的通道，此处关涉内室。",
+            "t": "宮室內的通道，此處關涉內室。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "壼之言捆也其與女之族類云何乎室家先以相捆緻已乃及於天下",
+          "s": "壸之言捆也其与女之族类云何乎室家先以相捆致已乃及于天下"
+        },
+        "zhuXi": {
+          "t": "賦也壼宫中之巷也言深逺而嚴肅也祚福禄也𦙍子孫也錫之以善莫大於此",
+          "s": "赋也壸宫中之巷也言深逺而严肃也祚福禄也𦙍子孙也锡之以善莫大于此"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "其胤維何？",
+          "s": "其胤维何？",
+          "pinyin": [
+            "qí",
+            "yìn",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "天被爾祿。",
+          "s": "天被尔禄。",
+          "pinyin": [
+            "tiān",
+            "bèi",
+            "ěr",
+            "lù",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，景命有僕。",
+          "s": "君子万年，景命有仆。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "jǐng",
+            "mìng",
+            "yǒu",
+            "pú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "后嗣会怎样？上天给你福禄。祝君子长久，大命依附而不去。",
+        "t": "後嗣會怎樣？上天給你福祿。祝君子長久，大命依附而不去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "被",
+            "t": "被"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "bèi",
+          "meaning": {
+            "s": "覆加。",
+            "t": "覆加。"
+          }
+        },
+        {
+          "word": {
+            "s": "景命",
+            "t": "景命"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 2,
+          "pinyin": "jǐng mìng",
+          "meaning": {
+            "s": "美大的天命。",
+            "t": "美大的天命。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "成王女既有萬年之壽天之大命又附著於女謂使為政教也",
+          "s": "成王女既有万年之寿天之大命又附著于女谓使为政教也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "其僕維何？",
+          "s": "其仆维何？",
+          "pinyin": [
+            "qí",
+            "pú",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "釐爾女士。",
+          "s": "厘尔女士。",
+          "pinyin": [
+            "lí",
+            "ěr",
+            "nǚ",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "釐爾女士，從以孫子。",
+          "s": "厘尔女士，从以孙子。",
+          "pinyin": [
+            "lí",
+            "ěr",
+            "nǚ",
+            "shì",
+            "",
+            "cóng",
+            "yǐ",
+            "sūn",
+            "zi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天命怎样相附？赐予你有德的女子，再使子孙跟随其后，长久相续。",
+        "t": "天命怎樣相附？賜予你有德的女子，再使子孫跟隨其後，長久相續。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "厘",
+            "t": "釐"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "lí",
+          "meaning": {
+            "s": "赐予。",
+            "t": "賜予。"
+          }
+        },
+        {
+          "word": {
+            "s": "女士",
+            "t": "女士"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "nǚ shì",
+          "meaning": {
+            "s": "有德行的女子。",
+            "t": "有德行的女子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "天之大命附著於女云何乎予女以女而有士行者謂生淑媛使為之妃",
+          "s": "天之大命附著于女云何乎予女以女而有士行者谓生淑媛使为之妃"
+        },
+        "zhuXi": {
+          "t": "賦也釐予也女士女之有士行者謂生淑媛使為之妃",
+          "s": "赋也厘予也女士女之有士行者谓生淑媛使为之妃"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,380 @@
+{
+  "id": "201",
+  "num": 201,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "谷风",
+    "t": "谷風"
+  },
+  "themes": [
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "谷風_(小雅)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%B0%B7%E9%A2%A8_(%E5%B0%8F%E9%9B%85)"
+  },
+  "background": {
+    "s": "（小雅）同题诗需与邶风《谷风》区分。这里的说话者记得患难时相伴，却被对方安乐后遗弃。",
+    "t": "（小雅）同題詩需與邶風《穀風》區分。這裏的說話者記得患難時相伴，卻被對方安樂後遺棄。"
+  },
+  "appreciation": {
+    "s": "起章风雨，次章旋风，末章写风越高山、草木衰谢，感情随外物一步步加重。结尾的“大德”“小怨”才说明旧日恩义如何被选择性记忆遮没。",
+    "t": "起章風雨，次章旋風，末章寫風越高山、草木衰謝，感情隨外物一步步加重。結尾的“大德”“小怨”才說明舊日恩義如何被選擇性記憶遮沒。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "谷風刺幽王也天下俗薄朋友道絶焉",
+      "s": "谷风刺幽王也天下俗薄朋友道绝焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "習習谷風，維風及雨。",
+          "s": "习习谷风，维风及雨。",
+          "pinyin": [
+            "xí",
+            "xí",
+            "gǔ",
+            "fēng",
+            "",
+            "wéi",
+            "fēng",
+            "jí",
+            "yǔ",
+            ""
+          ]
+        },
+        {
+          "t": "將恐將懼，維予與女。",
+          "s": "将恐将惧，维予与女。",
+          "pinyin": [
+            "jiāng",
+            "kǒng",
+            "jiāng",
+            "jù",
+            "",
+            "wéi",
+            "yǔ",
+            "yǔ",
+            "rǔ",
+            ""
+          ]
+        },
+        {
+          "t": "將安將樂，女轉棄予。",
+          "s": "将安将乐，女转弃予。",
+          "pinyin": [
+            "jiāng",
+            "ān",
+            "jiāng",
+            "lè",
+            "",
+            "nǚ",
+            "zhuǎn",
+            "qì",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谷风习习，风裹着雨来。害怕忧惧的时候，有我陪你；一旦安定快乐，你反过来抛弃了我。",
+        "t": "穀風習習，風裹着雨來。害怕憂懼的時候，有我陪你；一旦安定快樂，你反過來拋棄了我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谷风",
+            "t": "谷風"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "gǔ fēng",
+          "meaning": {
+            "s": "从谷中吹来的风，亦有东风之说。",
+            "t": "從谷中吹來的風，亦有東風之說。"
+          }
+        },
+        {
+          "word": {
+            "s": "女",
+            "t": "女"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "rǔ",
+          "meaning": {
+            "s": "同“汝”。",
+            "t": "同“汝”。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也風雨相感朋友相須",
+          "s": "兴也风雨相感朋友相须"
+        },
+        "zhengJian": {
+          "t": "習習和調之貌東風謂之谷風興者風而有雨則潤澤行喻朋友同志則恩愛成",
+          "s": "习习和调之貌东风谓之谷风兴者风而有雨则润泽行喻朋友同志则恩爱成"
+        },
+        "zhuXi": {
+          "t": "興也習習和調貌谷風東風也將且也恐懼謂危難憂患之時也○此",
+          "s": "兴也习习和调貌谷风东风也将且也恐惧谓危难忧患之时也○此"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "習習谷風，維風及頹。",
+          "s": "习习谷风，维风及颓。",
+          "pinyin": [
+            "xí",
+            "xí",
+            "gǔ",
+            "fēng",
+            "",
+            "wéi",
+            "fēng",
+            "jí",
+            "tuí",
+            ""
+          ]
+        },
+        {
+          "t": "將恐將懼，寘予于懷。",
+          "s": "将恐将惧，寘予于怀。",
+          "pinyin": [
+            "jiāng",
+            "kǒng",
+            "jiāng",
+            "jù",
+            "",
+            "zhì",
+            "yǔ",
+            "yú",
+            "huái",
+            ""
+          ]
+        },
+        {
+          "t": "將安將樂，棄予如遺。",
+          "s": "将安将乐，弃予如遗。",
+          "pinyin": [
+            "jiāng",
+            "ān",
+            "jiāng",
+            "lè",
+            "",
+            "qì",
+            "yǔ",
+            "rú",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谷风习习，旋风也随之而来。害怕忧惧的时候，你把我放在怀中；一旦安定快乐，你像丢掉东西一样抛开我。",
+        "t": "穀風習習，旋風也隨之而來。害怕憂懼的時候，你把我放在懷中；一旦安定快樂，你像丟掉東西一樣拋開我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "颓",
+            "t": "頹"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tuí",
+          "meaning": {
+            "s": "由上而下的旋风。",
+            "t": "由上而下的旋風。"
+          }
+        },
+        {
+          "word": {
+            "s": "寘",
+            "t": "寘"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "zhì",
+          "meaning": {
+            "s": "放置。",
+            "t": "放置。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "頽風之焚輪者也風薄相扶而上喻朋友相須而成",
+          "s": "颓风之焚轮者也风薄相扶而上喻朋友相须而成"
+        },
+        "zhengJian": {
+          "t": "寘置也置我於懐言至親已也",
+          "s": "寘置也置我于懐言至亲已也"
+        },
+        "zhuXi": {
+          "t": "興也頽風之焚輪者也寘與置同置于懷親之也如遺忘去而不",
+          "s": "兴也颓风之焚轮者也寘与置同置于怀亲之也如遗忘去而不"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "習習谷風，維山崔嵬。",
+          "s": "习习谷风，维山崔嵬。",
+          "pinyin": [
+            "xí",
+            "xí",
+            "gǔ",
+            "fēng",
+            "",
+            "wéi",
+            "shān",
+            "cuī",
+            "wéi",
+            ""
+          ]
+        },
+        {
+          "t": "無草不死，無木不萎。",
+          "s": "无草不死，无木不萎。",
+          "pinyin": [
+            "wú",
+            "cǎo",
+            "bù",
+            "sǐ",
+            "",
+            "wú",
+            "mù",
+            "bù",
+            "wěi",
+            ""
+          ]
+        },
+        {
+          "t": "忘我大德，思我小怨。",
+          "s": "忘我大德，思我小怨。",
+          "pinyin": [
+            "wàng",
+            "wǒ",
+            "dà",
+            "dé",
+            "",
+            "sī",
+            "wǒ",
+            "xiǎo",
+            "yuàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谷风习习，吹过高山；草没有不死的，木没有不枯的。你忘了我给予的大恩，却想着我令你不快的微小往事。",
+        "t": "穀風習習，吹過高山；草沒有不死的，木沒有不枯的。你忘了我給予的大恩，卻想着我令你不快的微小往事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "崔嵬",
+            "t": "崔嵬"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "cuī wéi",
+          "meaning": {
+            "s": "山势高峻。",
+            "t": "山勢高峻。"
+          }
+        },
+        {
+          "word": {
+            "s": "萎",
+            "t": "萎"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "wěi",
+          "meaning": {
+            "s": "枯萎。",
+            "t": "枯萎。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "崔嵬山巔也雖盛夏萬物茂壯草木無有不死葉萎枝者",
+          "s": "崔嵬山巅也虽盛夏万物茂壮草木无有不死叶萎枝者"
+        },
+        "zhengJian": {
+          "t": "此言東風生長之風也山巔之上草木猶及之然而盛夏飬萬物之時草木枝葉猶有萎槁者以喻朋友雖以恩相飬亦安能不時有小訟乎",
+          "s": "此言东风生长之风也山巅之上草木犹及之然而盛夏飬万物之时草木枝叶犹有萎槁者以喻朋友虽以恩相飬亦安能不时有小讼乎"
+        },
+        "zhuXi": {
+          "t": "比也崔嵬山巔也○",
+          "s": "比也崔嵬山巅也○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

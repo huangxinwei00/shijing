@@ -1,0 +1,268 @@
+{
+  "id": "024",
+  "num": 24,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "何彼襛矣",
+    "t": "何彼襛矣"
+  },
+  "themes": [
+    "婚姻",
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "何彼襛矣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BD%95%E5%BD%BC%E8%A5%9B%E7%9F%A3"
+  },
+  "background": {
+    "s": "借花木和车马写贵族婚嫁。",
+    "t": "借花木和車馬寫貴族婚嫁。"
+  },
+  "appreciation": {
+    "s": "先问花盛为何，继而点出车的主人，末章用丝线联系两家。",
+    "t": "先問花盛爲何，繼而點出車的主人，末章用絲線聯繫兩家。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "何彼襛矣美王姬也雖則王姬亦下嫁於諸侯車",
+      "s": "何彼襛矣美王姬也虽则王姬亦下嫁于诸侯车"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "何彼穠矣，唐棣之華，曷不肅雝，王姬之車。",
+          "s": "何彼秾矣，唐棣之华，曷不肃雝，王姬之车。",
+          "pinyin": [
+            "hé",
+            "bǐ",
+            "nóng",
+            "yǐ",
+            "",
+            "táng",
+            "dì",
+            "zhī",
+            "huá",
+            "",
+            "hé",
+            "bú",
+            "sù",
+            "yōng",
+            "",
+            "wáng",
+            "jī",
+            "zhī",
+            "chē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "什么花这般繁盛？是唐棣花。肃穆和谐的车驾，是王姬的车。",
+        "t": "什麼花這般繁盛？是唐棣花。肅穆和諧的車駕，是王姬的車。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "秾",
+            "t": "穠"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "nóng",
+          "meaning": {
+            "s": "花木繁盛",
+            "t": "花木繁盛"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "肅敬雝和",
+          "s": "肃敬雝和"
+        },
+        "zhengJian": {
+          "t": "曷何之徃也何不敬和乎王姬徃乗車也言其嫁時始乗車則已敬和",
+          "s": "曷何之徃也何不敬和乎王姬徃乗车也言其嫁时始乗车则已敬和"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "何彼穠矣，華如桃李，平王之孫，齊侯之子。",
+          "s": "何彼秾矣，华如桃李，平王之孙，齐侯之子。",
+          "pinyin": [
+            "hé",
+            "bǐ",
+            "nóng",
+            "yǐ",
+            "",
+            "huá",
+            "rú",
+            "táo",
+            "lǐ",
+            "",
+            "píng",
+            "wáng",
+            "zhī",
+            "sūn",
+            "",
+            "qí",
+            "hóu",
+            "zhī",
+            "zǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "何以这样繁盛，花仿佛桃李。新娘是平王的孙女，新郎是齐侯的儿子。",
+        "t": "何以這樣繁盛，花彷彿桃李。新娘是平王的孫女，新郎是齊侯的兒子。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "华",
+            "t": "華"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "huá",
+          "meaning": {
+            "s": "花",
+            "t": "花"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "平正也武王女文王孫適",
+          "s": "平正也武王女文王孙适"
+        },
+        "zhengJian": {
+          "t": "華如桃李者興王姬與",
+          "s": "华如桃李者兴王姬与"
+        },
+        "zhuXi": {
+          "t": "興也李木名華白實可食舊説平正也武王女文王孫適",
+          "s": "兴也李木名华白实可食旧说平正也武王女文王孙适"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "其釣維何，維絲伊緡，齊侯之子，平王之孫。",
+          "s": "其钓维何，维丝伊缗，齐侯之子，平王之孙。",
+          "pinyin": [
+            "qí",
+            "diào",
+            "wéi",
+            "hé",
+            "",
+            "wéi",
+            "sī",
+            "yī",
+            "mín",
+            "",
+            "qí",
+            "hóu",
+            "zhī",
+            "zǐ",
+            "",
+            "píng",
+            "wáng",
+            "zhī",
+            "sūn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "钓鱼用什么？用丝线。齐侯的儿子与平王的孙女结亲。",
+        "t": "釣魚用什麼？用絲線。齊侯的兒子與平王的孫女結親。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缗",
+            "t": "緡"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "mín",
+          "meaning": {
+            "s": "钓丝",
+            "t": "釣絲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "伊維緡綸也",
+          "s": "伊维缗纶也"
+        },
+        "zhengJian": {
+          "t": "釣者以此有求於彼何以為之乎以絲之為綸則是善釣也以言王姬與",
+          "s": "钓者以此有求于彼何以为之乎以丝之为纶则是善钓也以言王姬与"
+        },
+        "zhuXi": {
+          "t": "興也伊亦維也緡綸也絲之合而",
+          "s": "兴也伊亦维也缗纶也丝之合而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "tao"
+  ]
+}

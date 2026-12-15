@@ -1,0 +1,671 @@
+{
+  "id": "164",
+  "num": 164,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "常棣",
+    "t": "常棣"
+  },
+  "themes": [
+    "宴饮",
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "常棣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B8%B8%E6%A3%A3"
+  },
+  "background": {
+    "s": "在宴饮中论亲情，又写朋友在安宁时的分量。",
+    "t": "在宴飲中論親情，又寫朋友在安寧時的分量。"
+  },
+  "appreciation": {
+    "s": "从丧乱与争执写到宴集、琴瑟和好，把互援与同乐放在同一首诗里。",
+    "t": "從喪亂與爭執寫到宴集、琴瑟和好，把互援與同樂放在同一首詩裏。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "常棣燕兄弟也閔管蔡之失道故作常棣焉",
+      "s": "常棣燕兄弟也闵管蔡之失道故作常棣焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "常棣之華，鄂不韡韡。",
+          "s": "常棣之华，鄂不韡韡。",
+          "pinyin": [
+            "cháng",
+            "dì",
+            "zhī",
+            "huá",
+            "",
+            "è",
+            "bù",
+            "wěi",
+            "wěi",
+            ""
+          ]
+        },
+        {
+          "t": "凡今之人，莫如兄弟。",
+          "s": "凡今之人，莫如兄弟。",
+          "pinyin": [
+            "fán",
+            "jīn",
+            "zhī",
+            "rén",
+            "",
+            "mò",
+            "rú",
+            "xiōng",
+            "dì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "棠棣的花萼明亮。如今论亲，没有谁像兄弟。",
+        "t": "棠棣的花萼明亮。如今論親，沒有誰像兄弟。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "韡韡",
+            "t": "韡韡"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wěi wěi",
+          "meaning": {
+            "s": "鲜明貌",
+            "t": "鮮明貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也常棣棣也鄂猶鄂鄂然言外𤼵也韡韡光明也",
+          "s": "兴也常棣棣也鄂犹鄂鄂然言外𤼵也韡韡光明也"
+        },
+        "zhengJian": {
+          "t": "承華者曰鄂不當作拊拊鄂足也鄂足得華之光明則韡韡然盛興者喻弟以敬事兄兄以榮覆弟恩義之顯亦韡韡然古聲不拊同",
+          "s": "承华者曰鄂不当作拊拊鄂足也鄂足得华之光明则韡韡然盛兴者喻弟以敬事兄兄以荣覆弟恩义之显亦韡韡然古声不拊同"
+        },
+        "zhuXi": {
+          "t": "興也常棣棣也子如櫻桃可食鄂鄂然外見之貌不猶豈不也韡韡光明貌○此燕兄弟之樂歌故言常棣之",
+          "s": "兴也常棣棣也子如樱桃可食鄂鄂然外见之貌不犹岂不也韡韡光明貌○此燕兄弟之乐歌故言常棣之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "死喪之威，兄弟孔懷。",
+          "s": "死丧之威，兄弟孔怀。",
+          "pinyin": [
+            "sǐ",
+            "sàng",
+            "zhī",
+            "wēi",
+            "",
+            "xiōng",
+            "dì",
+            "kǒng",
+            "huái",
+            ""
+          ]
+        },
+        {
+          "t": "原隰裒矣，兄弟求矣。",
+          "s": "原隰裒矣，兄弟求矣。",
+          "pinyin": [
+            "yuán",
+            "xí",
+            "póu",
+            "yǐ",
+            "",
+            "xiōng",
+            "dì",
+            "qiú",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "死亡离丧可怕，兄弟深深牵挂。有人横死原野，是兄弟去找寻。",
+        "t": "死亡離喪可怕，兄弟深深牽掛。有人橫死原野，是兄弟去找尋。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "裒",
+            "t": "裒"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "póu",
+          "meaning": {
+            "s": "聚集，此处指在野外寻收",
+            "t": "聚集，此處指在野外尋收"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "威畏懐思也",
+          "s": "威畏懐思也"
+        },
+        "zhengJian": {
+          "t": "死喪可畏怖之事維兄弟之親甚相思念",
+          "s": "死丧可畏怖之事维兄弟之亲甚相思念"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "脊令在原，兄弟急難。",
+          "s": "脊令在原，兄弟急难。",
+          "pinyin": [
+            "jǐ",
+            "lìng",
+            "zài",
+            "yuán",
+            "",
+            "xiōng",
+            "dì",
+            "jí",
+            "nán",
+            ""
+          ]
+        },
+        {
+          "t": "每有良朋，況也永歎。",
+          "s": "每有良朋，况也永叹。",
+          "pinyin": [
+            "měi",
+            "yǒu",
+            "liáng",
+            "péng",
+            "",
+            "kuàng",
+            "yě",
+            "yǒng",
+            "tàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹡鸰落在原野，兄弟遇难互相援手。便有好友，也多只能长叹。",
+        "t": "鶺鴒落在原野，兄弟遇難互相援手。便有好友，也多隻能長嘆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "急难",
+            "t": "急難"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jí nán",
+          "meaning": {
+            "s": "急于救助危难",
+            "t": "急於救助危難"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "脊令雝渠也飛則鳴行則搖不能自舍耳急難言兄弟之相救於急難",
+          "s": "脊令雝渠也飞则鸣行则摇不能自舍耳急难言兄弟之相救于急难"
+        },
+        "zhengJian": {
+          "t": "雝渠水鳥而今在原失其常處則飛則鳴求其類天性也猶兄弟之於急難",
+          "s": "雝渠水鸟而今在原失其常处则飞则鸣求其类天性也犹兄弟之于急难"
+        },
+        "zhuXi": {
+          "t": "興也脊令雝渠水鳥也况發語辭或曰當作",
+          "s": "兴也脊令雝渠水鸟也况发语辞或曰当作"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "兄弟鬩于牆，外禦其務。",
+          "s": "兄弟阋于墙，外御其务。",
+          "pinyin": [
+            "xiōng",
+            "dì",
+            "xì",
+            "yú",
+            "qiáng",
+            "",
+            "wài",
+            "yù",
+            "qí",
+            "wù",
+            ""
+          ]
+        },
+        {
+          "t": "每有良朋，烝也無戎。",
+          "s": "每有良朋，烝也无戎。",
+          "pinyin": [
+            "měi",
+            "yǒu",
+            "liáng",
+            "péng",
+            "",
+            "zhēng",
+            "yě",
+            "wú",
+            "róng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "兄弟会在墙内争执，对外却共同抵御侵犯。即使有好友，未必能为此相助。",
+        "t": "兄弟會在牆內爭執，對外卻共同抵禦侵犯。即使有好友，未必能爲此相助。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阋",
+            "t": "鬩"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "xì",
+          "meaning": {
+            "s": "争执",
+            "t": "爭執"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "禦禁務侮也兄弟雖内鬩而外禦侮也",
+          "s": "御禁务侮也兄弟虽内阋而外御侮也"
+        },
+        "maoZhuan": {
+          "t": "烝塡戎相也",
+          "s": "烝塡戎相也"
+        },
+        "zhuXi": {
+          "t": "賦也鬩鬭狠也禦禁也烝發語聲戎助也○言兄",
+          "s": "赋也阋鬭狠也御禁也烝发语声戎助也○言兄"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "喪亂既平，既安且寧。",
+          "s": "丧乱既平，既安且宁。",
+          "pinyin": [
+            "sāng",
+            "luàn",
+            "jì",
+            "píng",
+            "",
+            "jì",
+            "ān",
+            "qiě",
+            "níng",
+            ""
+          ]
+        },
+        {
+          "t": "雖有兄弟，不如友生。",
+          "s": "虽有兄弟，不如友生。",
+          "pinyin": [
+            "suī",
+            "yǒu",
+            "xiōng",
+            "dì",
+            "",
+            "bù",
+            "rú",
+            "yǒu",
+            "shēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丧乱平息，人们安宁下来。此时有些人又觉得兄弟不及朋友亲近。",
+        "t": "喪亂平息，人們安寧下來。此時有些人又覺得兄弟不及朋友親近。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "友生",
+            "t": "友生"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yǒu shēng",
+          "meaning": {
+            "s": "友人",
+            "t": "友人"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "兄弟尚恩怡怡然朋友以義切切然",
+          "s": "兄弟尚恩怡怡然朋友以义切切然"
+        },
+        "zhengJian": {
+          "t": "平猶正也安寧之時以禮義相琢磨則友生急",
+          "s": "平犹正也安宁之时以礼义相琢磨则友生急"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "儐爾籩豆，飲酒之飫。",
+          "s": "傧尔笾豆，饮酒之饫。",
+          "pinyin": [
+            "bīn",
+            "ěr",
+            "biān",
+            "dòu",
+            "",
+            "yǐn",
+            "jiǔ",
+            "zhī",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "兄弟既具，和樂且孺。",
+          "s": "兄弟既具，和乐且孺。",
+          "pinyin": [
+            "xiōng",
+            "dì",
+            "jì",
+            "jù",
+            "",
+            "hé",
+            "lè",
+            "qiě",
+            "rú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "摆好盛食物的笾豆，一起痛饮。兄弟到齐，和乐亲密。",
+        "t": "擺好盛食物的籩豆，一起痛飲。兄弟到齊，和樂親密。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "孺",
+            "t": "孺"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "rú",
+          "meaning": {
+            "s": "亲爱",
+            "t": "親愛"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "儐陳飫私也不脫屨升堂謂之飫",
+          "s": "傧陈饫私也不脱屦升堂谓之饫"
+        },
+        "zhengJian": {
+          "t": "私者圖非常之事若議大疑於堂則有飫禮焉聽朝為公",
+          "s": "私者图非常之事若议大疑于堂则有饫礼焉听朝为公"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "妻子好合，如鼓瑟琴。",
+          "s": "妻子好合，如鼓瑟琴。",
+          "pinyin": [
+            "qī",
+            "zǐ",
+            "hǎo",
+            "hé",
+            "",
+            "rú",
+            "gǔ",
+            "sè",
+            "qín",
+            ""
+          ]
+        },
+        {
+          "t": "兄弟既翕，和樂且湛。",
+          "s": "兄弟既翕，和乐且湛。",
+          "pinyin": [
+            "xiōng",
+            "dì",
+            "jì",
+            "xī",
+            "",
+            "hé",
+            "lè",
+            "qiě",
+            "zhàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "妻儿相处和睦，如鼓奏琴瑟。兄弟和合，欢乐深厚。",
+        "t": "妻兒相處和睦，如鼓奏琴瑟。兄弟和合，歡樂深厚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翕",
+            "t": "翕"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "和合",
+            "t": "和合"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "好合志意合也合者",
+          "s": "好合志意合也合者"
+        },
+        "zhuXi": {
+          "t": "賦也帑子究窮圖謀亶信也○宜爾室家",
+          "s": "赋也帑子究穷图谋亶信也○宜尔室家"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "宜爾室家，樂爾妻帑。",
+          "s": "宜尔室家，乐尔妻帑。",
+          "pinyin": [
+            "yí",
+            "ěr",
+            "shì",
+            "jiā",
+            "",
+            "lè",
+            "ěr",
+            "qī",
+            "tǎng",
+            ""
+          ]
+        },
+        {
+          "t": "是究是圖，亶其然乎。",
+          "s": "是究是图，亶其然乎。",
+          "pinyin": [
+            "shì",
+            "jiū",
+            "shì",
+            "tú",
+            "",
+            "dǎn",
+            "qí",
+            "rán",
+            "hū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "把家室安排妥当，使妻儿欢喜，细想谋划，果真如此吗？",
+        "t": "把家室安排妥當，使妻兒歡喜，細想謀劃，果真如此嗎？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "亶",
+            "t": "亶"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "dǎn",
+          "meaning": {
+            "s": "确实",
+            "t": "確實"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "族人和則得保樂其家中之大小",
+          "s": "族人和则得保乐其家中之大小"
+        },
+        "maoZhuan": {
+          "t": "究深圖謀亶信也",
+          "s": "究深图谋亶信也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "changdi",
+    "qin2",
+    "se"
+  ]
+}

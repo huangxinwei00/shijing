@@ -1,0 +1,301 @@
+{
+  "id": "136",
+  "num": 136,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "宛丘",
+    "t": "宛丘"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "宛丘",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%AE%9B%E4%B8%98"
+  },
+  "background": {
+    "s": "《陈风》陈写宛丘上的乐舞，反复提到鼓缶、鹭羽。",
+    "t": "《陳風》陳寫宛丘上的樂舞，反覆提到鼓缶、鷺羽。"
+  },
+  "appreciation": {
+    "s": "先写观看者的主观感受，后将视线移到四季不停的乐舞和道具上。",
+    "t": "先寫觀看者的主觀感受，後將視線移到四季不停的樂舞和道具上。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "宛丘刺幽公也淫荒昏亂游蕩無度焉",
+      "s": "宛丘刺幽公也淫荒昏乱游荡无度焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "子之湯兮，宛丘之上兮，洵有情兮，而無望兮。",
+          "s": "子之汤兮，宛丘之上兮，洵有情兮，而无望兮。",
+          "pinyin": [
+            "zǐ",
+            "zhī",
+            "tāng",
+            "xī",
+            "",
+            "wǎn",
+            "qiū",
+            "zhī",
+            "shàng",
+            "xī",
+            "",
+            "xún",
+            "yǒu",
+            "qíng",
+            "xī",
+            "",
+            "ér",
+            "wú",
+            "wàng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你在宛丘上摇荡起舞，确实十分有情致，却难以让人寄望。",
+        "t": "你在宛丘上搖盪起舞，確實十分有情致，卻難以讓人寄望。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "汤",
+            "t": "湯"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "tāng",
+          "meaning": {
+            "s": "摇荡貌。",
+            "t": "搖盪貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "洵",
+            "t": "洵"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 1,
+          "pinyin": "xún",
+          "meaning": {
+            "s": "诚然。",
+            "t": "誠然。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "子大夫也湯蕩也四方髙中央下曰宛丘",
+          "s": "子大夫也汤荡也四方髙中央下曰宛丘"
+        },
+        "zhengJian": {
+          "t": "子者斥幽公也游蕩無所不為",
+          "s": "子者斥幽公也游荡无所不为"
+        },
+        "zhuXi": {
+          "t": "賦也子指",
+          "s": "赋也子指"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "坎其擊鼓，宛丘之下，無冬無夏，值其鷺羽。",
+          "s": "坎其击鼓，宛丘之下，无冬无夏，值其鹭羽。",
+          "pinyin": [
+            "kǎn",
+            "qí",
+            "jī",
+            "gǔ",
+            "",
+            "wǎn",
+            "qiū",
+            "zhī",
+            "xià",
+            "",
+            "wú",
+            "dōng",
+            "wú",
+            "xià",
+            "",
+            "zhí",
+            "qí",
+            "lù",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "宛丘下击鼓坎坎，不分冬夏，手持鹭羽舞具。",
+        "t": "宛丘下擊鼓坎坎，不分冬夏，手持鷺羽舞具。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "坎",
+            "t": "坎"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "kǎn",
+          "meaning": {
+            "s": "击鼓声。",
+            "t": "擊鼓聲。"
+          }
+        },
+        {
+          "word": {
+            "s": "值",
+            "t": "值"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "zhí",
+          "meaning": {
+            "s": "持。",
+            "t": "持。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "坎坎擊鼔聲",
+          "s": "坎坎击鼔声"
+        },
+        "zhuXi": {
+          "t": "賦也坎擊鼓聲值植也鷺舂鉏今鷺鷥好",
+          "s": "赋也坎击鼓声值植也鹭舂鉏今鹭鸶好"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "坎其擊缶，宛丘之道，無冬無夏，值其鷺翿。",
+          "s": "坎其击缶，宛丘之道，无冬无夏，值其鹭翿。",
+          "pinyin": [
+            "kǎn",
+            "qí",
+            "jī",
+            "fǒu",
+            "",
+            "wǎn",
+            "qiū",
+            "zhī",
+            "dào",
+            "",
+            "wú",
+            "dōng",
+            "wú",
+            "xià",
+            "",
+            "zhí",
+            "qí",
+            "lù",
+            "dào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "宛丘道上击缶坎坎，不分冬夏，手持鹭羽装饰的舞具。",
+        "t": "宛丘道上擊缶坎坎，不分冬夏，手持鷺羽裝飾的舞具。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缶",
+            "t": "缶"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "fǒu",
+          "meaning": {
+            "s": "陶制器，可击作乐。",
+            "t": "陶製器，可擊作樂。"
+          }
+        },
+        {
+          "word": {
+            "s": "鹭翿",
+            "t": "鷺翿"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "lù dào",
+          "meaning": {
+            "s": "用鹭羽装饰的旗形舞具。",
+            "t": "用鷺羽裝飾的旗形舞具。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "盎謂之缶",
+          "s": "盎谓之缶"
+        },
+        "zhuXi": {
+          "t": "賦也枌白榆也先生葉郤著莢皮色白子仲之子子仲氏之女也婆娑舞貌○此男女聚㑹歌舞而賦其事",
+          "s": "赋也枌白榆也先生叶郤着荚皮色白子仲之子子仲氏之女也婆娑舞貌○此男女聚㑹歌舞而赋其事"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

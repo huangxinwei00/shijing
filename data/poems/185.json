@@ -1,0 +1,294 @@
+{
+  "id": "185",
+  "num": 185,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "祈父",
+    "t": "祈父"
+  },
+  "themes": [
+    "战争",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "祈父",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%A5%88%E7%88%B6"
+  },
+  "background": {
+    "s": "一名王室卫士质问掌兵之官为何让他陷入困境。",
+    "t": "一名王室衛士質問掌兵之官爲何讓他陷入困境。"
+  },
+  "appreciation": {
+    "s": "每章直呼官名，前两章诉无处安居，最后才说出家中母亲无人奉养。",
+    "t": "每章直呼官名，前兩章訴無處安居，最後才說出家中母親無人奉養。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "祈父刺宣王也",
+      "s": "祈父刺宣王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "祈父！",
+          "s": "祈父！",
+          "pinyin": [
+            "qí",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "予王之爪牙，胡轉予于恤？",
+          "s": "予王之爪牙，胡转予于恤？",
+          "pinyin": [
+            "yǔ",
+            "wáng",
+            "zhī",
+            "zhǎo",
+            "yá",
+            "",
+            "hú",
+            "zhuǎn",
+            "yǔ",
+            "yú",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "靡所止居。",
+          "s": "靡所止居。",
+          "pinyin": [
+            "mí",
+            "suǒ",
+            "zhǐ",
+            "jū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "祈父啊，我是王的亲卫。为何把我转入忧苦，连落脚的居处都没有？",
+        "t": "祈父啊，我是王的親衛。爲何把我轉入憂苦，連落腳的居處都沒有？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "祈父",
+            "t": "祈父"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "qí fù",
+          "meaning": {
+            "s": "掌兵职官的称呼",
+            "t": "掌兵職官的稱呼"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "恤憂也宣王之末司馬職廢羌戎為敗",
+          "s": "恤忧也宣王之末司马职废羌戎为败"
+        },
+        "zhengJian": {
+          "t": "予我轉移也此勇力之士責司馬之辭也我乃王之爪牙爪牙之士當為王閑守之衞女何移我於憂使我無所止居乎謂見使從軍與羌戎戰於千畝而敗之時也六軍之士出自六鄉法不取於王之爪牙之士",
+          "s": "予我转移也此勇力之士责司马之辞也我乃王之爪牙爪牙之士当为王闲守之衞女何移我于忧使我无所止居乎谓见使从军与羌戎战于千亩而败之时也六军之士出自六乡法不取于王之爪牙之士"
+        },
+        "zhuXi": {
+          "t": "賦也祈父",
+          "s": "赋也祈父"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "祈父！",
+          "s": "祈父！",
+          "pinyin": [
+            "qí",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "予王之爪士，胡轉予于恤？",
+          "s": "予王之爪士，胡转予于恤？",
+          "pinyin": [
+            "yǔ",
+            "wáng",
+            "zhī",
+            "zhuǎ",
+            "shì",
+            "",
+            "hú",
+            "zhuǎn",
+            "yǔ",
+            "yú",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "靡所厎止。",
+          "s": "靡所厎止。",
+          "pinyin": [
+            "mí",
+            "suǒ",
+            "dǐ",
+            "zhǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "祈父啊，我是王的卫士。为何让我受苦，无处安定？",
+        "t": "祈父啊，我是王的衛士。爲何讓我受苦，無處安定？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "厎止",
+            "t": "厎止"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "dǐ zhǐ",
+          "meaning": {
+            "s": "到达可停留的地方",
+            "t": "到達可停留的地方"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "士事也胡轉予于恤靡所底止",
+          "s": "士事也胡转予于恤靡所底止"
+        },
+        "zhuXi": {
+          "t": "賦也爪士爪牙之士也底至也",
+          "s": "赋也爪士爪牙之士也底至也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "祈父！",
+          "s": "祈父！",
+          "pinyin": [
+            "qí",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "亶不聦，胡轉予于恤？",
+          "s": "亶不聦，胡转予于恤？",
+          "pinyin": [
+            "dǎn",
+            "bù",
+            "cōng",
+            "",
+            "hú",
+            "zhuǎn",
+            "yǔ",
+            "yú",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "有母之尸饔。",
+          "s": "有母之尸饔。",
+          "pinyin": [
+            "yǒu",
+            "mǔ",
+            "zhī",
+            "shī",
+            "yōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "祈父，你实在不明事理！为何把我推入忧苦？家里还有母亲独自操持饮食。",
+        "t": "祈父，你實在不明事理！爲何把我推入憂苦？家裏還有母親獨自操持飲食。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "尸饔",
+            "t": "尸饔"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 2,
+          "pinyin": "shī yōng",
+          "meaning": {
+            "s": "主管炊食",
+            "t": "主管炊食"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "尸陳也熟食曰饔",
+          "s": "尸陈也熟食曰饔"
+        },
+        "zhengJian": {
+          "t": "已從軍而母為父陳饌飲食之具自傷不得供養也",
+          "s": "已从军而母为父陈馔饮食之具自伤不得供养也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

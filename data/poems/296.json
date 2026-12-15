@@ -1,0 +1,168 @@
+{
+  "id": "296",
+  "num": 296,
+  "category": "颂",
+  "section": "周颂·闵予小子之什",
+  "title": {
+    "s": "般",
+    "t": "般"
+  },
+  "themes": [
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "般",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%88%AC"
+  },
+  "background": {
+    "s": "传统以本篇为巡守祭山川之歌。周人登临高下诸山，并及大河。",
+    "t": "傳統以本篇爲巡守祭山川之歌。周人登臨高下諸山，並及大河。"
+  },
+  "appreciation": {
+    "s": "从近处的登高动作扩展到天下，山岳与奔流在场域上联成整体。到结尾，地理上的开阔被总括为周所肩负的命。",
+    "t": "從近處的登高動作擴展到天下，山嶽與奔流在場域上聯成整體。到結尾，地理上的開闊被總括爲周所肩負的命。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "般巡守而祀四嶽河海也",
+      "s": "般巡守而祀四岳河海也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_028.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "於皇時周，陟其高山。",
+          "s": "于皇时周，陟其高山。",
+          "pinyin": [
+            "yú",
+            "huáng",
+            "shí",
+            "zhōu",
+            "",
+            "zhì",
+            "qí",
+            "gāo",
+            "shān",
+            ""
+          ]
+        },
+        {
+          "t": "嶞山喬嶽，允猶翕河。",
+          "s": "嶞山乔岳，允犹翕河。",
+          "pinyin": [
+            "duò",
+            "shān",
+            "qiáo",
+            "yuè",
+            "",
+            "yǔn",
+            "yóu",
+            "xī",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "敷天之下，裒時之對，時周之命。",
+          "s": "敷天之下，裒时之对，时周之命。",
+          "pinyin": [
+            "fū",
+            "tiān",
+            "zhī",
+            "xià",
+            "",
+            "póu",
+            "shí",
+            "zhī",
+            "duì",
+            "",
+            "shí",
+            "zhōu",
+            "zhī",
+            "mìng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "伟大啊，这周邦！登上它的高山，低山和高岳都在眼前，大河的水也会合流动。普天之下，聚集这些地方与它们的响应，这正是周所承受的天命。",
+        "t": "偉大啊，這週邦！登上它的高山，低山和高嶽都在眼前，大河的水也會合流動。普天之下，聚集這些地方與它們的響應，這正是周所承受的天命。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "嶞山",
+            "t": "嶞山"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "duò shān",
+          "meaning": {
+            "s": "狭长低下的山。",
+            "t": "狹長低下的山。"
+          }
+        },
+        {
+          "word": {
+            "s": "乔岳",
+            "t": "喬嶽"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "qiáo yuè",
+          "meaning": {
+            "s": "高大的山岳。",
+            "t": "高大的山嶽。"
+          }
+        },
+        {
+          "word": {
+            "s": "裒",
+            "t": "裒"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 1,
+          "pinyin": "póu",
+          "meaning": {
+            "s": "汇聚。",
+            "t": "匯聚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "高山四嶽也墮山山之嶞墮小者也翕合也",
+          "s": "高山四岳也堕山山之嶞堕小者也翕合也"
+        },
+        "zhuXi": {
+          "t": "賦也髙山泛言山耳嶞則其狹而長者喬髙也嶽則",
+          "s": "赋也髙山泛言山耳嶞则其狭而长者乔髙也岳则"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_028.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

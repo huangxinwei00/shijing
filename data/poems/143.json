@@ -1,0 +1,281 @@
+{
+  "id": "143",
+  "num": 143,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "月出",
+    "t": "月出"
+  },
+  "themes": [
+    "爱情",
+    "思念",
+    "意境"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "月出",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9C%88%E5%87%BA"
+  },
+  "background": {
+    "s": "《陈风》以三种月光写注目美人及所生的忧思。",
+    "t": "《陳風》以三種月光寫注目美人及所生的憂思。"
+  },
+  "appreciation": {
+    "s": "三章末句都是劳心，月下人的姿态越鲜明，说话者的愁就越可感。",
+    "t": "三章末句都是勞心，月下人的姿態越鮮明，說話者的愁就越可感。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "月出刺好色也在位不好德而說美色焉",
+      "s": "月出刺好色也在位不好德而说美色焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "月出皎兮，佼人僚兮，舒窈糾兮，勞心悄兮。",
+          "s": "月出皎兮，佼人僚兮，舒窈纠兮，劳心悄兮。",
+          "pinyin": [
+            "yuè",
+            "chū",
+            "jiǎo",
+            "xī",
+            "",
+            "jiǎo",
+            "rén",
+            "liáo",
+            "xī",
+            "",
+            "shū",
+            "yǎo",
+            "jiū",
+            "xī",
+            "",
+            "láo",
+            "xīn",
+            "qiāo",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "月亮出来皎洁明亮，美人秀丽，漫步时姿态舒缓婉曲，我心思劳而幽忧。",
+        "t": "月亮出來皎潔明亮，美人秀麗，漫步時姿態舒緩婉曲，我心思勞而幽憂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "佼人",
+            "t": "佼人"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "jiǎo rén",
+          "meaning": {
+            "s": "美人。",
+            "t": "美人。"
+          }
+        },
+        {
+          "word": {
+            "s": "窈纠",
+            "t": "窈糾"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 2,
+          "pinyin": "yǎo jiū",
+          "meaning": {
+            "s": "婀娜委曲貌。",
+            "t": "婀娜委曲貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "僚好貌舒遲也窈糾舒之姿也",
+          "s": "僚好貌舒迟也窈纠舒之姿也"
+        },
+        "zhengJian": {
+          "t": "興者喻婦人有羙色之白晳",
+          "s": "兴者喻妇人有羙色之白晳"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "月出皓兮，佼人懰兮，舒懮受兮，勞心慅兮。",
+          "s": "月出皓兮，佼人懰兮，舒懮受兮，劳心慅兮。",
+          "pinyin": [
+            "yuè",
+            "chū",
+            "hào",
+            "xī",
+            "",
+            "jiǎo",
+            "rén",
+            "liú",
+            "xī",
+            "",
+            "shū",
+            "yōu",
+            "shòu",
+            "xī",
+            "",
+            "láo",
+            "xīn",
+            "cǎo",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "月亮出来银白明亮，美人俊秀，姿态舒徐，教我心里愁苦不宁。",
+        "t": "月亮出來銀白明亮，美人俊秀，姿態舒徐，教我心裏愁苦不寧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "懰",
+            "t": "懰"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "liú",
+          "meaning": {
+            "s": "美好貌。",
+            "t": "美好貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "慅",
+            "t": "慅"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "cǎo",
+          "meaning": {
+            "s": "忧愁。",
+            "t": "憂愁。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也懰好貌懮",
+          "s": "兴也懰好貌懮"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "月出照兮，佼人燎兮，舒夭紹兮，勞心慘兮。",
+          "s": "月出照兮，佼人燎兮，舒夭绍兮，劳心惨兮。",
+          "pinyin": [
+            "yuè",
+            "chū",
+            "zhào",
+            "xī",
+            "",
+            "jiǎo",
+            "rén",
+            "liáo",
+            "xī",
+            "",
+            "shū",
+            "yāo",
+            "shào",
+            "xī",
+            "",
+            "láo",
+            "xīn",
+            "cǎn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "月亮出来，光照四方，美人光彩鲜明，缓缓走来轻柔优美，我内心忧苦难平。",
+        "t": "月亮出來，光照四方，美人光彩鮮明，緩緩走來輕柔優美，我內心憂苦難平。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "夭绍",
+            "t": "夭紹"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 2,
+          "pinyin": "yāo shào",
+          "meaning": {
+            "s": "体态柔美。",
+            "t": "體態柔美。"
+          }
+        },
+        {
+          "word": {
+            "s": "惨",
+            "t": "慘"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "cǎn",
+          "meaning": {
+            "s": "心中忧苦。",
+            "t": "心中憂苦。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也燎明也天紹糾緊之意慘憂也",
+          "s": "兴也燎明也天绍纠紧之意惨忧也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

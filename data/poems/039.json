@@ -1,0 +1,404 @@
+{
+  "id": "039",
+  "num": 39,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "泉水",
+    "t": "泉水"
+  },
+  "themes": [
+    "思念",
+    "思乡"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "泉水",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B3%89%E6%B0%B4"
+  },
+  "background": {
+    "s": "诗中人离开父母兄弟后怀念卫国，商量归去与出游。地名相继出现，形成她回顾和想象的路线。",
+    "t": "詩中人離開父母兄弟後懷念衛國，商量歸去與出遊。地名相繼出現，形成她回顧和想像的路線。"
+  },
+  "appreciation": {
+    "s": "泉水流回淇水，说话人的车却尚未成行。全篇将地名、送别和整车动作连缀起来，写出想归与难归的拉扯。",
+    "t": "泉水流回淇水，說話人的車卻尚未成行。全篇將地名、送別和整車動作連綴起來，寫出想歸與難歸的拉扯。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "泉水衛女思歸也嫁於諸侯父母終思歸寧而不",
+      "s": "泉水卫女思归也嫁于诸侯父母终思归宁而不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "毖彼泉水，亦流于淇，有懷于衞，靡日不思，孌彼諸姬，聊與之謀。",
+          "s": "毖彼泉水，亦流于淇，有怀于衞，靡日不思，娈彼诸姬，聊与之谋。",
+          "pinyin": [
+            "bì",
+            "bǐ",
+            "quán",
+            "shuǐ",
+            "",
+            "yì",
+            "liú",
+            "yú",
+            "qí",
+            "",
+            "yǒu",
+            "huái",
+            "yú",
+            "wèi",
+            "",
+            "mí",
+            "rì",
+            "bù",
+            "sī",
+            "",
+            "luán",
+            "bǐ",
+            "zhū",
+            "jī",
+            "",
+            "liáo",
+            "yǔ",
+            "zhī",
+            "móu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "泉水汩汩流，流进淇水里。我心里怀念卫国，没有一天不想起。请几位美好的姊妹和我商量。",
+        "t": "泉水汩汩流，流進淇水裏。我心裏懷念衛國，沒有一天不想起。請幾位美好的姊妹和我商量。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "毖",
+            "t": "毖"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "水流貌。",
+            "t": "水流貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也泉水始出毖然流也淇水名也",
+          "s": "兴也泉水始出毖然流也淇水名也"
+        },
+        "zhengJian": {
+          "t": "泉水流而入淇猶婦人出嫁於異國有懷于衛",
+          "s": "泉水流而入淇犹妇人出嫁于异国有怀于卫"
+        },
+        "zhuXi": {
+          "t": "興也毖泉始出之貌泉水即今衞州共城之百泉也淇水出",
+          "s": "兴也毖泉始出之貌泉水即今衞州共城之百泉也淇水出"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "出宿于泲，飲餞于禰，女子有行，遠父母兄弟，問我諸姑，遂及伯姊。",
+          "s": "出宿于泲，饮饯于祢，女子有行，远父母兄弟，问我诸姑，遂及伯姊。",
+          "pinyin": [
+            "chū",
+            "sù",
+            "yú",
+            "jǐ",
+            "",
+            "yǐn",
+            "jiàn",
+            "yú",
+            "mí",
+            "",
+            "nǚ",
+            "zǐ",
+            "yǒu",
+            "xíng",
+            "",
+            "yuǎn",
+            "fù",
+            "mǔ",
+            "xiōng",
+            "dì",
+            "",
+            "wèn",
+            "wǒ",
+            "zhū",
+            "gū",
+            "",
+            "suì",
+            "jí",
+            "bó",
+            "zǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "出门宿在泲地，在祢地饮酒饯行。姑娘出嫁，从此远父母兄弟。我想打听姑母们，还惦念长姊。",
+        "t": "出門宿在泲地，在禰地飲酒餞行。姑娘出嫁，從此遠父母兄弟。我想打聽姑母們，還惦念長姊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "饯",
+            "t": "餞"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "jiàn",
+          "meaning": {
+            "s": "设酒送别。",
+            "t": "設酒送別。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "行道也婦人有出嫁之道遠於親親故禮緣人情使得歸寧",
+          "s": "行道也妇人有出嫁之道远于亲亲故礼缘人情使得归宁"
+        },
+        "maoZhuan": {
+          "t": "父之姊妹稱姑先生曰姊",
+          "s": "父之姊妹称姑先生曰姊"
+        },
+        "zhuXi": {
+          "t": "賦也泲地名飲餞者古",
+          "s": "赋也泲地名饮饯者古"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "出宿于干，飲餞于言，載脂載舝，還車言邁，遄臻于衞，不瑕有害。",
+          "s": "出宿于干，饮饯于言，载脂载舝，还车言迈，遄臻于衞，不瑕有害。",
+          "pinyin": [
+            "chū",
+            "sù",
+            "yú",
+            "gān",
+            "",
+            "yǐn",
+            "jiàn",
+            "yú",
+            "yán",
+            "",
+            "zǎi",
+            "zhī",
+            "zǎi",
+            "xiá",
+            "",
+            "hái",
+            "chē",
+            "yán",
+            "mài",
+            "",
+            "chuán",
+            "zhēn",
+            "yú",
+            "wèi",
+            "",
+            "bù",
+            "xiá",
+            "yǒu",
+            "hài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "出门宿在干地，在言地饮酒。给车轴涂油、装上轴键，掉转车头出发。迅速赶到卫国，难道有什么妨碍？",
+        "t": "出門宿在乾地，在言地飲酒。給車軸塗油、裝上軸鍵，掉轉車頭出發。迅速趕到衛國，難道有什麼妨礙？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "舝",
+            "t": "舝"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "xiá",
+          "meaning": {
+            "s": "车轴两端的键。",
+            "t": "車軸兩端的鍵。"
+          }
+        },
+        {
+          "word": {
+            "s": "遄",
+            "t": "遄"
+          },
+          "lineIndex": 0,
+          "start": 20,
+          "length": 1,
+          "pinyin": "chuán",
+          "meaning": {
+            "s": "迅速。",
+            "t": "迅速。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "脂牽其車以還我行也",
+          "s": "脂牵其车以还我行也"
+        },
+        "zhengJian": {
+          "t": "言還車者嫁時乘來今思乘以歸遄臻于衛",
+          "s": "言还车者嫁时乘来今思乘以归遄臻于卫"
+        },
+        "zhuXi": {
+          "t": "賦也干言地名適衞所經之地也脂以脂膏塗其舝使滑澤也舝車軸也不駕則脱",
+          "s": "赋也干言地名适衞所经之地也脂以脂膏涂其舝使滑泽也舝车轴也不驾则脱"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "我思肥泉，茲之永歎，思須與漕，我心悠悠，駕言出遊，以寫我憂。",
+          "s": "我思肥泉，兹之永叹，思须与漕，我心悠悠，驾言出游，以写我忧。",
+          "pinyin": [
+            "wǒ",
+            "sī",
+            "féi",
+            "quán",
+            "",
+            "zī",
+            "zhī",
+            "yǒng",
+            "tàn",
+            "",
+            "sī",
+            "xū",
+            "yǔ",
+            "cáo",
+            "",
+            "wǒ",
+            "xīn",
+            "yōu",
+            "yōu",
+            "",
+            "jià",
+            "yán",
+            "chū",
+            "yóu",
+            "",
+            "yǐ",
+            "xiè",
+            "wǒ",
+            "yōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我想肥泉，因而长叹；想起须与漕，思念无穷。我驾车出游，聊以排遣忧愁。",
+        "t": "我想肥泉，因而長嘆；想起須與漕，思念無窮。我駕車出遊，聊以排遣憂愁。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "写",
+            "t": "寫"
+          },
+          "lineIndex": 0,
+          "start": 26,
+          "length": 1,
+          "pinyin": "xiè",
+          "meaning": {
+            "s": "通“泻”，排遣。",
+            "t": "通“瀉”，排遣。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "所出同所歸異為肥泉",
+          "s": "所出同所归异为肥泉"
+        },
+        "zhengJian": {
+          "t": "兹此也自衛而來所渡水故思此而長歎",
+          "s": "兹此也自卫而来所渡水故思此而长叹"
+        },
+        "zhuXi": {
+          "t": "賦也肥泉水名須漕衞邑",
+          "s": "赋也肥泉水名须漕衞邑"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

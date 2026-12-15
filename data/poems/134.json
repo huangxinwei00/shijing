@@ -1,0 +1,230 @@
+{
+  "id": "134",
+  "num": 134,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "渭阳",
+    "t": "渭陽"
+  },
+  "themes": [
+    "思念",
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "渭陽",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B8%AD%E9%99%BD"
+  },
+  "background": {
+    "s": "《秦风》以送舅氏到渭水为事，传统将它联系到秦与晋的姻亲。",
+    "t": "《秦風》以送舅氏到渭水爲事，傳統將它聯繫到秦與晉的姻親。"
+  },
+  "appreciation": {
+    "s": "两章同样问如何相赠，先以车马应答，再以玉佩承接难尽的思绪。",
+    "t": "兩章同樣問如何相贈，先以車馬應答，再以玉佩承接難盡的思緒。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "渭陽康公念母也康公之母晉獻公之女文公遭",
+      "s": "渭阳康公念母也康公之母晋献公之女文公遭"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "我送舅氏，曰至渭陽。",
+          "s": "我送舅氏，曰至渭阳。",
+          "pinyin": [
+            "wǒ",
+            "sòng",
+            "jiù",
+            "shì",
+            "",
+            "yuē",
+            "zhì",
+            "wèi",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "何以贈之，路車乘黃。",
+          "s": "何以赠之，路车乘黄。",
+          "pinyin": [
+            "hé",
+            "yǐ",
+            "zèng",
+            "zhī",
+            "",
+            "lù",
+            "chē",
+            "chéng",
+            "huáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我送舅父一路来到渭水北岸。拿什么赠给他呢？赠以大车和一乘黄马。",
+        "t": "我送舅父一路來到渭水北岸。拿什麼贈給他呢？贈以大車和一乘黃馬。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "渭阳",
+            "t": "渭陽"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wèi yáng",
+          "meaning": {
+            "s": "渭水北岸。",
+            "t": "渭水北岸。"
+          }
+        },
+        {
+          "word": {
+            "s": "路车",
+            "t": "路車"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "lù chē",
+          "meaning": {
+            "s": "礼用大车。",
+            "t": "禮用大車。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "母之昆弟曰舅",
+          "s": "母之昆弟曰舅"
+        },
+        "zhengJian": {
+          "t": "渭水名也秦是時都雍至渭陽者蓋東行送舅氏於咸陽之地",
+          "s": "渭水名也秦是时都雍至渭阳者盖东行送舅氏于咸阳之地"
+        },
+        "zhuXi": {
+          "t": "賦也舅氏秦康公之",
+          "s": "赋也舅氏秦康公之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "我送舅氏，悠悠我思。",
+          "s": "我送舅氏，悠悠我思。",
+          "pinyin": [
+            "wǒ",
+            "sòng",
+            "jiù",
+            "shì",
+            "",
+            "yōu",
+            "yōu",
+            "wǒ",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "何以贈之，瓊瑰玉佩。",
+          "s": "何以赠之，琼瑰玉佩。",
+          "pinyin": [
+            "hé",
+            "yǐ",
+            "zèng",
+            "zhī",
+            "",
+            "qióng",
+            "guī",
+            "yù",
+            "pèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我送舅父，思念绵长。拿什么赠给他呢？赠以美玉佩饰。",
+        "t": "我送舅父，思念綿長。拿什麼贈給他呢？贈以美玉佩飾。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "悠悠",
+            "t": "悠悠"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yōu yōu",
+          "meaning": {
+            "s": "绵长貌。",
+            "t": "綿長貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "琼瑰",
+            "t": "瓊瑰"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "qióng guī",
+          "meaning": {
+            "s": "美玉。",
+            "t": "美玉。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "瓊瑰石而次玉",
+          "s": "琼瑰石而次玉"
+        },
+        "zhuXi": {
+          "t": "賦也悠悠長也序以為時康公之",
+          "s": "赋也悠悠长也序以为时康公之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

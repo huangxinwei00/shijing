@@ -1,0 +1,332 @@
+{
+  "id": "232",
+  "num": 232,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "渐渐之石",
+    "t": "漸漸之石"
+  },
+  "themes": [
+    "战争",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "漸漸之石",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%BC%B8%E6%BC%B8%E4%B9%8B%E7%9F%B3"
+  },
+  "background": {
+    "s": "写武士东征经过高山远水和暴雨。",
+    "t": "寫武士東征經過高山遠水和暴雨。"
+  },
+  "appreciation": {
+    "s": "危石之后写白蹄猪涉水、月近毕星，都是古人观察雨势的意象，末句诉忙得顾不上其他。",
+    "t": "危石之後寫白蹄豬涉水、月近畢星，都是古人觀察雨勢的意象，末句訴忙得顧不上其他。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "漸漸之石下國刺幽王也戎狄叛之荆舒不至乃",
+      "s": "渐渐之石下国刺幽王也戎狄叛之荆舒不至乃"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "漸漸之石，維其高矣。",
+          "s": "渐渐之石，维其高矣。",
+          "pinyin": [
+            "jiàn",
+            "jiàn",
+            "zhī",
+            "shí",
+            "",
+            "wéi",
+            "qí",
+            "gāo",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "山川悠遠，維其勞矣。",
+          "s": "山川悠远，维其劳矣。",
+          "pinyin": [
+            "shān",
+            "chuān",
+            "yōu",
+            "yuǎn",
+            "",
+            "wéi",
+            "qí",
+            "láo",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "武人東征，不皇朝矣。",
+          "s": "武人东征，不皇朝矣。",
+          "pinyin": [
+            "wǔ",
+            "rén",
+            "dōng",
+            "zhēng",
+            "",
+            "bù",
+            "huáng",
+            "cháo",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "岩石高峻，山水路远，走得很累。武士东征，无暇安歇到清晨。",
+        "t": "岩石高峻，山水路遠，走得很累。武士東征，無暇安歇到清晨。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "渐渐",
+            "t": "漸漸"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jiàn jiàn",
+          "meaning": {
+            "s": "山石高峻貌",
+            "t": "山石高峻貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "漸漸山石高峻",
+          "s": "渐渐山石高峻"
+        },
+        "zhengJian": {
+          "t": "武人謂将率也皇王也將率受王命東行而征伐役人罷病必不能正荆舒使之朝於王",
+          "s": "武人谓将率也皇王也将率受王命东行而征伐役人罢病必不能正荆舒使之朝于王"
+        },
+        "zhuXi": {
+          "t": "賦也漸漸髙峻之貌武人將帥也遑暇也言無朝旦之暇也○將帥出征經歴",
+          "s": "赋也渐渐髙峻之貌武人将帅也遑暇也言无朝旦之暇也○将帅出征经歴"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "漸漸之石，維其卒矣。",
+          "s": "渐渐之石，维其卒矣。",
+          "pinyin": [
+            "jiàn",
+            "jiàn",
+            "zhī",
+            "shí",
+            "",
+            "wéi",
+            "qí",
+            "zú",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "山川悠遠，曷其沒矣。",
+          "s": "山川悠远，曷其没矣。",
+          "pinyin": [
+            "shān",
+            "chuān",
+            "yōu",
+            "yuǎn",
+            "",
+            "hé",
+            "qí",
+            "méi",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "武人東征，不皇出矣。",
+          "s": "武人东征，不皇出矣。",
+          "pinyin": [
+            "wǔ",
+            "rén",
+            "dōng",
+            "zhēng",
+            "",
+            "bù",
+            "huáng",
+            "chū",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "岩石险峻，山河遥远，何时才能走完？武士远征，忙得无暇出险。",
+        "t": "岩石險峻，山河遙遠，何時才能走完？武士遠征，忙得無暇出險。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "卒",
+            "t": "卒"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "zú",
+          "meaning": {
+            "s": "险峻貌",
+            "t": "險峻貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "卒竟没盡也",
+          "s": "卒竟没尽也"
+        },
+        "zhengJian": {
+          "t": "不能正之令出使聘問於王",
+          "s": "不能正之令出使聘问于王"
+        },
+        "zhuXi": {
+          "t": "賦也卒崔嵬也謂山巔之末也曷何没盡",
+          "s": "赋也卒崔嵬也谓山巅之末也曷何没尽"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "有豕白蹢，烝涉波矣。",
+          "s": "有豕白蹢，烝涉波矣。",
+          "pinyin": [
+            "yǒu",
+            "shǐ",
+            "bái",
+            "dí",
+            "",
+            "zhēng",
+            "shè",
+            "bō",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "月離於畢，俾滂沱矣。",
+          "s": "月离于毕，俾滂沱矣。",
+          "pinyin": [
+            "yuè",
+            "lí",
+            "yú",
+            "bì",
+            "",
+            "bǐ",
+            "pāng",
+            "tuó",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "武人東征，不皇他矣。",
+          "s": "武人东征，不皇他矣。",
+          "pinyin": [
+            "wǔ",
+            "rén",
+            "dōng",
+            "zhēng",
+            "",
+            "bù",
+            "huáng",
+            "tā",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白蹄猪涉波而过，月亮附近毕宿，仿佛将有滂沱雨。武士东征，忙得顾不上别事。",
+        "t": "白蹄豬涉波而過，月亮附近畢宿，彷彿將有滂沱雨。武士東征，忙得顧不上別事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "白蹢",
+            "t": "白蹢"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "bái dí",
+          "meaning": {
+            "s": "白蹄",
+            "t": "白蹄"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "豕豬也蹢蹄也将乆雨則豕進渉水波",
+          "s": "豕猪也蹢蹄也将乆雨则豕进渉水波"
+        },
+        "zhengJian": {
+          "t": "烝衆也豕之性能水又唐突難禁制四蹄皆白曰駭則白蹄其尤躁疾者今離其繒牧之處與衆豕涉入水之波漣矣喻荆舒之人勇悍㨗敏其君猶白蹄之豕也乃率民去禮義之安而居亂亡之危賤之故比方於豕",
+          "s": "烝众也豕之性能水又唐突难禁制四蹄皆白曰骇则白蹄其尤躁疾者今离其缯牧之处与众豕涉入水之波涟矣喻荆舒之人勇悍㨗敏其君犹白蹄之豕也乃率民去礼义之安而居乱亡之危贱之故比方于豕"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

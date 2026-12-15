@@ -1,0 +1,406 @@
+{
+  "id": "106",
+  "num": 106,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "猗嗟",
+    "t": "猗嗟"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "猗嗟",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%8C%97%E5%97%9F"
+  },
+  "background": {
+    "s": "诗称赞一个善射、舞仪出众的人，自称其为“我甥”。传统因鲁庄公相关旧事读为寓讽。",
+    "t": "詩稱讚一個善射、舞儀出衆的人，自稱其爲“我甥”。傳統因魯莊公相關舊事讀爲寓諷。"
+  },
+  "appreciation": {
+    "s": "从看容貌到观察步法和矢中靶的位置，赞美越来越具有技术细节。末章把射艺系于御乱。",
+    "t": "從看容貌到觀察步法和矢中靶的位置，讚美越來越具有技術細節。末章把射藝繫於御亂。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "猗嗟刺魯莊公也齊人傷魯莊公有威儀技藝然",
+      "s": "猗嗟刺鲁庄公也齐人伤鲁庄公有威仪技艺然"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "猗嗟昌兮！",
+          "s": "猗嗟昌兮！",
+          "pinyin": [
+            "yī",
+            "jiē",
+            "chāng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "頎而長兮。",
+          "s": "颀而长兮。",
+          "pinyin": [
+            "qí",
+            "ér",
+            "cháng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "抑若揚兮，美目揚兮。",
+          "s": "抑若扬兮，美目扬兮。",
+          "pinyin": [
+            "yì",
+            "ruò",
+            "yáng",
+            "xī",
+            "",
+            "měi",
+            "mù",
+            "yáng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "巧趨蹌兮。",
+          "s": "巧趋跄兮。",
+          "pinyin": [
+            "qiǎo",
+            "qū",
+            "qiāng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "射則臧兮。",
+          "s": "射则臧兮。",
+          "pinyin": [
+            "shè",
+            "zé",
+            "zāng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "好一位壮美的人啊，身材颀长，眉额高扬，眼神明亮。走得有节有度，射箭也真出色。",
+        "t": "好一位壯美的人啊，身材頎長，眉額高揚，眼神明亮。走得有節有度，射箭也真出色。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "猗嗟",
+            "t": "猗嗟"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "yī jiē",
+          "meaning": {
+            "s": "赞叹语。",
+            "t": "讚歎語。"
+          }
+        },
+        {
+          "word": {
+            "s": "跄",
+            "t": "蹌"
+          },
+          "lineIndex": 3,
+          "start": 2,
+          "length": 1,
+          "pinyin": "qiāng",
+          "meaning": {
+            "s": "步履有节。",
+            "t": "步履有節。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "猗嗟歎辭昌盛也頎長貌",
+          "s": "猗嗟叹辞昌盛也颀长貌"
+        },
+        "zhengJian": {
+          "t": "昌佼好貌",
+          "s": "昌佼好貌"
+        },
+        "zhuXi": {
+          "t": "賦也猗嗟歎辭昌盛也頎長貌抑而若揚美之盛也揚目之動也蹌趨翼如也臧善也○",
+          "s": "赋也猗嗟叹辞昌盛也颀长貌抑而若扬美之盛也扬目之动也跄趋翼如也臧善也○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "猗嗟名兮！",
+          "s": "猗嗟名兮！",
+          "pinyin": [
+            "yī",
+            "jiē",
+            "míng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "美目清兮。",
+          "s": "美目清兮。",
+          "pinyin": [
+            "měi",
+            "mù",
+            "qīng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "儀既成兮，終日射侯，不出正兮，展我甥兮。",
+          "s": "仪既成兮，终日射侯，不出正兮，展我甥兮。",
+          "pinyin": [
+            "yí",
+            "jì",
+            "chéng",
+            "xī",
+            "",
+            "zhōng",
+            "rì",
+            "shè",
+            "hóu",
+            "",
+            "bù",
+            "chū",
+            "zhèng",
+            "xī",
+            "",
+            "zhǎn",
+            "wǒ",
+            "shēng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "好一位美好的人啊，眼睛明澈，仪态端整。整天对靶射箭，一箭不出靶心，真是我们的外甥。",
+        "t": "好一位美好的人啊，眼睛明澈，儀態端整。整天對靶射箭，一箭不出靶心，真是我們的外甥。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "侯",
+            "t": "侯"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "hóu",
+          "meaning": {
+            "s": "箭靶。",
+            "t": "箭靶。"
+          }
+        },
+        {
+          "word": {
+            "s": "正",
+            "t": "正"
+          },
+          "lineIndex": 2,
+          "start": 12,
+          "length": 1,
+          "pinyin": "zhèng",
+          "meaning": {
+            "s": "靶心。",
+            "t": "靶心。"
+          }
+        },
+        {
+          "word": {
+            "s": "展",
+            "t": "展"
+          },
+          "lineIndex": 2,
+          "start": 15,
+          "length": 1,
+          "pinyin": "zhǎn",
+          "meaning": {
+            "s": "确实。",
+            "t": "確實。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "目上爲名目下爲清",
+          "s": "目上为名目下为清"
+        },
+        "zhengJian": {
+          "t": "成猶備也正所以射於侯中者天子五正諸侯三正大夫二正士一正外皆居其侯中參分之一焉展誠也姊妹之子曰甥容貌技藝如此誠我齊之甥言誠者拒時人言齊侯之子",
+          "s": "成犹备也正所以射于侯中者天子五正诸侯三正大夫二正士一正外皆居其侯中参分之一焉展诚也姊妹之子曰甥容貌技艺如此诚我齐之甥言诚者拒时人言齐侯之子"
+        },
+        "zhuXi": {
+          "t": "賦也名猶稱也言其威儀技藝之可名也清目清明也儀既成言其終事而禮無違",
+          "s": "赋也名犹称也言其威仪技艺之可名也清目清明也仪既成言其终事而礼无违"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "猗嗟孌兮！",
+          "s": "猗嗟娈兮！",
+          "pinyin": [
+            "yī",
+            "jiē",
+            "luán",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "清揚婉兮。",
+          "s": "清扬婉兮。",
+          "pinyin": [
+            "qīng",
+            "yáng",
+            "wǎn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "舞則選兮，射則貫兮，四矢反兮，以禦亂兮。",
+          "s": "舞则选兮，射则贯兮，四矢反兮，以御乱兮。",
+          "pinyin": [
+            "wǔ",
+            "zé",
+            "xuǎn",
+            "xī",
+            "",
+            "shè",
+            "zé",
+            "guàn",
+            "xī",
+            "",
+            "sì",
+            "shǐ",
+            "fǎn",
+            "xī",
+            "",
+            "yǐ",
+            "yù",
+            "luàn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "好一位俊秀的人啊，眉目清展。跳舞端整，射箭贯中，四发都落回同处，这样的本领可抵御祸乱。",
+        "t": "好一位俊秀的人啊，眉目清展。跳舞端整，射箭貫中，四發都落回同處，這樣的本領可抵禦禍亂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "贯",
+            "t": "貫"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 1,
+          "pinyin": "guàn",
+          "meaning": {
+            "s": "贯中目标。",
+            "t": "貫中目標。"
+          }
+        },
+        {
+          "word": {
+            "s": "御乱",
+            "t": "禦亂"
+          },
+          "lineIndex": 2,
+          "start": 16,
+          "length": 2,
+          "pinyin": "yù luàn",
+          "meaning": {
+            "s": "抵御乱事。",
+            "t": "抵禦亂事。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "選齊貫中也",
+          "s": "选齐贯中也"
+        },
+        "zhengJian": {
+          "t": "選者謂於倫等最上貫習也",
+          "s": "选者谓於伦等最上贯习也"
+        },
+        "zhuXi": {
+          "t": "賦也孌好貌清目之美也揚眉之美也婉亦好貌選異於",
+          "s": "赋也娈好貌清目之美也扬眉之美也婉亦好貌选异于"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

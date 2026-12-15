@@ -1,0 +1,398 @@
+{
+  "id": "170",
+  "num": 170,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "鱼丽",
+    "t": "魚麗"
+  },
+  "themes": [
+    "宴饮",
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "魚麗",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%AD%9A%E9%BA%97"
+  },
+  "background": {
+    "s": "宴歌以捕鱼和酒食起兴。",
+    "t": "宴歌以捕魚和酒食起興。"
+  },
+  "appreciation": {
+    "s": "前三章逐次写不同鱼种，后三章句式收短，酒食之多、美、适时接连被点出。",
+    "t": "前三章逐次寫不同魚種，後三章句式收短，酒食之多、美、適時接連被點出。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "魚麗美萬物盛多能備禮也文武以天保以上治",
+      "s": "鱼丽美万物盛多能备礼也文武以天保以上治"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "魚麗于罶，鱨鯊。",
+          "s": "鱼丽于罶，鲿鲨。",
+          "pinyin": [
+            "yú",
+            "lì",
+            "yú",
+            "liǔ",
+            "",
+            "cháng",
+            "shā",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，旨且多。",
+          "s": "君子有酒，旨且多。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "zhǐ",
+            "qiě",
+            "duō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鱼入竹笱，有鲿有鲨。君子备了好酒，酒美而多。",
+        "t": "魚入竹笱，有鱨有鯊。君子備了好酒，酒美而多。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罶",
+            "t": "罶"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "liǔ",
+          "meaning": {
+            "s": "捕鱼的竹篓",
+            "t": "捕魚的竹簍"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也麗歴也罶以曲薄為笱而承梁之空者也鱨揚也今黄頰魚是也似燕頭魚身形厚而長大頰骨正黄魚",
+          "s": "兴也丽歴也罶以曲薄为笱而承梁之空者也鲿扬也今黄颊鱼是也似燕头鱼身形厚而长大颊骨正黄鱼"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "魚麗于罶，魴鱧。",
+          "s": "鱼丽于罶，鲂鳢。",
+          "pinyin": [
+            "yú",
+            "lì",
+            "yú",
+            "liǔ",
+            "",
+            "fáng",
+            "lǐ",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，多且旨。",
+          "s": "君子有酒，多且旨。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "duō",
+            "qiě",
+            "zhǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鱼入竹笱，有鲂有鳢。君子的美酒多而香。",
+        "t": "魚入竹笱，有魴有鱧。君子的美酒多而香。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鳢",
+            "t": "鱧"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "lǐ",
+          "meaning": {
+            "s": "乌鱼一类",
+            "t": "烏魚一類"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也鱧鮦也又曰鯇也",
+          "s": "兴也鳢鲖也又曰鲩也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "魚麗于罶，鰋鯉。",
+          "s": "鱼丽于罶，𫚢鲤。",
+          "pinyin": [
+            "yú",
+            "lì",
+            "yú",
+            "liǔ",
+            "",
+            "yǎn",
+            "lǐ",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，旨且有。",
+          "s": "君子有酒，旨且有。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "zhǐ",
+            "qiě",
+            "yǒu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鱼入竹笱，有鰋有鲤。君子的酒美而丰足。",
+        "t": "魚入竹笱，有鰋有鯉。君子的酒美而豐足。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "旨",
+            "t": "旨"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "zhǐ",
+          "meaning": {
+            "s": "甘美",
+            "t": "甘美"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也鰋鮎也有猶多也",
+          "s": "兴也鰋鲇也有犹多也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "物其多矣，維其嘉矣。",
+          "s": "物其多矣，维其嘉矣。",
+          "pinyin": [
+            "wù",
+            "qí",
+            "duō",
+            "yǐ",
+            "",
+            "wéi",
+            "qí",
+            "jiā",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "食物丰盛，又都嘉美。",
+        "t": "食物豐盛，又都嘉美。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "嘉",
+            "t": "嘉"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "jiā",
+          "meaning": {
+            "s": "美好",
+            "t": "美好"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "魚既多又善物其㫖矣維其偕矣",
+          "s": "鱼既多又善物其㫖矣维其偕矣"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "物其旨矣，維其偕矣。",
+          "s": "物其旨矣，维其偕矣。",
+          "pinyin": [
+            "wù",
+            "qí",
+            "zhǐ",
+            "yǐ",
+            "",
+            "wéi",
+            "qí",
+            "xié",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "酒食可口，品类又齐备。",
+        "t": "酒食可口，品類又齊備。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "偕",
+            "t": "偕"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xié",
+          "meaning": {
+            "s": "齐全",
+            "t": "齊全"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "魚既羙又齊等物其有矣維其時矣",
+          "s": "鱼既羙又齐等物其有矣维其时矣"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "物其有矣，維其時矣。",
+          "s": "物其有矣，维其时矣。",
+          "pinyin": [
+            "wù",
+            "qí",
+            "yǒu",
+            "yǐ",
+            "",
+            "wéi",
+            "qí",
+            "shí",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "物品丰足，还都合于时节。",
+        "t": "物品豐足，還都合於時節。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "时",
+            "t": "時"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "shí",
+          "meaning": {
+            "s": "得时",
+            "t": "得時"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也蘓氏曰多則患其不嘉㫖",
+          "s": "赋也蘓氏曰多则患其不嘉㫖"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "li"
+  ]
+}

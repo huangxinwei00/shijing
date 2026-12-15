@@ -1,0 +1,566 @@
+{
+  "id": "026",
+  "num": 26,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "柏舟",
+    "t": "柏舟"
+  },
+  "themes": [
+    "思念",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "柏舟_(邶風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9F%8F%E8%88%9F_(%E9%82%B6%E9%A2%A8)"
+  },
+  "background": {
+    "s": "这是邶风《柏舟》，与后面的鄘风同名篇内容不同。诗中说话人的身份与所怨各有解释。",
+    "t": "這是邶風《柏舟》，與後面的鄘風同名篇內容不同。詩中說話人的身份與所怨各有解釋。"
+  },
+  "appreciation": {
+    "s": "漂舟把无所依托的感觉写成可见之景。石与席两组反喻紧接在无法向兄弟倾诉之后，使全篇从孤立转到意志。",
+    "t": "漂舟把無所依託的感覺寫成可見之景。石與席兩組反喻緊接在無法向兄弟傾訴之後，使全篇從孤立轉到意志。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "柏舟言仁而不遇也衞頃公之時仁人不遇小人",
+      "s": "柏舟言仁而不遇也衞顷公之时仁人不遇小人"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "汎彼柏舟，亦汎其流。",
+          "s": "泛彼柏舟，亦泛其流。",
+          "pinyin": [
+            "fàn",
+            "bǐ",
+            "bǎi",
+            "zhōu",
+            "",
+            "yì",
+            "fàn",
+            "qí",
+            "liú",
+            ""
+          ]
+        },
+        {
+          "t": "耿耿不寐，如有隱憂。",
+          "s": "耿耿不寐，如有隐忧。",
+          "pinyin": [
+            "gěng",
+            "gěng",
+            "bú",
+            "mèi",
+            "",
+            "rú",
+            "yǒu",
+            "yǐn",
+            "yōu",
+            ""
+          ]
+        },
+        {
+          "t": "微我無酒，以敖以遊。",
+          "s": "微我无酒，以敖以游。",
+          "pinyin": [
+            "wēi",
+            "wǒ",
+            "wú",
+            "jiǔ",
+            "",
+            "yǐ",
+            "áo",
+            "yǐ",
+            "yóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "柏木船浮在水面，随着流水漂动。我心神不宁，久久不能睡，好像深藏什么忧愁。又不是没有酒，也能游玩，却解不了心头愁。",
+        "t": "柏木船浮在水面，隨着流水漂動。我心神不寧，久久不能睡，好像深藏什麼憂愁。又不是沒有酒，也能遊玩，卻解不了心頭愁。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "耿耿",
+            "t": "耿耿"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "gěng gěng",
+          "meaning": {
+            "s": "心神不宁的样子。",
+            "t": "心神不寧的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也汎汎流貌柏木所以宜為舟也亦汎汎其流不以濟渡也",
+          "s": "兴也泛泛流貌柏木所以宜为舟也亦泛泛其流不以济渡也"
+        },
+        "zhengJian": {
+          "t": "舟載渡物者今不用而與衆物汎汎然俱流水中興者喻仁人之不見用而與羣小人並列亦猶是也",
+          "s": "舟载渡物者今不用而与众物泛泛然俱流水中兴者喻仁人之不见用而与群小人并列亦犹是也"
+        },
+        "zhuXi": {
+          "t": "比也汎流貎柏木名耿耿小明憂之貌也隱痛也微猶非也○婦人",
+          "s": "比也泛流貎柏木名耿耿小明忧之貌也隐痛也微犹非也○妇人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "我心匪鑒，不可以茹。",
+          "s": "我心匪鉴，不可以茹。",
+          "pinyin": [
+            "wǒ",
+            "xīn",
+            "fěi",
+            "jiàn",
+            "",
+            "bù",
+            "kě",
+            "yǐ",
+            "rú",
+            ""
+          ]
+        },
+        {
+          "t": "亦有兄弟，不可以據。",
+          "s": "亦有兄弟，不可以据。",
+          "pinyin": [
+            "yì",
+            "yǒu",
+            "xiōng",
+            "dì",
+            "",
+            "bù",
+            "kě",
+            "yǐ",
+            "jù",
+            ""
+          ]
+        },
+        {
+          "t": "薄言往愬，逢彼之怒。",
+          "s": "薄言往愬，逢彼之怒。",
+          "pinyin": [
+            "báo",
+            "yán",
+            "wǎng",
+            "sù",
+            "",
+            "féng",
+            "bǐ",
+            "zhī",
+            "nù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我的心不是镜子，不能把一切都纳下。我也有兄弟，却不能作依靠。我试着去诉说，反惹来他的怒气。",
+        "t": "我的心不是鏡子，不能把一切都納下。我也有兄弟，卻不能作依靠。我試着去訴說，反惹來他的怒氣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鉴",
+            "t": "鑒"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jiàn",
+          "meaning": {
+            "s": "镜子。",
+            "t": "鏡子。"
+          }
+        },
+        {
+          "word": {
+            "s": "愬",
+            "t": "愬"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "sù",
+          "meaning": {
+            "s": "通“诉”。",
+            "t": "通“訴”。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鑒所以察形也茹度也",
+          "s": "鉴所以察形也茹度也"
+        },
+        "zhengJian": {
+          "t": "鑒之察形但知方圓白黑不能度其真偽我心非如是鑒我於衆人之善惡外内心度知之",
+          "s": "鉴之察形但知方圆白黑不能度其真伪我心非如是鉴我于众人之善恶外内心度知之"
+        },
+        "zhuXi": {
+          "t": "賦也鑒鏡茹度據依愬告也○言我心既匪鑒而不",
+          "s": "赋也鉴镜茹度据依愬告也○言我心既匪鉴而不"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "我心匪石，不可轉也。",
+          "s": "我心匪石，不可转也。",
+          "pinyin": [
+            "wǒ",
+            "xīn",
+            "fěi",
+            "shí",
+            "",
+            "bù",
+            "kě",
+            "zhuǎn",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "我心匪席，不可卷也。",
+          "s": "我心匪席，不可卷也。",
+          "pinyin": [
+            "wǒ",
+            "xīn",
+            "fěi",
+            "xí",
+            "",
+            "bù",
+            "kě",
+            "juàn",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "威儀棣棣，不可選也。",
+          "s": "威仪棣棣，不可选也。",
+          "pinyin": [
+            "wēi",
+            "yí",
+            "dì",
+            "dì",
+            "",
+            "bù",
+            "kě",
+            "xuǎn",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我的心不是石头，不能滚转。我的心不是席子，不能卷起。我的举止端正娴雅，无处可以挑剔。",
+        "t": "我的心不是石頭，不能滾轉。我的心不是席子，不能捲起。我的舉止端正嫺雅，無處可以挑剔。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "棣棣",
+            "t": "棣棣"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "dì dì",
+          "meaning": {
+            "s": "安和娴雅的样子。",
+            "t": "安和嫺雅的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "选",
+            "t": "選"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xuǎn",
+          "meaning": {
+            "s": "此处可解为挑剔。",
+            "t": "此處可解爲挑剔。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "石雖堅尚可轉席雖平尚可卷",
+          "s": "石虽坚尚可转席虽平尚可卷"
+        },
+        "zhengJian": {
+          "t": "言己心志堅平過於石席",
+          "s": "言己心志坚平过于石席"
+        },
+        "zhuXi": {
+          "t": "賦也棣棣富而",
+          "s": "赋也棣棣富而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "憂心悄悄，慍于群小。",
+          "s": "忧心悄悄，愠于群小。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "qiāo",
+            "qiāo",
+            "",
+            "yùn",
+            "yú",
+            "qún",
+            "xiǎo",
+            ""
+          ]
+        },
+        {
+          "t": "覯閔既多，受侮不少。",
+          "s": "觏闵既多，受侮不少。",
+          "pinyin": [
+            "gòu",
+            "mǐn",
+            "jì",
+            "duō",
+            "",
+            "shòu",
+            "wǔ",
+            "bù",
+            "shǎo",
+            ""
+          ]
+        },
+        {
+          "t": "靜言思之，寤辟有摽。",
+          "s": "静言思之，寤辟有摽。",
+          "pinyin": [
+            "jìng",
+            "yán",
+            "sī",
+            "zhī",
+            "",
+            "wù",
+            "pì",
+            "yǒu",
+            "biāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "心中愁苦不已，受一群小人忌恨。遇到的忧患太多，遭到的欺辱不少。静下来想一想，醒着捶胸不止。",
+        "t": "心中愁苦不已，受一羣小人忌恨。遇到的憂患太多，遭到的欺辱不少。靜下來想一想，醒着捶胸不止。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "觏闵",
+            "t": "覯閔"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "gòu mǐn",
+          "meaning": {
+            "s": "遇到患难。",
+            "t": "遇到患難。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "愠怒也悄悄憂貌",
+          "s": "愠怒也悄悄忧貌"
+        },
+        "zhengJian": {
+          "t": "羣小衆小人在君側者",
+          "s": "群小众小人在君侧者"
+        },
+        "zhuXi": {
+          "t": "賦也悄悄憂貌愠怒意羣小衆妾",
+          "s": "赋也悄悄忧貌愠怒意群小众妾"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "日居月諸，胡迭而微？",
+          "s": "日居月诸，胡迭而微？",
+          "pinyin": [
+            "rì",
+            "jū",
+            "yuè",
+            "zhū",
+            "",
+            "hú",
+            "dié",
+            "ér",
+            "wēi",
+            ""
+          ]
+        },
+        {
+          "t": "心之憂矣，如匪澣衣。",
+          "s": "心之忧矣，如匪澣衣。",
+          "pinyin": [
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "rú",
+            "fěi",
+            "huàn",
+            "yī",
+            ""
+          ]
+        },
+        {
+          "t": "靜言思之，不能奮飛！",
+          "s": "静言思之，不能奋飞！",
+          "pinyin": [
+            "jìng",
+            "yán",
+            "sī",
+            "zhī",
+            "",
+            "bù",
+            "néng",
+            "fèn",
+            "fēi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "太阳啊月亮啊，怎么轮流暗淡？我的心忧愁难平，仿佛穿着一件未洗的衣服。静下来思量，我又无法展翅离去。",
+        "t": "太陽啊月亮啊，怎麼輪流暗淡？我的心憂愁難平，彷彿穿着一件未洗的衣服。靜下來思量，我又無法展翅離去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "澣",
+            "t": "澣"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "huàn",
+          "meaning": {
+            "s": "洗涤。",
+            "t": "洗滌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "日君象也月臣象也微謂虧傷也君道當常明如日而月有虧盈今君失道而任小人大臣専恣則日如月然",
+          "s": "日君象也月臣象也微谓亏伤也君道当常明如日而月有亏盈今君失道而任小人大臣専恣则日如月然"
+        },
+        "maoZhuan": {
+          "t": "如衣之不澣矣",
+          "s": "如衣之不澣矣"
+        },
+        "zhuXi": {
+          "t": "比也居諸語辭迭更",
+          "s": "比也居诸语辞迭更"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "baimu",
+    "zhou"
+  ]
+}

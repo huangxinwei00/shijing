@@ -1,0 +1,333 @@
+{
+  "id": "133",
+  "num": 133,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "无衣",
+    "t": "無衣"
+  },
+  "themes": [
+    "战争"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "無衣_(秦風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%84%A1%E8%A1%A3_(%E7%A7%A6%E9%A2%A8)"
+  },
+  "background": {
+    "s": "这是《秦风》的《无衣》，用同袍共战表现同伴之间的响应。",
+    "t": "這是《秦風》的《無衣》，用同袍共戰表現同伴之間的響應。"
+  },
+  "appreciation": {
+    "s": "三章由袍、泽、裳与兵器换字，把结伴从决意写到实际同行。",
+    "t": "三章由袍、澤、裳與兵器換字，把結伴從決意寫到實際同行。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "無衣刺用兵也秦人刺其君好攻戰亟用兵而不",
+      "s": "无衣刺用兵也秦人刺其君好攻战亟用兵而不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "豈曰無衣、與子同袍。",
+          "s": "岂曰无衣、与子同袍。",
+          "pinyin": [
+            "qǐ",
+            "yuē",
+            "wú",
+            "yī",
+            "",
+            "yǔ",
+            "zǐ",
+            "tóng",
+            "páo",
+            ""
+          ]
+        },
+        {
+          "t": "王于興師、脩我戈矛、與子同仇。",
+          "s": "王于兴师、修我戈矛、与子同仇。",
+          "pinyin": [
+            "wáng",
+            "yú",
+            "xīng",
+            "shī",
+            "",
+            "xiū",
+            "wǒ",
+            "gē",
+            "máo",
+            "",
+            "yǔ",
+            "zǐ",
+            "tóng",
+            "chóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁说没有衣服？我与你同穿战袍。君王要发兵，修整戈与矛，与你一同对敌。",
+        "t": "誰說沒有衣服？我與你同穿戰袍。君王要發兵，修整戈與矛，與你一同對敵。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "袍",
+            "t": "袍"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "páo",
+          "meaning": {
+            "s": "长衣。",
+            "t": "長衣。"
+          }
+        },
+        {
+          "word": {
+            "s": "同仇",
+            "t": "同仇"
+          },
+          "lineIndex": 1,
+          "start": 12,
+          "length": 2,
+          "pinyin": "tóng chóu",
+          "meaning": {
+            "s": "共同面对敌方。",
+            "t": "共同面對敵方。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也袍襺也上與百姓同欲則百姓樂致其死",
+          "s": "兴也袍襺也上与百姓同欲则百姓乐致其死"
+        },
+        "zhengJian": {
+          "t": "此責康公之言也君豈嘗曰女無衣我與女共袍乎言不與民同欲",
+          "s": "此责康公之言也君岂尝曰女无衣我与女共袍乎言不与民同欲"
+        },
+        "zhuXi": {
+          "t": "賦也袍襺也戈長六尺六寸矛長二丈",
+          "s": "赋也袍襺也戈长六尺六寸矛长二丈"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "豈曰無衣、與子同澤。",
+          "s": "岂曰无衣、与子同泽。",
+          "pinyin": [
+            "qǐ",
+            "yuē",
+            "wú",
+            "yī",
+            "",
+            "yǔ",
+            "zǐ",
+            "tóng",
+            "zé",
+            ""
+          ]
+        },
+        {
+          "t": "王于興師、脩我矛戟、與子偕作。",
+          "s": "王于兴师、修我矛戟、与子偕作。",
+          "pinyin": [
+            "wáng",
+            "yú",
+            "xīng",
+            "shī",
+            "",
+            "xiū",
+            "wǒ",
+            "máo",
+            "jǐ",
+            "",
+            "yǔ",
+            "zǐ",
+            "xié",
+            "zuò",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁说没有衣服？我与你同穿贴身衣。君王要发兵，修好矛与戟，与你一同起身。",
+        "t": "誰說沒有衣服？我與你同穿貼身衣。君王要發兵，修好矛與戟，與你一同起身。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "泽",
+            "t": "澤"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zé",
+          "meaning": {
+            "s": "贴身衣，古注作襗。",
+            "t": "貼身衣，古注作襗。"
+          }
+        },
+        {
+          "word": {
+            "s": "偕作",
+            "t": "偕作"
+          },
+          "lineIndex": 1,
+          "start": 12,
+          "length": 2,
+          "pinyin": "xié zuò",
+          "meaning": {
+            "s": "一同起来。",
+            "t": "一同起來。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "澤潤澤也",
+          "s": "泽润泽也"
+        },
+        "zhengJian": {
+          "t": "襗䙝衣近汙垢",
+          "s": "襗䙝衣近污垢"
+        },
+        "zhuXi": {
+          "t": "賦也澤裏衣也以其親膚近於垢澤故謂之澤㦸車㦸也長丈六尺",
+          "s": "赋也泽里衣也以其亲肤近于垢泽故谓之泽㦸车㦸也长丈六尺"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "豈曰無衣、與子同裳。",
+          "s": "岂曰无衣、与子同裳。",
+          "pinyin": [
+            "qǐ",
+            "yuē",
+            "wú",
+            "yī",
+            "",
+            "yǔ",
+            "zǐ",
+            "tóng",
+            "shang",
+            ""
+          ]
+        },
+        {
+          "t": "王于興師、脩我甲兵、與子偕行。",
+          "s": "王于兴师、修我甲兵、与子偕行。",
+          "pinyin": [
+            "wáng",
+            "yú",
+            "xīng",
+            "shī",
+            "",
+            "xiū",
+            "wǒ",
+            "jiǎ",
+            "bīng",
+            "",
+            "yǔ",
+            "zǐ",
+            "xié",
+            "xíng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁说没有衣服？我与你同穿下裳。君王要发兵，整好甲胄兵械，与你一道出发。",
+        "t": "誰說沒有衣服？我與你同穿下裳。君王要發兵，整好甲冑兵械，與你一道出發。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "裳",
+            "t": "裳"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shang",
+          "meaning": {
+            "s": "下衣。",
+            "t": "下衣。"
+          }
+        },
+        {
+          "word": {
+            "s": "甲兵",
+            "t": "甲兵"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiǎ bīng",
+          "meaning": {
+            "s": "甲胄与兵器。",
+            "t": "甲冑與兵器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也行往也",
+          "s": "赋也行往也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

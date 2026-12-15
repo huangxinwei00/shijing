@@ -1,0 +1,480 @@
+{
+  "id": "162",
+  "num": 162,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "四牡",
+    "t": "四牡"
+  },
+  "themes": [
+    "思念",
+    "思乡",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "四牡",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%9B%9B%E7%89%A1"
+  },
+  "background": {
+    "s": "写奉命行役的使者归心迫切。",
+    "t": "寫奉命行役的使者歸心迫切。"
+  },
+  "appreciation": {
+    "s": "从四马的疲态写到能飞能歇的鸟，以鸟的自由衬出行役者不得停留。",
+    "t": "從四馬的疲態寫到能飛能歇的鳥，以鳥的自由襯出行役者不得停留。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "四牡勞使臣之來也有功而見知則說矣",
+      "s": "四牡劳使臣之来也有功而见知则说矣"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "四牡騑騑，周道倭遲。",
+          "s": "四牡𬴂𬴂，周道倭迟。",
+          "pinyin": [
+            "sì",
+            "mǔ",
+            "fēi",
+            "fēi",
+            "",
+            "zhōu",
+            "dào",
+            "wō",
+            "chí",
+            ""
+          ]
+        },
+        {
+          "t": "豈不懷歸？",
+          "s": "岂不怀归？",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "huái",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，我心傷悲。",
+          "s": "王事靡盬，我心伤悲。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "wǒ",
+            "xīn",
+            "shāng",
+            "bēi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四匹雄马疾走，周道迢迢。怎会不盼回家？王事不能停，我心伤悲。",
+        "t": "四匹雄馬疾走，周道迢迢。怎會不盼回家？王事不能停，我心傷悲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "靡盬",
+            "t": "靡盬"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "mí gǔ",
+          "meaning": {
+            "s": "没有休息或松懈",
+            "t": "沒有休息或鬆懈"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "騑騑行不止之貌周道岐周之道也倭遲歴逺之貌文王率諸侯撫叛國而朝聘乎紂故周公作樂以歌文王之道為後世法豈不",
+          "s": "𬴂𬴂行不止之貌周道岐周之道也倭迟歴逺之貌文王率诸侯抚叛国而朝聘乎纣故周公作乐以歌文王之道为后世法岂不"
+        },
+        "zhengJian": {
+          "t": "無私恩非孝子也無公義非忠臣也君子不以私害公不以家事辭王事",
+          "s": "无私恩非孝子也无公义非忠臣也君子不以私害公不以家事辞王事"
+        },
+        "zhuXi": {
+          "t": "賦也騑騑行不止之貌周道大路也倭遲四逺之貌盬不堅固也○此勞使臣之詩也夫君之使臣",
+          "s": "赋也𬴂𬴂行不止之貌周道大路也倭迟四逺之貌盬不坚固也○此劳使臣之诗也夫君之使臣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "四牡騑騑，嘽嘽駱馬。",
+          "s": "四牡𬴂𬴂，啴啴骆马。",
+          "pinyin": [
+            "sì",
+            "mǔ",
+            "fēi",
+            "fēi",
+            "",
+            "tān",
+            "tān",
+            "luò",
+            "mǎ",
+            ""
+          ]
+        },
+        {
+          "t": "豈不懷歸？",
+          "s": "岂不怀归？",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "huái",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不遑啟處。",
+          "s": "王事靡盬，不遑启处。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "huáng",
+            "qǐ",
+            "chǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四匹黑鬃白马喘息着奔走。怎会不想家？王事不能停，我没空歇足。",
+        "t": "四匹黑鬃白馬喘息着奔走。怎會不想家？王事不能停，我沒空歇足。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骆马",
+            "t": "駱馬"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "luò mǎ",
+          "meaning": {
+            "s": "白身黑鬃的马",
+            "t": "白身黑鬃的馬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "嘽嘽喘息之貌馬勞則喘息白馬黒鬛曰駱",
+          "s": "啴啴喘息之貌马劳则喘息白马黒鬛曰骆"
+        },
+        "zhuXi": {
+          "t": "賦也嘽嘽衆盛之貌白馬黑鬛曰駱遑暇啟跪處居也",
+          "s": "赋也啴啴众盛之貌白马黑鬛曰骆遑暇启跪处居也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "翩翩者鵻，載飛載下，集于苞栩。",
+          "s": "翩翩者鵻，载飞载下，集于苞栩。",
+          "pinyin": [
+            "piān",
+            "piān",
+            "zhě",
+            "zhuī",
+            "",
+            "zǎi",
+            "fēi",
+            "zǎi",
+            "xià",
+            "",
+            "jí",
+            "yú",
+            "bāo",
+            "xǔ",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不遑將父。",
+          "s": "王事靡盬，不遑将父。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "huáng",
+            "jiāng",
+            "fù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸟飞起又落下，停在丛生的柞树上。王事没有尽头，没空奉养父亲。",
+        "t": "鳥飛起又落下，停在叢生的柞樹上。王事沒有盡頭，沒空奉養父親。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鵻",
+            "t": "鵻"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "zhuī",
+          "meaning": {
+            "s": "鹁鸠一类的鸟",
+            "t": "鵓鳩一類的鳥"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鵻夫不也",
+          "s": "鵻夫不也"
+        },
+        "zhengJian": {
+          "t": "夫不鳥之慤謹者人皆愛之可以不勞猶則飛則下止於栩木喻人雖無事其可獲安乎感厲之",
+          "s": "夫不鸟之悫谨者人皆爱之可以不劳犹则飞则下止于栩木喻人虽无事其可获安乎感厉之"
+        },
+        "zhuXi": {
+          "t": "興也翩翩",
+          "s": "兴也翩翩"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "翩翩者鵻，載飛載止，集于苞杞。",
+          "s": "翩翩者鵻，载飞载止，集于苞杞。",
+          "pinyin": [
+            "piān",
+            "piān",
+            "zhě",
+            "zhuī",
+            "",
+            "zǎi",
+            "fēi",
+            "zǎi",
+            "zhǐ",
+            "",
+            "jí",
+            "yú",
+            "bāo",
+            "qǐ",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不遑將母。",
+          "s": "王事靡盬，不遑将母。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "huáng",
+            "jiāng",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸟飞来又停住，落在丛生的杞树上。王事没有尽头，没空奉养母亲。",
+        "t": "鳥飛來又停住，落在叢生的杞樹上。王事沒有盡頭，沒空奉養母親。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苞",
+            "t": "苞"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 1,
+          "pinyin": "bāo",
+          "meaning": {
+            "s": "丛生",
+            "t": "叢生"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "杞枸檵也",
+          "s": "杞枸檵也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "駕彼四駱，載驟駸駸。",
+          "s": "驾彼四骆，载骤骎骎。",
+          "pinyin": [
+            "jià",
+            "bǐ",
+            "sì",
+            "luò",
+            "",
+            "zǎi",
+            "zhòu",
+            "qīn",
+            "qīn",
+            ""
+          ]
+        },
+        {
+          "t": "豈不懷歸？",
+          "s": "岂不怀归？",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "huái",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "是用作歌，將母來諗。",
+          "s": "是用作歌，将母来谂。",
+          "pinyin": [
+            "shì",
+            "yòng",
+            "zuò",
+            "gē",
+            "",
+            "jiāng",
+            "mǔ",
+            "lái",
+            "shěn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "驱着四匹骆马急奔，难道我不愿回家？作这首歌，把奉养母亲的愿望诉说出来。",
+        "t": "驅着四匹駱馬急奔，難道我不願回家？作這首歌，把奉養母親的願望訴說出來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谂",
+            "t": "諗"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shěn",
+          "meaning": {
+            "s": "告语",
+            "t": "告語"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "駸駸驟貌",
+          "s": "骎骎骤貌"
+        },
+        "zhengJian": {
+          "t": "諗告也君勞使臣述叙其情女曰我豈不思歸乎誠思歸也故作此詩之歌以養父母之志來告於君也人之思恒思親者再言將母亦有情也",
+          "s": "谂告也君劳使臣述叙其情女曰我岂不思归乎诚思归也故作此诗之歌以养父母之志来告于君也人之思恒思亲者再言将母亦有情也"
+        },
+        "zhuXi": {
+          "t": "賦也駸駸驟貌諗告也以其不獲養父母之情而來告於君也非使人作是歌也",
+          "s": "赋也骎骎骤貌谂告也以其不获养父母之情而来告于君也非使人作是歌也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

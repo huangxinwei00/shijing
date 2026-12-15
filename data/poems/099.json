@@ -1,0 +1,222 @@
+{
+  "id": "099",
+  "num": 99,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "东方之日",
+    "t": "東方之日"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "東方之日",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%B1%E6%96%B9%E4%B9%8B%E6%97%A5"
+  },
+  "background": {
+    "s": "用东方的日和月引出室门里的人。相会的主动方与言语细节，自古有不同解释。",
+    "t": "用東方的日和月引出室門裏的人。相會的主動方與言語細節，自古有不同解釋。"
+  },
+  "appreciation": {
+    "s": "日月各一次启章，接着把“在我室”“在我闼”紧连重说，明亮天象为短促相会带来光感。",
+    "t": "日月各一次啓章，接着把“在我室”“在我闥”緊連重說，明亮天象爲短促相會帶來光感。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "東方之日刺衰也君臣失道男女淫奔不能以禮",
+      "s": "东方之日刺衰也君臣失道男女淫奔不能以礼"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "東方之日兮，彼姝者子，在我室兮，在我室兮，履我即兮。",
+          "s": "东方之日兮，彼姝者子，在我室兮，在我室兮，履我即兮。",
+          "pinyin": [
+            "dōng",
+            "fāng",
+            "zhī",
+            "rì",
+            "xī",
+            "",
+            "bǐ",
+            "shū",
+            "zhě",
+            "zǐ",
+            "",
+            "zài",
+            "wǒ",
+            "shì",
+            "xī",
+            "",
+            "zài",
+            "wǒ",
+            "shì",
+            "xī",
+            "",
+            "lǚ",
+            "wǒ",
+            "jí",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东方升起太阳啊，那美好的人就在我的室中。在我室中啊，循着我的脚步靠近我。",
+        "t": "東方升起太陽啊，那美好的人就在我的室中。在我室中啊，循着我的腳步靠近我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "姝",
+            "t": "姝"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "shū",
+          "meaning": {
+            "s": "美好。",
+            "t": "美好。"
+          }
+        },
+        {
+          "word": {
+            "s": "履",
+            "t": "履"
+          },
+          "lineIndex": 0,
+          "start": 21,
+          "length": 1,
+          "pinyin": "lǚ",
+          "meaning": {
+            "s": "随步走近。",
+            "t": "隨步走近。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也日出東方人君明盛無不照察也姝者初昏之貌",
+          "s": "兴也日出东方人君明盛无不照察也姝者初昏之貌"
+        },
+        "zhengJian": {
+          "t": "言東方之日者愬之乎耳有姝然美好之子來在我室欲與我爲室家我無如之何也日在東方其明未融興者喩君不明",
+          "s": "言东方之日者愬之乎耳有姝然美好之子来在我室欲与我为室家我无如之何也日在东方其明未融兴者喩君不明"
+        },
+        "zhuXi": {
+          "t": "興也履躡即就也言此女躡我之跡而相就也",
+          "s": "兴也履蹑即就也言此女蹑我之迹而相就也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "東方之月兮，彼姝者子，在我闥兮，在我闥兮，履我發兮。",
+          "s": "东方之月兮，彼姝者子，在我闼兮，在我闼兮，履我发兮。",
+          "pinyin": [
+            "dōng",
+            "fāng",
+            "zhī",
+            "yuè",
+            "xī",
+            "",
+            "bǐ",
+            "shū",
+            "zhě",
+            "zǐ",
+            "",
+            "zài",
+            "wǒ",
+            "tà",
+            "xī",
+            "",
+            "zài",
+            "wǒ",
+            "tà",
+            "xī",
+            "",
+            "lǚ",
+            "wǒ",
+            "fā",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东方升起月亮啊，那美好的人就在我的门里。在我门里啊，跟着我的脚步一同出发。",
+        "t": "東方升起月亮啊，那美好的人就在我的門裏。在我門裏啊，跟着我的腳步一同出發。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "闼",
+            "t": "闥"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "tà",
+          "meaning": {
+            "s": "门内、内门。",
+            "t": "門內、內門。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "月盛於東方君明於上若日也臣察於下若月也闥門内也",
+          "s": "月盛于东方君明于上若日也臣察于下若月也闼门内也"
+        },
+        "zhengJian": {
+          "t": "月以興臣月在東方亦言不明",
+          "s": "月以兴臣月在东方亦言不明"
+        },
+        "zhuXi": {
+          "t": "興也闥門内也發行去也言躡",
+          "s": "兴也闼门内也发行去也言蹑"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

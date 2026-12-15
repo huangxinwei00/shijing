@@ -1,0 +1,265 @@
+{
+  "id": "020",
+  "num": 20,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "摽有梅",
+    "t": "摽有梅"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "摽有梅",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%91%BD%E6%9C%89%E6%A2%85"
+  },
+  "background": {
+    "s": "以梅果不断坠落表示婚期将过。",
+    "t": "以梅果不斷墜落表示婚期將過。"
+  },
+  "appreciation": {
+    "s": "余果从七到三，到用筐捡拾，开口求婚的催促也愈加直接。",
+    "t": "餘果從七到三，到用筐撿拾，開口求婚的催促也愈加直接。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "摽有梅男女及時也召南之國被文王之化男女",
+      "s": "摽有梅男女及时也召南之国被文王之化男女"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "摽有梅，其實七兮，求我庶士，迨其吉兮。",
+          "s": "摽有梅，其实七兮，求我庶士，迨其吉兮。",
+          "pinyin": [
+            "biāo",
+            "yǒu",
+            "méi",
+            "",
+            "qí",
+            "shí",
+            "qī",
+            "xī",
+            "",
+            "qiú",
+            "wǒ",
+            "shù",
+            "shì",
+            "",
+            "dài",
+            "qí",
+            "jí",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "梅子纷纷落，枝上果子还多。想求我的人，请趁吉日来。",
+        "t": "梅子紛紛落，枝上果子還多。想求我的人，請趁吉日來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "摽",
+            "t": "摽"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "biāo",
+          "meaning": {
+            "s": "落下",
+            "t": "落下"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也摽落也盛極則隋落者梅也尚在樹者七",
+          "s": "兴也摽落也盛极则隋落者梅也尚在树者七"
+        },
+        "zhengJian": {
+          "t": "我我當嫁者庶衆迨及也求女之當嫁者之衆士宜及其善時善時謂年二十雖夏未大衰",
+          "s": "我我当嫁者庶众迨及也求女之当嫁者之众士宜及其善时善时谓年二十虽夏未大衰"
+        },
+        "zhuXi": {
+          "t": "賦也摽落也梅木名華白",
+          "s": "赋也摽落也梅木名华白"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "摽有梅，其實三兮，求我庶士，迨其今兮。",
+          "s": "摽有梅，其实三兮，求我庶士，迨其今兮。",
+          "pinyin": [
+            "biāo",
+            "yǒu",
+            "méi",
+            "",
+            "qí",
+            "shí",
+            "sān",
+            "xī",
+            "",
+            "qiú",
+            "wǒ",
+            "shù",
+            "shì",
+            "",
+            "dài",
+            "qí",
+            "jīn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "梅果已落得不多。想求我的人，就趁今天来。",
+        "t": "梅果已落得不多。想求我的人，就趁今天來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "迨",
+            "t": "迨"
+          },
+          "lineIndex": 0,
+          "start": 14,
+          "length": 1,
+          "pinyin": "dài",
+          "meaning": {
+            "s": "趁着",
+            "t": "趁着"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "今急辭也",
+          "s": "今急辞也"
+        },
+        "zhengJian": {
+          "t": "此夏鄊晚梅之隋落差多在者餘三耳",
+          "s": "此夏鄊晚梅之隋落差多在者余三耳"
+        },
+        "zhuXi": {
+          "t": "賦也梅在樹者三則落者又多矣今",
+          "s": "赋也梅在树者三则落者又多矣今"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "摽有梅，頃筐塈之，求我庶士，迨其謂之。",
+          "s": "摽有梅，顷筐塈之，求我庶士，迨其谓之。",
+          "pinyin": [
+            "biāo",
+            "yǒu",
+            "méi",
+            "",
+            "qǐng",
+            "kuāng",
+            "jì",
+            "zhī",
+            "",
+            "qiú",
+            "wǒ",
+            "shù",
+            "shì",
+            "",
+            "dài",
+            "qí",
+            "wèi",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "落梅可用筐拾了。想求我的人啊，请开口吧。",
+        "t": "落梅可用筐拾了。想求我的人啊，請開口吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "顷筐",
+            "t": "頃筐"
+          },
+          "lineIndex": 0,
+          "start": 4,
+          "length": 2,
+          "pinyin": "qǐng kuāng",
+          "meaning": {
+            "s": "斜口筐",
+            "t": "斜口筐"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "謂勤也女年二十而無嫁端則有勤望之憂不待禮會而行之者謂明年仲春不待以禮會之也時禮雖不備相奔不禁",
+          "s": "谓勤也女年二十而无嫁端则有勤望之忧不待礼会而行之者谓明年仲春不待以礼会之也时礼虽不备相奔不禁"
+        },
+        "maoZhuan": {
+          "t": "不待備禮也三十之男二十之女禮未備則不待禮會而行之者所以蕃育人民也",
+          "s": "不待备礼也三十之男二十之女礼未备则不待礼会而行之者所以蕃育人民也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mei",
+    "kuang"
+  ]
+}

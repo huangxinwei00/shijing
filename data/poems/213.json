@@ -1,0 +1,366 @@
+{
+  "id": "213",
+  "num": 213,
+  "category": "小雅",
+  "section": "甫田之什",
+  "title": {
+    "s": "瞻彼洛矣",
+    "t": "瞻彼洛矣"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "瞻彼洛矣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%9E%BB%E5%BD%BC%E6%B4%9B%E7%9F%A3"
+  },
+  "background": {
+    "s": "小雅写君子来到洛水，军服和刀鞘使所颂者兼具礼仪与统军地位。",
+    "t": "小雅寫君子來到洛水，軍服和刀鞘使所頌者兼具禮儀與統軍地位。"
+  },
+  "appreciation": {
+    "s": "三章开头保持洛水和到来场面，中段的器物随身份逐步显明，末尾由“家室”推到“家邦”，祝颂的范围也扩大。",
+    "t": "三章開頭保持洛水和到來場面，中段的器物隨身份逐步顯明，末尾由“家室”推到“家邦”，祝頌的範圍也擴大。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "瞻彼洛矣刺幽王也思古明王能爵命諸侯賞善",
+      "s": "瞻彼洛矣刺幽王也思古明王能爵命诸侯赏善"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "瞻彼洛矣，維水泱泱。",
+          "s": "瞻彼洛矣，维水泱泱。",
+          "pinyin": [
+            "zhān",
+            "bǐ",
+            "luò",
+            "yǐ",
+            "",
+            "wéi",
+            "shuǐ",
+            "yāng",
+            "yāng",
+            ""
+          ]
+        },
+        {
+          "t": "君子至止，福祿如茨。",
+          "s": "君子至止，福禄如茨。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "fú",
+            "lù",
+            "rú",
+            "cí",
+            ""
+          ]
+        },
+        {
+          "t": "韎韐有奭，以作六師。",
+          "s": "韎韐有奭，以作六师。",
+          "pinyin": [
+            "mèi",
+            "gé",
+            "yǒu",
+            "shì",
+            "",
+            "yǐ",
+            "zuò",
+            "liù",
+            "shī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看看那洛水，水面宽广浩荡。君子到了，福禄繁多像堆叠的草茅。赤皮蔽膝鲜明，借以训起六师。",
+        "t": "看看那洛水，水面寬廣浩蕩。君子到了，福祿繁多像堆疊的草茅。赤皮蔽膝鮮明，藉以訓起六師。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "泱泱",
+            "t": "泱泱"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yāng yāng",
+          "meaning": {
+            "s": "水盛且广。",
+            "t": "水盛且廣。"
+          }
+        },
+        {
+          "word": {
+            "s": "韎韐",
+            "t": "韎韐"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "mèi gé",
+          "meaning": {
+            "s": "赤色皮革蔽膝。",
+            "t": "赤色皮革蔽膝。"
+          }
+        },
+        {
+          "word": {
+            "s": "有奭",
+            "t": "有奭"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yǒu shì",
+          "meaning": {
+            "s": "色彩鲜明。",
+            "t": "色彩鮮明。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "君子至止者謂來受爵命者也爵命為福賞賜為禄茨屋蓋也如屋蓋喻多也",
+          "s": "君子至止者谓来受爵命者也爵命为福赏赐为禄茨屋盖也如屋盖喻多也"
+        },
+        "maoZhuan": {
+          "t": "韎韐者茅蒐染草也一曰韎韐所以代韠也天子六軍",
+          "s": "韎韐者茅蒐染草也一曰韎韐所以代韠也天子六军"
+        },
+        "zhuXi": {
+          "t": "賦也洛水名在東都㑹諸侯之處也泱泱深廣也君子指天子也茨積也",
+          "s": "赋也洛水名在东都㑹诸侯之处也泱泱深广也君子指天子也茨积也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "瞻彼洛矣，維水泱泱。",
+          "s": "瞻彼洛矣，维水泱泱。",
+          "pinyin": [
+            "zhān",
+            "bǐ",
+            "luò",
+            "yǐ",
+            "",
+            "wéi",
+            "shuǐ",
+            "yāng",
+            "yāng",
+            ""
+          ]
+        },
+        {
+          "t": "君子至止，鞸琫有珌。",
+          "s": "君子至止，鞸琫有珌。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "bǐ",
+            "běng",
+            "yǒu",
+            "bì",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，保其家室。",
+          "s": "君子万年，保其家室。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "bǎo",
+            "qí",
+            "jiā",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看看洛水，水势宽广浩荡。君子来了，佩刀的鞘口和鞘端都有装饰。愿君子万年长久，保全自己的家室。",
+        "t": "看看洛水，水勢寬廣浩蕩。君子來了，佩刀的鞘口和鞘端都有裝飾。願君子萬年長久，保全自己的家室。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鞸琫",
+            "t": "鞸琫"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "bǐ běng",
+          "meaning": {
+            "s": "刀鞘及鞘口饰件。",
+            "t": "刀鞘及鞘口飾件。"
+          }
+        },
+        {
+          "word": {
+            "s": "珌",
+            "t": "珌"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "鞘底饰。",
+            "t": "鞘底飾。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "徳如是則能長安其家室親家室親安之尤難安則無簒弑之禍也",
+          "s": "徳如是则能长安其家室亲家室亲安之尤难安则无簒弑之祸也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "瞻彼洛矣，維水泱泱。",
+          "s": "瞻彼洛矣，维水泱泱。",
+          "pinyin": [
+            "zhān",
+            "bǐ",
+            "luò",
+            "yǐ",
+            "",
+            "wéi",
+            "shuǐ",
+            "yāng",
+            "yāng",
+            ""
+          ]
+        },
+        {
+          "t": "君子至止，福祿既同。",
+          "s": "君子至止，福禄既同。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "fú",
+            "lù",
+            "jì",
+            "tóng",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，保其家邦。",
+          "s": "君子万年，保其家邦。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "bǎo",
+            "qí",
+            "jiā",
+            "bāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看看洛水，水势宽广浩荡。君子到了，福与禄已会聚。愿君子万年长久，守住自己的家邦。",
+        "t": "看看洛水，水勢寬廣浩蕩。君子到了，福與祿已會聚。願君子萬年長久，守住自己的家邦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "既同",
+            "t": "既同"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jì tóng",
+          "meaning": {
+            "s": "已经会聚。",
+            "t": "已經會聚。"
+          }
+        },
+        {
+          "word": {
+            "s": "家邦",
+            "t": "家邦"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiā bāng",
+          "meaning": {
+            "s": "所治理的封国或邦家。",
+            "t": "所治理的封國或邦家。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也同猶聚也",
+          "s": "赋也同犹聚也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

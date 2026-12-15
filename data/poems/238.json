@@ -1,0 +1,520 @@
+{
+  "id": "238",
+  "num": 238,
+  "category": "大雅",
+  "section": "文王之什",
+  "title": {
+    "s": "棫朴",
+    "t": "棫樸"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "棫樸",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A3%AB%E6%A8%B8"
+  },
+  "background": {
+    "s": "《大雅》借君臣相从称赞周王得人。",
+    "t": "《大雅》借君臣相從稱讚周王得人。"
+  },
+  "appreciation": {
+    "s": "薪木聚积、水手同划与星汉成文，都让人才汇聚的主题有了具体形象。",
+    "t": "薪木聚積、水手同劃與星漢成文，都讓人才匯聚的主題有了具體形象。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "棫樸文王能官人也",
+      "s": "棫朴文王能官人也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "芃芃棫樸，薪之槱之。",
+          "s": "芃芃棫朴，薪之槱之。",
+          "pinyin": [
+            "péng",
+            "péng",
+            "yù",
+            "pǔ",
+            "",
+            "xīn",
+            "zhī",
+            "yǒu",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "濟濟辟王，左右趣之。",
+          "s": "济济辟王，左右趣之。",
+          "pinyin": [
+            "jì",
+            "jì",
+            "pì",
+            "wáng",
+            "",
+            "zuǒ",
+            "yòu",
+            "qù",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "茂盛的棫和朴，被砍下来聚为薪柴。庄敬的君王身边，左右众人都赶来相从。",
+        "t": "茂盛的棫和樸，被砍下來聚爲薪柴。莊敬的君王身邊，左右衆人都趕來相從。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "芃芃",
+            "t": "芃芃"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "péng péng",
+          "meaning": {
+            "s": "草木茂盛貌。",
+            "t": "草木茂盛貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "槱",
+            "t": "槱"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yǒu",
+          "meaning": {
+            "s": "积木柴。",
+            "t": "積木柴。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也芃芃木盛貌棫白桵也樸枹木也槱積也山木茂盛萬民得而薪之賢人衆多國家得用蕃興",
+          "s": "兴也芃芃木盛貌棫白桵也朴枹木也槱积也山木茂盛万民得而薪之贤人众多国家得用蕃兴"
+        },
+        "zhengJian": {
+          "t": "白桵相樸屬而生者枝條芃芃然豫斫以為薪至祭皇天上帝及三辰則聚積以燎之",
+          "s": "白桵相朴属而生者枝条芃芃然豫斫以为薪至祭皇天上帝及三辰则聚积以燎之"
+        },
+        "zhuXi": {
+          "t": "興也芃芃木盛貌樸叢生也言根枝迫迮相附著也槱積也濟濟容貌之美也辟君也君王謂",
+          "s": "兴也芃芃木盛貌朴丛生也言根枝迫迮相附着也槱积也济济容貌之美也辟君也君王谓"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "濟濟辟王，左右奉璋。",
+          "s": "济济辟王，左右奉璋。",
+          "pinyin": [
+            "jì",
+            "jì",
+            "pì",
+            "wáng",
+            "",
+            "zuǒ",
+            "yòu",
+            "fèng",
+            "zhāng",
+            ""
+          ]
+        },
+        {
+          "t": "奉璋峨峨，髦士攸宜。",
+          "s": "奉璋峨峨，髦士攸宜。",
+          "pinyin": [
+            "fèng",
+            "zhāng",
+            "é",
+            "é",
+            "",
+            "máo",
+            "shì",
+            "yōu",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "庄敬的君王身旁，臣下捧起玉璋。捧璋施礼的仪态庄重，正合于贤俊之士。",
+        "t": "莊敬的君王身旁，臣下捧起玉璋。捧璋施禮的儀態莊重，正合於賢俊之士。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "璋",
+            "t": "璋"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhāng",
+          "meaning": {
+            "s": "礼玉。",
+            "t": "禮玉。"
+          }
+        },
+        {
+          "word": {
+            "s": "髦士",
+            "t": "髦士"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "máo shì",
+          "meaning": {
+            "s": "才俊之士。",
+            "t": "才俊之士。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "半圭曰璋",
+          "s": "半圭曰璋"
+        },
+        "zhengJian": {
+          "t": "璋璋瓚也祭祀之禮王祼以圭瓚諸臣助之亞祼以璋瓚奉璋峩峩",
+          "s": "璋璋瓒也祭祀之礼王祼以圭瓒诸臣助之亚祼以璋瓒奉璋峩峩"
+        },
+        "zhuXi": {
+          "t": "賦也半珪曰璋祭祀之禮王祼以圭瓚諸臣助之亞祼以璋瓚左右奉之其判在内亦有趣向之意峩峩盛",
+          "s": "赋也半珪曰璋祭祀之礼王祼以圭瓒诸臣助之亚祼以璋瓒左右奉之其判在内亦有趣向之意峩峩盛"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "淠彼涇舟，烝徒楫之。",
+          "s": "淠彼泾舟，烝徒楫之。",
+          "pinyin": [
+            "pì",
+            "bǐ",
+            "jīng",
+            "zhōu",
+            "",
+            "zhēng",
+            "tú",
+            "jí",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "周王于邁，六師及之。",
+          "s": "周王于迈，六师及之。",
+          "pinyin": [
+            "zhōu",
+            "wáng",
+            "yú",
+            "mài",
+            "",
+            "liù",
+            "shī",
+            "jí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "泾水上的船浮行，众人同桨划动。周王出征，六军随他前进。",
+        "t": "涇水上的船浮行，衆人同槳划動。周王出征，六軍隨他前進。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "烝徒",
+            "t": "烝徒"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "zhēng tú",
+          "meaning": {
+            "s": "众人。",
+            "t": "衆人。"
+          }
+        },
+        {
+          "word": {
+            "s": "楫",
+            "t": "楫"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "划桨。",
+            "t": "划槳。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "淠舟行貌楫櫂也",
+          "s": "淠舟行貌楫櫂也"
+        },
+        "zhengJian": {
+          "t": "烝衆也淠淠然涇水中之舟順流而行者乃衆徒舩人以楫櫂之故也興衆臣之賢者行君政令",
+          "s": "烝众也淠淠然泾水中之舟顺流而行者乃众徒舩人以楫櫂之故也兴众臣之贤者行君政令"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "倬彼雲漢，為章于天。",
+          "s": "倬彼云汉，为章于天。",
+          "pinyin": [
+            "zhuō",
+            "bǐ",
+            "yún",
+            "hàn",
+            "",
+            "wèi",
+            "zhāng",
+            "yú",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "周王壽考，遐不作人。",
+          "s": "周王寿考，遐不作人。",
+          "pinyin": [
+            "zhōu",
+            "wáng",
+            "shòu",
+            "kǎo",
+            "",
+            "xiá",
+            "bú",
+            "zuò",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "明盛的银河在天形成光彩。周王长寿，怎会不培养和振起人才呢？",
+        "t": "明盛的銀河在天形成光彩。周王長壽，怎會不培養和振起人才呢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "云汉",
+            "t": "雲漢"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yún hàn",
+          "meaning": {
+            "s": "银河。",
+            "t": "銀河。"
+          }
+        },
+        {
+          "word": {
+            "s": "作人",
+            "t": "作人"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zuò rén",
+          "meaning": {
+            "s": "振起并造就人才。",
+            "t": "振起並造就人才。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "倬大也雲漢天河也",
+          "s": "倬大也云汉天河也"
+        },
+        "zhengJian": {
+          "t": "雲漢之在天其為文章譬猶天子為法度于天下",
+          "s": "云汉之在天其为文章譬犹天子为法度于天下"
+        },
+        "zhuXi": {
+          "t": "興也倬大也雲漢天河也在箕斗二星之",
+          "s": "兴也倬大也云汉天河也在箕斗二星之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "追琢其章，金玉其相。",
+          "s": "追琢其章，金玉其相。",
+          "pinyin": [
+            "zhuī",
+            "zhuó",
+            "qí",
+            "zhāng",
+            "",
+            "jīn",
+            "yù",
+            "qí",
+            "xiāng",
+            ""
+          ]
+        },
+        {
+          "t": "勉勉我王，綱紀四方。",
+          "s": "勉勉我王，纲纪四方。",
+          "pinyin": [
+            "miǎn",
+            "miǎn",
+            "wǒ",
+            "wáng",
+            "",
+            "gāng",
+            "jì",
+            "sì",
+            "fāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "纹饰要细加雕琢，美好本质如金玉。我们勤勉的君王，为四方立定纲纪。",
+        "t": "紋飾要細加雕琢，美好本質如金玉。我們勤勉的君王，爲四方立定綱紀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "追琢",
+            "t": "追琢"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "zhuī zhuó",
+          "meaning": {
+            "s": "雕镂琢磨。",
+            "t": "雕鏤琢磨。"
+          }
+        },
+        {
+          "word": {
+            "s": "相",
+            "t": "相"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xiāng",
+          "meaning": {
+            "s": "质地。",
+            "t": "質地。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "追彫也金曰彫玉曰琢相質也",
+          "s": "追雕也金曰雕玉曰琢相质也"
+        },
+        "zhengJian": {
+          "t": "我王謂文王也以網罟喻為政張之為綱理之為紀",
+          "s": "我王谓文王也以网罟喻为政张之为纲理之为纪"
+        },
+        "zhuXi": {
+          "t": "興也追雕也金曰雕玉曰琢相",
+          "s": "兴也追雕也金曰雕玉曰琢相"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "pu",
+    "zhou"
+  ]
+}

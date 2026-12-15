@@ -1,0 +1,5146 @@
+[
+  {
+    "id": "jujiu",
+    "category": "鸟",
+    "name": {
+      "t": "雎鳩",
+      "s": "雎鸠"
+    },
+    "pinyin": "jū jiū",
+    "modernName": "",
+    "summary": "古称王雎的水鸟，具体物种有多种解释。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "001",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "关关雎鸠，在河之洲。",
+        "text": {
+          "s": "关关雎鸠，在河之洲。",
+          "t": "關關雎鳩，在河之洲。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "xingcai",
+    "category": "草",
+    "name": {
+      "t": "荇菜",
+      "s": "荇菜"
+    },
+    "pinyin": "xìng cài",
+    "modernName": "荇菜（Nymphoides peltata）",
+    "summary": "浮叶、花黄的水生草本。《关雎》以左右采摘荇菜起兴。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "001",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "参差荇菜，左右流之。",
+        "text": {
+          "s": "参差荇菜，左右流之。",
+          "t": "參差荇菜，左右流之。"
+        }
+      },
+      {
+        "poemId": "001",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "参差荇菜，左右采之。",
+        "text": {
+          "s": "参差荇菜，左右采之。",
+          "t": "參差荇菜，左右采之。"
+        }
+      },
+      {
+        "poemId": "001",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "参差荇菜，左右芼之。",
+        "text": {
+          "s": "参差荇菜，左右芼之。",
+          "t": "參差荇菜，左右芼之。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jianjia",
+    "category": "草",
+    "name": {
+      "t": "蒹葭",
+      "s": "蒹葭"
+    },
+    "pinyin": "jiān jiā",
+    "modernName": "芦苇一类",
+    "summary": "多释为芦苇一类水草。蒹、葭的具体区分历来有不同说法。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "129",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "蒹葭苍苍，白露为霜。",
+        "text": {
+          "s": "蒹葭苍苍，白露为霜。",
+          "t": "蒹葭蒼蒼，白露為霜。"
+        }
+      },
+      {
+        "poemId": "129",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "蒹葭萋萋，白露未晞。",
+        "text": {
+          "s": "蒹葭萋萋，白露未晞。",
+          "t": "蒹葭萋萋，白露未晞。"
+        }
+      },
+      {
+        "poemId": "129",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "蒹葭采采，白露未已。",
+        "text": {
+          "s": "蒹葭采采，白露未已。",
+          "t": "蒹葭采采，白露未已。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ge",
+    "category": "草",
+    "name": {
+      "t": "葛",
+      "s": "葛"
+    },
+    "pinyin": "gé",
+    "modernName": "",
+    "summary": "缠绕藤本。葛茎纤维可制葛布，诗中常见采葛、刈葛。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "002",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "葛之覃兮，施于中谷，维叶萋萋，黄鸟于飞，集于灌木，其鸣喈喈。",
+        "text": {
+          "s": "葛之覃兮，施于中谷，维叶萋萋，黄鸟于飞，集于灌木，其鸣喈喈。",
+          "t": "葛之覃兮，施于中谷，維葉萋萋，黃鳥于飛，集于灌木，其鳴喈喈。"
+        }
+      },
+      {
+        "poemId": "002",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "葛之覃兮，施于中谷，维叶莫莫，是刈是濩，为𫄨为绤，服之无斁。",
+        "text": {
+          "s": "葛之覃兮，施于中谷，维叶莫莫，是刈是濩，为𫄨为绤，服之无斁。",
+          "t": "葛之覃兮，施于中谷，維葉莫莫，是刈是濩，為絺為綌，服之無斁。"
+        }
+      },
+      {
+        "poemId": "004",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "南有樛木，葛藟累之，乐只君子，福履绥之。",
+        "text": {
+          "s": "南有樛木，葛藟累之，乐只君子，福履绥之。",
+          "t": "南有樛木，葛藟纍之，樂只君子，福履綏之。"
+        }
+      },
+      {
+        "poemId": "004",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "南有樛木，葛藟荒之，乐只君子，福履将之。",
+        "text": {
+          "s": "南有樛木，葛藟荒之，乐只君子，福履将之。",
+          "t": "南有樛木，葛藟荒之，樂只君子，福履將之。"
+        }
+      },
+      {
+        "poemId": "004",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "南有樛木，葛藟萦之，乐只君子，福履成之。",
+        "text": {
+          "s": "南有樛木，葛藟萦之，乐只君子，福履成之。",
+          "t": "南有樛木，葛藟縈之，樂只君子，福履成之。"
+        }
+      },
+      {
+        "poemId": "037",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "旄丘之葛兮，何诞之节兮，叔兮伯兮，何多日也。",
+        "text": {
+          "s": "旄丘之葛兮，何诞之节兮，叔兮伯兮，何多日也。",
+          "t": "旄丘之葛兮，何誕之節兮，叔兮伯兮，何多日也。"
+        }
+      },
+      {
+        "poemId": "071",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "緜緜葛藟，在河之浒。",
+        "text": {
+          "s": "緜緜葛藟，在河之浒。",
+          "t": "緜緜葛藟，在河之滸。"
+        }
+      },
+      {
+        "poemId": "071",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "緜緜葛藟，在河之涘。",
+        "text": {
+          "s": "緜緜葛藟，在河之涘。",
+          "t": "緜緜葛藟，在河之涘。"
+        }
+      },
+      {
+        "poemId": "071",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "緜緜葛藟，在河之漘。",
+        "text": {
+          "s": "緜緜葛藟，在河之漘。",
+          "t": "緜緜葛藟，在河之漘。"
+        }
+      },
+      {
+        "poemId": "072",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "彼采葛兮，一日不见，如三月兮。",
+        "text": {
+          "s": "彼采葛兮，一日不见，如三月兮。",
+          "t": "彼采葛兮，一日不見，如三月兮。"
+        }
+      },
+      {
+        "poemId": "101",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "葛屦五两，冠緌双止。",
+        "text": {
+          "s": "葛屦五两，冠緌双止。",
+          "t": "葛屨五兩，冠緌雙止。"
+        }
+      },
+      {
+        "poemId": "107",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "纠纠葛屦，可以履霜。",
+        "text": {
+          "s": "纠纠葛屦，可以履霜。",
+          "t": "糾糾葛屨，可以履霜。"
+        }
+      },
+      {
+        "poemId": "124",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "葛生蒙楚，蔹蔓于野。",
+        "text": {
+          "s": "葛生蒙楚，蔹蔓于野。",
+          "t": "葛生蒙楚，蘞蔓于野。"
+        }
+      },
+      {
+        "poemId": "124",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "葛生蒙棘，蔹蔓于域。",
+        "text": {
+          "s": "葛生蒙棘，蔹蔓于域。",
+          "t": "葛生蒙棘，蘞蔓于域。"
+        }
+      },
+      {
+        "poemId": "203",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "纠纠葛屦，可以履霜。",
+        "text": {
+          "s": "纠纠葛屦，可以履霜。",
+          "t": "糾糾葛屨，可以履霜。"
+        }
+      },
+      {
+        "poemId": "239",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "莫莫葛藟，施于条枚。",
+        "text": {
+          "s": "莫莫葛藟，施于条枚。",
+          "t": "莫莫葛藟，施于條枚。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "juaner",
+    "category": "草",
+    "name": {
+      "t": "卷耳",
+      "s": "卷耳"
+    },
+    "pinyin": "juǎn ěr",
+    "modernName": "",
+    "summary": "传统释为苍耳一类。诗中采之而不满筐。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "003",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "采采卷耳，不盈顷筐，嗟我怀人，寘彼周行。",
+        "text": {
+          "s": "采采卷耳，不盈顷筐，嗟我怀人，寘彼周行。",
+          "t": "采采卷耳，不盈頃筐，嗟我懷人，寘彼周行。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fuyi",
+    "category": "草",
+    "name": {
+      "t": "芣苢",
+      "s": "芣苢"
+    },
+    "pinyin": "fú yǐ",
+    "modernName": "车前一类",
+    "summary": "通常释为车前。原文异体也写作芣苡。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "008",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "采采芣苢，薄言采之，采采芣苢，薄言有之。",
+        "text": {
+          "s": "采采芣苢，薄言采之，采采芣苢，薄言有之。",
+          "t": "采采芣苢，薄言采之，采采芣苢，薄言有之。"
+        }
+      },
+      {
+        "poemId": "008",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "采采芣苢，薄言掇之，采采芣苢，薄言捋之。",
+        "text": {
+          "s": "采采芣苢，薄言掇之，采采芣苢，薄言捋之。",
+          "t": "采采芣苢，薄言掇之，采采芣苢，薄言捋之。"
+        }
+      },
+      {
+        "poemId": "008",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "采采芣苢，薄言袺之，采采芣苢，薄言襭之。",
+        "text": {
+          "s": "采采芣苢，薄言袺之，采采芣苢，薄言襭之。",
+          "t": "采采芣苢，薄言袺之，采采芣苢，薄言襭之。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fan",
+    "category": "草",
+    "name": {
+      "t": "蘩",
+      "s": "蘩"
+    },
+    "pinyin": "fán",
+    "modernName": "蒿属一类",
+    "summary": "多释为白蒿一类。《采蘩》写从水边采集，用于祭事。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "013",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "于以采蘩，于沼于沚，于以用之，公侯之事。",
+        "text": {
+          "s": "于以采蘩，于沼于沚，于以用之，公侯之事。",
+          "t": "于以采蘩，于沼于沚，于以用之，公侯之事。"
+        }
+      },
+      {
+        "poemId": "013",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "于以采蘩，于涧之中，于以用之，公侯之宫。",
+        "text": {
+          "s": "于以采蘩，于涧之中，于以用之，公侯之宫。",
+          "t": "于以采蘩，于澗之中，于以用之，公侯之宮。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 1,
+        "lineIndex": 4,
+        "quote": "采蘩祁祁。",
+        "text": {
+          "s": "采蘩祁祁。",
+          "t": "采蘩祁祁。"
+        }
+      },
+      {
+        "poemId": "168",
+        "chapterIndex": 5,
+        "lineIndex": 1,
+        "quote": "仓庚喈喈，采蘩祁祁。",
+        "text": {
+          "s": "仓庚喈喈，采蘩祁祁。",
+          "t": "倉庚喈喈，采蘩祁祁。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ping",
+    "category": "草",
+    "name": {
+      "t": "蘋",
+      "s": "苹"
+    },
+    "pinyin": "pín",
+    "modernName": "",
+    "summary": "古代水草名。《采蘋》写采蘋及盛煮祭荐。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "015",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "于以采苹？",
+        "text": {
+          "s": "于以采苹？",
+          "t": "于以采蘋？"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "呦呦鹿鸣，食野之苹。",
+        "text": {
+          "s": "呦呦鹿鸣，食野之苹。",
+          "t": "呦呦鹿鳴，食野之苹。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "caiwei",
+    "category": "草",
+    "name": {
+      "t": "薇",
+      "s": "薇"
+    },
+    "pinyin": "wēi",
+    "modernName": "",
+    "summary": "古人所采野菜。具体指代有野豌豆、巢菜等说法。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "014",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "陟彼南山，言采其薇，未见君子，我心伤悲，亦既见止，亦既觏止，我心则夷。",
+        "text": {
+          "s": "陟彼南山，言采其薇，未见君子，我心伤悲，亦既见止，亦既觏止，我心则夷。",
+          "t": "陟彼南山，言采其薇，未見君子，我心傷悲，亦既見止，亦既覯止，我心則夷。"
+        }
+      },
+      {
+        "poemId": "167",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "采薇采薇，薇亦作止。",
+        "text": {
+          "s": "采薇采薇，薇亦作止。",
+          "t": "採薇採薇，薇亦作止。"
+        }
+      },
+      {
+        "poemId": "167",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "采薇采薇，薇亦柔止。",
+        "text": {
+          "s": "采薇采薇，薇亦柔止。",
+          "t": "採薇採薇，薇亦柔止。"
+        }
+      },
+      {
+        "poemId": "167",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "采薇采薇，薇亦刚止。",
+        "text": {
+          "s": "采薇采薇，薇亦刚止。",
+          "t": "採薇採薇，薇亦剛止。"
+        }
+      },
+      {
+        "poemId": "204",
+        "chapterIndex": 7,
+        "lineIndex": 0,
+        "quote": "山有蕨薇，隰有杞桋。",
+        "text": {
+          "s": "山有蕨薇，隰有杞桋。",
+          "t": "山有蕨薇，隰有杞桋。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hao",
+    "category": "草",
+    "name": {
+      "t": "蒿",
+      "s": "蒿"
+    },
+    "pinyin": "hāo",
+    "modernName": "",
+    "summary": "蒿属草本的泛称，诗中也可与其他草名相对。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "161",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "呦呦鹿鸣，食野之蒿。",
+        "text": {
+          "s": "呦呦鹿鸣，食野之蒿。",
+          "t": "呦呦鹿鳴，食野之蒿。"
+        }
+      },
+      {
+        "poemId": "202",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "蓼蓼者莪，匪莪伊蒿。",
+        "text": {
+          "s": "蓼蓼者莪，匪莪伊蒿。",
+          "t": "蓼蓼者莪，匪莪伊蒿。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "qin",
+    "category": "草",
+    "name": {
+      "t": "芩",
+      "s": "芩"
+    },
+    "pinyin": "qín",
+    "modernName": "",
+    "summary": "《鹿鸣》中鹿所食的一种草。具体物种有争议。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "161",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "呦呦鹿鸣，食野之芩。",
+        "text": {
+          "s": "呦呦鹿鸣，食野之芩。",
+          "t": "呦呦鹿鳴，食野之芩。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shu",
+    "category": "草",
+    "name": {
+      "t": "黍",
+      "s": "黍"
+    },
+    "pinyin": "shǔ",
+    "modernName": "黍（Panicum miliaceum）",
+    "summary": "古代常见谷物，常与稷并举。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "065",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "彼黍离离，彼稷之苗。",
+        "text": {
+          "s": "彼黍离离，彼稷之苗。",
+          "t": "彼黍離離，彼稷之苗。"
+        }
+      },
+      {
+        "poemId": "065",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "彼黍离离，彼稷之穗。",
+        "text": {
+          "s": "彼黍离离，彼稷之穗。",
+          "t": "彼黍離離，彼稷之穗。"
+        }
+      },
+      {
+        "poemId": "065",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "彼黍离离，彼稷之实。",
+        "text": {
+          "s": "彼黍离离，彼稷之实。",
+          "t": "彼黍離離，彼稷之實。"
+        }
+      },
+      {
+        "poemId": "113",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "硕鼠硕鼠，无食我黍！",
+        "text": {
+          "s": "硕鼠硕鼠，无食我黍！",
+          "t": "碩鼠碩鼠，無食我黍！"
+        }
+      },
+      {
+        "poemId": "121",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "王事靡盬，不能蓺稷黍。",
+        "text": {
+          "s": "王事靡盬，不能蓺稷黍。",
+          "t": "王事靡盬，不能蓺稷黍。"
+        }
+      },
+      {
+        "poemId": "121",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "王事靡盬，不能蓺黍稷。",
+        "text": {
+          "s": "王事靡盬，不能蓺黍稷。",
+          "t": "王事靡盬，不能蓺黍稷。"
+        }
+      },
+      {
+        "poemId": "153",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "芃芃黍苗，阴雨膏之。",
+        "text": {
+          "s": "芃芃黍苗，阴雨膏之。",
+          "t": "芃芃黍苗，陰雨膏之。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 6,
+        "lineIndex": 1,
+        "quote": "黍稷重穋，禾麻菽麦。",
+        "text": {
+          "s": "黍稷重穋，禾麻菽麦。",
+          "t": "黍稷重穋，禾麻菽麥。"
+        }
+      },
+      {
+        "poemId": "168",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "昔我往矣，黍稷方华。",
+        "text": {
+          "s": "昔我往矣，黍稷方华。",
+          "t": "昔我往矣，黍稷方華。"
+        }
+      },
+      {
+        "poemId": "187",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "黄鸟黄鸟，无集于栩，无啄我黍。",
+        "text": {
+          "s": "黄鸟黄鸟，无集于栩，无啄我黍。",
+          "t": "黃鳥黃鳥，無集於栩，無啄我黍。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "我蓺黍稷。",
+        "text": {
+          "s": "我蓺黍稷。",
+          "t": "我蓺黍稷。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "我黍与与，我稷翼翼。",
+        "text": {
+          "s": "我黍与与，我稷翼翼。",
+          "t": "我黍與與，我稷翼翼。"
+        }
+      },
+      {
+        "poemId": "210",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "疆埸翼翼，黍稷彧彧。",
+        "text": {
+          "s": "疆埸翼翼，黍稷彧彧。",
+          "t": "疆埸翼翼，黍稷彧彧。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "黍稷薿薿。",
+        "text": {
+          "s": "黍稷薿薿。",
+          "t": "黍稷薿薿。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 1,
+        "lineIndex": 3,
+        "quote": "以祈甘雨，以介我稷黍，以谷我士女。",
+        "text": {
+          "s": "以祈甘雨，以介我稷黍，以谷我士女。",
+          "t": "以祈甘雨，以介我稷黍，以穀我士女。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 3,
+        "lineIndex": 1,
+        "quote": "乃求千斯仓，乃求万斯箱，黍稷稻粱。",
+        "text": {
+          "s": "乃求千斯仓，乃求万斯箱，黍稷稻粱。",
+          "t": "乃求千斯倉，乃求萬斯箱，黍稷稻粱。"
+        }
+      },
+      {
+        "poemId": "212",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "与其黍稷，以享以祀，以介景福。",
+        "text": {
+          "s": "与其黍稷，以享以祀，以介景福。",
+          "t": "與其黍稷，以享以祀，以介景福。"
+        }
+      },
+      {
+        "poemId": "227",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "芃芃黍苗，阴雨膏之。",
+        "text": {
+          "s": "芃芃黍苗，阴雨膏之。",
+          "t": "芃芃黍苗，陰雨膏之。"
+        }
+      },
+      {
+        "poemId": "279",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "丰年多黍多稌，亦有高廪，万亿及秭。",
+        "text": {
+          "s": "丰年多黍多稌，亦有高廪，万亿及秭。",
+          "t": "豐年多黍多稌，亦有高廩，萬億及秭。"
+        }
+      },
+      {
+        "poemId": "291",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "其𫗵伊黍，其笠伊纠。",
+        "text": {
+          "s": "其𫗵伊黍，其笠伊纠。",
+          "t": "其饟伊黍，其笠伊糾。"
+        }
+      },
+      {
+        "poemId": "291",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "其镈斯赵，以薅荼蓼，荼蓼朽止，黍稷茂止。",
+        "text": {
+          "s": "其镈斯赵，以薅荼蓼，荼蓼朽止，黍稷茂止。",
+          "t": "其鎛斯趙，以薅荼蓼，荼蓼朽止，黍稷茂止。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "黍稷重穋，稙稺菽麦。",
+        "text": {
+          "s": "黍稷重穋，稙稺菽麦。",
+          "t": "黍稷重穋，稙稺菽麥。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 0,
+        "lineIndex": 6,
+        "quote": "有稷有黍，有稻有秬。",
+        "text": {
+          "s": "有稷有黍，有稻有秬。",
+          "t": "有稷有黍，有稻有秬。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ji",
+    "category": "草",
+    "name": {
+      "t": "稷",
+      "s": "稷"
+    },
+    "pinyin": "jì",
+    "modernName": "",
+    "summary": "古代谷物名，历代解释不尽一致。也用于称农神后稷。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "065",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "彼黍离离，彼稷之苗。",
+        "text": {
+          "s": "彼黍离离，彼稷之苗。",
+          "t": "彼黍離離，彼稷之苗。"
+        }
+      },
+      {
+        "poemId": "065",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "彼黍离离，彼稷之穗。",
+        "text": {
+          "s": "彼黍离离，彼稷之穗。",
+          "t": "彼黍離離，彼稷之穗。"
+        }
+      },
+      {
+        "poemId": "065",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "彼黍离离，彼稷之实。",
+        "text": {
+          "s": "彼黍离离，彼稷之实。",
+          "t": "彼黍離離，彼稷之實。"
+        }
+      },
+      {
+        "poemId": "121",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "王事靡盬，不能蓺稷黍。",
+        "text": {
+          "s": "王事靡盬，不能蓺稷黍。",
+          "t": "王事靡盬，不能蓺稷黍。"
+        }
+      },
+      {
+        "poemId": "121",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "王事靡盬，不能蓺黍稷。",
+        "text": {
+          "s": "王事靡盬，不能蓺黍稷。",
+          "t": "王事靡盬，不能蓺黍稷。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 6,
+        "lineIndex": 1,
+        "quote": "黍稷重穋，禾麻菽麦。",
+        "text": {
+          "s": "黍稷重穋，禾麻菽麦。",
+          "t": "黍稷重穋，禾麻菽麥。"
+        }
+      },
+      {
+        "poemId": "168",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "昔我往矣，黍稷方华。",
+        "text": {
+          "s": "昔我往矣，黍稷方华。",
+          "t": "昔我往矣，黍稷方華。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "我蓺黍稷。",
+        "text": {
+          "s": "我蓺黍稷。",
+          "t": "我蓺黍稷。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "我黍与与，我稷翼翼。",
+        "text": {
+          "s": "我黍与与，我稷翼翼。",
+          "t": "我黍與與，我稷翼翼。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 3,
+        "lineIndex": 4,
+        "quote": "既齐既稷，既匡既𠡠。",
+        "text": {
+          "s": "既齐既稷，既匡既𠡠。",
+          "t": "既齊既稷，既匡既勑。"
+        }
+      },
+      {
+        "poemId": "210",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "疆埸翼翼，黍稷彧彧。",
+        "text": {
+          "s": "疆埸翼翼，黍稷彧彧。",
+          "t": "疆埸翼翼，黍稷彧彧。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "黍稷薿薿。",
+        "text": {
+          "s": "黍稷薿薿。",
+          "t": "黍稷薿薿。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 1,
+        "lineIndex": 3,
+        "quote": "以祈甘雨，以介我稷黍，以谷我士女。",
+        "text": {
+          "s": "以祈甘雨，以介我稷黍，以谷我士女。",
+          "t": "以祈甘雨，以介我稷黍，以穀我士女。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 3,
+        "lineIndex": 1,
+        "quote": "乃求千斯仓，乃求万斯箱，黍稷稻粱。",
+        "text": {
+          "s": "乃求千斯仓，乃求万斯箱，黍稷稻粱。",
+          "t": "乃求千斯倉，乃求萬斯箱，黍稷稻粱。"
+        }
+      },
+      {
+        "poemId": "212",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "与其黍稷，以享以祀，以介景福。",
+        "text": {
+          "s": "与其黍稷，以享以祀，以介景福。",
+          "t": "與其黍稷，以享以祀，以介景福。"
+        }
+      },
+      {
+        "poemId": "245",
+        "chapterIndex": 0,
+        "lineIndex": 5,
+        "quote": "时维后稷。",
+        "text": {
+          "s": "时维后稷。",
+          "t": "時維后稷。"
+        }
+      },
+      {
+        "poemId": "245",
+        "chapterIndex": 2,
+        "lineIndex": 3,
+        "quote": "鸟乃去矣，后稷呱矣。",
+        "text": {
+          "s": "鸟乃去矣，后稷呱矣。",
+          "t": "鳥乃去矣，后稷呱矣。"
+        }
+      },
+      {
+        "poemId": "245",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "诞后稷之穑，有相之道。",
+        "text": {
+          "s": "诞后稷之穑，有相之道。",
+          "t": "誕后稷之穡，有相之道。"
+        }
+      },
+      {
+        "poemId": "245",
+        "chapterIndex": 7,
+        "lineIndex": 3,
+        "quote": "后稷肇祀，庶无罪悔，以迄于今。",
+        "text": {
+          "s": "后稷肇祀，庶无罪悔，以迄于今。",
+          "t": "后稷肇祀，庶無罪悔，以迄于今。"
+        }
+      },
+      {
+        "poemId": "258",
+        "chapterIndex": 1,
+        "lineIndex": 3,
+        "quote": "后稷不克，上帝不临。",
+        "text": {
+          "s": "后稷不克，上帝不临。",
+          "t": "后稷不克，上帝不臨。"
+        }
+      },
+      {
+        "poemId": "275",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "思文后稷，克配彼天。",
+        "text": {
+          "s": "思文后稷，克配彼天。",
+          "t": "思文后稷，克配彼天。"
+        }
+      },
+      {
+        "poemId": "291",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "其镈斯赵，以薅荼蓼，荼蓼朽止，黍稷茂止。",
+        "text": {
+          "s": "其镈斯赵，以薅荼蓼，荼蓼朽止，黍稷茂止。",
+          "t": "其鎛斯趙，以薅荼蓼，荼蓼朽止，黍稷茂止。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "是生后稷，降之百福。",
+        "text": {
+          "s": "是生后稷，降之百福。",
+          "t": "是生后稷，降之百福。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "黍稷重穋，稙稺菽麦。",
+        "text": {
+          "s": "黍稷重穋，稙稺菽麦。",
+          "t": "黍稷重穋，稙稺菽麥。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 0,
+        "lineIndex": 6,
+        "quote": "有稷有黍，有稻有秬。",
+        "text": {
+          "s": "有稷有黍，有稻有秬。",
+          "t": "有稷有黍，有稻有秬。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "后稷之孙，实维大王。",
+        "text": {
+          "s": "后稷之孙，实维大王。",
+          "t": "后稷之孫，實維大王。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 2,
+        "lineIndex": 5,
+        "quote": "皇皇后帝，皇祖后稷。",
+        "text": {
+          "s": "皇皇后帝，皇祖后稷。",
+          "t": "皇皇后帝，皇祖后稷。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mai",
+    "category": "草",
+    "name": {
+      "t": "麥",
+      "s": "麦"
+    },
+    "pinyin": "mài",
+    "modernName": "",
+    "summary": "古代麦类谷物。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "048",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "爰采麦矣，沬之北矣，云谁之思，美孟弋矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+        "text": {
+          "s": "爰采麦矣，沬之北矣，云谁之思，美孟弋矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "t": "爰采麥矣，沬之北矣，云誰之思，美孟弋矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。"
+        }
+      },
+      {
+        "poemId": "054",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "我行其野，芃芃其麦，控于大邦，谁因谁极，大夫君子，无我有尤，百尔所思，不如我所之。",
+        "text": {
+          "s": "我行其野，芃芃其麦，控于大邦，谁因谁极，大夫君子，无我有尤，百尔所思，不如我所之。",
+          "t": "我行其野，芃芃其麥，控于大邦，誰因誰極，大夫君子，無我有尤，百爾所思，不如我所之。"
+        }
+      },
+      {
+        "poemId": "074",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "丘中有麦，彼留子国。",
+        "text": {
+          "s": "丘中有麦，彼留子国。",
+          "t": "丘中有麥，彼留子國。"
+        }
+      },
+      {
+        "poemId": "113",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "硕鼠硕鼠，无食我麦！",
+        "text": {
+          "s": "硕鼠硕鼠，无食我麦！",
+          "t": "碩鼠碩鼠，無食我麥！"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 6,
+        "lineIndex": 1,
+        "quote": "黍稷重穋，禾麻菽麦。",
+        "text": {
+          "s": "黍稷重穋，禾麻菽麦。",
+          "t": "黍稷重穋，禾麻菽麥。"
+        }
+      },
+      {
+        "poemId": "245",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "麻麦幪幪，瓜瓞唪唪。",
+        "text": {
+          "s": "麻麦幪幪，瓜瓞唪唪。",
+          "t": "麻麥幪幪，瓜瓞唪唪。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "黍稷重穋，稙稺菽麦。",
+        "text": {
+          "s": "黍稷重穋，稙稺菽麦。",
+          "t": "黍稷重穋，稙稺菽麥。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tao",
+    "category": "木",
+    "name": {
+      "t": "桃",
+      "s": "桃"
+    },
+    "pinyin": "táo",
+    "modernName": "",
+    "summary": "桃树。花、果和叶在《桃夭》中次第出现。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "006",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "桃之夭夭，灼灼其华，之子于归，宜其室家。",
+        "text": {
+          "s": "桃之夭夭，灼灼其华，之子于归，宜其室家。",
+          "t": "桃之夭夭，灼灼其華，之子于歸，宜其室家。"
+        }
+      },
+      {
+        "poemId": "006",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "桃之夭夭，有蕡其实，之子于归，宜其家室。",
+        "text": {
+          "s": "桃之夭夭，有蕡其实，之子于归，宜其家室。",
+          "t": "桃之夭夭，有蕡其實，之子于歸，宜其家室。"
+        }
+      },
+      {
+        "poemId": "006",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "桃之夭夭，其叶蓁蓁，之子于归，宜其家人。",
+        "text": {
+          "s": "桃之夭夭，其叶蓁蓁，之子于归，宜其家人。",
+          "t": "桃之夭夭，其葉蓁蓁，之子于歸，宜其家人。"
+        }
+      },
+      {
+        "poemId": "024",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "何彼秾矣，华如桃李，平王之孙，齐侯之子。",
+        "text": {
+          "s": "何彼秾矣，华如桃李，平王之孙，齐侯之子。",
+          "t": "何彼穠矣，華如桃李，平王之孫，齊侯之子。"
+        }
+      },
+      {
+        "poemId": "064",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "投我以木桃，报之以琼瑶，匪报也，永以为好也。",
+        "text": {
+          "s": "投我以木桃，报之以琼瑶，匪报也，永以为好也。",
+          "t": "投我以木桃，報之以瓊瑤，匪報也，永以為好也。"
+        }
+      },
+      {
+        "poemId": "109",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "园有桃，其实之殽。",
+        "text": {
+          "s": "园有桃，其实之殽。",
+          "t": "園有桃，其實之殽。"
+        }
+      },
+      {
+        "poemId": "256",
+        "chapterIndex": 7,
+        "lineIndex": 3,
+        "quote": "投我以桃，报之以李。",
+        "text": {
+          "s": "投我以桃，报之以李。",
+          "t": "投我以桃，報之以李。"
+        }
+      },
+      {
+        "poemId": "289",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "肇允彼桃虫，拚飞维鸟。",
+        "text": {
+          "s": "肇允彼桃虫，拚飞维鸟。",
+          "t": "肇允彼桃蟲，拚飛維鳥。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mei",
+    "category": "木",
+    "name": {
+      "t": "梅",
+      "s": "梅"
+    },
+    "pinyin": "méi",
+    "modernName": "",
+    "summary": "梅树。诗中梅实坠落可以提示时序。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "020",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "摽有梅，其实七兮，求我庶士，迨其吉兮。",
+        "text": {
+          "s": "摽有梅，其实七兮，求我庶士，迨其吉兮。",
+          "t": "摽有梅，其實七兮，求我庶士，迨其吉兮。"
+        }
+      },
+      {
+        "poemId": "020",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "摽有梅，其实三兮，求我庶士，迨其今兮。",
+        "text": {
+          "s": "摽有梅，其实三兮，求我庶士，迨其今兮。",
+          "t": "摽有梅，其實三兮，求我庶士，迨其今兮。"
+        }
+      },
+      {
+        "poemId": "020",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "摽有梅，顷筐塈之，求我庶士，迨其谓之。",
+        "text": {
+          "s": "摽有梅，顷筐塈之，求我庶士，迨其谓之。",
+          "t": "摽有梅，頃筐塈之，求我庶士，迨其謂之。"
+        }
+      },
+      {
+        "poemId": "130",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "终南何有，有条有梅。",
+        "text": {
+          "s": "终南何有，有条有梅。",
+          "t": "終南何有，有條有梅。"
+        }
+      },
+      {
+        "poemId": "141",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "墓门有梅，有鸮萃止。",
+        "text": {
+          "s": "墓门有梅，有鸮萃止。",
+          "t": "墓門有梅，有鴞萃止。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在梅。",
+        "text": {
+          "s": "鸤鸠在桑，其子在梅。",
+          "t": "鳲鳩在桑，其子在梅。"
+        }
+      },
+      {
+        "poemId": "204",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "山有嘉卉，侯栗侯梅。",
+        "text": {
+          "s": "山有嘉卉，侯栗侯梅。",
+          "t": "山有嘉卉，侯栗侯梅。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sang",
+    "category": "木",
+    "name": {
+      "t": "桑",
+      "s": "桑"
+    },
+    "pinyin": "sāng",
+    "modernName": "",
+    "summary": "桑树，可供养蚕。枝叶经常承担比兴功能。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "048",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "爰采唐矣，沬之乡矣，云谁之思，美孟姜矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+        "text": {
+          "s": "爰采唐矣，沬之乡矣，云谁之思，美孟姜矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "t": "爰采唐矣，沬之鄉矣，云誰之思，美孟姜矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。"
+        }
+      },
+      {
+        "poemId": "048",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "爰采麦矣，沬之北矣，云谁之思，美孟弋矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+        "text": {
+          "s": "爰采麦矣，沬之北矣，云谁之思，美孟弋矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "t": "爰采麥矣，沬之北矣，云誰之思，美孟弋矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。"
+        }
+      },
+      {
+        "poemId": "048",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "爰采葑矣，沬之东矣，云谁之思，美孟庸矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+        "text": {
+          "s": "爰采葑矣，沬之东矣，云谁之思，美孟庸矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "t": "爰采葑矣，沬之東矣，云誰之思，美孟庸矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。"
+        }
+      },
+      {
+        "poemId": "050",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "升彼虚矣，以望楚矣，望楚与堂，景山与京，降观于桑，卜云其吉，终然允臧。",
+        "text": {
+          "s": "升彼虚矣，以望楚矣，望楚与堂，景山与京，降观于桑，卜云其吉，终然允臧。",
+          "t": "升彼虛矣，以望楚矣，望楚與堂，景山與京，降觀於桑，卜雲其吉，終然允臧。"
+        }
+      },
+      {
+        "poemId": "050",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "灵雨既零，命彼倌人，星言夙驾，说于桑田，匪直也人，秉心塞渊，騋牝三千。",
+        "text": {
+          "s": "灵雨既零，命彼倌人，星言夙驾，说于桑田，匪直也人，秉心塞渊，騋牝三千。",
+          "t": "靈雨既零，命彼倌人，星言夙駕，說於桑田，匪直也人，秉心塞淵，騋牝三千。"
+        }
+      },
+      {
+        "poemId": "058",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "桑之未落，其叶沃若。",
+        "text": {
+          "s": "桑之未落，其叶沃若。",
+          "t": "桑之未落，其葉沃若。"
+        }
+      },
+      {
+        "poemId": "058",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "于嗟鸠兮，无食桑葚。",
+        "text": {
+          "s": "于嗟鸠兮，无食桑葚。",
+          "t": "于嗟鳩兮，無食桑葚。"
+        }
+      },
+      {
+        "poemId": "058",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "桑之落矣，其黄而陨。",
+        "text": {
+          "s": "桑之落矣，其黄而陨。",
+          "t": "桑之落矣，其黃而隕。"
+        }
+      },
+      {
+        "poemId": "076",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "将仲子兮，无逾我墙，无折我树桑。",
+        "text": {
+          "s": "将仲子兮，无逾我墙，无折我树桑。",
+          "t": "將仲子兮，無踰我牆，無折我樹桑。"
+        }
+      },
+      {
+        "poemId": "108",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "彼汾一方，言采其桑。",
+        "text": {
+          "s": "彼汾一方，言采其桑。",
+          "t": "彼汾一方，言采其桑。"
+        }
+      },
+      {
+        "poemId": "111",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "十亩之间兮，桑者闲闲兮。",
+        "text": {
+          "s": "十亩之间兮，桑者闲闲兮。",
+          "t": "十畝之間兮，桑者閑閑兮。"
+        }
+      },
+      {
+        "poemId": "111",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "十亩之外兮，桑者泄泄兮。",
+        "text": {
+          "s": "十亩之外兮，桑者泄泄兮。",
+          "t": "十畝之外兮，桑者泄泄兮。"
+        }
+      },
+      {
+        "poemId": "121",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "肃肃鸨行，集于苞桑。",
+        "text": {
+          "s": "肃肃鸨行，集于苞桑。",
+          "t": "肅肅鴇行，集于苞桑。"
+        }
+      },
+      {
+        "poemId": "126",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "阪有桑，隰有杨。",
+        "text": {
+          "s": "阪有桑，隰有杨。",
+          "t": "阪有桑，隰有楊。"
+        }
+      },
+      {
+        "poemId": "131",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "交交黄鸟，止于桑。",
+        "text": {
+          "s": "交交黄鸟，止于桑。",
+          "t": "交交黃鳥，止于桑。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子七兮。",
+        "text": {
+          "s": "鸤鸠在桑，其子七兮。",
+          "t": "鳲鳩在桑，其子七兮。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在梅。",
+        "text": {
+          "s": "鸤鸠在桑，其子在梅。",
+          "t": "鳲鳩在桑，其子在梅。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在棘。",
+        "text": {
+          "s": "鸤鸠在桑，其子在棘。",
+          "t": "鳲鳩在桑，其子在棘。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在榛。",
+        "text": {
+          "s": "鸤鸠在桑，其子在榛。",
+          "t": "鳲鳩在桑，其子在榛。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "女执懿筐，遵彼微行，爰求柔桑。",
+        "text": {
+          "s": "女执懿筐，遵彼微行，爰求柔桑。",
+          "t": "女執懿筐，遵彼微行，爰求柔桑。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "蚕月条桑，取彼斧斨。",
+        "text": {
+          "s": "蚕月条桑，取彼斧斨。",
+          "t": "蠶月條桑，取彼斧斨。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "以伐远扬，猗彼女桑。",
+        "text": {
+          "s": "以伐远扬，猗彼女桑。",
+          "t": "以伐遠揚，猗彼女桑。"
+        }
+      },
+      {
+        "poemId": "155",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "迨天之未阴雨，彻彼桑土。",
+        "text": {
+          "s": "迨天之未阴雨，彻彼桑土。",
+          "t": "迨天之未陰雨，徹彼桑土。"
+        }
+      },
+      {
+        "poemId": "156",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "蜎蜎者蠋，烝在桑野。",
+        "text": {
+          "s": "蜎蜎者蠋，烝在桑野。",
+          "t": "蜎蜎者蠋，烝在桑野。"
+        }
+      },
+      {
+        "poemId": "172",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "南山有桑，北山有杨。",
+        "text": {
+          "s": "南山有桑，北山有杨。",
+          "t": "南山有桑，北山有楊。"
+        }
+      },
+      {
+        "poemId": "187",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "黄鸟黄鸟，无集于桑，无啄我粱。",
+        "text": {
+          "s": "黄鸟黄鸟，无集于桑，无啄我粱。",
+          "t": "黃鳥黃鳥，無集於桑，無啄我粱。"
+        }
+      },
+      {
+        "poemId": "196",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "交交桑扈，率场啄粟。",
+        "text": {
+          "s": "交交桑扈，率场啄粟。",
+          "t": "交交桑扈，率場啄粟。"
+        }
+      },
+      {
+        "poemId": "197",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "维桑与梓，必恭敬止。",
+        "text": {
+          "s": "维桑与梓，必恭敬止。",
+          "t": "維桑與梓，必恭敬止。"
+        }
+      },
+      {
+        "poemId": "215",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "交交桑扈，有莺其羽。",
+        "text": {
+          "s": "交交桑扈，有莺其羽。",
+          "t": "交交桑扈，有鶯其羽。"
+        }
+      },
+      {
+        "poemId": "215",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "交交桑扈，有莺其领。",
+        "text": {
+          "s": "交交桑扈，有莺其领。",
+          "t": "交交桑扈，有鶯其領。"
+        }
+      },
+      {
+        "poemId": "228",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "隰桑有阿，其叶有难。",
+        "text": {
+          "s": "隰桑有阿，其叶有难。",
+          "t": "隰桑有阿，其葉有難。"
+        }
+      },
+      {
+        "poemId": "228",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "隰桑有阿，其叶有沃。",
+        "text": {
+          "s": "隰桑有阿，其叶有沃。",
+          "t": "隰桑有阿，其葉有沃。"
+        }
+      },
+      {
+        "poemId": "228",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "隰桑有阿，其叶有幽。",
+        "text": {
+          "s": "隰桑有阿，其叶有幽。",
+          "t": "隰桑有阿，其葉有幽。"
+        }
+      },
+      {
+        "poemId": "229",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "樵彼桑薪，卬烘于煁。",
+        "text": {
+          "s": "樵彼桑薪，卬烘于煁。",
+          "t": "樵彼桑薪，卬烘于煁。"
+        }
+      },
+      {
+        "poemId": "257",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "菀彼桑柔，其下侯旬。",
+        "text": {
+          "s": "菀彼桑柔，其下侯旬。",
+          "t": "菀彼桑柔，其下侯旬。"
+        }
+      },
+      {
+        "poemId": "299",
+        "chapterIndex": 7,
+        "lineIndex": 1,
+        "quote": "食我桑黮，怀我好音。",
+        "text": {
+          "s": "食我桑黮，怀我好音。",
+          "t": "食我桑黮，懷我好音。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "liu",
+    "category": "木",
+    "name": {
+      "t": "柳",
+      "s": "柳"
+    },
+    "pinyin": "liǔ",
+    "modernName": "",
+    "summary": "柳树。常与杨并称，但古代分类与今人用法并不完全相同。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "100",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "折柳樊圃，狂夫瞿瞿。",
+        "text": {
+          "s": "折柳樊圃，狂夫瞿瞿。",
+          "t": "折柳樊圃，狂夫瞿瞿。"
+        }
+      },
+      {
+        "poemId": "167",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "昔我往矣，杨柳依依。",
+        "text": {
+          "s": "昔我往矣，杨柳依依。",
+          "t": "昔我往矣，楊柳依依。"
+        }
+      },
+      {
+        "poemId": "197",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "菀彼柳斯，鸣蜩嘒嘒。",
+        "text": {
+          "s": "菀彼柳斯，鸣蜩嘒嘒。",
+          "t": "菀彼柳斯，鳴蜩嘒嘒。"
+        }
+      },
+      {
+        "poemId": "224",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "有菀者柳，不尚息焉？",
+        "text": {
+          "s": "有菀者柳，不尚息焉？",
+          "t": "有菀者柳，不尚息焉？"
+        }
+      },
+      {
+        "poemId": "224",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "有菀者柳，不尚愒焉？",
+        "text": {
+          "s": "有菀者柳，不尚愒焉？",
+          "t": "有菀者柳，不尚愒焉？"
+        }
+      }
+    ]
+  },
+  {
+    "id": "changdi",
+    "category": "木",
+    "name": {
+      "t": "常棣",
+      "s": "常棣"
+    },
+    "pinyin": "cháng dì",
+    "modernName": "",
+    "summary": "棣类木本。诗以花萼等形象引出兄弟亲情。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "164",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "常棣之华，鄂不韡韡。",
+        "text": {
+          "s": "常棣之华，鄂不韡韡。",
+          "t": "常棣之華，鄂不韡韡。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jimu",
+    "category": "木",
+    "name": {
+      "t": "棘",
+      "s": "棘"
+    },
+    "pinyin": "jí",
+    "modernName": "",
+    "summary": "多指酸枣或有刺灌木，也可泛称荆棘。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "032",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "凯风自南，吹彼棘心；",
+        "text": {
+          "s": "凯风自南，吹彼棘心；",
+          "t": "凱風自南，吹彼棘心；"
+        }
+      },
+      {
+        "poemId": "032",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "棘心夭夭，母氏劬劳。",
+        "text": {
+          "s": "棘心夭夭，母氏劬劳。",
+          "t": "棘心夭夭，母氏劬勞。"
+        }
+      },
+      {
+        "poemId": "032",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "凯风自南，吹彼棘薪；",
+        "text": {
+          "s": "凯风自南，吹彼棘薪；",
+          "t": "凱風自南，吹彼棘薪；"
+        }
+      },
+      {
+        "poemId": "109",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "园有棘，其实之食。",
+        "text": {
+          "s": "园有棘，其实之食。",
+          "t": "園有棘，其實之食。"
+        }
+      },
+      {
+        "poemId": "121",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "肃肃鸨翼，集于苞棘。",
+        "text": {
+          "s": "肃肃鸨翼，集于苞棘。",
+          "t": "肅肅鴇翼，集于苞棘。"
+        }
+      },
+      {
+        "poemId": "124",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "葛生蒙棘，蔹蔓于域。",
+        "text": {
+          "s": "葛生蒙棘，蔹蔓于域。",
+          "t": "葛生蒙棘，蘞蔓于域。"
+        }
+      },
+      {
+        "poemId": "131",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "交交黄鸟，止于棘。",
+        "text": {
+          "s": "交交黄鸟，止于棘。",
+          "t": "交交黃鳥，止于棘。"
+        }
+      },
+      {
+        "poemId": "141",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "墓门有棘，斧以斯之。",
+        "text": {
+          "s": "墓门有棘，斧以斯之。",
+          "t": "墓門有棘，斧以斯之。"
+        }
+      },
+      {
+        "poemId": "147",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "庶见素冠兮，棘人栾栾兮，劳心慱慱兮。",
+        "text": {
+          "s": "庶见素冠兮，棘人栾栾兮，劳心慱慱兮。",
+          "t": "庶見素冠兮，棘人欒欒兮，勞心慱慱兮。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在棘。",
+        "text": {
+          "s": "鸤鸠在桑，其子在棘。",
+          "t": "鳲鳩在桑，其子在棘。"
+        }
+      },
+      {
+        "poemId": "167",
+        "chapterIndex": 4,
+        "lineIndex": 3,
+        "quote": "岂不日戒，𤞤狁孔棘！",
+        "text": {
+          "s": "岂不日戒，𤞤狁孔棘！",
+          "t": "豈不日戒，玁狁孔棘！"
+        }
+      },
+      {
+        "poemId": "168",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "王事多难，维其棘矣。",
+        "text": {
+          "s": "王事多难，维其棘矣。",
+          "t": "王事多難，維其棘矣。"
+        }
+      },
+      {
+        "poemId": "174",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "湛湛露斯，在彼杞棘。",
+        "text": {
+          "s": "湛湛露斯，在彼杞棘。",
+          "t": "湛湛露斯，在彼杞棘。"
+        }
+      },
+      {
+        "poemId": "189",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "如跂斯翼，如矢斯棘。",
+        "text": {
+          "s": "如跂斯翼，如矢斯棘。",
+          "t": "如跂斯翼，如矢斯棘。"
+        }
+      },
+      {
+        "poemId": "194",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "维曰于仕，孔棘且殆。",
+        "text": {
+          "s": "维曰于仕，孔棘且殆。",
+          "t": "維曰于仕，孔棘且殆。"
+        }
+      },
+      {
+        "poemId": "203",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "有饛簋飧，有捄棘匕。",
+        "text": {
+          "s": "有饛簋飧，有捄棘匕。",
+          "t": "有饛簋飧，有捄棘匕。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "楚楚者茨，言抽其棘。",
+        "text": {
+          "s": "楚楚者茨，言抽其棘。",
+          "t": "楚楚者茨，言抽其棘。"
+        }
+      },
+      {
+        "poemId": "219",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "营营青蝇，止于棘。",
+        "text": {
+          "s": "营营青蝇，止于棘。",
+          "t": "營營青蠅，止于棘。"
+        }
+      },
+      {
+        "poemId": "244",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "匪棘其欲，遹追来孝。",
+        "text": {
+          "s": "匪棘其欲，遹追来孝。",
+          "t": "匪棘其欲，遹追來孝。"
+        }
+      },
+      {
+        "poemId": "256",
+        "chapterIndex": 11,
+        "lineIndex": 4,
+        "quote": "回遹其德，俾民大棘。",
+        "text": {
+          "s": "回遹其德，俾民大棘。",
+          "t": "回遹其德，俾民大棘。"
+        }
+      },
+      {
+        "poemId": "257",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "多我觏痻，孔棘我圉。",
+        "text": {
+          "s": "多我觏痻，孔棘我圉。",
+          "t": "多我覯痻，孔棘我圉。"
+        }
+      },
+      {
+        "poemId": "262",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "匪疚匪棘，王国来极。",
+        "text": {
+          "s": "匪疚匪棘，王国来极。",
+          "t": "匪疚匪棘，王國來極。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "baimu",
+    "category": "木",
+    "name": {
+      "t": "柏",
+      "s": "柏"
+    },
+    "pinyin": "bǎi",
+    "modernName": "",
+    "summary": "柏类常绿乔木，也作为舟材入诗。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "026",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "泛彼柏舟，亦泛其流。",
+        "text": {
+          "s": "泛彼柏舟，亦泛其流。",
+          "t": "汎彼柏舟，亦汎其流。"
+        }
+      },
+      {
+        "poemId": "045",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "泛彼柏舟，在彼中河，髧彼两髦，实维我仪，之死矢靡它，母也天只，不谅人只。",
+        "text": {
+          "s": "泛彼柏舟，在彼中河，髧彼两髦，实维我仪，之死矢靡它，母也天只，不谅人只。",
+          "t": "汎彼柏舟，在彼中河，髧彼兩髦，實維我儀，之死矢靡它，母也天只，不諒人只。"
+        }
+      },
+      {
+        "poemId": "045",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "泛彼柏舟，在彼河侧，髧彼两髦，实维我特，之死矢靡慝，母也天只，不谅人只。",
+        "text": {
+          "s": "泛彼柏舟，在彼河侧，髧彼两髦，实维我特，之死矢靡慝，母也天只，不谅人只。",
+          "t": "汎彼柏舟，在彼河側，髧彼兩髦，實維我特，之死矢靡慝，母也天只，不諒人只。"
+        }
+      },
+      {
+        "poemId": "166",
+        "chapterIndex": 5,
+        "lineIndex": 2,
+        "quote": "如松柏之茂，无不尔或承。",
+        "text": {
+          "s": "如松柏之茂，无不尔或承。",
+          "t": "如松柏之茂，無不爾或承。"
+        }
+      },
+      {
+        "poemId": "217",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "茑与女萝，施于松柏。",
+        "text": {
+          "s": "茑与女萝，施于松柏。",
+          "t": "蔦與女蘿，施于松柏。"
+        }
+      },
+      {
+        "poemId": "241",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "帝省其山，柞棫斯拔，松柏斯兑。",
+        "text": {
+          "s": "帝省其山，柞棫斯拔，松柏斯兑。",
+          "t": "帝省其山，柞棫斯拔，松柏斯兌。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 7,
+        "lineIndex": 0,
+        "quote": "徂来之松，新甫之柏。",
+        "text": {
+          "s": "徂来之松，新甫之柏。",
+          "t": "徂來之松，新甫之柏。"
+        }
+      },
+      {
+        "poemId": "305",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "陟彼景山，松柏丸丸。",
+        "text": {
+          "s": "陟彼景山，松柏丸丸。",
+          "t": "陟彼景山，松柏丸丸。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "song",
+    "category": "木",
+    "name": {
+      "t": "松",
+      "s": "松"
+    },
+    "pinyin": "sōng",
+    "modernName": "",
+    "summary": "常绿乔木，诗中有与柏并举的用例。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "059",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "淇水滺滺，桧楫松舟，驾言出游，以写我忧。",
+        "text": {
+          "s": "淇水滺滺，桧楫松舟，驾言出游，以写我忧。",
+          "t": "淇水滺滺，檜楫松舟，駕言出遊，以寫我憂。"
+        }
+      },
+      {
+        "poemId": "084",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "山有桥松，隰有游龙。",
+        "text": {
+          "s": "山有桥松，隰有游龙。",
+          "t": "山有橋松，隰有游龍。"
+        }
+      },
+      {
+        "poemId": "166",
+        "chapterIndex": 5,
+        "lineIndex": 2,
+        "quote": "如松柏之茂，无不尔或承。",
+        "text": {
+          "s": "如松柏之茂，无不尔或承。",
+          "t": "如松柏之茂，無不爾或承。"
+        }
+      },
+      {
+        "poemId": "189",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "如竹苞矣，如松茂矣。",
+        "text": {
+          "s": "如竹苞矣，如松茂矣。",
+          "t": "如竹苞矣，如松茂矣。"
+        }
+      },
+      {
+        "poemId": "217",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "茑与女萝，施于松柏。",
+        "text": {
+          "s": "茑与女萝，施于松柏。",
+          "t": "蔦與女蘿，施于松柏。"
+        }
+      },
+      {
+        "poemId": "217",
+        "chapterIndex": 1,
+        "lineIndex": 4,
+        "quote": "茑与女萝，施于松上。",
+        "text": {
+          "s": "茑与女萝，施于松上。",
+          "t": "蔦與女蘿，施于松上。"
+        }
+      },
+      {
+        "poemId": "241",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "帝省其山，柞棫斯拔，松柏斯兑。",
+        "text": {
+          "s": "帝省其山，柞棫斯拔，松柏斯兑。",
+          "t": "帝省其山，柞棫斯拔，松柏斯兌。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 7,
+        "lineIndex": 0,
+        "quote": "徂来之松，新甫之柏。",
+        "text": {
+          "s": "徂来之松，新甫之柏。",
+          "t": "徂來之松，新甫之柏。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 7,
+        "lineIndex": 2,
+        "quote": "松桷有舄，路寝孔硕。",
+        "text": {
+          "s": "松桷有舄，路寝孔硕。",
+          "t": "松桷有舄，路寢孔碩。"
+        }
+      },
+      {
+        "poemId": "305",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "陟彼景山，松柏丸丸。",
+        "text": {
+          "s": "陟彼景山，松柏丸丸。",
+          "t": "陟彼景山，松柏丸丸。"
+        }
+      },
+      {
+        "poemId": "305",
+        "chapterIndex": 5,
+        "lineIndex": 2,
+        "quote": "松桷有梴，旅楹有闲，寝成孔安。",
+        "text": {
+          "s": "松桷有梴，旅楹有闲，寝成孔安。",
+          "t": "松桷有梴，旅楹有閒，寢成孔安。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pu",
+    "category": "木",
+    "name": {
+      "t": "樸",
+      "s": "朴"
+    },
+    "pinyin": "pǔ",
+    "modernName": "",
+    "summary": "木属名称，诗中常与棫并举。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "023",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "林有朴樕，野有死鹿，白茅纯束，有女如玉。",
+        "text": {
+          "s": "林有朴樕，野有死鹿，白茅纯束，有女如玉。",
+          "t": "林有樸樕，野有死鹿，白茅純束，有女如玉。"
+        }
+      },
+      {
+        "poemId": "238",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "芃芃棫朴，薪之槱之。",
+        "text": {
+          "s": "芃芃棫朴，薪之槱之。",
+          "t": "芃芃棫樸，薪之槱之。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yan",
+    "category": "鸟",
+    "name": {
+      "t": "燕燕",
+      "s": "燕燕"
+    },
+    "pinyin": "yàn yàn",
+    "modernName": "",
+    "summary": "燕子飞翔的意象。使用连写以区别宴饮义的燕。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "028",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "燕燕于飞，差池其羽，之子于归，远送于野，瞻望弗及，泣涕如雨。",
+        "text": {
+          "s": "燕燕于飞，差池其羽，之子于归，远送于野，瞻望弗及，泣涕如雨。",
+          "t": "燕燕于飛，差池其羽，之子于歸，遠送于野，瞻望弗及，泣涕如雨。"
+        }
+      },
+      {
+        "poemId": "028",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "燕燕于飞，颉之颃之，之子于归，远于将之，瞻望弗及，伫立以泣。",
+        "text": {
+          "s": "燕燕于飞，颉之颃之，之子于归，远于将之，瞻望弗及，伫立以泣。",
+          "t": "燕燕于飛，頡之頏之，之子于歸，遠于將之，瞻望弗及，佇立以泣。"
+        }
+      },
+      {
+        "poemId": "028",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "燕燕于飞，下上其音，之子于归，远送于南，瞻望弗及，实劳我心。",
+        "text": {
+          "s": "燕燕于飞，下上其音，之子于归，远送于南，瞻望弗及，实劳我心。",
+          "t": "燕燕于飛，下上其音，之子于歸，遠送于南，瞻望弗及，實勞我心。"
+        }
+      },
+      {
+        "poemId": "205",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "或燕燕居息，或尽瘁事国；",
+        "text": {
+          "s": "或燕燕居息，或尽瘁事国；",
+          "t": "或燕燕居息，或盡瘁事國；"
+        }
+      }
+    ]
+  },
+  {
+    "id": "huangniao",
+    "category": "鸟",
+    "name": {
+      "t": "黃鳥",
+      "s": "黄鸟"
+    },
+    "pinyin": "huáng niǎo",
+    "modernName": "",
+    "summary": "黄色羽衣的鸟，古代注家对具体物种有不同理解。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "002",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "葛之覃兮，施于中谷，维叶萋萋，黄鸟于飞，集于灌木，其鸣喈喈。",
+        "text": {
+          "s": "葛之覃兮，施于中谷，维叶萋萋，黄鸟于飞，集于灌木，其鸣喈喈。",
+          "t": "葛之覃兮，施于中谷，維葉萋萋，黃鳥于飛，集于灌木，其鳴喈喈。"
+        }
+      },
+      {
+        "poemId": "032",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "𪾢睆黄鸟，载好其音；",
+        "text": {
+          "s": "𪾢睆黄鸟，载好其音；",
+          "t": "睍睆黃鳥，載好其音；"
+        }
+      },
+      {
+        "poemId": "131",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "交交黄鸟，止于棘。",
+        "text": {
+          "s": "交交黄鸟，止于棘。",
+          "t": "交交黃鳥，止于棘。"
+        }
+      },
+      {
+        "poemId": "131",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "交交黄鸟，止于桑。",
+        "text": {
+          "s": "交交黄鸟，止于桑。",
+          "t": "交交黃鳥，止于桑。"
+        }
+      },
+      {
+        "poemId": "131",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "交交黄鸟，止于楚。",
+        "text": {
+          "s": "交交黄鸟，止于楚。",
+          "t": "交交黃鳥，止于楚。"
+        }
+      },
+      {
+        "poemId": "187",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "黄鸟黄鸟，无集于榖，无啄我粟。",
+        "text": {
+          "s": "黄鸟黄鸟，无集于榖，无啄我粟。",
+          "t": "黃鳥黃鳥，無集於榖，無啄我粟。"
+        }
+      },
+      {
+        "poemId": "187",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "黄鸟黄鸟，无集于桑，无啄我粱。",
+        "text": {
+          "s": "黄鸟黄鸟，无集于桑，无啄我粱。",
+          "t": "黃鳥黃鳥，無集於桑，無啄我粱。"
+        }
+      },
+      {
+        "poemId": "187",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "黄鸟黄鸟，无集于栩，无啄我黍。",
+        "text": {
+          "s": "黄鸟黄鸟，无集于栩，无啄我黍。",
+          "t": "黃鳥黃鳥，無集於栩，無啄我黍。"
+        }
+      },
+      {
+        "poemId": "230",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "緜蛮黄鸟，止于丘阿。",
+        "text": {
+          "s": "緜蛮黄鸟，止于丘阿。",
+          "t": "緜蠻黃鳥，止于丘阿。"
+        }
+      },
+      {
+        "poemId": "230",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "緜蛮黄鸟，止于丘隅。",
+        "text": {
+          "s": "緜蛮黄鸟，止于丘隅。",
+          "t": "緜蠻黃鳥，止于丘隅。"
+        }
+      },
+      {
+        "poemId": "230",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "緜蛮黄鸟，止于丘侧。",
+        "text": {
+          "s": "緜蛮黄鸟，止于丘侧。",
+          "t": "緜蠻黃鳥，止于丘側。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mingji",
+    "category": "鸟",
+    "name": {
+      "t": "雞鳴",
+      "s": "鸡鸣"
+    },
+    "pinyin": "jī míng",
+    "modernName": "",
+    "summary": "鸡的鸣叫，常作天将明的时间信号。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "082",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "女曰鸡鸣，士曰昧旦。",
+        "text": {
+          "s": "女曰鸡鸣，士曰昧旦。",
+          "t": "女曰鷄鳴，士曰昧旦。"
+        }
+      },
+      {
+        "poemId": "090",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "风雨凄凄，鸡鸣喈喈。",
+        "text": {
+          "s": "风雨凄凄，鸡鸣喈喈。",
+          "t": "風雨淒淒，雞鳴喈喈。"
+        }
+      },
+      {
+        "poemId": "090",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "风雨潇潇，鸡鸣胶胶。",
+        "text": {
+          "s": "风雨潇潇，鸡鸣胶胶。",
+          "t": "風雨瀟瀟，雞鳴膠膠。"
+        }
+      },
+      {
+        "poemId": "090",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "风雨如晦，鸡鸣不已。",
+        "text": {
+          "s": "风雨如晦，鸡鸣不已。",
+          "t": "風雨如晦，雞鳴不已。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "que",
+    "category": "鸟",
+    "name": {
+      "t": "鵲",
+      "s": "鹊"
+    },
+    "pinyin": "què",
+    "modernName": "",
+    "summary": "鹊类鸟。雀、鹊在古书中不宜一概等同。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "012",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "维鹊有巢，维鸠居之，之子于归，百两御之。",
+        "text": {
+          "s": "维鹊有巢，维鸠居之，之子于归，百两御之。",
+          "t": "維鵲有巢，維鳩居之，之子于歸，百兩御之。"
+        }
+      },
+      {
+        "poemId": "012",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "维鹊有巢，维鸠方之，之子于归，百两将之。",
+        "text": {
+          "s": "维鹊有巢，维鸠方之，之子于归，百两将之。",
+          "t": "維鵲有巢，維鳩方之，之子于歸，百兩將之。"
+        }
+      },
+      {
+        "poemId": "012",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "维鹊有巢，维鸠盈之，之子于归，百两成之。",
+        "text": {
+          "s": "维鹊有巢，维鸠盈之，之子于归，百两成之。",
+          "t": "維鵲有巢，維鳩盈之，之子于歸，百兩成之。"
+        }
+      },
+      {
+        "poemId": "049",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "鹑之奔奔，鹊之彊彊，人之无良，我以为兄。",
+        "text": {
+          "s": "鹑之奔奔，鹊之彊彊，人之无良，我以为兄。",
+          "t": "鶉之奔奔，鵲之彊彊，人之無良，我以為兄。"
+        }
+      },
+      {
+        "poemId": "049",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "鹊之彊彊，鹑之奔奔，人之无良，我以为君。",
+        "text": {
+          "s": "鹊之彊彊，鹑之奔奔，人之无良，我以为君。",
+          "t": "鵲之彊彊，鶉之奔奔，人之無良，我以為君。"
+        }
+      },
+      {
+        "poemId": "142",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "防有鹊巢，邛有旨苕。",
+        "text": {
+          "s": "防有鹊巢，邛有旨苕。",
+          "t": "防有鵲巢，邛有旨苕。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hongyan",
+    "category": "鸟",
+    "name": {
+      "t": "鴻雁",
+      "s": "鸿雁"
+    },
+    "pinyin": "hóng yàn",
+    "modernName": "",
+    "summary": "大雁类候鸟，在诗中常用飞鸣起兴。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "181",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "鸿鴈于飞，肃肃其羽。",
+        "text": {
+          "s": "鸿鴈于飞，肃肃其羽。",
+          "t": "鴻鴈于飛，肅肅其羽。"
+        }
+      },
+      {
+        "poemId": "181",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "鸿鴈于飞，集于中泽。",
+        "text": {
+          "s": "鸿鴈于飞，集于中泽。",
+          "t": "鴻鴈于飛，集于中澤。"
+        }
+      },
+      {
+        "poemId": "181",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "鸿鴈于飞，哀鸣嗸嗸。",
+        "text": {
+          "s": "鸿鴈于飞，哀鸣嗸嗸。",
+          "t": "鴻鴈于飛，哀鳴嗸嗸。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shi",
+    "category": "鸟",
+    "name": {
+      "t": "鳲鳩",
+      "s": "鸤鸠"
+    },
+    "pinyin": "shī jiū",
+    "modernName": "",
+    "summary": "传统多视为布谷一类，具体比附随注家而不同。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "152",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子七兮。",
+        "text": {
+          "s": "鸤鸠在桑，其子七兮。",
+          "t": "鳲鳩在桑，其子七兮。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在梅。",
+        "text": {
+          "s": "鸤鸠在桑，其子在梅。",
+          "t": "鳲鳩在桑，其子在梅。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在棘。",
+        "text": {
+          "s": "鸤鸠在桑，其子在棘。",
+          "t": "鳲鳩在桑，其子在棘。"
+        }
+      },
+      {
+        "poemId": "152",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "鸤鸠在桑，其子在榛。",
+        "text": {
+          "s": "鸤鸠在桑，其子在榛。",
+          "t": "鳲鳩在桑，其子在榛。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lu",
+    "category": "兽",
+    "name": {
+      "t": "鹿",
+      "s": "鹿"
+    },
+    "pinyin": "lù",
+    "modernName": "",
+    "summary": "鹿类。在《鹿鸣》中以呼伴、同食引出待客的主题。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "023",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "林有朴樕，野有死鹿，白茅纯束，有女如玉。",
+        "text": {
+          "s": "林有朴樕，野有死鹿，白茅纯束，有女如玉。",
+          "t": "林有樸樕，野有死鹿，白茅純束，有女如玉。"
+        }
+      },
+      {
+        "poemId": "156",
+        "chapterIndex": 1,
+        "lineIndex": 4,
+        "quote": "町畽鹿场，熠燿宵行。",
+        "text": {
+          "s": "町畽鹿场，熠燿宵行。",
+          "t": "町畽鹿場，熠燿宵行。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "呦呦鹿鸣，食野之苹。",
+        "text": {
+          "s": "呦呦鹿鸣，食野之苹。",
+          "t": "呦呦鹿鳴，食野之苹。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "呦呦鹿鸣，食野之蒿。",
+        "text": {
+          "s": "呦呦鹿鸣，食野之蒿。",
+          "t": "呦呦鹿鳴，食野之蒿。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "呦呦鹿鸣，食野之芩。",
+        "text": {
+          "s": "呦呦鹿鸣，食野之芩。",
+          "t": "呦呦鹿鳴，食野之芩。"
+        }
+      },
+      {
+        "poemId": "180",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "兽之所同，麀鹿麌麌。",
+        "text": {
+          "s": "兽之所同，麀鹿麌麌。",
+          "t": "獸之所同，麀鹿麌麌。"
+        }
+      },
+      {
+        "poemId": "197",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "鹿斯之奔，维足伎伎。",
+        "text": {
+          "s": "鹿斯之奔，维足伎伎。",
+          "t": "鹿斯之奔，維足伎伎。"
+        }
+      },
+      {
+        "poemId": "242",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "王在灵囿，麀鹿攸伏。",
+        "text": {
+          "s": "王在灵囿，麀鹿攸伏。",
+          "t": "王在靈囿，麀鹿攸伏。"
+        }
+      },
+      {
+        "poemId": "242",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "麀鹿濯濯，白鸟翯翯。",
+        "text": {
+          "s": "麀鹿濯濯，白鸟翯翯。",
+          "t": "麀鹿濯濯，白鳥翯翯。"
+        }
+      },
+      {
+        "poemId": "257",
+        "chapterIndex": 8,
+        "lineIndex": 0,
+        "quote": "瞻彼中林，甡甡其鹿。",
+        "text": {
+          "s": "瞻彼中林，甡甡其鹿。",
+          "t": "瞻彼中林，甡甡其鹿。"
+        }
+      },
+      {
+        "poemId": "261",
+        "chapterIndex": 4,
+        "lineIndex": 3,
+        "quote": "鲂𫚈甫甫，麀鹿噳噳。",
+        "text": {
+          "s": "鲂𫚈甫甫，麀鹿噳噳。",
+          "t": "魴鱮甫甫，麀鹿噳噳。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hu",
+    "category": "兽",
+    "name": {
+      "t": "狐",
+      "s": "狐"
+    },
+    "pinyin": "hú",
+    "modernName": "",
+    "summary": "狐狸。古诗中既见孤狐，也有人穿狐裘。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "037",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "狐裘蒙戎，匪车不东，叔兮伯兮，靡所与同。",
+        "text": {
+          "s": "狐裘蒙戎，匪车不东，叔兮伯兮，靡所与同。",
+          "t": "狐裘蒙戎，匪車不東，叔兮伯兮，靡所與同。"
+        }
+      },
+      {
+        "poemId": "041",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "莫赤匪狐，莫黑匪乌，惠而好我，携手同车，其虚其邪，既亟只且。",
+        "text": {
+          "s": "莫赤匪狐，莫黑匪乌，惠而好我，携手同车，其虚其邪，既亟只且。",
+          "t": "莫赤匪狐，莫黑匪烏，惠而好我，攜手同車，其虛其邪，既亟只且。"
+        }
+      },
+      {
+        "poemId": "063",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "有狐绥绥，在彼淇梁，心之忧矣，之子无裳。",
+        "text": {
+          "s": "有狐绥绥，在彼淇梁，心之忧矣，之子无裳。",
+          "t": "有狐綏綏，在彼淇梁，心之憂矣，之子無裳。"
+        }
+      },
+      {
+        "poemId": "063",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "有狐绥绥，在彼淇厉，心之忧矣，之子无带。",
+        "text": {
+          "s": "有狐绥绥，在彼淇厉，心之忧矣，之子无带。",
+          "t": "有狐綏綏，在彼淇厲，心之憂矣，之子無帶。"
+        }
+      },
+      {
+        "poemId": "063",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "有狐绥绥，在彼淇侧，心之忧矣，之子无服。",
+        "text": {
+          "s": "有狐绥绥，在彼淇侧，心之忧矣，之子无服。",
+          "t": "有狐綏綏，在彼淇側，心之憂矣，之子無服。"
+        }
+      },
+      {
+        "poemId": "101",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "南山崔崔，雄狐绥绥。",
+        "text": {
+          "s": "南山崔崔，雄狐绥绥。",
+          "t": "南山崔崔，雄狐綏綏。"
+        }
+      },
+      {
+        "poemId": "130",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "君子至止，锦衣狐裘。",
+        "text": {
+          "s": "君子至止，锦衣狐裘。",
+          "t": "君子至止，錦衣狐裘。"
+        }
+      },
+      {
+        "poemId": "146",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "羔裘逍遥，狐裘以朝。",
+        "text": {
+          "s": "羔裘逍遥，狐裘以朝。",
+          "t": "羔裘逍遙，狐裘以朝。"
+        }
+      },
+      {
+        "poemId": "146",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "羔裘翱翔，狐裘在堂。",
+        "text": {
+          "s": "羔裘翱翔，狐裘在堂。",
+          "t": "羔裘翱翔，狐裘在堂。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 3,
+        "lineIndex": 1,
+        "quote": "一之日于貉，取彼狐貍，为公子裘。",
+        "text": {
+          "s": "一之日于貉，取彼狐貍，为公子裘。",
+          "t": "一之日於貉，取彼狐貍，為公子裘。"
+        }
+      },
+      {
+        "poemId": "225",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "彼都人士，狐裘黄黄。",
+        "text": {
+          "s": "彼都人士，狐裘黄黄。",
+          "t": "彼都人士，狐裘黃黃。"
+        }
+      },
+      {
+        "poemId": "234",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "有芃者狐，率彼幽草。",
+        "text": {
+          "s": "有芃者狐，率彼幽草。",
+          "t": "有芃者狐，率彼幽草。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tu",
+    "category": "兽",
+    "name": {
+      "t": "兔",
+      "s": "兔"
+    },
+    "pinyin": "tù",
+    "modernName": "",
+    "summary": "野兔，常与狩猎及捕兔网相联系。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "007",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "肃肃兔罝，椓之丁丁，赳赳武夫，公侯干城。",
+        "text": {
+          "s": "肃肃兔罝，椓之丁丁，赳赳武夫，公侯干城。",
+          "t": "肅肅兔罝，椓之丁丁，赳赳武夫，公侯干城。"
+        }
+      },
+      {
+        "poemId": "007",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "肃肃兔罝，施于中逵，赳赳武夫，公侯好仇。",
+        "text": {
+          "s": "肃肃兔罝，施于中逵，赳赳武夫，公侯好仇。",
+          "t": "肅肅兔罝，施于中逵，赳赳武夫，公侯好仇。"
+        }
+      },
+      {
+        "poemId": "007",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "肃肃兔罝，施于中林，赳赳武夫，公侯腹心。",
+        "text": {
+          "s": "肃肃兔罝，施于中林，赳赳武夫，公侯腹心。",
+          "t": "肅肅兔罝，施于中林，赳赳武夫，公侯腹心。"
+        }
+      },
+      {
+        "poemId": "070",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "有兔爰爰，雉离于罗。",
+        "text": {
+          "s": "有兔爰爰，雉离于罗。",
+          "t": "有兔爰爰，雉離于羅。"
+        }
+      },
+      {
+        "poemId": "070",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "有兔爰爰，雉离于罦。",
+        "text": {
+          "s": "有兔爰爰，雉离于罦。",
+          "t": "有兔爰爰，雉離于罦。"
+        }
+      },
+      {
+        "poemId": "070",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "有兔爰爰，雉离于罿。",
+        "text": {
+          "s": "有兔爰爰，雉离于罿。",
+          "t": "有兔爰爰，雉離于罿。"
+        }
+      },
+      {
+        "poemId": "197",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "相彼投兔，尚或先之。",
+        "text": {
+          "s": "相彼投兔，尚或先之。",
+          "t": "相彼投兔，尚或先之。"
+        }
+      },
+      {
+        "poemId": "198",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "跃跃毚兔，遇犬获之。",
+        "text": {
+          "s": "跃跃毚兔，遇犬获之。",
+          "t": "躍躍毚兔，遇犬獲之。"
+        }
+      },
+      {
+        "poemId": "231",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "有兔斯首，炮之燔之。",
+        "text": {
+          "s": "有兔斯首，炮之燔之。",
+          "t": "有兔斯首，炮之燔之。"
+        }
+      },
+      {
+        "poemId": "231",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "有兔斯首，燔之炙之。",
+        "text": {
+          "s": "有兔斯首，燔之炙之。",
+          "t": "有兔斯首，燔之炙之。"
+        }
+      },
+      {
+        "poemId": "231",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "有兔斯首，燔之炮之。",
+        "text": {
+          "s": "有兔斯首，燔之炮之。",
+          "t": "有兔斯首，燔之炮之。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mashou",
+    "category": "兽",
+    "name": {
+      "t": "馬",
+      "s": "马"
+    },
+    "pinyin": "mǎ",
+    "modernName": "",
+    "summary": "古代乘骑和驾车所用牲畜。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "003",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "陟彼崔嵬，我马虺𬯎，我姑酌彼金罍，维以不永怀。",
+        "text": {
+          "s": "陟彼崔嵬，我马虺𬯎，我姑酌彼金罍，维以不永怀。",
+          "t": "陟彼崔嵬，我馬虺隤，我姑酌彼金罍，維以不永懷。"
+        }
+      },
+      {
+        "poemId": "003",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "陟彼高冈，我马玄黄，我姑酌彼兕觥，维以不永伤。",
+        "text": {
+          "s": "陟彼高冈，我马玄黄，我姑酌彼兕觥，维以不永伤。",
+          "t": "陟彼高岡，我馬玄黃，我姑酌彼兕觥，維以不永傷。"
+        }
+      },
+      {
+        "poemId": "003",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "陟彼砠矣，我马瘏矣，我仆痡矣，云何吁矣。",
+        "text": {
+          "s": "陟彼砠矣，我马瘏矣，我仆痡矣，云何吁矣。",
+          "t": "陟彼砠矣，我馬瘏矣，我僕痡矣，云何吁矣。"
+        }
+      },
+      {
+        "poemId": "009",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "翘翘错薪，言刈其楚，之子于归，言秣其马，汉之广矣，不可泳思，江之永矣，不可方思。",
+        "text": {
+          "s": "翘翘错薪，言刈其楚，之子于归，言秣其马，汉之广矣，不可泳思，江之永矣，不可方思。",
+          "t": "翹翹錯薪，言刈其楚，之子于歸，言秣其馬，漢之廣矣，不可泳思，江之永矣，不可方思。"
+        }
+      },
+      {
+        "poemId": "031",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "爰居爰处，爰丧其马，于以求之，于林之下。",
+        "text": {
+          "s": "爰居爰处，爰丧其马，于以求之，于林之下。",
+          "t": "爰居爰處，爰喪其馬，于以求之，于林之下。"
+        }
+      },
+      {
+        "poemId": "053",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "孑孑干旄，在浚之郊，素丝纰之，良马四之，彼姝者子，何以畀之。",
+        "text": {
+          "s": "孑孑干旄，在浚之郊，素丝纰之，良马四之，彼姝者子，何以畀之。",
+          "t": "孑孑干旄，在浚之郊，素絲紕之，良馬四之，彼姝者子，何以畀之。"
+        }
+      },
+      {
+        "poemId": "053",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "孑孑干旟，在浚之都，素丝组之，良马五之，彼姝者子，何以予之。",
+        "text": {
+          "s": "孑孑干旟，在浚之都，素丝组之，良马五之，彼姝者子，何以予之。",
+          "t": "孑孑干旟，在浚之都，素絲組之，良馬五之，彼姝者子，何以予之。"
+        }
+      },
+      {
+        "poemId": "053",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "孑孑干旌，在浚之城，素丝祝之，良马六之，彼姝者子，何以告之。",
+        "text": {
+          "s": "孑孑干旌，在浚之城，素丝祝之，良马六之，彼姝者子，何以告之。",
+          "t": "孑孑干旌，在浚之城，素絲祝之，良馬六之，彼姝者子，何以告之。"
+        }
+      },
+      {
+        "poemId": "054",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "载驰载驱，归唁衞侯，驱马悠悠，言至于漕，大夫跋涉，我心则忧。",
+        "text": {
+          "s": "载驰载驱，归唁衞侯，驱马悠悠，言至于漕，大夫跋涉，我心则忧。",
+          "t": "載馳載驅，歸唁衞侯，驅馬悠悠，言至于漕，大夫跋涉，我心則憂。"
+        }
+      },
+      {
+        "poemId": "077",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "叔适野，巷无服马。",
+        "text": {
+          "s": "叔适野，巷无服马。",
+          "t": "叔適野，巷無服馬。"
+        }
+      },
+      {
+        "poemId": "077",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "岂无服马，不如叔也。",
+        "text": {
+          "s": "岂无服马，不如叔也。",
+          "t": "豈無服馬，不如叔也。"
+        }
+      },
+      {
+        "poemId": "078",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "大叔于田，乘乘马。",
+        "text": {
+          "s": "大叔于田，乘乘马。",
+          "t": "大叔于田，乘乘馬。"
+        }
+      },
+      {
+        "poemId": "078",
+        "chapterIndex": 2,
+        "lineIndex": 3,
+        "quote": "叔马慢忌，叔发罕忌，抑释掤忌，抑鬯弓忌。",
+        "text": {
+          "s": "叔马慢忌，叔发罕忌，抑释掤忌，抑鬯弓忌。",
+          "t": "叔馬慢忌，叔發罕忌，抑釋掤忌，抑鬯弓忌。"
+        }
+      },
+      {
+        "poemId": "115",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "子有车马，弗驰弗驱。",
+        "text": {
+          "s": "子有车马，弗驰弗驱。",
+          "t": "子有車馬，弗馳弗驅。"
+        }
+      },
+      {
+        "poemId": "126",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "有车邻邻，有马白颠。",
+        "text": {
+          "s": "有车邻邻，有马白颠。",
+          "t": "有車鄰鄰，有馬白顛。"
+        }
+      },
+      {
+        "poemId": "127",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "游于北园，四马既闲。",
+        "text": {
+          "s": "游于北园，四马既闲。",
+          "t": "遊于北園，四馬既閑。"
+        }
+      },
+      {
+        "poemId": "144",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "驾我乘马，说于株野。",
+        "text": {
+          "s": "驾我乘马，说于株野。",
+          "t": "駕我乘馬，說于株野。"
+        }
+      },
+      {
+        "poemId": "156",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "之子于归，皇驳其马。",
+        "text": {
+          "s": "之子于归，皇驳其马。",
+          "t": "之子于歸，皇駁其馬。"
+        }
+      },
+      {
+        "poemId": "162",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "四牡𬴂𬴂，啴啴骆马。",
+        "text": {
+          "s": "四牡𬴂𬴂，啴啴骆马。",
+          "t": "四牡騑騑，嘽嘽駱馬。"
+        }
+      },
+      {
+        "poemId": "163",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "我马维驹，六辔如濡。",
+        "text": {
+          "s": "我马维驹，六辔如濡。",
+          "t": "我馬維駒，六轡如濡。"
+        }
+      },
+      {
+        "poemId": "163",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "我马维骐，六辔如丝。",
+        "text": {
+          "s": "我马维骐，六辔如丝。",
+          "t": "我馬維騏，六轡如絲。"
+        }
+      },
+      {
+        "poemId": "163",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "我马维骆，六辔沃若。",
+        "text": {
+          "s": "我马维骆，六辔沃若。",
+          "t": "我馬維駱，六轡沃若。"
+        }
+      },
+      {
+        "poemId": "163",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "我马维骃，六辔既均。",
+        "text": {
+          "s": "我马维骃，六辔既均。",
+          "t": "我馬維駰，六轡既均。"
+        }
+      },
+      {
+        "poemId": "179",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "我车既攻，我马既同。",
+        "text": {
+          "s": "我车既攻，我马既同。",
+          "t": "我車既攻，我馬既同。"
+        }
+      },
+      {
+        "poemId": "179",
+        "chapterIndex": 6,
+        "lineIndex": 0,
+        "quote": "萧萧马鸣，悠悠斾旌。",
+        "text": {
+          "s": "萧萧马鸣，悠悠斾旌。",
+          "t": "蕭蕭馬鳴，悠悠斾旌。"
+        }
+      },
+      {
+        "poemId": "180",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "吉日庚午，既差我马。",
+        "text": {
+          "s": "吉日庚午，既差我马。",
+          "t": "吉日庚午，既差我馬。"
+        }
+      },
+      {
+        "poemId": "193",
+        "chapterIndex": 3,
+        "lineIndex": 2,
+        "quote": "棸子内史，蹶维趣马。",
+        "text": {
+          "s": "棸子内史，蹶维趣马。",
+          "t": "棸子內史，蹶維趣馬。"
+        }
+      },
+      {
+        "poemId": "193",
+        "chapterIndex": 5,
+        "lineIndex": 3,
+        "quote": "择有车马，以居徂向。",
+        "text": {
+          "s": "择有车马，以居徂向。",
+          "t": "擇有車馬，以居徂向。"
+        }
+      },
+      {
+        "poemId": "216",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "乘马在廏，摧之秣之。",
+        "text": {
+          "s": "乘马在廏，摧之秣之。",
+          "t": "乘馬在廏，摧之秣之。"
+        }
+      },
+      {
+        "poemId": "216",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "乘马在廏，秣之摧之。",
+        "text": {
+          "s": "乘马在廏，秣之摧之。",
+          "t": "乘馬在廏，秣之摧之。"
+        }
+      },
+      {
+        "poemId": "222",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "虽无予之，路车乘马。",
+        "text": {
+          "s": "虽无予之，路车乘马。",
+          "t": "雖無予之，路車乘馬。"
+        }
+      },
+      {
+        "poemId": "223",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "老马反为驹，不顾其后。",
+        "text": {
+          "s": "老马反为驹，不顾其后。",
+          "t": "老馬反為駒，不顧其後。"
+        }
+      },
+      {
+        "poemId": "237",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "古公亶父，来朝走马。",
+        "text": {
+          "s": "古公亶父，来朝走马。",
+          "t": "古公亶父，來朝走馬。"
+        }
+      },
+      {
+        "poemId": "252",
+        "chapterIndex": 9,
+        "lineIndex": 1,
+        "quote": "君子之马，既闲且驰。",
+        "text": {
+          "s": "君子之马，既闲且驰。",
+          "t": "君子之馬，既閑且馳。"
+        }
+      },
+      {
+        "poemId": "256",
+        "chapterIndex": 3,
+        "lineIndex": 2,
+        "quote": "修尔车马，弓矢戎兵，用戒戎作，用逷蛮方。",
+        "text": {
+          "s": "修尔车马，弓矢戎兵，用戒戎作，用逷蛮方。",
+          "t": "脩爾車馬，弓矢戎兵，用戒戎作，用逷蠻方。"
+        }
+      },
+      {
+        "poemId": "258",
+        "chapterIndex": 6,
+        "lineIndex": 2,
+        "quote": "趣马师氏，膳夫左右。",
+        "text": {
+          "s": "趣马师氏，膳夫左右。",
+          "t": "趣馬師氏，膳夫左右。"
+        }
+      },
+      {
+        "poemId": "259",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "王遣申伯，路车乘马。",
+        "text": {
+          "s": "王遣申伯，路车乘马。",
+          "t": "王遣申伯，路車乘馬。"
+        }
+      },
+      {
+        "poemId": "261",
+        "chapterIndex": 2,
+        "lineIndex": 7,
+        "quote": "乘马路车。",
+        "text": {
+          "s": "乘马路车。",
+          "t": "乘馬路車。"
+        }
+      },
+      {
+        "poemId": "284",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "有客有客，亦白其马。",
+        "text": {
+          "s": "有客有客，亦白其马。",
+          "t": "有客有客，亦白其馬。"
+        }
+      },
+      {
+        "poemId": "284",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "言授之絷，以絷其马。",
+        "text": {
+          "s": "言授之絷，以絷其马。",
+          "t": "言授之縶，以縶其馬。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "𬳶𬳶牡马，在坰之野。",
+        "text": {
+          "s": "𬳶𬳶牡马，在坰之野。",
+          "t": "駉駉牡馬，在坰之野。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "思无疆，思马斯臧。",
+        "text": {
+          "s": "思无疆，思马斯臧。",
+          "t": "思無疆，思馬斯臧。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "𬳶𬳶牡马，在坰之野。",
+        "text": {
+          "s": "𬳶𬳶牡马，在坰之野。",
+          "t": "駉駉牡馬，在坰之野。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "思无期，思马斯才。",
+        "text": {
+          "s": "思无期，思马斯才。",
+          "t": "思無期，思馬斯才。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "𬳶𬳶牡马，在坰之野。",
+        "text": {
+          "s": "𬳶𬳶牡马，在坰之野。",
+          "t": "駉駉牡馬，在坰之野。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "思无斁，思马斯作。",
+        "text": {
+          "s": "思无斁，思马斯作。",
+          "t": "思無斁，思馬斯作。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "𬳶𬳶牡马，在坰之野。",
+        "text": {
+          "s": "𬳶𬳶牡马，在坰之野。",
+          "t": "駉駉牡馬，在坰之野。"
+        }
+      },
+      {
+        "poemId": "297",
+        "chapterIndex": 3,
+        "lineIndex": 2,
+        "quote": "思无邪，思马斯徂。",
+        "text": {
+          "s": "思无邪，思马斯徂。",
+          "t": "思無邪，思馬斯徂。"
+        }
+      },
+      {
+        "poemId": "299",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "鲁侯戾止，其马𫏋𫏋。",
+        "text": {
+          "s": "鲁侯戾止，其马𫏋𫏋。",
+          "t": "魯侯戾止，其馬蹻蹻。"
+        }
+      },
+      {
+        "poemId": "299",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "其马𫏋𫏋，其音昭昭。",
+        "text": {
+          "s": "其马𫏋𫏋，其音昭昭。",
+          "t": "其馬蹻蹻，其音昭昭。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shuoshu",
+    "category": "兽",
+    "name": {
+      "t": "碩鼠",
+      "s": "硕鼠"
+    },
+    "pinyin": "shuò shǔ",
+    "modernName": "",
+    "summary": "大鼠。《硕鼠》用它比喻索取粮食的人，具体物种有不同解释。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "113",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "硕鼠硕鼠，无食我黍！",
+        "text": {
+          "s": "硕鼠硕鼠，无食我黍！",
+          "t": "碩鼠碩鼠，無食我黍！"
+        }
+      },
+      {
+        "poemId": "113",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "硕鼠硕鼠，无食我麦！",
+        "text": {
+          "s": "硕鼠硕鼠，无食我麦！",
+          "t": "碩鼠碩鼠，無食我麥！"
+        }
+      },
+      {
+        "poemId": "113",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "硕鼠硕鼠，无食我苗！",
+        "text": {
+          "s": "硕鼠硕鼠，无食我苗！",
+          "t": "碩鼠碩鼠，無食我苗！"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yang",
+    "category": "兽",
+    "name": {
+      "t": "羊",
+      "s": "羊"
+    },
+    "pinyin": "yáng",
+    "modernName": "",
+    "summary": "古代畜养、祭祀及取裘皮的动物。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "018",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "羔羊之皮，素丝五紽，退食自公，委蛇委蛇。",
+        "text": {
+          "s": "羔羊之皮，素丝五紽，退食自公，委蛇委蛇。",
+          "t": "羔羊之皮，素絲五紽，退食自公，委蛇委蛇。"
+        }
+      },
+      {
+        "poemId": "018",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "羔羊之革，素丝五緎，委蛇委蛇，自公退食。",
+        "text": {
+          "s": "羔羊之革，素丝五緎，委蛇委蛇，自公退食。",
+          "t": "羔羊之革，素絲五緎，委蛇委蛇，自公退食。"
+        }
+      },
+      {
+        "poemId": "018",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "羔羊之缝，素丝五緫，委蛇委蛇，退食自公。",
+        "text": {
+          "s": "羔羊之缝，素丝五緫，委蛇委蛇，退食自公。",
+          "t": "羔羊之縫，素絲五緫，委蛇委蛇，退食自公。"
+        }
+      },
+      {
+        "poemId": "066",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "鸡栖于埘，日之夕矣，羊牛下来。",
+        "text": {
+          "s": "鸡栖于埘，日之夕矣，羊牛下来。",
+          "t": "雞棲于塒，日之夕矣，羊牛下來。"
+        }
+      },
+      {
+        "poemId": "066",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "鸡栖于桀，日之夕矣，羊牛下括。",
+        "text": {
+          "s": "鸡栖于桀，日之夕矣，羊牛下括。",
+          "t": "雞棲于桀，日之夕矣，羊牛下括。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 7,
+        "lineIndex": 2,
+        "quote": "朋酒斯飨，曰杀羔羊。",
+        "text": {
+          "s": "朋酒斯飨，曰杀羔羊。",
+          "t": "朋酒斯饗，曰殺羔羊。"
+        }
+      },
+      {
+        "poemId": "190",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "谁谓尔无羊？",
+        "text": {
+          "s": "谁谓尔无羊？",
+          "t": "誰謂爾無羊？"
+        }
+      },
+      {
+        "poemId": "190",
+        "chapterIndex": 0,
+        "lineIndex": 4,
+        "quote": "尔羊来思，其角濈濈，尔牛来思，其耳湿湿。",
+        "text": {
+          "s": "尔羊来思，其角濈濈，尔牛来思，其耳湿湿。",
+          "t": "爾羊來思，其角濈濈，爾牛來思，其耳濕濕。"
+        }
+      },
+      {
+        "poemId": "190",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "以雌以雄，尔羊来思。",
+        "text": {
+          "s": "以雌以雄，尔羊来思。",
+          "t": "以雌以雄，爾羊來思。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "济济跄跄，絜尔牛羊，以往烝尝。",
+        "text": {
+          "s": "济济跄跄，絜尔牛羊，以往烝尝。",
+          "t": "濟濟蹌蹌，絜爾牛羊，以往烝嘗。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "以我齐明，与我牺羊，以社以方。",
+        "text": {
+          "s": "以我齐明，与我牺羊，以社以方。",
+          "t": "以我齊明，與我犧羊，以社以方。"
+        }
+      },
+      {
+        "poemId": "233",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "牂羊坟首，三星在罶。",
+        "text": {
+          "s": "牂羊坟首，三星在罶。",
+          "t": "牂羊墳首，三星在罶。"
+        }
+      },
+      {
+        "poemId": "245",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "诞寘之隘巷，牛羊腓字之。",
+        "text": {
+          "s": "诞寘之隘巷，牛羊腓字之。",
+          "t": "誕寘之隘巷，牛羊腓字之。"
+        }
+      },
+      {
+        "poemId": "246",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "敦彼行苇，牛羊勿践履。",
+        "text": {
+          "s": "敦彼行苇，牛羊勿践履。",
+          "t": "敦彼行葦，牛羊勿踐履。"
+        }
+      },
+      {
+        "poemId": "272",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "我将我享，维羊维牛，维天其右之。",
+        "text": {
+          "s": "我将我享，维羊维牛，维天其右之。",
+          "t": "我將我享，維羊維牛，維天其右之。"
+        }
+      },
+      {
+        "poemId": "292",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "自堂徂基，自羊徂牛。",
+        "text": {
+          "s": "自堂徂基，自羊徂牛。",
+          "t": "自堂徂基，自羊徂牛。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhongsi",
+    "category": "虫鱼",
+    "name": {
+      "t": "螽斯",
+      "s": "螽斯"
+    },
+    "pinyin": "zhōng sī",
+    "modernName": "",
+    "summary": "古代昆虫名，多释为螽类，诗以群聚繁殖比喻子孙众多。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "005",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "螽斯羽，诜诜兮，宜尔子孙，振振兮！",
+        "text": {
+          "s": "螽斯羽，诜诜兮，宜尔子孙，振振兮！",
+          "t": "螽斯羽，詵詵兮，宜爾子孫，振振兮！"
+        }
+      },
+      {
+        "poemId": "005",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "螽斯羽，薨薨兮，宜尔子孙，绳绳兮！",
+        "text": {
+          "s": "螽斯羽，薨薨兮，宜尔子孙，绳绳兮！",
+          "t": "螽斯羽，薨薨兮，宜爾子孫，繩繩兮！"
+        }
+      },
+      {
+        "poemId": "005",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "螽斯羽，揖揖兮，宜尔子孙，蛰蛰兮！",
+        "text": {
+          "s": "螽斯羽，揖揖兮，宜尔子孙，蛰蛰兮！",
+          "t": "螽斯羽，揖揖兮，宜爾子孫，蟄蟄兮！"
+        }
+      }
+    ]
+  },
+  {
+    "id": "li",
+    "category": "虫鱼",
+    "name": {
+      "t": "鯉",
+      "s": "鲤"
+    },
+    "pinyin": "lǐ",
+    "modernName": "鲤（Cyprinus carpio）",
+    "summary": "鲤鱼，古代常见食用鱼。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "138",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "岂其食鱼，必河之鲤。",
+        "text": {
+          "s": "岂其食鱼，必河之鲤。",
+          "t": "豈其食魚，必河之鯉。"
+        }
+      },
+      {
+        "poemId": "170",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "鱼丽于罶，𫚢鲤。",
+        "text": {
+          "s": "鱼丽于罶，𫚢鲤。",
+          "t": "魚麗于罶，鰋鯉。"
+        }
+      },
+      {
+        "poemId": "177",
+        "chapterIndex": 5,
+        "lineIndex": 2,
+        "quote": "饮御诸友，炰鳖脍鲤。",
+        "text": {
+          "s": "饮御诸友，炰鳖脍鲤。",
+          "t": "飲御諸友，炰鱉膾鯉。"
+        }
+      },
+      {
+        "poemId": "281",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "有鳣有鲔，鲦鲿𫚢鲤。",
+        "text": {
+          "s": "有鳣有鲔，鲦鲿𫚢鲤。",
+          "t": "有鱣有鮪，鰷鱨鰋鯉。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cangying",
+    "category": "虫鱼",
+    "name": {
+      "t": "青蠅",
+      "s": "青蝇"
+    },
+    "pinyin": "qīng yíng",
+    "modernName": "",
+    "summary": "蝇类，诗中借不停飞鸣的青蝇写谗言。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "219",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "营营青蝇，止于樊。",
+        "text": {
+          "s": "营营青蝇，止于樊。",
+          "t": "營營青蠅，止於樊。"
+        }
+      },
+      {
+        "poemId": "219",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "营营青蝇，止于棘。",
+        "text": {
+          "s": "营营青蝇，止于棘。",
+          "t": "營營青蠅，止于棘。"
+        }
+      },
+      {
+        "poemId": "219",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "营营青蝇，止于榛。",
+        "text": {
+          "s": "营营青蝇，止于榛。",
+          "t": "營營青蠅，止于榛。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chong",
+    "category": "虫鱼",
+    "name": {
+      "t": "蟋蟀",
+      "s": "蟋蟀"
+    },
+    "pinyin": "xī shuài",
+    "modernName": "蟋蟀总科昆虫",
+    "summary": "能鸣叫的昆虫，可用其入堂提示秋深。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "114",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "蟋蟀在堂，岁聿其莫。",
+        "text": {
+          "s": "蟋蟀在堂，岁聿其莫。",
+          "t": "蟋蟀在堂，歲聿其莫。"
+        }
+      },
+      {
+        "poemId": "114",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "蟋蟀在堂，岁聿其逝。",
+        "text": {
+          "s": "蟋蟀在堂，岁聿其逝。",
+          "t": "蟋蟀在堂，歲聿其逝。"
+        }
+      },
+      {
+        "poemId": "114",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "蟋蟀在堂，役车其休。",
+        "text": {
+          "s": "蟋蟀在堂，役车其休。",
+          "t": "蟋蟀在堂，役車其休。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "五月斯螽动股，六月莎鸡振羽，七月在野，八月在宇，九月在户，十月蟋蟀入我床下。",
+        "text": {
+          "s": "五月斯螽动股，六月莎鸡振羽，七月在野，八月在宇，九月在户，十月蟋蟀入我床下。",
+          "t": "五月斯螽動股，六月莎雞振羽，七月在野，八月在宇，九月在戶，十月蟋蟀入我牀下。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fuyou",
+    "category": "虫鱼",
+    "name": {
+      "t": "蜉蝣",
+      "s": "蜉蝣"
+    },
+    "pinyin": "fú yóu",
+    "modernName": "蜉蝣目昆虫",
+    "summary": "小型昆虫，成虫生命短暂，常被借作短促之喻。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "150",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "蜉蝣之羽，衣裳楚楚。",
+        "text": {
+          "s": "蜉蝣之羽，衣裳楚楚。",
+          "t": "蜉蝣之羽，衣裳楚楚。"
+        }
+      },
+      {
+        "poemId": "150",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "蜉蝣之翼，采采衣服。",
+        "text": {
+          "s": "蜉蝣之翼，采采衣服。",
+          "t": "蜉蝣之翼，采采衣服。"
+        }
+      },
+      {
+        "poemId": "150",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "蜉蝣掘阅，麻衣如雪。",
+        "text": {
+          "s": "蜉蝣掘阅，麻衣如雪。",
+          "t": "蜉蝣掘閱，麻衣如雪。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "qin2",
+    "category": "器物",
+    "name": {
+      "t": "琴",
+      "s": "琴"
+    },
+    "pinyin": "qín",
+    "modernName": "琴",
+    "summary": "弹奏弦乐器，常与瑟并举。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "001",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "窈窕淑女，琴瑟友之。",
+        "text": {
+          "s": "窈窕淑女，琴瑟友之。",
+          "t": "窈窕淑女，琴瑟友之。"
+        }
+      },
+      {
+        "poemId": "050",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "定之方中，作于楚宫，揆之以日，作于楚室，树之榛栗，椅桐梓漆，爰伐琴瑟。",
+        "text": {
+          "s": "定之方中，作于楚宫，揆之以日，作于楚室，树之榛栗，椅桐梓漆，爰伐琴瑟。",
+          "t": "定之方中，作於楚宮，揆之以日，作於楚室，樹之榛栗，椅桐梓漆，爰伐琴瑟。"
+        }
+      },
+      {
+        "poemId": "082",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "琴瑟在御，莫不静好。",
+        "text": {
+          "s": "琴瑟在御，莫不静好。",
+          "t": "琴瑟在御，莫不靜好。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "我有嘉宾，鼓瑟鼓琴。",
+        "text": {
+          "s": "我有嘉宾，鼓瑟鼓琴。",
+          "t": "我有嘉賓，鼓瑟鼓琴。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "鼓瑟鼓琴，和乐且湛。",
+        "text": {
+          "s": "鼓瑟鼓琴，和乐且湛。",
+          "t": "鼓瑟鼓琴，和樂且湛。"
+        }
+      },
+      {
+        "poemId": "164",
+        "chapterIndex": 6,
+        "lineIndex": 0,
+        "quote": "妻子好合，如鼓瑟琴。",
+        "text": {
+          "s": "妻子好合，如鼓瑟琴。",
+          "t": "妻子好合，如鼓瑟琴。"
+        }
+      },
+      {
+        "poemId": "208",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "鼓钟钦钦，鼓瑟鼓琴。",
+        "text": {
+          "s": "鼓钟钦钦，鼓瑟鼓琴。",
+          "t": "鼓鍾欽欽，鼓瑟鼓琴。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "琴瑟击鼓，以御田祖。",
+        "text": {
+          "s": "琴瑟击鼓，以御田祖。",
+          "t": "琴瑟擊鼓，以御田祖。"
+        }
+      },
+      {
+        "poemId": "218",
+        "chapterIndex": 4,
+        "lineIndex": 1,
+        "quote": "四牡𬴂𬴂，六辔如琴。",
+        "text": {
+          "s": "四牡𬴂𬴂，六辔如琴。",
+          "t": "四牡騑騑，六轡如琴。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "se",
+    "category": "器物",
+    "name": {
+      "t": "瑟",
+      "s": "瑟"
+    },
+    "pinyin": "sè",
+    "modernName": "瑟",
+    "summary": "拨弦乐器。琴瑟合鸣见于宴饮和亲好场景。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "001",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "窈窕淑女，琴瑟友之。",
+        "text": {
+          "s": "窈窕淑女，琴瑟友之。",
+          "t": "窈窕淑女，琴瑟友之。"
+        }
+      },
+      {
+        "poemId": "050",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "定之方中，作于楚宫，揆之以日，作于楚室，树之榛栗，椅桐梓漆，爰伐琴瑟。",
+        "text": {
+          "s": "定之方中，作于楚宫，揆之以日，作于楚室，树之榛栗，椅桐梓漆，爰伐琴瑟。",
+          "t": "定之方中，作於楚宮，揆之以日，作於楚室，樹之榛栗，椅桐梓漆，爰伐琴瑟。"
+        }
+      },
+      {
+        "poemId": "055",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "瞻彼淇奥，绿竹猗猗，有匪君子，如切如瑳，如琢如磨，瑟兮僩兮，赫兮咺兮，有匪君子，终不可谖兮。",
+        "text": {
+          "s": "瞻彼淇奥，绿竹猗猗，有匪君子，如切如瑳，如琢如磨，瑟兮僩兮，赫兮咺兮，有匪君子，终不可谖兮。",
+          "t": "瞻彼淇奧，綠竹猗猗，有匪君子，如切如瑳，如琢如磨，瑟兮僩兮，赫兮咺兮，有匪君子，終不可諼兮。"
+        }
+      },
+      {
+        "poemId": "055",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "瞻彼淇奥，绿竹青青，有匪君子，充耳琇莹，会弁如星，瑟兮僩兮，赫兮咺兮，有匪君子，终不可谖兮。",
+        "text": {
+          "s": "瞻彼淇奥，绿竹青青，有匪君子，充耳琇莹，会弁如星，瑟兮僩兮，赫兮咺兮，有匪君子，终不可谖兮。",
+          "t": "瞻彼淇奧，綠竹青青，有匪君子，充耳琇瑩，會弁如星，瑟兮僩兮，赫兮咺兮，有匪君子，終不可諼兮。"
+        }
+      },
+      {
+        "poemId": "082",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "琴瑟在御，莫不静好。",
+        "text": {
+          "s": "琴瑟在御，莫不静好。",
+          "t": "琴瑟在御，莫不靜好。"
+        }
+      },
+      {
+        "poemId": "115",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "子有酒食，何不日鼓瑟？",
+        "text": {
+          "s": "子有酒食，何不日鼓瑟？",
+          "t": "子有酒食，何不日鼓瑟？"
+        }
+      },
+      {
+        "poemId": "126",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "既见君子，并坐鼓瑟。",
+        "text": {
+          "s": "既见君子，并坐鼓瑟。",
+          "t": "既見君子，並坐鼓瑟。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "我有嘉宾，鼓瑟吹笙。",
+        "text": {
+          "s": "我有嘉宾，鼓瑟吹笙。",
+          "t": "我有嘉賓，鼓瑟吹笙。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "我有嘉宾，鼓瑟鼓琴。",
+        "text": {
+          "s": "我有嘉宾，鼓瑟鼓琴。",
+          "t": "我有嘉賓，鼓瑟鼓琴。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "鼓瑟鼓琴，和乐且湛。",
+        "text": {
+          "s": "鼓瑟鼓琴，和乐且湛。",
+          "t": "鼓瑟鼓琴，和樂且湛。"
+        }
+      },
+      {
+        "poemId": "164",
+        "chapterIndex": 6,
+        "lineIndex": 0,
+        "quote": "妻子好合，如鼓瑟琴。",
+        "text": {
+          "s": "妻子好合，如鼓瑟琴。",
+          "t": "妻子好合，如鼓瑟琴。"
+        }
+      },
+      {
+        "poemId": "208",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "鼓钟钦钦，鼓瑟鼓琴。",
+        "text": {
+          "s": "鼓钟钦钦，鼓瑟鼓琴。",
+          "t": "鼓鍾欽欽，鼓瑟鼓琴。"
+        }
+      },
+      {
+        "poemId": "211",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "琴瑟击鼓，以御田祖。",
+        "text": {
+          "s": "琴瑟击鼓，以御田祖。",
+          "t": "琴瑟擊鼓，以御田祖。"
+        }
+      },
+      {
+        "poemId": "239",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "瑟彼玉瓒，黄流在中。",
+        "text": {
+          "s": "瑟彼玉瓒，黄流在中。",
+          "t": "瑟彼玉瓚，黃流在中。"
+        }
+      },
+      {
+        "poemId": "239",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "瑟彼柞棫，民所燎矣。",
+        "text": {
+          "s": "瑟彼柞棫，民所燎矣。",
+          "t": "瑟彼柞棫，民所燎矣。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sheng",
+    "category": "器物",
+    "name": {
+      "t": "笙",
+      "s": "笙"
+    },
+    "pinyin": "shēng",
+    "modernName": "笙",
+    "summary": "簧管乐器，竹管排列于笙斗之上。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "161",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "我有嘉宾，鼓瑟吹笙。",
+        "text": {
+          "s": "我有嘉宾，鼓瑟吹笙。",
+          "t": "我有嘉賓，鼓瑟吹笙。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "吹笙鼓簧，承筐是将。",
+        "text": {
+          "s": "吹笙鼓簧，承筐是将。",
+          "t": "吹笙鼓簧，承筐是將。"
+        }
+      },
+      {
+        "poemId": "208",
+        "chapterIndex": 3,
+        "lineIndex": 1,
+        "quote": "笙磬同音。",
+        "text": {
+          "s": "笙磬同音。",
+          "t": "笙磬同音。"
+        }
+      },
+      {
+        "poemId": "220",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "籥舞笙鼓，乐既和奏，烝衎烈祖，以洽百礼。",
+        "text": {
+          "s": "籥舞笙鼓，乐既和奏，烝衎烈祖，以洽百礼。",
+          "t": "籥舞笙鼓，樂既和奏，烝衎烈祖，以洽百禮。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tuju",
+    "category": "器物",
+    "name": {
+      "t": "兔罝",
+      "s": "兔罝"
+    },
+    "pinyin": "tù jū",
+    "modernName": "",
+    "summary": "捕捉野兔的网。诗中借布网者写武夫。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "007",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "肃肃兔罝，椓之丁丁，赳赳武夫，公侯干城。",
+        "text": {
+          "s": "肃肃兔罝，椓之丁丁，赳赳武夫，公侯干城。",
+          "t": "肅肅兔罝，椓之丁丁，赳赳武夫，公侯干城。"
+        }
+      },
+      {
+        "poemId": "007",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "肃肃兔罝，施于中逵，赳赳武夫，公侯好仇。",
+        "text": {
+          "s": "肃肃兔罝，施于中逵，赳赳武夫，公侯好仇。",
+          "t": "肅肅兔罝，施于中逵，赳赳武夫，公侯好仇。"
+        }
+      },
+      {
+        "poemId": "007",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "肃肃兔罝，施于中林，赳赳武夫，公侯腹心。",
+        "text": {
+          "s": "肃肃兔罝，施于中林，赳赳武夫，公侯腹心。",
+          "t": "肅肅兔罝，施于中林，赳赳武夫，公侯腹心。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lei",
+    "category": "器物",
+    "name": {
+      "t": "罍",
+      "s": "罍"
+    },
+    "pinyin": "léi",
+    "modernName": "",
+    "summary": "盛酒或盛水的大型容器。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "003",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "陟彼崔嵬，我马虺𬯎，我姑酌彼金罍，维以不永怀。",
+        "text": {
+          "s": "陟彼崔嵬，我马虺𬯎，我姑酌彼金罍，维以不永怀。",
+          "t": "陟彼崔嵬，我馬虺隤，我姑酌彼金罍，維以不永懷。"
+        }
+      },
+      {
+        "poemId": "202",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "缾之罄矣，维罍之耻。",
+        "text": {
+          "s": "缾之罄矣，维罍之耻。",
+          "t": "缾之罄矣，維罍之恥。"
+        }
+      },
+      {
+        "poemId": "251",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "泂酌彼行潦，挹彼注兹，可以濯罍。",
+        "text": {
+          "s": "泂酌彼行潦，挹彼注兹，可以濯罍。",
+          "t": "泂酌彼行潦，挹彼注茲，可以濯罍。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhou",
+    "category": "器物",
+    "name": {
+      "t": "舟",
+      "s": "舟"
+    },
+    "pinyin": "zhōu",
+    "modernName": "",
+    "summary": "行于水上的交通工具。古诗常以漂舟比况处境。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "026",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "泛彼柏舟，亦泛其流。",
+        "text": {
+          "s": "泛彼柏舟，亦泛其流。",
+          "t": "汎彼柏舟，亦汎其流。"
+        }
+      },
+      {
+        "poemId": "034",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "招招舟子，人涉卬否，人涉卬否，卬须我友。",
+        "text": {
+          "s": "招招舟子，人涉卬否，人涉卬否，卬须我友。",
+          "t": "招招舟子，人涉卬否，人涉卬否，卬須我友。"
+        }
+      },
+      {
+        "poemId": "035",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "就其深矣，方之舟之。",
+        "text": {
+          "s": "就其深矣，方之舟之。",
+          "t": "就其深矣，方之舟之。"
+        }
+      },
+      {
+        "poemId": "044",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "二子乘舟，泛泛其景，愿言思子，中心养养。",
+        "text": {
+          "s": "二子乘舟，泛泛其景，愿言思子，中心养养。",
+          "t": "二子乘舟，汎汎其景，願言思子，中心養養。"
+        }
+      },
+      {
+        "poemId": "044",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "二子乘舟，泛泛其逝，愿言思子，不瑕有害。",
+        "text": {
+          "s": "二子乘舟，泛泛其逝，愿言思子，不瑕有害。",
+          "t": "二子乘舟，汎汎其逝，願言思子，不瑕有害。"
+        }
+      },
+      {
+        "poemId": "045",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "泛彼柏舟，在彼中河，髧彼两髦，实维我仪，之死矢靡它，母也天只，不谅人只。",
+        "text": {
+          "s": "泛彼柏舟，在彼中河，髧彼两髦，实维我仪，之死矢靡它，母也天只，不谅人只。",
+          "t": "汎彼柏舟，在彼中河，髧彼兩髦，實維我儀，之死矢靡它，母也天只，不諒人只。"
+        }
+      },
+      {
+        "poemId": "045",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "泛彼柏舟，在彼河侧，髧彼两髦，实维我特，之死矢靡慝，母也天只，不谅人只。",
+        "text": {
+          "s": "泛彼柏舟，在彼河侧，髧彼两髦，实维我特，之死矢靡慝，母也天只，不谅人只。",
+          "t": "汎彼柏舟，在彼河側，髧彼兩髦，實維我特，之死矢靡慝，母也天只，不諒人只。"
+        }
+      },
+      {
+        "poemId": "059",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "淇水滺滺，桧楫松舟，驾言出游，以写我忧。",
+        "text": {
+          "s": "淇水滺滺，桧楫松舟，驾言出游，以写我忧。",
+          "t": "淇水滺滺，檜楫松舟，駕言出遊，以寫我憂。"
+        }
+      },
+      {
+        "poemId": "176",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "泛泛杨舟，载沈载浮，既见君子，我心则休。",
+        "text": {
+          "s": "泛泛杨舟，载沈载浮，既见君子，我心则休。",
+          "t": "汎汎楊舟，載沈載浮，既見君子，我心則休。"
+        }
+      },
+      {
+        "poemId": "197",
+        "chapterIndex": 3,
+        "lineIndex": 2,
+        "quote": "譬彼舟流，不知所届。",
+        "text": {
+          "s": "譬彼舟流，不知所届。",
+          "t": "譬彼舟流，不知所屆。"
+        }
+      },
+      {
+        "poemId": "203",
+        "chapterIndex": 3,
+        "lineIndex": 2,
+        "quote": "舟人之子，熊罴是裘。",
+        "text": {
+          "s": "舟人之子，熊罴是裘。",
+          "t": "舟人之子，熊羆是裘。"
+        }
+      },
+      {
+        "poemId": "222",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "泛泛杨舟，绋𫄥维之。",
+        "text": {
+          "s": "泛泛杨舟，绋𫄥维之。",
+          "t": "汎汎楊舟，紼纚維之。"
+        }
+      },
+      {
+        "poemId": "236",
+        "chapterIndex": 4,
+        "lineIndex": 2,
+        "quote": "造舟为梁，不显其光。",
+        "text": {
+          "s": "造舟为梁，不显其光。",
+          "t": "造舟為梁，不顯其光。"
+        }
+      },
+      {
+        "poemId": "238",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "淠彼泾舟，烝徒楫之。",
+        "text": {
+          "s": "淠彼泾舟，烝徒楫之。",
+          "t": "淠彼涇舟，烝徒楫之。"
+        }
+      },
+      {
+        "poemId": "250",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "何以舟之？",
+        "text": {
+          "s": "何以舟之？",
+          "t": "何以舟之？"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gong",
+    "category": "器物",
+    "name": {
+      "t": "弓",
+      "s": "弓"
+    },
+    "pinyin": "gōng",
+    "modernName": "",
+    "summary": "射箭的器具，诗中见于狩猎、征伐与礼仪。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "078",
+        "chapterIndex": 2,
+        "lineIndex": 3,
+        "quote": "叔马慢忌，叔发罕忌，抑释掤忌，抑鬯弓忌。",
+        "text": {
+          "s": "叔马慢忌，叔发罕忌，抑释掤忌，抑鬯弓忌。",
+          "t": "叔馬慢忌，叔發罕忌，抑釋掤忌，抑鬯弓忌。"
+        }
+      },
+      {
+        "poemId": "128",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "俴驷孔群，厹矛鋈𬭚，蒙伐有苑，虎韔镂膺，交韔二弓，竹闭绲縢。",
+        "text": {
+          "s": "俴驷孔群，厹矛鋈𬭚，蒙伐有苑，虎韔镂膺，交韔二弓，竹闭绲縢。",
+          "t": "俴駟孔羣，厹矛鋈錞，蒙伐有苑，虎韔鏤膺，交韔二弓，竹閉緄縢。"
+        }
+      },
+      {
+        "poemId": "175",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "彤弓弨兮，受言藏之。",
+        "text": {
+          "s": "彤弓弨兮，受言藏之。",
+          "t": "彤弓弨兮，受言藏之。"
+        }
+      },
+      {
+        "poemId": "175",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "彤弓弨兮，受言载之。",
+        "text": {
+          "s": "彤弓弨兮，受言载之。",
+          "t": "彤弓弨兮，受言載之。"
+        }
+      },
+      {
+        "poemId": "175",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "彤弓弨兮，受言櫜之。",
+        "text": {
+          "s": "彤弓弨兮，受言櫜之。",
+          "t": "彤弓弨兮，受言櫜之。"
+        }
+      },
+      {
+        "poemId": "179",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "决拾既佽，弓矢既调。",
+        "text": {
+          "s": "决拾既佽，弓矢既调。",
+          "t": "決拾既佽，弓矢既調。"
+        }
+      },
+      {
+        "poemId": "180",
+        "chapterIndex": 3,
+        "lineIndex": 0,
+        "quote": "既张我弓，既挟我矢。",
+        "text": {
+          "s": "既张我弓，既挟我矢。",
+          "t": "既張我弓，既挾我矢。"
+        }
+      },
+      {
+        "poemId": "220",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "大侯既抗，弓矢斯张，射夫既同，献尔发功。",
+        "text": {
+          "s": "大侯既抗，弓矢斯张，射夫既同，献尔发功。",
+          "t": "大侯既抗，弓矢斯張，射夫既同，獻爾發功。"
+        }
+      },
+      {
+        "poemId": "223",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "骍骍角弓，翩其反矣。",
+        "text": {
+          "s": "骍骍角弓，翩其反矣。",
+          "t": "騂騂角弓，翩其反矣。"
+        }
+      },
+      {
+        "poemId": "226",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "之子于狩，言韔其弓。",
+        "text": {
+          "s": "之子于狩，言韔其弓。",
+          "t": "之子于狩，言韔其弓。"
+        }
+      },
+      {
+        "poemId": "246",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "敦弓既坚，四𬭤既钧。",
+        "text": {
+          "s": "敦弓既坚，四𬭤既钧。",
+          "t": "敦弓既堅，四鍭既鈞。"
+        }
+      },
+      {
+        "poemId": "246",
+        "chapterIndex": 5,
+        "lineIndex": 0,
+        "quote": "敦弓既句，既挟四𬭤。",
+        "text": {
+          "s": "敦弓既句，既挟四𬭤。",
+          "t": "敦弓既句，既挾四鍭。"
+        }
+      },
+      {
+        "poemId": "250",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "弓矢斯张，干戈戚扬，爰方启行。",
+        "text": {
+          "s": "弓矢斯张，干戈戚扬，爰方启行。",
+          "t": "弓矢斯張，干戈戚揚，爰方啟行。"
+        }
+      },
+      {
+        "poemId": "256",
+        "chapterIndex": 3,
+        "lineIndex": 2,
+        "quote": "修尔车马，弓矢戎兵，用戒戎作，用逷蛮方。",
+        "text": {
+          "s": "修尔车马，弓矢戎兵，用戒戎作，用逷蛮方。",
+          "t": "脩爾車馬，弓矢戎兵，用戒戎作，用逷蠻方。"
+        }
+      },
+      {
+        "poemId": "273",
+        "chapterIndex": 0,
+        "lineIndex": 5,
+        "quote": "载戢干戈，载櫜弓矢。",
+        "text": {
+          "s": "载戢干戈，载櫜弓矢。",
+          "t": "載戢干戈，載櫜弓矢。"
+        }
+      },
+      {
+        "poemId": "299",
+        "chapterIndex": 6,
+        "lineIndex": 0,
+        "quote": "角弓其觩，束矢其搜。",
+        "text": {
+          "s": "角弓其觩，束矢其搜。",
+          "t": "角弓其觩，束矢其搜。"
+        }
+      },
+      {
+        "poemId": "300",
+        "chapterIndex": 3,
+        "lineIndex": 10,
+        "quote": "公车千乘，朱英绿縢，二矛重弓。",
+        "text": {
+          "s": "公车千乘，朱英绿縢，二矛重弓。",
+          "t": "公車千乘，朱英綠縢，二矛重弓。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhonggu",
+    "category": "器物",
+    "name": {
+      "t": "鐘鼓",
+      "s": "钟鼓"
+    },
+    "pinyin": "zhōng gǔ",
+    "modernName": "",
+    "summary": "钟与鼓，多见于宴乐、礼仪、祭祀。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "001",
+        "chapterIndex": 2,
+        "lineIndex": 3,
+        "quote": "窈窕淑女，钟鼓乐之。",
+        "text": {
+          "s": "窈窕淑女，钟鼓乐之。",
+          "t": "窈窕淑女，鐘鼓樂之。"
+        }
+      },
+      {
+        "poemId": "115",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "子有钟鼓，弗鼓弗考。",
+        "text": {
+          "s": "子有钟鼓，弗鼓弗考。",
+          "t": "子有鐘鼓，弗鼓弗考。"
+        }
+      },
+      {
+        "poemId": "175",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "钟鼓既设，一朝飨之。",
+        "text": {
+          "s": "钟鼓既设，一朝飨之。",
+          "t": "鐘鼓既設，一朝饗之。"
+        }
+      },
+      {
+        "poemId": "175",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "钟鼓既设，一朝右之。",
+        "text": {
+          "s": "钟鼓既设，一朝右之。",
+          "t": "鐘鼓既設，一朝右之。"
+        }
+      },
+      {
+        "poemId": "175",
+        "chapterIndex": 2,
+        "lineIndex": 2,
+        "quote": "钟鼓既设，一朝醻之。",
+        "text": {
+          "s": "钟鼓既设，一朝醻之。",
+          "t": "鐘鼓既設，一朝醻之。"
+        }
+      },
+      {
+        "poemId": "209",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "礼仪既备，钟鼓既戒。",
+        "text": {
+          "s": "礼仪既备，钟鼓既戒。",
+          "t": "禮儀既備，鍾鼓既戒。"
+        }
+      },
+      {
+        "poemId": "220",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "酒既和旨，饮酒孔偕，钟鼓既设，举醻逸逸。",
+        "text": {
+          "s": "酒既和旨，饮酒孔偕，钟鼓既设，举醻逸逸。",
+          "t": "酒既和旨，飲酒孔偕，鐘鼓既設，舉醻逸逸。"
+        }
+      },
+      {
+        "poemId": "274",
+        "chapterIndex": 0,
+        "lineIndex": 3,
+        "quote": "钟鼓喤喤，磬筦将将，降福穰穰，降福简简，威仪反反。",
+        "text": {
+          "s": "钟鼓喤喤，磬筦将将，降福穰穰，降福简简，威仪反反。",
+          "t": "鐘鼓喤喤，磬筦將將，降福穰穰，降福簡簡，威儀反反。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fu",
+    "category": "器物",
+    "name": {
+      "t": "斧",
+      "s": "斧"
+    },
+    "pinyin": "fǔ",
+    "modernName": "",
+    "summary": "斫木工具，亦有用作礼仪或征伐象征的情形。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "101",
+        "chapterIndex": 3,
+        "lineIndex": 1,
+        "quote": "匪斧不克。",
+        "text": {
+          "s": "匪斧不克。",
+          "t": "匪斧不克。"
+        }
+      },
+      {
+        "poemId": "141",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "墓门有棘，斧以斯之。",
+        "text": {
+          "s": "墓门有棘，斧以斯之。",
+          "t": "墓門有棘，斧以斯之。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 2,
+        "lineIndex": 1,
+        "quote": "蚕月条桑，取彼斧斨。",
+        "text": {
+          "s": "蚕月条桑，取彼斧斨。",
+          "t": "蠶月條桑，取彼斧斨。"
+        }
+      },
+      {
+        "poemId": "157",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "既破我斧，又缺我斨。",
+        "text": {
+          "s": "既破我斧，又缺我斨。",
+          "t": "既破我斧，又缺我斨。"
+        }
+      },
+      {
+        "poemId": "157",
+        "chapterIndex": 1,
+        "lineIndex": 0,
+        "quote": "既破我斧，又缺我锜。",
+        "text": {
+          "s": "既破我斧，又缺我锜。",
+          "t": "既破我斧，又缺我錡。"
+        }
+      },
+      {
+        "poemId": "157",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "既破我斧，又缺我𨱇。",
+        "text": {
+          "s": "既破我斧，又缺我𨱇。",
+          "t": "既破我斧，又缺我銶。"
+        }
+      },
+      {
+        "poemId": "158",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "匪斧不克。",
+        "text": {
+          "s": "匪斧不克。",
+          "t": "匪斧不克。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kuang",
+    "category": "器物",
+    "name": {
+      "t": "筐",
+      "s": "筐"
+    },
+    "pinyin": "kuāng",
+    "modernName": "",
+    "summary": "竹制盛物器，诗中常用以装所采植物。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "003",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "采采卷耳，不盈顷筐，嗟我怀人，寘彼周行。",
+        "text": {
+          "s": "采采卷耳，不盈顷筐，嗟我怀人，寘彼周行。",
+          "t": "采采卷耳，不盈頃筐，嗟我懷人，寘彼周行。"
+        }
+      },
+      {
+        "poemId": "015",
+        "chapterIndex": 1,
+        "lineIndex": 1,
+        "quote": "维筐及筥，于以湘之？",
+        "text": {
+          "s": "维筐及筥，于以湘之？",
+          "t": "維筐及筥，于以湘之？"
+        }
+      },
+      {
+        "poemId": "020",
+        "chapterIndex": 2,
+        "lineIndex": 0,
+        "quote": "摽有梅，顷筐塈之，求我庶士，迨其谓之。",
+        "text": {
+          "s": "摽有梅，顷筐塈之，求我庶士，迨其谓之。",
+          "t": "摽有梅，頃筐塈之，求我庶士，迨其謂之。"
+        }
+      },
+      {
+        "poemId": "154",
+        "chapterIndex": 1,
+        "lineIndex": 2,
+        "quote": "女执懿筐，遵彼微行，爰求柔桑。",
+        "text": {
+          "s": "女执懿筐，遵彼微行，爰求柔桑。",
+          "t": "女執懿筐，遵彼微行，爰求柔桑。"
+        }
+      },
+      {
+        "poemId": "161",
+        "chapterIndex": 0,
+        "lineIndex": 2,
+        "quote": "吹笙鼓簧，承筐是将。",
+        "text": {
+          "s": "吹笙鼓簧，承筐是将。",
+          "t": "吹笙鼓簧，承筐是將。"
+        }
+      },
+      {
+        "poemId": "222",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "采菽采菽，筐之筥之。",
+        "text": {
+          "s": "采菽采菽，筐之筥之。",
+          "t": "采菽采菽，筐之筥之。"
+        }
+      },
+      {
+        "poemId": "291",
+        "chapterIndex": 0,
+        "lineIndex": 1,
+        "quote": "或来瞻女，载筐及筥。",
+        "text": {
+          "s": "或来瞻女，载筐及筥。",
+          "t": "或來瞻女，載筐及筥。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "che",
+    "category": "器物",
+    "name": {
+      "t": "戎車",
+      "s": "戎车"
+    },
+    "pinyin": "róng chē",
+    "modernName": "",
+    "summary": "用于征伐的战车，诗中也借指军旅。",
+    "image": null,
+    "occurrences": [
+      {
+        "poemId": "167",
+        "chapterIndex": 3,
+        "lineIndex": 4,
+        "quote": "戎车既驾，四牡业业。",
+        "text": {
+          "s": "戎车既驾，四牡业业。",
+          "t": "戎車既駕，四牡業業。"
+        }
+      },
+      {
+        "poemId": "177",
+        "chapterIndex": 0,
+        "lineIndex": 0,
+        "quote": "六月栖栖，戎车既饬。",
+        "text": {
+          "s": "六月栖栖，戎车既饬。",
+          "t": "六月棲棲，戎車既飭。"
+        }
+      },
+      {
+        "poemId": "177",
+        "chapterIndex": 4,
+        "lineIndex": 0,
+        "quote": "戎车既安，如轾如轩。",
+        "text": {
+          "s": "戎车既安，如轾如轩。",
+          "t": "戎車既安，如輊如軒。"
+        }
+      },
+      {
+        "poemId": "178",
+        "chapterIndex": 3,
+        "lineIndex": 3,
+        "quote": "戎车啴啴，啴啴焞焞，如霆如雷。",
+        "text": {
+          "s": "戎车啴啴，啴啴焞焞，如霆如雷。",
+          "t": "戎車嘽嘽，嘽嘽焞焞，如霆如雷。"
+        }
+      },
+      {
+        "poemId": "299",
+        "chapterIndex": 6,
+        "lineIndex": 1,
+        "quote": "戎车孔博，徒御无斁。",
+        "text": {
+          "s": "戎车孔博，徒御无斁。",
+          "t": "戎車孔博，徒御無斁。"
+        }
+      }
+    ]
+  }
+]

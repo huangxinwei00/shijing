@@ -1,0 +1,230 @@
+{
+  "id": "140",
+  "num": 140,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "东门之杨",
+    "t": "東門之楊"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "東門之楊",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%B1%E9%96%80%E4%B9%8B%E6%A5%8A"
+  },
+  "background": {
+    "s": "《陈风》用两章写等待黄昏之约，诗中没有说明约会的缘由。",
+    "t": "《陳風》用兩章寫等待黃昏之約，詩中沒有說明約會的緣由。"
+  },
+  "appreciation": {
+    "s": "两章只改变叶响和星光，约时与所见之间的反差承载了久候的感觉。",
+    "t": "兩章只改變葉響和星光，約時與所見之間的反差承載了久候的感覺。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "東門之楊刺時也昏姻失時男女多違親迎女猶",
+      "s": "东门之杨刺时也昏姻失时男女多违亲迎女犹"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "東門之楊，其葉牂牂。",
+          "s": "东门之杨，其叶牂牂。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "yáng",
+            "",
+            "qí",
+            "yè",
+            "zāng",
+            "zāng",
+            ""
+          ]
+        },
+        {
+          "t": "昏以為期，明星煌煌。",
+          "s": "昏以为期，明星煌煌。",
+          "pinyin": [
+            "hūn",
+            "yǐ",
+            "wéi",
+            "qī",
+            "",
+            "míng",
+            "xīng",
+            "huáng",
+            "huáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门杨树的叶子牂牂作响。约好在黄昏相见，明亮的星却已放光。",
+        "t": "東門楊樹的葉子牂牂作響。約好在黃昏相見，明亮的星卻已放光。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "牂牂",
+            "t": "牂牂"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zāng zāng",
+          "meaning": {
+            "s": "风动叶响貌。",
+            "t": "風動葉響貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "煌煌",
+            "t": "煌煌"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "huáng huáng",
+          "meaning": {
+            "s": "光亮貌。",
+            "t": "光亮貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也牂牂然盛貌言男女失時不逮秋冬",
+          "s": "兴也牂牂然盛貌言男女失时不逮秋冬"
+        },
+        "zhengJian": {
+          "t": "楊葉牂牂三月中也興者喻時晚也失仲春之月",
+          "s": "杨叶牂牂三月中也兴者喻时晚也失仲春之月"
+        },
+        "zhuXi": {
+          "t": "興也東門相期之地",
+          "s": "兴也东门相期之地"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "東門之楊，其葉肺肺。",
+          "s": "东门之杨，其叶肺肺。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "yáng",
+            "",
+            "qí",
+            "yè",
+            "fèi",
+            "fèi",
+            ""
+          ]
+        },
+        {
+          "t": "昏以為期，明星晢晢。",
+          "s": "昏以为期，明星晢晢。",
+          "pinyin": [
+            "hūn",
+            "yǐ",
+            "wéi",
+            "qī",
+            "",
+            "míng",
+            "xīng",
+            "zhé",
+            "zhé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门杨树叶子肺肺作响。约在天色昏暗时报到，如今明亮的星星已经闪烁。",
+        "t": "東門楊樹葉子肺肺作響。約在天色昏暗時報到，如今明亮的星星已經閃爍。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "肺肺",
+            "t": "肺肺"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "fèi fèi",
+          "meaning": {
+            "s": "叶盛或叶响貌。",
+            "t": "葉盛或葉響貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "晢晢",
+            "t": "晢晢"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhé zhé",
+          "meaning": {
+            "s": "明亮貌。",
+            "t": "明亮貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "肺肺猶牂牂也",
+          "s": "肺肺犹牂牂也"
+        },
+        "zhuXi": {
+          "t": "興也肺肺猶牂牂也晳晳猶煌煌也",
+          "s": "兴也肺肺犹牂牂也晳晳犹煌煌也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

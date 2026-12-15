@@ -1,0 +1,442 @@
+{
+  "id": "151",
+  "num": 151,
+  "category": "国风",
+  "section": "曹风",
+  "title": {
+    "s": "候人",
+    "t": "候人"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "候人",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%80%99%E4%BA%BA"
+  },
+  "background": {
+    "s": "《曹风》并写执兵守候者与穿赤芾的众人，传统多读为讽刺官位与功劳失衡。",
+    "t": "《曹風》並寫執兵守候者與穿赤芾的衆人，傳統多讀爲諷刺官位與功勞失衡。"
+  },
+  "appreciation": {
+    "s": "不沾水的鹈鹕与披礼服的人对照，末章又移到饥饿的少女，社会差别由暗喻转成生活景象。",
+    "t": "不沾水的鵜鶘與披禮服的人對照，末章又移到飢餓的少女，社會差別由暗喻轉成生活景象。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "候人刺近小人也共公逺君子而好近小人焉音",
+      "s": "候人刺近小人也共公逺君子而好近小人焉音"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼候人兮，何戈與祋。",
+          "s": "彼候人兮，何戈与祋。",
+          "pinyin": [
+            "bǐ",
+            "hòu",
+            "rén",
+            "xī",
+            "",
+            "hé",
+            "gē",
+            "yǔ",
+            "duì",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，三百赤芾。",
+          "s": "彼其之子，三百赤芾。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "sān",
+            "bǎi",
+            "chì",
+            "fèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那守候迎送的人肩扛戈和殳。另一些人却有上百位穿着赤色蔽膝。",
+        "t": "那守候迎送的人肩扛戈和殳。另一些人卻有上百位穿着赤色蔽膝。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "候人",
+            "t": "候人"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 2,
+          "pinyin": "hòu rén",
+          "meaning": {
+            "s": "守望道路、迎送宾客的人。",
+            "t": "守望道路、迎送賓客的人。"
+          }
+        },
+        {
+          "word": {
+            "s": "赤芾",
+            "t": "赤芾"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "chì fèi",
+          "meaning": {
+            "s": "礼服上的红色蔽膝。",
+            "t": "禮服上的紅色蔽膝。"
+          }
+        },
+        {
+          "word": {
+            "s": "祋",
+            "t": "祋"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "duì",
+          "meaning": {
+            "s": "一种兵器。",
+            "t": "一種兵器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "候人道路送迎賓客者何掲祋殳也言賢者之官不過候人",
+          "s": "候人道路送迎宾客者何掲祋殳也言贤者之官不过候人"
+        },
+        "zhengJian": {
+          "t": "是謂逺君子也",
+          "s": "是谓逺君子也"
+        },
+        "zhuXi": {
+          "t": "興也候人道路迎送賔客之官何揭祋殳也之子指小人芾冕服之韠也一命縕芾黝珩再命赤芾黝",
+          "s": "兴也候人道路迎送賔客之官何揭祋殳也之子指小人芾冕服之韠也一命缊芾黝珩再命赤芾黝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "維鵜在梁，不濡其翼。",
+          "s": "维鹈在梁，不濡其翼。",
+          "pinyin": [
+            "wéi",
+            "tí",
+            "zài",
+            "liáng",
+            "",
+            "bù",
+            "rú",
+            "qí",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，不稱其服。",
+          "s": "彼其之子，不称其服。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bù",
+            "chēng",
+            "qí",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹈鹕立在鱼梁上，翅膀未被沾湿。那些人啊，配不上他们的服饰。",
+        "t": "鵜鶘立在魚樑上，翅膀未被沾溼。那些人啊，配不上他們的服飾。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鹈",
+            "t": "鵜"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "tí",
+          "meaning": {
+            "s": "鹈鹕。",
+            "t": "鵜鶘。"
+          }
+        },
+        {
+          "word": {
+            "s": "梁",
+            "t": "梁"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "liáng",
+          "meaning": {
+            "s": "拦水捕鱼的装置。",
+            "t": "攔水捕魚的裝置。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鵜洿澤鳥也梁水中之梁鵜在梁可謂",
+          "s": "鹈洿泽鸟也梁水中之梁鹈在梁可谓"
+        },
+        "zhengJian": {
+          "t": "鵜在梁當濡其翼而不濡者非其常也以喻小人在朝亦非其常",
+          "s": "鹈在梁当濡其翼而不濡者非其常也以喻小人在朝亦非其常"
+        },
+        "zhuXi": {
+          "t": "興也鵜洿澤水鳥",
+          "s": "兴也鹈洿泽水鸟"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "維鵜在梁，不濡其咮。",
+          "s": "维鹈在梁，不濡其咮。",
+          "pinyin": [
+            "wéi",
+            "tí",
+            "zài",
+            "liáng",
+            "",
+            "bù",
+            "rú",
+            "qí",
+            "zhòu",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，不遂其媾。",
+          "s": "彼其之子，不遂其媾。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bú",
+            "suì",
+            "qí",
+            "gòu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹈鹕站在鱼梁上，嘴也不沾湿。那些人得享厚待，却没有与此相称的行事。",
+        "t": "鵜鶘站在魚樑上，嘴也不沾溼。那些人得享厚待，卻沒有與此相稱的行事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "咮",
+            "t": "咮"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhòu",
+          "meaning": {
+            "s": "鸟喙。",
+            "t": "鳥喙。"
+          }
+        },
+        {
+          "word": {
+            "s": "媾",
+            "t": "媾"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "gòu",
+          "meaning": {
+            "s": "此处依毛传释为厚遇，另有婚媾说。",
+            "t": "此處依毛傳釋爲厚遇，另有婚媾說。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "咮喙也彼其之子",
+          "s": "咮喙也彼其之子"
+        },
+        "zhengJian": {
+          "t": "遂猶久也不乆其厚言終将薄扵君也",
+          "s": "遂犹久也不乆其厚言终将薄扵君也"
+        },
+        "zhuXi": {
+          "t": "興也咮喙遂稱媾寵也遂之為稱猶今人謂遂意為稱意",
+          "s": "兴也咮喙遂称媾宠也遂之为称犹今人谓遂意为称意"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "薈兮蔚兮，南山朝隮。",
+          "s": "荟兮蔚兮，南山朝𬯀。",
+          "pinyin": [
+            "huì",
+            "xī",
+            "wèi",
+            "xī",
+            "",
+            "nán",
+            "shān",
+            "cháo",
+            "jī",
+            ""
+          ]
+        },
+        {
+          "t": "婉兮孌兮，季女斯飢。",
+          "s": "婉兮娈兮，季女斯饥。",
+          "pinyin": [
+            "wǎn",
+            "xī",
+            "luán",
+            "xī",
+            "",
+            "jì",
+            "nǚ",
+            "sī",
+            "jī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "盛密云气清早从南山升起，年轻女子娇美可爱，却正忍饥挨饿。",
+        "t": "盛密雲氣清早從南山升起，年輕女子嬌美可愛，卻正忍飢挨餓。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "荟兮蔚兮",
+            "t": "薈兮蔚兮"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 4,
+          "pinyin": "huì xī wèi xī",
+          "meaning": {
+            "s": "云气聚集貌。",
+            "t": "雲氣聚集貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "季女",
+            "t": "季女"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "jì nǚ",
+          "meaning": {
+            "s": "年幼的女子。",
+            "t": "年幼的女子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "薈蔚雲興貌南山曹南山也隮升雲也",
+          "s": "荟蔚云兴貌南山曹南山也𬯀升云也"
+        },
+        "zhengJian": {
+          "t": "薈蔚之小雲朝升扵南山不䏻為大雨以喻小人雖見任扵君終不䏻成其徳教",
+          "s": "荟蔚之小云朝升扵南山不䏻为大雨以喻小人虽见任扵君终不䏻成其徳教"
+        },
+        "zhuXi": {
+          "t": "比也薈蔚草木盛多之貌朝隮雲氣升騰也婉",
+          "s": "比也荟蔚草木盛多之貌朝𬯀云气升腾也婉"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

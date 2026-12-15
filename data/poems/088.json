@@ -1,0 +1,366 @@
+{
+  "id": "088",
+  "num": 88,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "丰",
+    "t": "丰"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "丰",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%B8%B0"
+  },
+  "background": {
+    "s": "前半写没有随等候者同行的懊悔，后半写穿上锦衣、乘车与归的愿望。",
+    "t": "前半寫沒有隨等候者同行的懊悔，後半寫穿上錦衣、乘車與歸的願望。"
+  },
+  "appreciation": {
+    "s": "巷与堂的两次等候对照衣和裳的两次准备，同一件婚事由错过变成急切补救。",
+    "t": "巷與堂的兩次等候對照衣和裳的兩次準備，同一件婚事由錯過變成急切補救。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "丰刺亂也昏姻之道缺陽倡而隂不和男行而女",
+      "s": "丰刺乱也昏姻之道缺阳倡而隂不和男行而女"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "子之丰兮，俟我乎巷兮。",
+          "s": "子之丰兮，俟我乎巷兮。",
+          "pinyin": [
+            "zǐ",
+            "zhī",
+            "fēng",
+            "xī",
+            "",
+            "sì",
+            "wǒ",
+            "hū",
+            "xiàng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "悔予不送兮。",
+          "s": "悔予不送兮。",
+          "pinyin": [
+            "huǐ",
+            "yǔ",
+            "bú",
+            "sòng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你仪容多么丰美，在巷口等我。我真后悔没有跟你走。",
+        "t": "你儀容多麼豐美，在巷口等我。我真後悔沒有跟你走。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "丰",
+            "t": "丰"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "fēng",
+          "meaning": {
+            "s": "容貌体态丰满美好。",
+            "t": "容貌體態豐滿美好。"
+          }
+        },
+        {
+          "word": {
+            "s": "送",
+            "t": "送"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "sòng",
+          "meaning": {
+            "s": "一说随行。",
+            "t": "一說隨行。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "丰豐滿也巷門外也",
+          "s": "丰丰满也巷门外也"
+        },
+        "zhengJian": {
+          "t": "子謂親迎者我我將嫁者有親迎我者面貌丰丰然豐滿善人也出門而待我於巷中",
+          "s": "子谓亲迎者我我将嫁者有亲迎我者面貌丰丰然丰满善人也出门而待我于巷中"
+        },
+        "zhuXi": {
+          "t": "賦也丰豐",
+          "s": "赋也丰丰"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "子之昌兮，俟我乎堂兮。",
+          "s": "子之昌兮，俟我乎堂兮。",
+          "pinyin": [
+            "zǐ",
+            "zhī",
+            "chāng",
+            "xī",
+            "",
+            "sì",
+            "wǒ",
+            "hū",
+            "táng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "悔予不將兮。",
+          "s": "悔予不将兮。",
+          "pinyin": [
+            "huǐ",
+            "yǔ",
+            "bù",
+            "jiāng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你体态多么壮盛，在厅堂等我。我真后悔没有陪你同往。",
+        "t": "你體態多麼壯盛，在廳堂等我。我真後悔沒有陪你同往。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将",
+            "t": "將"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jiāng",
+          "meaning": {
+            "s": "伴随。",
+            "t": "伴隨。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "昌盛壯貌",
+          "s": "昌盛壮貌"
+        },
+        "zhengJian": {
+          "t": "堂當為棖棖門梱上木近邊者",
+          "s": "堂当为枨枨门梱上木近边者"
+        },
+        "zhuXi": {
+          "t": "賦也昌盛壯貌將亦送也",
+          "s": "赋也昌盛壮貌将亦送也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "衣錦褧衣，裳錦褧裳。",
+          "s": "衣锦褧衣，裳锦褧裳。",
+          "pinyin": [
+            "yī",
+            "jǐn",
+            "jiǒng",
+            "yī",
+            "",
+            "shang",
+            "jǐn",
+            "jiǒng",
+            "shang",
+            ""
+          ]
+        },
+        {
+          "t": "叔兮伯兮，駕予與行。",
+          "s": "叔兮伯兮，驾予与行。",
+          "pinyin": [
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "jià",
+            "yǔ",
+            "yǔ",
+            "xíng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "上身锦衣覆着罩衣，下身锦裳也覆罩裳。叔叔伯伯，请驾车让我一道走。",
+        "t": "上身錦衣覆着罩衣，下身錦裳也覆罩裳。叔叔伯伯，請駕車讓我一道走。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "褧衣",
+            "t": "褧衣"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jiǒng yī",
+          "meaning": {
+            "s": "罩在锦衣外面的薄衣。",
+            "t": "罩在錦衣外面的薄衣。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "衣錦褧裳嫁者之服",
+          "s": "衣锦褧裳嫁者之服"
+        },
+        "zhengJian": {
+          "t": "褧襌也蓋以襌縠為之中衣裳用錦而上加襌縠焉為其文之大著也庶人之妻嫁服也士妻䊷衣纁袡叔",
+          "s": "褧襌也盖以襌縠为之中衣裳用锦而上加襌縠焉为其文之大着也庶人之妻嫁服也士妻䌶衣𫄸袡叔"
+        },
+        "zhuXi": {
+          "t": "賦也褧襌也叔伯",
+          "s": "赋也褧襌也叔伯"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "裳錦褧裳，衣錦褧衣。",
+          "s": "裳锦褧裳，衣锦褧衣。",
+          "pinyin": [
+            "shang",
+            "jǐn",
+            "jiǒng",
+            "shang",
+            "",
+            "yī",
+            "jǐn",
+            "jiǒng",
+            "yī",
+            ""
+          ]
+        },
+        {
+          "t": "叔兮伯兮，駕予與歸。",
+          "s": "叔兮伯兮，驾予与归。",
+          "pinyin": [
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "jià",
+            "yǔ",
+            "yǔ",
+            "guī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "下身是罩着薄衣的锦裳，上身是罩着薄衣的锦衣。叔叔伯伯，驾车带我同归吧。",
+        "t": "下身是罩着薄衣的錦裳，上身是罩着薄衣的錦衣。叔叔伯伯，駕車帶我同歸吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "归",
+            "t": "歸"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "guī",
+          "meaning": {
+            "s": "此处可指出嫁。",
+            "t": "此處可指出嫁。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也婦人謂嫁曰歸",
+          "s": "赋也妇人谓嫁曰归"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

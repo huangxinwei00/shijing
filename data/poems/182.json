@@ -1,0 +1,313 @@
+{
+  "id": "182",
+  "num": 182,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "庭燎",
+    "t": "庭燎"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "庭燎",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%BA%AD%E7%87%8E"
+  },
+  "background": {
+    "s": "用夜色、庭火和铃声描写天将明时的朝会。",
+    "t": "用夜色、庭火和鈴聲描寫天將明時的朝會。"
+  },
+  "appreciation": {
+    "s": "从问夜几何到看清旗帜，听觉和视觉的变化标记时间流逝。",
+    "t": "從問夜幾何到看清旗幟，聽覺和視覺的變化標記時間流逝。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "庭燎美宣王也因以箴之",
+      "s": "庭燎美宣王也因以箴之"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "夜如何其？",
+          "s": "夜如何其？",
+          "pinyin": [
+            "yè",
+            "rú",
+            "hé",
+            "qí",
+            ""
+          ]
+        },
+        {
+          "t": "夜未央。",
+          "s": "夜未央。",
+          "pinyin": [
+            "yè",
+            "wèi",
+            "yāng",
+            ""
+          ]
+        },
+        {
+          "t": "庭燎之光，君子至止，鸞聲將將。",
+          "s": "庭燎之光，君子至止，鸾声将将。",
+          "pinyin": [
+            "tíng",
+            "liáo",
+            "zhī",
+            "guāng",
+            "",
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "luán",
+            "shēng",
+            "jiāng",
+            "jiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "夜到什么时分？夜还未尽。庭中大炬放光，君子来到，车铃锵锵。",
+        "t": "夜到什麼時分？夜還未盡。庭中大炬放光，君子來到，車鈴鏘鏘。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "庭燎",
+            "t": "庭燎"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "tíng liáo",
+          "meaning": {
+            "s": "庭中照亮用的大火炬",
+            "t": "庭中照亮用的大火炬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "央旦也庭燎大燭君子謂諸侯也將將鸞鑣聲",
+          "s": "央旦也庭燎大烛君子谓诸侯也将将鸾镳声"
+        },
+        "zhengJian": {
+          "t": "夜未央猶言夜未渠央也而於庭設大燭使諸侯早來朝聞",
+          "s": "夜未央犹言夜未渠央也而于庭设大烛使诸侯早来朝闻"
+        },
+        "zhuXi": {
+          "t": "賦也其語辭央中也庭燎大燭也諸侯將朝則司烜以物百枚并而束之設於門内也君子諸侯也將將鸞",
+          "s": "赋也其语辞央中也庭燎大烛也诸侯将朝则司烜以物百枚并而束之设于门内也君子诸侯也将将鸾"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "夜如何其？",
+          "s": "夜如何其？",
+          "pinyin": [
+            "yè",
+            "rú",
+            "hé",
+            "qí",
+            ""
+          ]
+        },
+        {
+          "t": "夜未艾。",
+          "s": "夜未艾。",
+          "pinyin": [
+            "yè",
+            "wèi",
+            "ài",
+            ""
+          ]
+        },
+        {
+          "t": "庭燎晣晣，君子至止，鸞聲噦噦。",
+          "s": "庭燎晣晣，君子至止，鸾声哕哕。",
+          "pinyin": [
+            "tíng",
+            "liáo",
+            "zhé",
+            "zhé",
+            "",
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "luán",
+            "shēng",
+            "yuě",
+            "yuě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "现在是什么时分？夜还没过。庭火明亮，君子到来，车铃作响。",
+        "t": "現在是什麼時分？夜還沒過。庭火明亮，君子到來，車鈴作響。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "艾",
+            "t": "艾"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "ài",
+          "meaning": {
+            "s": "止息",
+            "t": "止息"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "艾久也晣晣明也噦噦徐行有節也",
+          "s": "艾久也晣晣明也哕哕徐行有节也"
+        },
+        "zhengJian": {
+          "t": "芟末曰艾以言夜先雞鳴時",
+          "s": "芟末曰艾以言夜先鸡鸣时"
+        },
+        "zhuXi": {
+          "t": "賦也艾盡也晣晣小明也噦噦近而聞其徐行聲有節也",
+          "s": "赋也艾尽也晣晣小明也哕哕近而闻其徐行声有节也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "夜如何其？",
+          "s": "夜如何其？",
+          "pinyin": [
+            "yè",
+            "rú",
+            "hé",
+            "qí",
+            ""
+          ]
+        },
+        {
+          "t": "夜鄉晨。",
+          "s": "夜乡晨。",
+          "pinyin": [
+            "yè",
+            "xiāng",
+            "chén",
+            ""
+          ]
+        },
+        {
+          "t": "庭燎有煇，君子至止，言觀其旂。",
+          "s": "庭燎有𪸩，君子至止，言观其旗。",
+          "pinyin": [
+            "tíng",
+            "liáo",
+            "yǒu",
+            "huī",
+            "",
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "yán",
+            "guān",
+            "qí",
+            "qí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "夜已近清晨。庭火仍亮，群臣来到，已经可以看清他们的旗帜。",
+        "t": "夜已近清晨。庭火仍亮，羣臣來到，已經可以看清他們的旗幟。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "乡",
+            "t": "鄉"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "xiāng",
+          "meaning": {
+            "s": "向",
+            "t": "向"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "晨明也上二章聞鸞聲爾今夜鄉明我見其旂是朝之時也朝禮别色始入",
+          "s": "晨明也上二章闻鸾声尔今夜乡明我见其旗是朝之时也朝礼别色始入"
+        },
+        "zhuXi": {
+          "t": "興也沔水流滿也諸侯春見天子曰朝夏見曰宗○此憂亂之詩言流水猶朝宗于海飛隼猶或有所止而",
+          "s": "兴也沔水流满也诸侯春见天子曰朝夏见曰宗○此忧乱之诗言流水犹朝宗于海飞隼犹或有所止而"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

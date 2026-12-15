@@ -1,0 +1,380 @@
+{
+  "id": "105",
+  "num": 105,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "载驱",
+    "t": "載驅"
+  },
+  "themes": [
+    "婚姻",
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "載驅",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%BC%89%E9%A9%85"
+  },
+  "background": {
+    "s": "一支齐女车马沿鲁道出行的歌，汶水是重要地标。毛序联系齐襄公与文姜往来。",
+    "t": "一支齊女車馬沿魯道出行的歌，汶水是重要地標。毛序聯繫齊襄公與文姜往來。"
+  },
+  "appreciation": {
+    "s": "车盖、黑马、缰辔写得细密，接着用水声和行人的繁密写公开出游。重复大道平坦，形成对行动无阻的持续注意。",
+    "t": "車蓋、黑馬、繮轡寫得細密，接着用水聲和行人的繁密寫公開出遊。重複大道平坦，形成對行動無阻的持續注意。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "載驅齊人刺襄公也無禮義故盛其車服疾驅於",
+      "s": "载驱齐人刺襄公也无礼义故盛其车服疾驱于"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "載驅薄薄，簟茀朱鞹。",
+          "s": "载驱薄薄，簟茀朱鞹。",
+          "pinyin": [
+            "zǎi",
+            "qū",
+            "báo",
+            "báo",
+            "",
+            "diàn",
+            "fú",
+            "zhū",
+            "kuò",
+            ""
+          ]
+        },
+        {
+          "t": "魯道有蕩，齊子發夕。",
+          "s": "鲁道有荡，齐子发夕。",
+          "pinyin": [
+            "lǔ",
+            "dào",
+            "yǒu",
+            "dàng",
+            "",
+            "qí",
+            "zǐ",
+            "fā",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "轻车飞驰，车厢以竹席围蔽，朱色皮革装饰。鲁国大道平阔，齐女在夜里启行。",
+        "t": "輕車飛馳，車廂以竹蓆圍蔽，硃色皮革裝飾。魯國大道平闊，齊女在夜裏啓行。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "簟茀",
+            "t": "簟茀"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "diàn fú",
+          "meaning": {
+            "s": "以细竹席作车蔽。",
+            "t": "以細竹蓆作車蔽。"
+          }
+        },
+        {
+          "word": {
+            "s": "夕",
+            "t": "夕"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "夜晚。",
+            "t": "夜晚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "薄薄疾驅聲也簟方文蓆也車之蔽曰茀諸侯之路車有朱革之質而羽飾",
+          "s": "薄薄疾驱声也簟方文席也车之蔽曰茀诸侯之路车有朱革之质而羽饰"
+        },
+        "zhengJian": {
+          "t": "此車襄公乃乘焉而來與文姜㑹",
+          "s": "此车襄公乃乘焉而来与文姜㑹"
+        },
+        "zhuXi": {
+          "t": "賦也驪馬黒色也濟濟美貌濔濔柔貌",
+          "s": "赋也骊马黒色也济济美貌濔濔柔貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "四驪濟濟，垂轡濔濔。",
+          "s": "四骊济济，垂辔濔濔。",
+          "pinyin": [
+            "sì",
+            "lí",
+            "jì",
+            "jì",
+            "",
+            "chuí",
+            "pèi",
+            "nǐ",
+            "nǐ",
+            ""
+          ]
+        },
+        {
+          "t": "魯道有蕩，齊子豈弟。",
+          "s": "鲁道有荡，齐子岂弟。",
+          "pinyin": [
+            "lǔ",
+            "dào",
+            "yǒu",
+            "dàng",
+            "",
+            "qí",
+            "zǐ",
+            "qǐ",
+            "dì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四匹黑马整齐健美，垂下的缰绳整整齐齐。鲁道宽坦，齐女生得和乐自在。",
+        "t": "四匹黑馬整齊健美，垂下的繮繩整整齊齊。魯道寬坦，齊女生得和樂自在。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骊",
+            "t": "驪"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "lí",
+          "meaning": {
+            "s": "黑马。",
+            "t": "黑馬。"
+          }
+        },
+        {
+          "word": {
+            "s": "濔濔",
+            "t": "濔濔"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "nǐ nǐ",
+          "meaning": {
+            "s": "辔绳柔齐貌。",
+            "t": "轡繩柔齊貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "四驪言物色盛也濟濟美貌垂轡轡之垂者濔濔衆也",
+          "s": "四骊言物色盛也济济美貌垂辔辔之垂者濔濔众也"
+        },
+        "zhengJian": {
+          "t": "此又刺襄公乘是四驪而來徒為淫亂之行",
+          "s": "此又刺襄公乘是四骊而来徒为淫乱之行"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "汶水湯湯，行人彭彭。",
+          "s": "汶水汤汤，行人彭彭。",
+          "pinyin": [
+            "wèn",
+            "shuǐ",
+            "shāng",
+            "shāng",
+            "",
+            "xíng",
+            "rén",
+            "péng",
+            "péng",
+            ""
+          ]
+        },
+        {
+          "t": "魯道有蕩，齊子翱翔。",
+          "s": "鲁道有荡，齐子翱翔。",
+          "pinyin": [
+            "lǔ",
+            "dào",
+            "yǒu",
+            "dàng",
+            "",
+            "qí",
+            "zǐ",
+            "áo",
+            "xiáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "汶水浩浩，行人多而繁。鲁道宽平，齐女悠然行游。",
+        "t": "汶水浩浩，行人多而繁。魯道寬平，齊女悠然行遊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "彭彭",
+            "t": "彭彭"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "péng péng",
+          "meaning": {
+            "s": "众多貌。",
+            "t": "衆多貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "湯湯大貌彭彭多貌",
+          "s": "汤汤大貌彭彭多貌"
+        },
+        "zhengJian": {
+          "t": "汶水之上蓋有都焉襄公與文姜時所㑹",
+          "s": "汶水之上盖有都焉襄公与文姜时所㑹"
+        },
+        "zhuXi": {
+          "t": "賦也汶水名在齊南魯北二國之竞湯湯水盛貌彭彭多貌言行人之多亦以",
+          "s": "赋也汶水名在齐南鲁北二国之竞汤汤水盛貌彭彭多貌言行人之多亦以"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "汶水滔滔，行人儦儦。",
+          "s": "汶水滔滔，行人儦儦。",
+          "pinyin": [
+            "wèn",
+            "shuǐ",
+            "tāo",
+            "tāo",
+            "",
+            "xíng",
+            "rén",
+            "biāo",
+            "biāo",
+            ""
+          ]
+        },
+        {
+          "t": "魯道有蕩，齊子遊敖。",
+          "s": "鲁道有荡，齐子游敖。",
+          "pinyin": [
+            "lǔ",
+            "dào",
+            "yǒu",
+            "dàng",
+            "",
+            "qí",
+            "zǐ",
+            "yóu",
+            "áo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "汶水滔滔，行人熙攘。鲁道宽平，齐女游玩自在。",
+        "t": "汶水滔滔，行人熙攘。魯道寬平，齊女遊玩自在。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "儦儦",
+            "t": "儦儦"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "biāo biāo",
+          "meaning": {
+            "s": "人众貌。",
+            "t": "人衆貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "滔滔流貌儦儦衆貌",
+          "s": "滔滔流貌儦儦众貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,366 @@
+{
+  "id": "145",
+  "num": 145,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "泽陂",
+    "t": "澤陂"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "澤陂",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%BE%A4%E9%99%82"
+  },
+  "background": {
+    "s": "《陈风》在水泽边触景怀人，写思念到醒睡都不得安宁。",
+    "t": "《陳風》在水澤邊觸景懷人，寫思念到醒睡都不得安寧。"
+  },
+  "appreciation": {
+    "s": "从水草丰美转出独坐、流泪和辗转，在同一个场景中反复交错外景和内心。",
+    "t": "從水草豐美轉出獨坐、流淚和輾轉，在同一個場景中反覆交錯外景和內心。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "澤陂刺時也言靈公君臣淫於其國男女相說憂",
+      "s": "泽陂刺时也言灵公君臣淫于其国男女相说忧"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼澤之陂，有蒲與荷。",
+          "s": "彼泽之陂，有蒲与荷。",
+          "pinyin": [
+            "bǐ",
+            "zé",
+            "zhī",
+            "bēi",
+            "",
+            "yǒu",
+            "pú",
+            "yǔ",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "有美一人，傷如之何。",
+          "s": "有美一人，伤如之何。",
+          "pinyin": [
+            "yǒu",
+            "měi",
+            "yì",
+            "rén",
+            "",
+            "shāng",
+            "rú",
+            "zhī",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "寤寐無為，涕泗滂沱。",
+          "s": "寤寐无为，涕泗滂沱。",
+          "pinyin": [
+            "wù",
+            "mèi",
+            "wú",
+            "wéi",
+            "",
+            "tì",
+            "sì",
+            "pāng",
+            "tuó",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那片池泽的边上，有香蒲和荷花。有一个美好的人，教我忧伤无从排遣。醒着睡着都没事可做，眼泪和鼻涕倾泻下来。",
+        "t": "那片池澤的邊上，有香蒲和荷花。有一個美好的人，教我憂傷無從排遣。醒着睡着都沒事可做，眼淚和鼻涕傾瀉下來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "陂",
+            "t": "陂"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "bēi",
+          "meaning": {
+            "s": "水边、堤岸。",
+            "t": "水邊、堤岸。"
+          }
+        },
+        {
+          "word": {
+            "s": "涕泗",
+            "t": "涕泗"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 2,
+          "pinyin": "tì sì",
+          "meaning": {
+            "s": "泪与鼻液。",
+            "t": "淚與鼻液。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也陂澤障也荷芙蕖也",
+          "s": "兴也陂泽障也荷芙蕖也"
+        },
+        "zhengJian": {
+          "t": "蒲柔滑之物芙蕖之莖曰荷生而佼大興者蒲以喻所說男之性荷以喻所說女之容體也正以陂中二物興者喻淫風由同姓生",
+          "s": "蒲柔滑之物芙蕖之茎曰荷生而佼大兴者蒲以喻所说男之性荷以喻所说女之容体也正以陂中二物兴者喻淫风由同姓生"
+        },
+        "zhuXi": {
+          "t": "興也陂澤障也蒲水草可為席者荷芙蕖也自目曰涕自鼻曰泗○此詩",
+          "s": "兴也陂泽障也蒲水草可为席者荷芙蕖也自目曰涕自鼻曰泗○此诗"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彼澤之陂，有蒲與蕑。",
+          "s": "彼泽之陂，有蒲与蕑。",
+          "pinyin": [
+            "bǐ",
+            "zé",
+            "zhī",
+            "bēi",
+            "",
+            "yǒu",
+            "pú",
+            "yǔ",
+            "jiān",
+            ""
+          ]
+        },
+        {
+          "t": "有美一人，碩大且卷。",
+          "s": "有美一人，硕大且卷。",
+          "pinyin": [
+            "yǒu",
+            "měi",
+            "yì",
+            "rén",
+            "",
+            "shuò",
+            "dà",
+            "qiě",
+            "juàn",
+            ""
+          ]
+        },
+        {
+          "t": "寤寐無為，中心悁悁。",
+          "s": "寤寐无为，中心悁悁。",
+          "pinyin": [
+            "wù",
+            "mèi",
+            "wú",
+            "wéi",
+            "",
+            "zhōng",
+            "xīn",
+            "yuān",
+            "yuān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那片泽边长蒲和兰草。有一个高大俊美的人，醒睡都放不下，心里一直郁闷。",
+        "t": "那片澤邊長蒲和蘭草。有一個高大俊美的人，醒睡都放不下，心裏一直鬱悶。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蕑",
+            "t": "蕑"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiān",
+          "meaning": {
+            "s": "古书中的兰类香草。",
+            "t": "古書中的蘭類香草。"
+          }
+        },
+        {
+          "word": {
+            "s": "悁悁",
+            "t": "悁悁"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yuān yuān",
+          "meaning": {
+            "s": "忧闷貌。",
+            "t": "憂悶貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "蕑當作蓮蓮芙蕖實也蓮以喻女之言信",
+          "s": "蕑当作莲莲芙蕖实也莲以喻女之言信"
+        },
+        "maoZhuan": {
+          "t": "卷好貌寤寐無為",
+          "s": "卷好貌寤寐无为"
+        },
+        "zhuXi": {
+          "t": "興也䓿萏荷華也儼矜莊貌輾轉伏枕臥而不寐思之深且久也",
+          "s": "兴也䓿萏荷华也俨矜庄貌辗转伏枕卧而不寐思之深且久也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "彼澤之陂，有蒲菡萏。",
+          "s": "彼泽之陂，有蒲菡萏。",
+          "pinyin": [
+            "bǐ",
+            "zé",
+            "zhī",
+            "bēi",
+            "",
+            "yǒu",
+            "pú",
+            "hàn",
+            "dàn",
+            ""
+          ]
+        },
+        {
+          "t": "有美一人，碩大且儼。",
+          "s": "有美一人，硕大且俨。",
+          "pinyin": [
+            "yǒu",
+            "měi",
+            "yì",
+            "rén",
+            "",
+            "shuò",
+            "dà",
+            "qiě",
+            "yǎn",
+            ""
+          ]
+        },
+        {
+          "t": "寤寐無為，輾轉伏枕。",
+          "s": "寤寐无为，辗转伏枕。",
+          "pinyin": [
+            "wù",
+            "mèi",
+            "wú",
+            "wéi",
+            "",
+            "niǎn",
+            "zhuǎn",
+            "fú",
+            "zhěn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那片泽边有蒲和未开的荷花。有美人高大而庄重。醒睡都无法排遣，在枕上翻来覆去。",
+        "t": "那片澤邊有蒲和未開的荷花。有美人高大而莊重。醒睡都無法排遣，在枕上翻來覆去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "菡萏",
+            "t": "菡萏"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "hàn dàn",
+          "meaning": {
+            "s": "荷的花苞。",
+            "t": "荷的花苞。"
+          }
+        },
+        {
+          "word": {
+            "s": "俨",
+            "t": "儼"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yǎn",
+          "meaning": {
+            "s": "仪态庄重。",
+            "t": "儀態莊重。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "儼矜莊貌",
+          "s": "俨矜庄貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

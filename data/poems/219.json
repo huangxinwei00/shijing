@@ -1,0 +1,233 @@
+{
+  "id": "219",
+  "num": 219,
+  "category": "小雅",
+  "section": "甫田之什",
+  "title": {
+    "s": "青蝇",
+    "t": "青蠅"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "青蠅",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9D%92%E8%A0%85"
+  },
+  "background": {
+    "s": "诗以青蝇比拟搅扰人际的谗言。",
+    "t": "詩以青蠅比擬攪擾人際的讒言。"
+  },
+  "appreciation": {
+    "s": "青蝇停樊、棘、榛，谗言先被告诫不要信，接着写乱国和离间两人。",
+    "t": "青蠅停樊、棘、榛，讒言先被告誡不要信，接着寫亂國和離間兩人。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {},
+  "sourceNotes": {},
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "營營青蠅，止於樊。",
+          "s": "营营青蝇，止于樊。",
+          "pinyin": [
+            "yíng",
+            "yíng",
+            "qīng",
+            "yíng",
+            "",
+            "zhǐ",
+            "yú",
+            "fán",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，無信讒言。",
+          "s": "岂弟君子，无信谗言。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "wú",
+            "xìn",
+            "chán",
+            "yán",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "青蝇嗡嗡，落在篱笆。和乐平易的君子啊，别信谗言。",
+        "t": "青蠅嗡嗡，落在籬笆。和樂平易的君子啊，別信讒言。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "樊",
+            "t": "樊"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "fán",
+          "meaning": {
+            "s": "篱笆",
+            "t": "籬笆"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "比也營營徃來",
+          "s": "比也营营徃来"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "營營青蠅，止于棘。",
+          "s": "营营青蝇，止于棘。",
+          "pinyin": [
+            "yíng",
+            "yíng",
+            "qīng",
+            "yíng",
+            "",
+            "zhǐ",
+            "yú",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "讒人罔極，交亂四國。",
+          "s": "谗人罔极，交乱四国。",
+          "pinyin": [
+            "chán",
+            "rén",
+            "wǎng",
+            "jí",
+            "",
+            "jiāo",
+            "luàn",
+            "sì",
+            "guó",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "青蝇嗡嗡，落在荆棘。谗人没有止境，使四方相互扰乱。",
+        "t": "青蠅嗡嗡，落在荊棘。讒人沒有止境，使四方相互擾亂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罔极",
+            "t": "罔極"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "wǎng jí",
+          "meaning": {
+            "s": "没有尽头",
+            "t": "沒有盡頭"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也構合也猶交亂也已與聽者為二人",
+          "s": "兴也构合也犹交乱也已与听者为二人"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "營營青蠅，止于榛。",
+          "s": "营营青蝇，止于榛。",
+          "pinyin": [
+            "yíng",
+            "yíng",
+            "qīng",
+            "yíng",
+            "",
+            "zhǐ",
+            "yú",
+            "zhēn",
+            ""
+          ]
+        },
+        {
+          "t": "讒人罔極，構我二人。",
+          "s": "谗人罔极，构我二人。",
+          "pinyin": [
+            "chán",
+            "rén",
+            "wǎng",
+            "jí",
+            "",
+            "gòu",
+            "wǒ",
+            "èr",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "青蝇嗡嗡，落在榛树。谗人没有止境，挑拨我们两人。",
+        "t": "青蠅嗡嗡，落在榛樹。讒人沒有止境，挑撥我們兩人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "构",
+            "t": "構"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "gòu",
+          "meaning": {
+            "s": "挑拨离间",
+            "t": "挑撥離間"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    }
+  ],
+  "glossaryIds": [
+    "cangying",
+    "jimu"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "089",
+  "num": 89,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "东门之墠",
+    "t": "東門之墠"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "東門之墠",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%B1%E9%96%80%E4%B9%8B%E5%A2%A0"
+  },
+  "background": {
+    "s": "东门平场和坡上的茜草，是所思者家室的近处。身近心远的隔阂是全篇着眼点。",
+    "t": "東門平場和坡上的茜草，是所思者家室的近處。身近心遠的隔閡是全篇着眼點。"
+  },
+  "appreciation": {
+    "s": "先说屋近人远，再说我思而你不近。目之所及与能否相亲的反差，留下一点无法消除的怨意。",
+    "t": "先說屋近人遠，再說我思而你不近。目之所及與能否相親的反差，留下一點無法消除的怨意。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "東門之墠刺亂也男女有不待禮而相奔者也音",
+      "s": "东门之𫮃刺乱也男女有不待礼而相奔者也音"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "東門之墠，茹藘在阪。",
+          "s": "东门之𫮃，茹藘在阪。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "shàn",
+            "",
+            "rú",
+            "lǘ",
+            "zài",
+            "bǎn",
+            ""
+          ]
+        },
+        {
+          "t": "其室則邇，其人甚遠。",
+          "s": "其室则迩，其人甚远。",
+          "pinyin": [
+            "qí",
+            "shì",
+            "zé",
+            "ěr",
+            "",
+            "qí",
+            "rén",
+            "shèn",
+            "yuǎn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门外是整平的场地，茜草长在土坡上。房子倒是近，那个人却离我心意远得很。",
+        "t": "東門外是整平的場地，茜草長在土坡上。房子倒是近，那個人卻離我心意遠得很。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "茹藘",
+            "t": "茹藘"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "rú lǘ",
+          "meaning": {
+            "s": "茜草。",
+            "t": "茜草。"
+          }
+        },
+        {
+          "word": {
+            "s": "迩",
+            "t": "邇"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "ěr",
+          "meaning": {
+            "s": "近。",
+            "t": "近。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "東門城東門也墠除地町町者茹藘茅蒐也男女之際近而易則如東",
+          "s": "东门城东门也𫮃除地町町者茹藘茅蒐也男女之际近而易则如东"
+        },
+        "zhengJian": {
+          "t": "城東門之外有墠墠邊有阪茅蒐生焉茅蒐之為難淺矣易越而出此女欲奔男之辭其室",
+          "s": "城东门之外有𫮃𫮃边有阪茅蒐生焉茅蒐之为难浅矣易越而出此女欲奔男之辞其室"
+        },
+        "zhuXi": {
+          "t": "賦也東門城東門也墠除地町町者茹藘茅蒐也一名茜可以染絳陂者曰阪門之旁有墠墠",
+          "s": "赋也东门城东门也𫮃除地町町者茹藘茅蒐也一名茜可以染绛陂者曰阪门之旁有𫮃𫮃"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "東門之栗，有踐家室。",
+          "s": "东门之栗，有践家室。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "lì",
+            "",
+            "yǒu",
+            "jiàn",
+            "jiā",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾思？",
+          "s": "岂不尔思？",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "子不我即。",
+          "s": "子不我即。",
+          "pinyin": [
+            "zǐ",
+            "bù",
+            "wǒ",
+            "jí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门的栗树旁，房舍排列整齐。我怎么会不想念你？你却不肯来接近我。",
+        "t": "東門的栗樹旁，房舍排列整齊。我怎麼會不想念你？你卻不肯來接近我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "有践",
+            "t": "有踐"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yǒu jiàn",
+          "meaning": {
+            "s": "整齐排列的样子。",
+            "t": "整齊排列的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "即",
+            "t": "即"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "靠近。",
+            "t": "靠近。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "栗行上栗也踐淺也",
+          "s": "栗行上栗也践浅也"
+        },
+        "zhengJian": {
+          "t": "栗而在淺家室之内言易竊取栗人所啗食而甘耆故女以自喻也",
+          "s": "栗而在浅家室之内言易窃取栗人所啗食而甘耆故女以自喻也"
+        },
+        "zhuXi": {
+          "t": "賦也踐行列貌門之旁有栗栗之下有成行列",
+          "s": "赋也践行列貌门之旁有栗栗之下有成行列"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

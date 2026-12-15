@@ -1,0 +1,254 @@
+{
+  "id": "094",
+  "num": 94,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "野有蔓草",
+    "t": "野有蔓草"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "野有蔓草",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%8E%E6%9C%89%E8%94%93%E8%8D%89"
+  },
+  "background": {
+    "s": "草蔓与露珠中偶然遇到容貌美好的人。深入追求特定婚姻礼俗，超出诗中所交代的情形。",
+    "t": "草蔓與露珠中偶然遇到容貌美好的人。深入追求特定婚姻禮俗，超出詩中所交代的情形。"
+  },
+  "appreciation": {
+    "s": "镜头从近地草尖慢慢转到眉目。两次相遇以略变的祝愿结尾，使偶然显得恰好。",
+    "t": "鏡頭從近地草尖慢慢轉到眉目。兩次相遇以略變的祝願結尾，使偶然顯得恰好。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "野有蔓草思遇時也君之澤不下流民窮於兵革",
+      "s": "野有蔓草思遇时也君之泽不下流民穷于兵革"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "野有蔓草，零露漙兮。",
+          "s": "野有蔓草，零露漙兮。",
+          "pinyin": [
+            "yě",
+            "yǒu",
+            "màn",
+            "cǎo",
+            "",
+            "líng",
+            "lù",
+            "tuán",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "有美一人，清揚婉兮。",
+          "s": "有美一人，清扬婉兮。",
+          "pinyin": [
+            "yǒu",
+            "měi",
+            "yì",
+            "rén",
+            "",
+            "qīng",
+            "yáng",
+            "wǎn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "邂逅相遇，適我願兮。",
+          "s": "邂逅相遇，适我愿兮。",
+          "pinyin": [
+            "xiè",
+            "hòu",
+            "xiāng",
+            "yù",
+            "",
+            "shì",
+            "wǒ",
+            "yuàn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野地长着蔓草，露珠圆润饱满。有位美人，眉目清亮而温婉。偶然相遇，正合我的心愿。",
+        "t": "野地長着蔓草，露珠圓潤飽滿。有位美人，眉目清亮而溫婉。偶然相遇，正合我的心願。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "漙",
+            "t": "漙"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "tuán",
+          "meaning": {
+            "s": "露多貌。",
+            "t": "露多貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "清扬",
+            "t": "清揚"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "qīng yáng",
+          "meaning": {
+            "s": "眉目清秀。",
+            "t": "眉目清秀。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也野四郊之外蔓延也漙漙然盛多也",
+          "s": "兴也野四郊之外蔓延也漙漙然盛多也"
+        },
+        "zhengJian": {
+          "t": "零落也蔓草而有露謂仲春之時草始生霜為露也周禮仲春之月令㑹男女之無夫家者有羙一人",
+          "s": "零落也蔓草而有露谓仲春之时草始生霜为露也周礼仲春之月令㑹男女之无夫家者有羙一人"
+        },
+        "zhuXi": {
+          "t": "賦也言古之賢妃御",
+          "s": "赋也言古之贤妃御"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "野有蔓草，零露瀼瀼。",
+          "s": "野有蔓草，零露瀼瀼。",
+          "pinyin": [
+            "yě",
+            "yǒu",
+            "màn",
+            "cǎo",
+            "",
+            "líng",
+            "lù",
+            "ráng",
+            "ráng",
+            ""
+          ]
+        },
+        {
+          "t": "有美一人，婉如清揚。",
+          "s": "有美一人，婉如清扬。",
+          "pinyin": [
+            "yǒu",
+            "měi",
+            "yì",
+            "rén",
+            "",
+            "wǎn",
+            "rú",
+            "qīng",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "邂逅相遇，與子皆臧。",
+          "s": "邂逅相遇，与子皆臧。",
+          "pinyin": [
+            "xiè",
+            "hòu",
+            "xiāng",
+            "yù",
+            "",
+            "yǔ",
+            "zǐ",
+            "jiē",
+            "zāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野地长着蔓草，露珠浓浓洒着。有位美人，眉目温婉而清秀。偶然相遇，愿你我都有这份好。",
+        "t": "野地長着蔓草，露珠濃濃灑着。有位美人，眉目溫婉而清秀。偶然相遇，願你我都有這份好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "瀼瀼",
+            "t": "瀼瀼"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "ráng ráng",
+          "meaning": {
+            "s": "露盛貌。",
+            "t": "露盛貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "臧",
+            "t": "臧"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zāng",
+          "meaning": {
+            "s": "善好。",
+            "t": "善好。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "瀼瀼盛貌有羙一人",
+          "s": "瀼瀼盛貌有羙一人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

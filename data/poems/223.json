@@ -1,0 +1,680 @@
+{
+  "id": "223",
+  "num": 223,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "角弓",
+    "t": "角弓"
+  },
+  "themes": [
+    "亲情",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "角弓",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%A7%92%E5%BC%93"
+  },
+  "background": {
+    "s": "批评疏弃亲族、贪爵与骄纵。",
+    "t": "批評疏棄親族、貪爵與驕縱。"
+  },
+  "appreciation": {
+    "s": "开头角弓回反比人心趋远，末章的雪见日即消，与得势后不可久恃相联。",
+    "t": "開頭角弓回反比人心趨遠，末章的雪見日即消，與得勢後不可久恃相聯。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "角弓父兄刺幽王也不親九族而好讒佞骨肉相",
+      "s": "角弓父兄刺幽王也不亲九族而好谗佞骨肉相"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "騂騂角弓，翩其反矣。",
+          "s": "骍骍角弓，翩其反矣。",
+          "pinyin": [
+            "xīng",
+            "xīng",
+            "jiǎo",
+            "gōng",
+            "",
+            "piān",
+            "qí",
+            "fǎn",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "兄弟昏姻，無胥遠矣。",
+          "s": "兄弟昏姻，无胥远矣。",
+          "pinyin": [
+            "xiōng",
+            "dì",
+            "hūn",
+            "yīn",
+            "",
+            "wú",
+            "xū",
+            "yuǎn",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "赤色角弓弛弦时反张。兄弟和姻亲，不要互相疏远。",
+        "t": "赤色角弓弛弦時反張。兄弟和姻親，不要互相疏遠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翩",
+            "t": "翩"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "piān",
+          "meaning": {
+            "s": "迅疾回反",
+            "t": "迅疾回反"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也騂騂調和也不善紲檠巧用則翩然而反",
+          "s": "兴也骍骍调和也不善绁檠巧用则翩然而反"
+        },
+        "zhengJian": {
+          "t": "興者喻王與九族不以恩禮御待之則使之多怨也",
+          "s": "兴者喻王与九族不以恩礼御待之则使之多怨也"
+        },
+        "zhuXi": {
+          "t": "興也騂騂弓調和貌角弓以角飾弓也翩反貌弓之為物張之則内向而來弛之則外反而去有似兄弟",
+          "s": "兴也骍骍弓调和貌角弓以角饰弓也翩反貌弓之为物张之则内向而来弛之则外反而去有似兄弟"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "爾之遠矣，民胥然矣。",
+          "s": "尔之远矣，民胥然矣。",
+          "pinyin": [
+            "ěr",
+            "zhī",
+            "yuǎn",
+            "yǐ",
+            "",
+            "mín",
+            "xū",
+            "rán",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "爾之教矣，民胥傚矣。",
+          "s": "尔之教矣，民胥傚矣。",
+          "pinyin": [
+            "ěr",
+            "zhī",
+            "jiào",
+            "yǐ",
+            "",
+            "mín",
+            "xū",
+            "xiào",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你疏远亲人，百姓也会如此。你怎样示范，百姓就怎样效法。",
+        "t": "你疏遠親人，百姓也會如此。你怎樣示範，百姓就怎樣效法。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "傚",
+            "t": "傚"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xiào",
+          "meaning": {
+            "s": "效法",
+            "t": "效法"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "爾女女幽王也胥皆也言王女不親骨肉則天下之人皆知之見女之敎令無善無惡所尚者天下之人皆學之言上之化下不可不慎",
+          "s": "尔女女幽王也胥皆也言王女不亲骨肉则天下之人皆知之见女之教令无善无恶所尚者天下之人皆学之言上之化下不可不慎"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "此令兄弟，綽綽有裕。",
+          "s": "此令兄弟，绰绰有裕。",
+          "pinyin": [
+            "cǐ",
+            "lìng",
+            "xiōng",
+            "dì",
+            "",
+            "chuò",
+            "chuò",
+            "yǒu",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "不令兄弟，交相為瘉。",
+          "s": "不令兄弟，交相为瘉。",
+          "pinyin": [
+            "bú",
+            "lìng",
+            "xiōng",
+            "dì",
+            "",
+            "jiāo",
+            "xiāng",
+            "wèi",
+            "yù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "善良的兄弟宽裕有度。不善的兄弟，彼此伤害。",
+        "t": "善良的兄弟寬裕有度。不善的兄弟，彼此傷害。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "瘉",
+            "t": "瘉"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "病害",
+            "t": "病害"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "綽綽寛也裕饒瘉病也",
+          "s": "绰绰寛也裕饶瘉病也"
+        },
+        "zhengJian": {
+          "t": "令善也音義",
+          "s": "令善也音义"
+        },
+        "zhuXi": {
+          "t": "賦也令善綽寛裕饒瘉病也○言雖王化之不善然此善兄弟則",
+          "s": "赋也令善绰寛裕饶瘉病也○言虽王化之不善然此善兄弟则"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "民之無良，相怨一方。",
+          "s": "民之无良，相怨一方。",
+          "pinyin": [
+            "mín",
+            "zhī",
+            "wú",
+            "liáng",
+            "",
+            "xiāng",
+            "yuàn",
+            "yì",
+            "fāng",
+            ""
+          ]
+        },
+        {
+          "t": "受爵不讓，至于己斯亡。",
+          "s": "受爵不让，至于己斯亡。",
+          "pinyin": [
+            "shòu",
+            "jué",
+            "bú",
+            "ràng",
+            "",
+            "zhì",
+            "yú",
+            "jǐ",
+            "sī",
+            "wáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "无良的人互相怨恨。受爵不肯推让，最终祸及自身。",
+        "t": "無良的人互相怨恨。受爵不肯推讓，最終禍及自身。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "让",
+            "t": "讓"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "ràng",
+          "meaning": {
+            "s": "谦退",
+            "t": "謙退"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "良善也民之意不獲當反責之於身思彼所以然者而恕之無善心之人則徒居一處怨恚之",
+          "s": "良善也民之意不获当反责之于身思彼所以然者而恕之无善心之人则徒居一处怨恚之"
+        },
+        "zhuXi": {
+          "t": "賦也一方彼一方也○相怨者",
+          "s": "赋也一方彼一方也○相怨者"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "老馬反為駒，不顧其後。",
+          "s": "老马反为驹，不顾其后。",
+          "pinyin": [
+            "lǎo",
+            "mǎ",
+            "fǎn",
+            "wèi",
+            "jū",
+            "",
+            "bú",
+            "gù",
+            "qí",
+            "hòu",
+            ""
+          ]
+        },
+        {
+          "t": "如食宜饇，如酌孔取。",
+          "s": "如食宜饇，如酌孔取。",
+          "pinyin": [
+            "rú",
+            "shí",
+            "yí",
+            "yù",
+            "",
+            "rú",
+            "zhuó",
+            "kǒng",
+            "qǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "老马反当作幼驹使唤，不顾后果。都像贪食要饱、喝酒只顾多取。",
+        "t": "老馬反當作幼駒使喚，不顧後果。都像貪食要飽、喝酒只顧多取。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "饇",
+            "t": "饇"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "饱",
+            "t": "飽"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "已老矣而孩童慢之",
+          "s": "已老矣而孩童慢之"
+        },
+        "zhengJian": {
+          "t": "此喻幽王見老人反侮慢之遇之如幼稚不自顧念後至年老人之遇已亦將然",
+          "s": "此喻幽王见老人反侮慢之遇之如幼稚不自顾念后至年老人之遇已亦将然"
+        },
+        "zhuXi": {
+          "t": "比也饇飽孔甚也○言其但知讒害",
+          "s": "比也饇饱孔甚也○言其但知谗害"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "毋教猱升木，如塗塗附。",
+          "s": "毋教猱升木，如涂涂附。",
+          "pinyin": [
+            "wú",
+            "jiāo",
+            "náo",
+            "shēng",
+            "mù",
+            "",
+            "rú",
+            "tú",
+            "tú",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "君子有徽猷，小人與屬。",
+          "s": "君子有徽猷，小人与属。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "huī",
+            "yóu",
+            "",
+            "xiǎo",
+            "rén",
+            "yǔ",
+            "shǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "不要教猕猴上树，好像往泥上再抹泥。君子有美好的谋略，小人自会依从。",
+        "t": "不要教獼猴上樹，好像往泥上再抹泥。君子有美好的謀略，小人自會依從。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "猱",
+            "t": "猱"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "náo",
+          "meaning": {
+            "s": "猕猴一类",
+            "t": "獼猴一類"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "猱猨屬塗泥附著也",
+          "s": "猱猨属涂泥附着也"
+        },
+        "zhengJian": {
+          "t": "毋禁辭猱之性善登木若教使其為之必也附木桴也塗之性善著若以塗附其著亦必也以喻人之心皆有仁義敎之則進",
+          "s": "毋禁辞猱之性善登木若教使其为之必也附木桴也涂之性善着若以涂附其着亦必也以喻人之心皆有仁义教之则进"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "雨雪瀌瀌，見晛曰消。",
+          "s": "雨雪瀌瀌，见𬀪曰消。",
+          "pinyin": [
+            "yù",
+            "xuě",
+            "biāo",
+            "biāo",
+            "",
+            "jiàn",
+            "xiàn",
+            "yuē",
+            "xiāo",
+            ""
+          ]
+        },
+        {
+          "t": "莫肯下遺，式居婁驕。",
+          "s": "莫肯下遗，式居娄骄。",
+          "pinyin": [
+            "mò",
+            "kěn",
+            "xià",
+            "yí",
+            "",
+            "shì",
+            "jū",
+            "lóu",
+            "jiāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雪纷纷，太阳一出就会消。有人不肯谦下把好处分给别人，反而屡次骄纵。",
+        "t": "大雪紛紛，太陽一出就會消。有人不肯謙下把好處分給別人，反而屢次驕縱。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "瀌瀌",
+            "t": "瀌瀌"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "biāo biāo",
+          "meaning": {
+            "s": "雪盛貌",
+            "t": "雪盛貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "晛日氣也",
+          "s": "𬀪日气也"
+        },
+        "zhengJian": {
+          "t": "莫無也遺讀曰隨式用也婁斂也今王不以善政啓小人之心則無貴謙虚以禮相卑下先人而後已用此自居處斂其驕慢之過者",
+          "s": "莫无也遗读曰随式用也娄敛也今王不以善政启小人之心则无贵谦虚以礼相卑下先人而后已用此自居处敛其骄慢之过者"
+        },
+        "zhuXi": {
+          "t": "比也瀌瀌盛貌晛日氣也張子曰讒言遇明者當自止而",
+          "s": "比也瀌瀌盛貌𬀪日气也张子曰谗言遇明者当自止而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "雨雪浮浮，見晛曰流。",
+          "s": "雨雪浮浮，见𬀪曰流。",
+          "pinyin": [
+            "yù",
+            "xuě",
+            "fú",
+            "fú",
+            "",
+            "jiàn",
+            "xiàn",
+            "yuē",
+            "liú",
+            ""
+          ]
+        },
+        {
+          "t": "如蠻如髦，我是用憂。",
+          "s": "如蛮如髦，我是用忧。",
+          "pinyin": [
+            "rú",
+            "mán",
+            "rú",
+            "máo",
+            "",
+            "wǒ",
+            "shì",
+            "yòng",
+            "yōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雪花飘飘，见日即化流。风气变得粗野，我因此忧惧。",
+        "t": "雪花飄飄，見日即化流。風氣變得粗野，我因此憂懼。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "浮浮",
+            "t": "浮浮"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "fú fú",
+          "meaning": {
+            "s": "飘多貌",
+            "t": "飄多貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蠻南蠻也髦夷髦也",
+          "s": "蛮南蛮也髦夷髦也"
+        },
+        "zhengJian": {
+          "t": "今小人之行如夷狄而王不能變化之我用是為大憂也髦西夷别名武王伐紂其等有八國從焉",
+          "s": "今小人之行如夷狄而王不能变化之我用是为大忧也髦西夷别名武王伐纣其等有八国从焉"
+        },
+        "zhuXi": {
+          "t": "比也浮浮猶瀌瀌也流流而去也蠻南蠻也髦夷髦也書作髳言其無禮",
+          "s": "比也浮浮犹瀌瀌也流流而去也蛮南蛮也髦夷髦也书作髳言其无礼"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "gong",
+    "mashou"
+  ]
+}

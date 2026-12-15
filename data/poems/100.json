@@ -1,0 +1,291 @@
+{
+  "id": "100",
+  "num": 100,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "东方未明",
+    "t": "東方未明"
+  },
+  "themes": [
+    "讽刺",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "東方未明",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%B1%E6%96%B9%E6%9C%AA%E6%98%8E"
+  },
+  "background": {
+    "s": "官府召集早晚失常，使役者天未明便慌忙穿衣。末章以折柳作园篱和看守者说失于计时。",
+    "t": "官府召集早晚失常，使役者天未明便慌忙穿衣。末章以折柳作園籬和看守者說失於計時。"
+  },
+  "appreciation": {
+    "s": "“颠倒”既是动作又是句法，衣裳两字也确实倒换。末章对守时能力的指责给前两章的慌乱找到了原因。",
+    "t": "“顛倒”既是動作又是句法，衣裳兩字也確實倒換。末章對守時能力的指責給前兩章的慌亂找到了原因。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "東方未明刺無節也朝廷興居無節號令不時挈",
+      "s": "东方未明刺无节也朝廷兴居无节号令不时挈"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "東方未明，顛倒衣裳。",
+          "s": "东方未明，颠倒衣裳。",
+          "pinyin": [
+            "dōng",
+            "fāng",
+            "wèi",
+            "míng",
+            "",
+            "diān",
+            "dǎo",
+            "yī",
+            "cháng",
+            ""
+          ]
+        },
+        {
+          "t": "顛之倒之，自公召之。",
+          "s": "颠之倒之，自公召之。",
+          "pinyin": [
+            "diān",
+            "zhī",
+            "dǎo",
+            "zhī",
+            "",
+            "zì",
+            "gōng",
+            "zhào",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东方还没明，忙得上衣下裳穿颠倒。如此地手忙脚乱，是公家召唤我。",
+        "t": "東方還沒明，忙得上衣下裳穿顛倒。如此地手忙腳亂，是公家召喚我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "衣裳",
+            "t": "衣裳"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yī cháng",
+          "meaning": {
+            "s": "古代分上衣和下裳。",
+            "t": "古代分上衣和下裳。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "自從也羣臣顚倒衣裳而朝人又從君所來而召之漏刻失節君又早興",
+          "s": "自从也群臣顚倒衣裳而朝人又从君所来而召之漏刻失节君又早兴"
+        },
+        "zhuXi": {
+          "t": "賦也自從也羣臣之朝别色始入○此詩人刺其君興居無節號令不時言",
+          "s": "赋也自从也群臣之朝别色始入○此诗人刺其君兴居无节号令不时言"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "東方未晞，顛倒裳衣。",
+          "s": "东方未晞，颠倒裳衣。",
+          "pinyin": [
+            "dōng",
+            "fāng",
+            "wèi",
+            "xī",
+            "",
+            "diān",
+            "dǎo",
+            "shang",
+            "yī",
+            ""
+          ]
+        },
+        {
+          "t": "倒之顛之，自公令之。",
+          "s": "倒之颠之，自公令之。",
+          "pinyin": [
+            "dǎo",
+            "zhī",
+            "diān",
+            "zhī",
+            "",
+            "zì",
+            "gōng",
+            "lìng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东方还未破晓，上衣下裳都穿反。这样倒过来穿，是公家差令太急。",
+        "t": "東方還未破曉，上衣下裳都穿反。這樣倒過來穿，是公家差令太急。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "晞",
+            "t": "晞"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "明亮、露干。",
+            "t": "明亮、露幹。"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "折柳樊圃，狂夫瞿瞿。",
+          "s": "折柳樊圃，狂夫瞿瞿。",
+          "pinyin": [
+            "zhé",
+            "liǔ",
+            "fán",
+            "pǔ",
+            "",
+            "kuáng",
+            "fū",
+            "jù",
+            "jù",
+            ""
+          ]
+        },
+        {
+          "t": "不能辰夜，不夙則莫。",
+          "s": "不能辰夜，不夙则莫。",
+          "pinyin": [
+            "bù",
+            "néng",
+            "chén",
+            "yè",
+            "",
+            "bú",
+            "sù",
+            "zé",
+            "mù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "折来柳枝给菜园围篱，守园人警着眼张望。没有本领分辨早晚，不是太早就是太晚。",
+        "t": "折來柳枝給菜園圍籬，守園人警着眼張望。沒有本領分辨早晚，不是太早就是太晚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "樊圃",
+            "t": "樊圃"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "fán pǔ",
+          "meaning": {
+            "s": "给园地围篱。",
+            "t": "給園地圍籬。"
+          }
+        },
+        {
+          "word": {
+            "s": "瞿瞿",
+            "t": "瞿瞿"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jù jù",
+          "meaning": {
+            "s": "惊视或急切状。",
+            "t": "驚視或急切狀。"
+          }
+        },
+        {
+          "word": {
+            "s": "莫",
+            "t": "莫"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "mù",
+          "meaning": {
+            "s": "通“暮”。",
+            "t": "通“暮”。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "辰時夙早莫晚也",
+          "s": "辰时夙早莫晚也"
+        },
+        "zhengJian": {
+          "t": "此言不任其事者恆失節數也",
+          "s": "此言不任其事者恒失节数也"
+        },
+        "zhuXi": {
+          "t": "比也柳楊之下垂者柔脆之木也樊藩也圃菜圜也瞿瞿驚顧之",
+          "s": "比也柳杨之下垂者柔脆之木也樊藩也圃菜圜也瞿瞿惊顾之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "liu"
+  ]
+}

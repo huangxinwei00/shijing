@@ -1,0 +1,428 @@
+{
+  "id": "031",
+  "num": 31,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "击鼓",
+    "t": "擊鼓"
+  },
+  "themes": [
+    "战争",
+    "思乡",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "擊鼓",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%93%8A%E9%BC%93"
+  },
+  "background": {
+    "s": "一首随军南行、思归不得的歌。诗中孙子仲与陈、宋使行役保留了具体事件的痕迹，对应年代仍有异说。",
+    "t": "一首隨軍南行、思歸不得的歌。詩中孫子仲與陳、宋使行役保留了具體事件的痕跡，對應年代仍有異說。"
+  },
+  "appreciation": {
+    "s": "鼓声与军姿先把人卷入公共命令，随后落到寻马、执手和失约。誓词放在行军的叙述里，末章的失散格外尖锐。",
+    "t": "鼓聲與軍姿先把人捲入公共命令，隨後落到尋馬、執手和失約。誓詞放在行軍的敘述裏，末章的失散格外尖銳。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "擊鼓怨州吁也衞州吁用兵暴亂使公孫文仲將",
+      "s": "击鼓怨州吁也衞州吁用兵暴乱使公孙文仲将"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "擊鼓其鏜，踴躍用兵，土國城漕，我獨南行。",
+          "s": "击鼓其镗，踊跃用兵，土国城漕，我独南行。",
+          "pinyin": [
+            "jī",
+            "gǔ",
+            "qí",
+            "tāng",
+            "",
+            "yǒng",
+            "yuè",
+            "yòng",
+            "bīng",
+            "",
+            "tǔ",
+            "guó",
+            "chéng",
+            "cáo",
+            "",
+            "wǒ",
+            "dú",
+            "nán",
+            "xíng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "战鼓敲得响亮，士卒踊跃习武。有人筑国城，有人在漕筑城，只有我随队向南。",
+        "t": "戰鼓敲得響亮，士卒踊躍習武。有人築國城，有人在漕築城，只有我隨隊向南。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "镗",
+            "t": "鏜"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "tāng",
+          "meaning": {
+            "s": "鼓声。",
+            "t": "鼓聲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鏜然擊鼓聲也使衆皆",
+          "s": "镗然击鼓声也使众皆"
+        },
+        "zhengJian": {
+          "t": "此用兵謂治兵時",
+          "s": "此用兵谓治兵时"
+        },
+        "zhuXi": {
+          "t": "賦也鏜擊鼓聲",
+          "s": "赋也镗击鼓声"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "從孫子仲，平陳與宋，不我以歸，憂心有忡。",
+          "s": "从孙子仲，平陈与宋，不我以归，忧心有忡。",
+          "pinyin": [
+            "cóng",
+            "sūn",
+            "zi",
+            "zhòng",
+            "",
+            "píng",
+            "chén",
+            "yǔ",
+            "sòng",
+            "",
+            "bù",
+            "wǒ",
+            "yǐ",
+            "guī",
+            "",
+            "yōu",
+            "xīn",
+            "yǒu",
+            "chōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我跟从孙子仲，去调处陈、宋之事。迟迟不让我们回来，我心里忧愁不已。",
+        "t": "我跟從孫子仲，去調處陳、宋之事。遲遲不讓我們回來，我心裏憂愁不已。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "有忡",
+            "t": "有忡"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "yǒu chōng",
+          "meaning": {
+            "s": "忧心不安。",
+            "t": "憂心不安。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "孫子仲謂公孫文仲也",
+          "s": "孙子仲谓公孙文仲也"
+        },
+        "zhengJian": {
+          "t": "子仲字也",
+          "s": "子仲字也"
+        },
+        "zhuXi": {
+          "t": "賦也孫氏子仲字時軍帥也平和也",
+          "s": "赋也孙氏子仲字时军帅也平和也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "爰居爰處，爰喪其馬，于以求之，于林之下。",
+          "s": "爰居爰处，爰丧其马，于以求之，于林之下。",
+          "pinyin": [
+            "yuán",
+            "jū",
+            "yuán",
+            "chù",
+            "",
+            "yuán",
+            "sàng",
+            "qí",
+            "mǎ",
+            "",
+            "yú",
+            "yǐ",
+            "qiú",
+            "zhī",
+            "",
+            "yú",
+            "lín",
+            "zhī",
+            "xià",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在哪里停留，安歇在哪里？马儿丢在何处？到哪里找它？就在树林底下。",
+        "t": "在哪裏停留，安歇在哪裏？馬兒丟在何處？到哪裏找它？就在樹林底下。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "爰",
+            "t": "爰"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "yuán",
+          "meaning": {
+            "s": "哪里。",
+            "t": "哪裏。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "山木曰林",
+          "s": "山木曰林"
+        },
+        "zhengJian": {
+          "t": "于於也求不還者及亡其馬者當於山林之下軍行必依山林求其故處近得之",
+          "s": "于于也求不还者及亡其马者当于山林之下军行必依山林求其故处近得之"
+        },
+        "zhuXi": {
+          "t": "賦也爰於也於是居於是處於是喪其馬而求之於林下見其失伍離次無鬬志也",
+          "s": "赋也爰于也于是居于是处于是丧其马而求之于林下见其失伍离次无鬬志也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "死生契闊，與子成說，執子之手，與子偕老。",
+          "s": "死生契阔，与子成说，执子之手，与子偕老。",
+          "pinyin": [
+            "sǐ",
+            "shēng",
+            "qì",
+            "kuò",
+            "",
+            "yǔ",
+            "zǐ",
+            "chéng",
+            "shuō",
+            "",
+            "zhí",
+            "zǐ",
+            "zhī",
+            "shǒu",
+            "",
+            "yǔ",
+            "zǐ",
+            "xié",
+            "lǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "无论生死聚散，我们曾互相约定。握着你的手，要与你一起老去。",
+        "t": "無論生死聚散，我們曾互相約定。握着你的手，要與你一起老去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "契阔",
+            "t": "契闊"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "qì kuò",
+          "meaning": {
+            "s": "聚合与离散，也有勤苦之解。",
+            "t": "聚合與離散，也有勤苦之解。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "契闊勤苦也説數也",
+          "s": "契阔勤苦也说数也"
+        },
+        "zhengJian": {
+          "t": "從軍之士與其伍約死也生也相與處勤苦之中我與子成相説愛之恩志在相存救也",
+          "s": "从军之士与其伍约死也生也相与处勤苦之中我与子成相说爱之恩志在相存救也"
+        },
+        "zhuXi": {
+          "t": "賦也契闊隔遠之意成説謂成其約",
+          "s": "赋也契阔隔远之意成说谓成其约"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "于嗟闊兮，不我活兮，于嗟洵兮，不我信兮。",
+          "s": "于嗟阔兮，不我活兮，于嗟洵兮，不我信兮。",
+          "pinyin": [
+            "xū",
+            "jiē",
+            "kuò",
+            "xī",
+            "",
+            "bù",
+            "wǒ",
+            "huó",
+            "xī",
+            "",
+            "xū",
+            "jiē",
+            "xún",
+            "xī",
+            "",
+            "bù",
+            "wǒ",
+            "xìn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "唉，相隔太远，你再不能与我相会。唉，隔绝太久，先前的约定恐难践行。",
+        "t": "唉，相隔太遠，你再不能與我相會。唉，隔絕太久，先前的約定恐難踐行。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "信",
+            "t": "信"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "xìn",
+          "meaning": {
+            "s": "守信、践约。",
+            "t": "守信、踐約。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不與我生活也",
+          "s": "不与我生活也"
+        },
+        "zhengJian": {
+          "t": "州吁阻兵安忍阻兵無衆安忍無親衆叛親離軍士棄其約離散相遠故吁嗟歎之闊兮女不與我相救活傷之",
+          "s": "州吁阻兵安忍阻兵无众安忍无亲众叛亲离军士弃其约离散相远故吁嗟叹之阔兮女不与我相救活伤之"
+        },
+        "zhuXi": {
+          "t": "賦也于嗟歎辭也闊契闊也活生洵信也信與申同○言昔者契闊之約如此而今不得活偕老之信如此而",
+          "s": "赋也于嗟叹辞也阔契阔也活生洵信也信与申同○言昔者契阔之约如此而今不得活偕老之信如此而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

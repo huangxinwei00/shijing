@@ -1,0 +1,272 @@
+{
+  "id": "074",
+  "num": 74,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "丘中有麻",
+    "t": "丘中有麻"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "丘中有麻",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%B8%98%E4%B8%AD%E6%9C%89%E9%BA%BB"
+  },
+  "background": {
+    "s": "一首期待交往的诗。留子嗟等究竟为人物、族氏抑或另有所指，有几种解读。",
+    "t": "一首期待交往的詩。留子嗟等究竟爲人物、族氏抑或另有所指，有幾種解讀。"
+  },
+  "appreciation": {
+    "s": "麻、麦、李都种在同一个丘中，来访、共食和佩玉相赠形成日常情意的渐进。",
+    "t": "麻、麥、李都種在同一個丘中，來訪、共食和佩玉相贈形成日常情意的漸進。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "丘中有麻思賢也莊王不明賢人放逐國人思之",
+      "s": "丘中有麻思贤也庄王不明贤人放逐国人思之"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "丘中有麻，彼留子嗟。",
+          "s": "丘中有麻，彼留子嗟。",
+          "pinyin": [
+            "qiū",
+            "zhōng",
+            "yǒu",
+            "má",
+            "",
+            "bǐ",
+            "liú",
+            "zǐ",
+            "jiē",
+            ""
+          ]
+        },
+        {
+          "t": "彼留子嗟，將其來施施。",
+          "s": "彼留子嗟，将其来施施。",
+          "pinyin": [
+            "bǐ",
+            "liú",
+            "zǐ",
+            "jiē",
+            "",
+            "jiāng",
+            "qí",
+            "lái",
+            "yí",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丘里种着麻，留家的子嗟就在那儿。留家的子嗟呀，希望你从容走来。",
+        "t": "丘裏種着麻，留家的子嗟就在那兒。留家的子嗟呀，希望你從容走來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "施施",
+            "t": "施施"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 2,
+          "pinyin": "yí yí",
+          "meaning": {
+            "s": "舒缓从容的样子。",
+            "t": "舒緩從容的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "施施難進之意",
+          "s": "施施难进之意"
+        },
+        "zhengJian": {
+          "t": "施施舒行伺閒獨来見已之貌",
+          "s": "施施舒行伺闲独来见已之貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "丘中有麥，彼留子國。",
+          "s": "丘中有麦，彼留子国。",
+          "pinyin": [
+            "qiū",
+            "zhōng",
+            "yǒu",
+            "mài",
+            "",
+            "bǐ",
+            "liú",
+            "zǐ",
+            "guó",
+            ""
+          ]
+        },
+        {
+          "t": "彼留子國，將其來食。",
+          "s": "彼留子国，将其来食。",
+          "pinyin": [
+            "bǐ",
+            "liú",
+            "zǐ",
+            "guó",
+            "",
+            "qiāng",
+            "qí",
+            "lái",
+            "shí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丘里长着麦，留家的子国就在那儿。留家的子国呀，希望你到我这里一起吃饭。",
+        "t": "丘里長着麥，留家的子國就在那兒。留家的子國呀，希望你到我這裏一起喫飯。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将",
+            "t": "將"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "qiāng",
+          "meaning": {
+            "s": "愿、请。",
+            "t": "願、請。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "子國復来我乃得食",
+          "s": "子国复来我乃得食"
+        },
+        "zhengJian": {
+          "t": "言其将来食庶其親己巳得厚待之",
+          "s": "言其将来食庶其亲己巳得厚待之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "丘中有李，彼留之子。",
+          "s": "丘中有李，彼留之子。",
+          "pinyin": [
+            "qiū",
+            "zhōng",
+            "yǒu",
+            "lǐ",
+            "",
+            "bǐ",
+            "liú",
+            "zhī",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "彼留之子，貽我佩玖。",
+          "s": "彼留之子，贻我佩玖。",
+          "pinyin": [
+            "bǐ",
+            "liú",
+            "zhī",
+            "zǐ",
+            "",
+            "yí",
+            "wǒ",
+            "pèi",
+            "jiǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丘里长着李树，留家那个人就在那儿。留家那个人啊，他赠我一块可佩的美石。",
+        "t": "丘里長着李樹，留家那個人就在那兒。留家那個人啊，他贈我一塊可佩的美石。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "佩玖",
+            "t": "佩玖"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "pèi jiǔ",
+          "meaning": {
+            "s": "佩戴的美石。",
+            "t": "佩戴的美石。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "玖石次玉者言能遺我美寳",
+          "s": "玖石次玉者言能遗我美寳"
+        },
+        "zhengJian": {
+          "t": "畱氏之子於思者則朋友之子庶其敬已而遺已也",
+          "s": "畱氏之子于思者则朋友之子庶其敬已而遗已也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mai"
+  ]
+}

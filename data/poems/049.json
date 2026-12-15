@@ -1,0 +1,192 @@
+{
+  "id": "049",
+  "num": 49,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "鹑之奔奔",
+    "t": "鶉之奔奔"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鶉之奔奔",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B6%89%E4%B9%8B%E5%A5%94%E5%A5%94"
+  },
+  "background": {
+    "s": "两章以禽鸟作比，责身份尊长者不能尽其德。诗只称兄、君，历代有具体人物的推断。",
+    "t": "兩章以禽鳥作比，責身份尊長者不能盡其德。詩只稱兄、君，歷代有具體人物的推斷。"
+  },
+  "appreciation": {
+    "s": "鸟名对换，听觉回环，而末字由兄到君，把私的失望推向对秩序的指责。",
+    "t": "鳥名對換，聽覺迴環，而末字由兄到君，把私的失望推向對秩序的指責。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鶉之奔奔刺衞宣姜也衞人以為宣姜鶉鵲之不",
+      "s": "鹑之奔奔刺衞宣姜也衞人以为宣姜鹑鹊之不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鶉之奔奔，鵲之彊彊，人之無良，我以為兄。",
+          "s": "鹑之奔奔，鹊之彊彊，人之无良，我以为兄。",
+          "pinyin": [
+            "chún",
+            "zhī",
+            "bēn",
+            "bēn",
+            "",
+            "què",
+            "zhī",
+            "qiáng",
+            "qiáng",
+            "",
+            "rén",
+            "zhī",
+            "wú",
+            "liáng",
+            "",
+            "wǒ",
+            "yǐ",
+            "wéi",
+            "xiōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹌鹑奔奔，喜鹊强强。这个人不贤良，我却还得把他当兄长。",
+        "t": "鵪鶉奔奔，喜鵲強強。這個人不賢良，我卻還得把他當兄長。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "彊彊",
+            "t": "彊彊"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qiáng qiáng",
+          "meaning": {
+            "s": "鸟相随或强健的样子，诸说不同。",
+            "t": "鳥相隨或強健的樣子，諸說不同。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鶉則奔奔鵲則彊彊然",
+          "s": "鹑则奔奔鹊则彊彊然"
+        },
+        "zhengJian": {
+          "t": "奔奔彊彊言其居有常匹飛則相隨之貌刺宣姜與頑非匹耦",
+          "s": "奔奔彊彊言其居有常匹飞则相随之貌刺宣姜与顽非匹耦"
+        },
+        "zhuXi": {
+          "t": "興也人謂宣姜君小君也",
+          "s": "兴也人谓宣姜君小君也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鵲之彊彊，鶉之奔奔，人之無良，我以為君。",
+          "s": "鹊之彊彊，鹑之奔奔，人之无良，我以为君。",
+          "pinyin": [
+            "què",
+            "zhī",
+            "qiáng",
+            "qiáng",
+            "",
+            "chún",
+            "zhī",
+            "bēn",
+            "bēn",
+            "",
+            "rén",
+            "zhī",
+            "wú",
+            "liáng",
+            "",
+            "wǒ",
+            "yǐ",
+            "wéi",
+            "jūn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "喜鹊强强，鹌鹑奔奔。这个人不贤良，我却还得把他当君主。",
+        "t": "喜鵲強強，鵪鶉奔奔。這個人不賢良，我卻還得把他當君主。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "无良",
+            "t": "無良"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 2,
+          "pinyin": "wú liáng",
+          "meaning": {
+            "s": "没有良德。",
+            "t": "沒有良德。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "君國小君",
+          "s": "君国小君"
+        },
+        "zhengJian": {
+          "t": "小君謂宣姜",
+          "s": "小君谓宣姜"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "que"
+  ]
+}

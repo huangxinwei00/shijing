@@ -1,0 +1,329 @@
+{
+  "id": "077",
+  "num": 77,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "叔于田",
+    "t": "叔于田"
+  },
+  "themes": [
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "叔于田",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8F%94%E4%BA%8E%E7%94%B0"
+  },
+  "background": {
+    "s": "三章齐赞出去打猎的“叔”。诗未直言是否真有全巷而空，夸张可视作歌者眼中的显眼。",
+    "t": "三章齊贊出去打獵的“叔”。詩未直言是否真有全巷而空，誇張可視作歌者眼中的顯眼。"
+  },
+  "appreciation": {
+    "s": "每章先假说巷里无人，又自问自答推翻它。对旁人的省略使赞美愈加集中。",
+    "t": "每章先假說巷裏無人，又自問自答推翻它。對旁人的省略使讚美愈加集中。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "叔于田刺莊公也叔處于京繕甲治兵以出于田",
+      "s": "叔于田刺庄公也叔处于京缮甲治兵以出于田"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "叔于田，巷無居人。",
+          "s": "叔于田，巷无居人。",
+          "pinyin": [
+            "shū",
+            "yú",
+            "tián",
+            "",
+            "xiàng",
+            "wú",
+            "jū",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "豈無居人，不如叔也。",
+          "s": "岂无居人，不如叔也。",
+          "pinyin": [
+            "qǐ",
+            "wú",
+            "jū",
+            "rén",
+            "",
+            "bù",
+            "rú",
+            "shū",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "洵美且仁。",
+          "s": "洵美且仁。",
+          "pinyin": [
+            "xún",
+            "měi",
+            "qiě",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "叔到田野打猎，巷里似乎没住着人。哪能没有住人？只是谁也比不上叔，实在美好又仁厚。",
+        "t": "叔到田野打獵，巷裏似乎沒住着人。哪能沒有住人？只是誰也比不上叔，實在美好又仁厚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "田",
+            "t": "田"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "tián",
+          "meaning": {
+            "s": "田猎。",
+            "t": "田獵。"
+          }
+        },
+        {
+          "word": {
+            "s": "洵",
+            "t": "洵"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 1,
+          "pinyin": "xún",
+          "meaning": {
+            "s": "确实。",
+            "t": "確實。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "叔大叔段也田取禽也巷里塗也",
+          "s": "叔大叔段也田取禽也巷里涂也"
+        },
+        "zhengJian": {
+          "t": "叔徃田國人注心于叔似如無人處",
+          "s": "叔徃田国人注心于叔似如无人处"
+        },
+        "zhuXi": {
+          "t": "賦也叔莊公弟共叔段也事見春秋田取禽也巷里塗也洵信美好也仁愛人也○段不義而得衆國人愛之",
+          "s": "赋也叔庄公弟共叔段也事见春秋田取禽也巷里涂也洵信美好也仁爱人也○段不义而得众国人爱之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "叔於狩，巷無飲酒。",
+          "s": "叔于狩，巷无饮酒。",
+          "pinyin": [
+            "shū",
+            "yú",
+            "shòu",
+            "",
+            "xiàng",
+            "wú",
+            "yǐn",
+            "jiǔ",
+            ""
+          ]
+        },
+        {
+          "t": "豈無飲酒，不如叔也。",
+          "s": "岂无饮酒，不如叔也。",
+          "pinyin": [
+            "qǐ",
+            "wú",
+            "yǐn",
+            "jiǔ",
+            "",
+            "bù",
+            "rú",
+            "shū",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "洵美且好。",
+          "s": "洵美且好。",
+          "pinyin": [
+            "xún",
+            "měi",
+            "qiě",
+            "hǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "叔去打猎，巷里像是没有饮酒的人。哪会没人饮酒？谁也不能比他，实在美好又可爱。",
+        "t": "叔去打獵，巷裏像是沒有飲酒的人。哪會沒人飲酒？誰也不能比他，實在美好又可愛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "狩",
+            "t": "狩"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "shòu",
+          "meaning": {
+            "s": "打猎。",
+            "t": "打獵。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "冬獵曰狩",
+          "s": "冬猎曰狩"
+        },
+        "zhengJian": {
+          "t": "飲酒謂燕飲也",
+          "s": "饮酒谓燕饮也"
+        },
+        "zhuXi": {
+          "t": "賦也冬獵曰狩",
+          "s": "赋也冬猎曰狩"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "叔適野，巷無服馬。",
+          "s": "叔适野，巷无服马。",
+          "pinyin": [
+            "shū",
+            "shì",
+            "yě",
+            "",
+            "xiàng",
+            "wú",
+            "fú",
+            "mǎ",
+            ""
+          ]
+        },
+        {
+          "t": "豈無服馬，不如叔也。",
+          "s": "岂无服马，不如叔也。",
+          "pinyin": [
+            "qǐ",
+            "wú",
+            "fú",
+            "mǎ",
+            "",
+            "bù",
+            "rú",
+            "shū",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "洵美且武。",
+          "s": "洵美且武。",
+          "pinyin": [
+            "xún",
+            "měi",
+            "qiě",
+            "wǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "叔去了郊野，巷里像是没人驾马。哪里没人驾马？只是都不如叔，确实美好又英武。",
+        "t": "叔去了郊野，巷裏像是沒人駕馬。哪裏沒人駕馬？只是都不如叔，確實美好又英武。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "服马",
+            "t": "服馬"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "fú mǎ",
+          "meaning": {
+            "s": "驾御马匹。",
+            "t": "駕御馬匹。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "適之也郊外曰野服馬猶乘馬也",
+          "s": "适之也郊外曰野服马犹乘马也"
+        },
+        "zhuXi": {
+          "t": "賦也適之也郊外曰野服",
+          "s": "赋也适之也郊外曰野服"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

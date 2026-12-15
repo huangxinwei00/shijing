@@ -1,0 +1,412 @@
+{
+  "id": "062",
+  "num": 62,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "伯兮",
+    "t": "伯兮"
+  },
+  "themes": [
+    "思念",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "伯兮",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BC%AF%E5%85%AE"
+  },
+  "background": {
+    "s": "女子思念东征的丈夫，描写不梳洗、久盼落空和愿得忘忧草。",
+    "t": "女子思念東征的丈夫，描寫不梳洗、久盼落空和願得忘憂草。"
+  },
+  "appreciation": {
+    "s": "征夫执兵骁勇与家中人头如飞蓬形成明暗对照。等雨却见日，用一件无关的事写长期失望。",
+    "t": "征夫執兵驍勇與家中人頭如飛蓬形成明暗對照。等雨卻見日，用一件無關的事寫長期失望。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "伯兮刺時也言君子行役為王前驅過時而不反",
+      "s": "伯兮刺时也言君子行役为王前驱过时而不反"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "伯兮朅兮，邦之桀兮。",
+          "s": "伯兮朅兮，邦之桀兮。",
+          "pinyin": [
+            "bó",
+            "xī",
+            "qiè",
+            "xī",
+            "",
+            "bāng",
+            "zhī",
+            "jié",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "伯也執殳，爲王前驅。",
+          "s": "伯也执殳，为王前驱。",
+          "pinyin": [
+            "bó",
+            "yě",
+            "zhí",
+            "shū",
+            "",
+            "wèi",
+            "wáng",
+            "qián",
+            "qū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丈夫多么勇武，是国家的杰出人物。他手持长殳，给君王做前锋。",
+        "t": "丈夫多麼勇武，是國家的傑出人物。他手持長殳，給君王做前鋒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朅",
+            "t": "朅"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "qiè",
+          "meaning": {
+            "s": "勇武。",
+            "t": "勇武。"
+          }
+        },
+        {
+          "word": {
+            "s": "殳",
+            "t": "殳"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "shū",
+          "meaning": {
+            "s": "古代长柄兵器。",
+            "t": "古代長柄兵器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "伯州伯也朅武貌桀特立也",
+          "s": "伯州伯也朅武貌桀特立也"
+        },
+        "zhengJian": {
+          "t": "伯君子字也桀英傑言賢也",
+          "s": "伯君子字也桀英杰言贤也"
+        },
+        "zhuXi": {
+          "t": "賦也伯婦",
+          "s": "赋也伯妇"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "自伯之東，首如飛蓬。",
+          "s": "自伯之东，首如飞蓬。",
+          "pinyin": [
+            "zì",
+            "bó",
+            "zhī",
+            "dōng",
+            "",
+            "shǒu",
+            "rú",
+            "fēi",
+            "péng",
+            ""
+          ]
+        },
+        {
+          "t": "豈無膏沐？",
+          "s": "岂无膏沐？",
+          "pinyin": [
+            "qǐ",
+            "wú",
+            "gāo",
+            "mù",
+            ""
+          ]
+        },
+        {
+          "t": "誰適爲容！",
+          "s": "谁适为容！",
+          "pinyin": [
+            "shuí",
+            "shì",
+            "wèi",
+            "róng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "自从他向东去了，我的头发乱似飞蓬。难道没有油膏洗具？我打扮给谁看呢？",
+        "t": "自從他向東去了，我的頭髮亂似飛蓬。難道沒有油膏洗具？我打扮給誰看呢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "膏沐",
+            "t": "膏沐"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "gāo mù",
+          "meaning": {
+            "s": "润发的油膏和洗发之事。",
+            "t": "潤髮的油膏和洗髮之事。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "婦人夫不在無容飾",
+          "s": "妇人夫不在无容饰"
+        },
+        "zhuXi": {
+          "t": "賦也蓬草名其華如柳絮聚而飛如亂髮也膏所以澤髮者沐滌首去垢也適主也○言",
+          "s": "赋也蓬草名其华如柳絮聚而飞如乱发也膏所以泽发者沐涤首去垢也适主也○言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "其雨其雨，杲杲出日。",
+          "s": "其雨其雨，杲杲出日。",
+          "pinyin": [
+            "qí",
+            "yǔ",
+            "qí",
+            "yǔ",
+            "",
+            "gǎo",
+            "gǎo",
+            "chū",
+            "rì",
+            ""
+          ]
+        },
+        {
+          "t": "願言思伯，甘心首疾。",
+          "s": "愿言思伯，甘心首疾。",
+          "pinyin": [
+            "yuàn",
+            "yán",
+            "sī",
+            "bó",
+            "",
+            "gān",
+            "xīn",
+            "shǒu",
+            "jí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "盼着下雨啊又盼下雨，太阳偏偏明亮出来。我一心想他，情愿想到头疼。",
+        "t": "盼着下雨啊又盼下雨，太陽偏偏明亮出來。我一心想他，情願想到頭疼。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "杲杲",
+            "t": "杲杲"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "gǎo gǎo",
+          "meaning": {
+            "s": "太阳明亮。",
+            "t": "太陽明亮。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "杲杲然日復出矣",
+          "s": "杲杲然日复出矣"
+        },
+        "zhengJian": {
+          "t": "人言其雨其雨而杲杲然日復出猶我言伯且来伯且来則復不来",
+          "s": "人言其雨其雨而杲杲然日复出犹我言伯且来伯且来则复不来"
+        },
+        "zhuXi": {
+          "t": "比也其者冀其將然",
+          "s": "比也其者冀其将然"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "焉得諼草？",
+          "s": "焉得谖草？",
+          "pinyin": [
+            "yān",
+            "dé",
+            "xuān",
+            "cǎo",
+            ""
+          ]
+        },
+        {
+          "t": "言樹之背。",
+          "s": "言树之背。",
+          "pinyin": [
+            "yán",
+            "shù",
+            "zhī",
+            "bèi",
+            ""
+          ]
+        },
+        {
+          "t": "願言思伯。",
+          "s": "愿言思伯。",
+          "pinyin": [
+            "yuàn",
+            "yán",
+            "sī",
+            "bó",
+            ""
+          ]
+        },
+        {
+          "t": "使我心痗。",
+          "s": "使我心痗。",
+          "pinyin": [
+            "shǐ",
+            "wǒ",
+            "xīn",
+            "mèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从何得到忘忧草，把它种在屋北？我还是想着他，愁得心痛。",
+        "t": "從何得到忘憂草，把它種在屋北？我還是想着他，愁得心痛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谖草",
+            "t": "諼草"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "xuān cǎo",
+          "meaning": {
+            "s": "忘忧之草，旧说即萱草。",
+            "t": "忘憂之草，舊說即萱草。"
+          }
+        },
+        {
+          "word": {
+            "s": "痗",
+            "t": "痗"
+          },
+          "lineIndex": 3,
+          "start": 3,
+          "length": 1,
+          "pinyin": "mèi",
+          "meaning": {
+            "s": "病、忧痛。",
+            "t": "病、憂痛。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "諼草令人忘憂背北堂也",
+          "s": "谖草令人忘忧背北堂也"
+        },
+        "zhengJian": {
+          "t": "憂以生疾恐将危身欲忘之",
+          "s": "忧以生疾恐将危身欲忘之"
+        },
+        "zhuXi": {
+          "t": "比也狐者妖媚之獸綏綏",
+          "s": "比也狐者妖媚之兽绥绥"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

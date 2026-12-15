@@ -1,0 +1,342 @@
+{
+  "id": "030",
+  "num": 30,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "终风",
+    "t": "終風"
+  },
+  "themes": [
+    "思念",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "終風",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B5%82%E9%A2%A8"
+  },
+  "background": {
+    "s": "说话人面对忽近忽远且带嘲弄的对象，在风霾和雷阴中无法入眠。传统有庄姜自伤之说。",
+    "t": "說話人面對忽近忽遠且帶嘲弄的對象，在風霾和雷陰中無法入眠。傳統有莊姜自傷之說。"
+  },
+  "appreciation": {
+    "s": "四章天气从暴风、风霾写到阴云与雷，人与人的动静却从嬉笑滑向隔绝。末两章的喷嚏与怀人，把心理忧思写成夜里的身体反应。",
+    "t": "四章天氣從暴風、風霾寫到陰雲與雷，人與人的動靜卻從嬉笑滑向隔絕。末兩章的噴嚏與懷人，把心理憂思寫成夜裏的身體反應。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "終風衞莊姜傷己也遭州吁之暴見侮慢不能正",
+      "s": "终风衞庄姜伤己也遭州吁之暴见侮慢不能正"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "終風且暴，顧我則笑，謔浪笑敖，中心是悼。",
+          "s": "终风且暴，顾我则笑，谑浪笑敖，中心是悼。",
+          "pinyin": [
+            "zhōng",
+            "fēng",
+            "qiě",
+            "bào",
+            "",
+            "gù",
+            "wǒ",
+            "zé",
+            "xiào",
+            "",
+            "xuè",
+            "làng",
+            "xiào",
+            "áo",
+            "",
+            "zhōng",
+            "xīn",
+            "shì",
+            "dào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "整日大风，风又猛烈。那人看看我就笑，轻慢戏谑，我的心却悲伤。",
+        "t": "整日大風，風又猛烈。那人看看我就笑，輕慢戲謔，我的心卻悲傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谑浪",
+            "t": "謔浪"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 2,
+          "pinyin": "xuè làng",
+          "meaning": {
+            "s": "轻薄放肆地戏弄。",
+            "t": "輕薄放肆地戲弄。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也終日風為終風暴疾也笑侮之也",
+          "s": "兴也终日风为终风暴疾也笑侮之也"
+        },
+        "zhengJian": {
+          "t": "既竟日風矣而又暴疾興者喻州吁之為不善如終風之無休止而其間又有甚惡其在莊姜之旁視莊姜則反笑之是無敬心之甚",
+          "s": "既竟日风矣而又暴疾兴者喻州吁之为不善如终风之无休止而其间又有甚恶其在庄姜之旁视庄姜则反笑之是无敬心之甚"
+        },
+        "zhuXi": {
+          "t": "比也終風終日風也暴疾也謔戲言也浪放蕩也悼傷也○莊公之為人狂蕩暴疾莊姜蓋不忍斥言之故但",
+          "s": "比也终风终日风也暴疾也谑戏言也浪放荡也悼伤也○庄公之为人狂荡暴疾庄姜盖不忍斥言之故但"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "終風且霾，惠然肯來，莫往莫來，悠悠我思。",
+          "s": "终风且霾，惠然肯来，莫往莫来，悠悠我思。",
+          "pinyin": [
+            "zhōng",
+            "fēng",
+            "qiě",
+            "mái",
+            "",
+            "huì",
+            "rán",
+            "kěn",
+            "lái",
+            "",
+            "mò",
+            "wǎng",
+            "mò",
+            "lái",
+            "",
+            "yōu",
+            "yōu",
+            "wǒ",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "整日大风，又扬起沙尘。盼他肯顺心来相见；没有人去，也没有人来，我思念不止。",
+        "t": "整日大風，又揚起沙塵。盼他肯順心來相見；沒有人去，也沒有人來，我思念不止。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "霾",
+            "t": "霾"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "mái",
+          "meaning": {
+            "s": "大风扬尘，天色昏暗。",
+            "t": "大風揚塵，天色昏暗。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "人無子道以來事己巳亦不得以母道往加之",
+          "s": "人无子道以来事己巳亦不得以母道往加之"
+        },
+        "zhengJian": {
+          "t": "我思其如是心悠悠然",
+          "s": "我思其如是心悠悠然"
+        },
+        "zhuXi": {
+          "t": "比也霾雨土蒙霿也惠順也悠悠思",
+          "s": "比也霾雨土蒙霿也惠顺也悠悠思"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "終風且曀，不日有曀，寤言不寐，願言則嚏。",
+          "s": "终风且曀，不日有曀，寤言不寐，愿言则嚏。",
+          "pinyin": [
+            "zhōng",
+            "fēng",
+            "qiě",
+            "yì",
+            "",
+            "bú",
+            "rì",
+            "yǒu",
+            "yì",
+            "",
+            "wù",
+            "yán",
+            "bú",
+            "mèi",
+            "",
+            "yuàn",
+            "yán",
+            "zé",
+            "tì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "整日大风，阴沉得没有太阳。我醒着不能睡，想着想着就打了喷嚏。",
+        "t": "整日大風，陰沉得沒有太陽。我醒着不能睡，想着想着就打了噴嚏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "曀",
+            "t": "曀"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "阴暗有风。",
+            "t": "陰暗有風。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "陰而風曰曀",
+          "s": "阴而风曰曀"
+        },
+        "zhengJian": {
+          "t": "有又也既竟日風且復曀不見日矣而又曀者喻州吁闇亂甚也",
+          "s": "有又也既竟日风且复曀不见日矣而又曀者喻州吁暗乱甚也"
+        },
+        "zhuXi": {
+          "t": "比也曀曀陰貌虺虺靁將發而未震之聲",
+          "s": "比也曀曀阴貌虺虺靁将发而未震之声"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "曀曀其陰，虺虺其靁，寤言不寐，願言則懷。",
+          "s": "曀曀其阴，虺虺其靁，寤言不寐，愿言则怀。",
+          "pinyin": [
+            "yì",
+            "yì",
+            "qí",
+            "yīn",
+            "",
+            "huī",
+            "huī",
+            "qí",
+            "léi",
+            "",
+            "wù",
+            "yán",
+            "bú",
+            "mèi",
+            "",
+            "yuàn",
+            "yán",
+            "zé",
+            "huái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天色阴沉，雷声低低滚动。我醒着仍不能睡，心愿所系，满怀思念。",
+        "t": "天色陰沉，雷聲低低滾動。我醒着仍不能睡，心願所繫，滿懷思念。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "虺虺",
+            "t": "虺虺"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "huī huī",
+          "meaning": {
+            "s": "雷声低沉。",
+            "t": "雷聲低沉。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "如常陰曀曀然",
+          "s": "如常阴曀曀然"
+        },
+        "zhengJian": {
+          "t": "懷安也女思我心如是我則安也",
+          "s": "怀安也女思我心如是我则安也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

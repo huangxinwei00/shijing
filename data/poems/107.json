@@ -1,0 +1,279 @@
+{
+  "id": "107",
+  "num": 107,
+  "category": "国风",
+  "section": "魏风",
+  "title": {
+    "s": "葛屦",
+    "t": "葛屨"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "葛屨",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%91%9B%E5%B1%A8"
+  },
+  "background": {
+    "s": "诗把薄葛鞋踩霜、少女缝衣与贵者精美服饰对举。所刺常解为礼俗急迫或贫富不均。",
+    "t": "詩把薄葛鞋踩霜、少女縫衣與貴者精美服飾對舉。所刺常解爲禮俗急迫或貧富不均。"
+  },
+  "appreciation": {
+    "s": "第一章从鞋写到做衣的人，再写穿衣的人，劳动和享用集中于两端。末章才明说为何讽刺。",
+    "t": "第一章從鞋寫到做衣的人，再寫穿衣的人，勞動和享用集中於兩端。末章才明說爲何諷刺。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "葛屨刺褊也魏地陿隘其民機巧趨利其君儉嗇",
+      "s": "葛屦刺褊也魏地陿隘其民机巧趋利其君俭啬"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "糾糾葛屨，可以履霜。",
+          "s": "纠纠葛屦，可以履霜。",
+          "pinyin": [
+            "jiū",
+            "jiū",
+            "gé",
+            "jù",
+            "",
+            "kě",
+            "yǐ",
+            "lǚ",
+            "shuāng",
+            ""
+          ]
+        },
+        {
+          "t": "摻摻女手，可以縫裳。",
+          "s": "掺掺女手，可以缝裳。",
+          "pinyin": [
+            "chān",
+            "chān",
+            "nǚ",
+            "shǒu",
+            "",
+            "kě",
+            "yǐ",
+            "fèng",
+            "shang",
+            ""
+          ]
+        },
+        {
+          "t": "要之襋之，好人服之。",
+          "s": "要之襋之，好人服之。",
+          "pinyin": [
+            "yào",
+            "zhī",
+            "jí",
+            "zhī",
+            "",
+            "hǎo",
+            "rén",
+            "fú",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "编得紧紧的葛鞋，竟让人穿去踩霜。纤细的女子双手，要替人缝衣裳。缝好腰口和领子，好让那贵人穿上。",
+        "t": "編得緊緊的葛鞋，竟讓人穿去踩霜。纖細的女子雙手，要替人縫衣裳。縫好腰口和領子，好讓那貴人穿上。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "葛屦",
+            "t": "葛屨"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "gé jù",
+          "meaning": {
+            "s": "葛纤维编制的鞋。",
+            "t": "葛纖維編制的鞋。"
+          }
+        },
+        {
+          "word": {
+            "s": "襋",
+            "t": "襋"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "衣领。",
+            "t": "衣領。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "摻摻猶纎纎也婦人三月廟見然後執婦功",
+          "s": "掺掺犹纎纎也妇人三月庙见然后执妇功"
+        },
+        "zhengJian": {
+          "t": "言女手者未三月未成為婦裳男子之下服賤又未可使縫魏俗使未三月婦縫裳者利其事也",
+          "s": "言女手者未三月未成为妇裳男子之下服贱又未可使缝魏俗使未三月妇缝裳者利其事也"
+        },
+        "zhuXi": {
+          "t": "興也糾糾繚戾寒涼之意夏葛屨冬皮屨摻摻猶纖纖也女婦",
+          "s": "兴也纠纠缭戾寒凉之意夏葛屦冬皮屦掺掺犹纤纤也女妇"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "好人提提，宛然左辟。",
+          "s": "好人提提，宛然左辟。",
+          "pinyin": [
+            "hǎo",
+            "rén",
+            "tí",
+            "tí",
+            "",
+            "wǎn",
+            "rán",
+            "zuǒ",
+            "bì",
+            ""
+          ]
+        },
+        {
+          "t": "佩其象揥。",
+          "s": "佩其象揥。",
+          "pinyin": [
+            "pèi",
+            "qí",
+            "xiàng",
+            "tì",
+            ""
+          ]
+        },
+        {
+          "t": "維是褊心，是以為刺。",
+          "s": "维是褊心，是以为刺。",
+          "pinyin": [
+            "wéi",
+            "shì",
+            "biǎn",
+            "xīn",
+            "",
+            "shì",
+            "yǐ",
+            "wéi",
+            "cì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那位贵人安雅，曲身往左侧让，还戴着象牙簪。正因你的心地狭小，我才拿这事讽刺。",
+        "t": "那位貴人安雅，曲身往左側讓，還戴着象牙簪。正因你的心地狹小，我纔拿這事諷刺。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "左辟",
+            "t": "左辟"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zuǒ bì",
+          "meaning": {
+            "s": "向左避让。",
+            "t": "向左避讓。"
+          }
+        },
+        {
+          "word": {
+            "s": "揥",
+            "t": "揥"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "tì",
+          "meaning": {
+            "s": "搔首整理头发的饰针。",
+            "t": "搔首整理頭髮的飾針。"
+          }
+        },
+        {
+          "word": {
+            "s": "褊",
+            "t": "褊"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 1,
+          "pinyin": "biǎn",
+          "meaning": {
+            "s": "狭窄。",
+            "t": "狹窄。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "提提安諦也宛辟貌婦至門夫揖而入不敢當尊宛然而左辟象揥所以為飾",
+          "s": "提提安谛也宛辟貌妇至门夫揖而入不敢当尊宛然而左辟象揥所以为饰"
+        },
+        "zhengJian": {
+          "t": "婦新至愼於威儀如是使之非禮",
+          "s": "妇新至愼于威仪如是使之非礼"
+        },
+        "zhuXi": {
+          "t": "賦也提提安舒之意宛然讓之貌也讓而辟者必左揥所以摘髮用象為之貴者之飾也其人如此若無有可",
+          "s": "赋也提提安舒之意宛然让之貌也让而辟者必左揥所以摘发用象为之贵者之饰也其人如此若无有可"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "ge"
+  ]
+}

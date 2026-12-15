@@ -1,0 +1,260 @@
+{
+  "id": "063",
+  "num": 63,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "有狐",
+    "t": "有狐"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "有狐",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9C%89%E7%8B%90"
+  },
+  "background": {
+    "s": "三章由淇水边的狐狸引起对缺衣之人的忧虑。诗中的衣物可理解为生活困难，也有求偶的解读。",
+    "t": "三章由淇水邊的狐狸引起對缺衣之人的憂慮。詩中的衣物可理解爲生活困難，也有求偶的解讀。"
+  },
+  "appreciation": {
+    "s": "对方从头到尾没有直接说话。换三个地点、三个衣物名称，反复替那个人担心，形成含蓄的关切。",
+    "t": "對方從頭到尾沒有直接說話。換三個地點、三個衣物名稱，反覆替那個人擔心，形成含蓄的關切。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "有狐刺時也衛之男女失時喪其妃耦焉古者國",
+      "s": "有狐刺时也卫之男女失时丧其妃耦焉古者国"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有狐綏綏，在彼淇梁，心之憂矣，之子無裳。",
+          "s": "有狐绥绥，在彼淇梁，心之忧矣，之子无裳。",
+          "pinyin": [
+            "yǒu",
+            "hú",
+            "suí",
+            "suí",
+            "",
+            "zài",
+            "bǐ",
+            "qí",
+            "liáng",
+            "",
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "zhī",
+            "zǐ",
+            "wú",
+            "shang",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "狐狸慢慢走，在淇水鱼梁旁。我发愁啊，那人没有下裳。",
+        "t": "狐狸慢慢走，在淇水魚樑旁。我發愁啊，那人沒有下裳。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绥绥",
+            "t": "綏綏"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "suí suí",
+          "meaning": {
+            "s": "缓行或独行貌。",
+            "t": "緩行或獨行貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "梁",
+            "t": "梁"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "liáng",
+          "meaning": {
+            "s": "水上的堤梁，古时可用以捕鱼。",
+            "t": "水上的堤梁，古時可用以捕魚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也綏綏匹行貌石絶水曰梁",
+          "s": "兴也绥绥匹行貌石绝水曰梁"
+        },
+        "zhengJian": {
+          "t": "之子是子也時婦人喪其妃耦寡而憂是子無裳無為作裳者欲與為室家",
+          "s": "之子是子也时妇人丧其妃耦寡而忧是子无裳无为作裳者欲与为室家"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有狐綏綏，在彼淇厲，心之憂矣，之子無帶。",
+          "s": "有狐绥绥，在彼淇厉，心之忧矣，之子无带。",
+          "pinyin": [
+            "yǒu",
+            "hú",
+            "suí",
+            "suí",
+            "",
+            "zài",
+            "bǐ",
+            "qí",
+            "lì",
+            "",
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "zhī",
+            "zǐ",
+            "wú",
+            "dài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "狐狸缓缓走，在淇水渡口旁。我心发愁，那人没有腰带。",
+        "t": "狐狸緩緩走，在淇水渡口旁。我心發愁，那人沒有腰帶。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "厉",
+            "t": "厲"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lì",
+          "meaning": {
+            "s": "可涉渡的水处。",
+            "t": "可涉渡的水處。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "厲深可厲之旁",
+          "s": "厉深可厉之旁"
+        },
+        "zhuXi": {
+          "t": "比也厲深水可涉處也帶所以申束衣也在厲則可以帶矣",
+          "s": "比也厉深水可涉处也带所以申束衣也在厉则可以带矣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "有狐綏綏，在彼淇側，心之憂矣，之子無服。",
+          "s": "有狐绥绥，在彼淇侧，心之忧矣，之子无服。",
+          "pinyin": [
+            "yǒu",
+            "hú",
+            "suí",
+            "suí",
+            "",
+            "zài",
+            "bǐ",
+            "qí",
+            "cè",
+            "",
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "zhī",
+            "zǐ",
+            "wú",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "狐狸慢慢走，在淇水边上。我心发愁，那人连衣服都没有。",
+        "t": "狐狸慢慢走，在淇水邊上。我心發愁，那人連衣服都沒有。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "侧",
+            "t": "側"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "cè",
+          "meaning": {
+            "s": "水边。",
+            "t": "水邊。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "比也濟乎水則可以服矣",
+          "s": "比也济乎水则可以服矣"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hu"
+  ]
+}

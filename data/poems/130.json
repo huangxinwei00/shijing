@@ -1,0 +1,271 @@
+{
+  "id": "130",
+  "num": 130,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "终南",
+    "t": "終南"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "終南",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B5%82%E5%8D%97"
+  },
+  "background": {
+    "s": "《秦风》以终南山为背景，写装束华盛的人来临。",
+    "t": "《秦風》以終南山爲背景，寫裝束華盛的人來臨。"
+  },
+  "appreciation": {
+    "s": "两章从山景起调，经裘服色泽和佩玉之声，分别落在称君与祝寿。",
+    "t": "兩章從山景起調，經裘服色澤和佩玉之聲，分別落在稱君與祝壽。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "終南戒襄公也能取周地始為諸侯受顯服大夫",
+      "s": "终南戒襄公也能取周地始为诸侯受显服大夫"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "終南何有，有條有梅。",
+          "s": "终南何有，有条有梅。",
+          "pinyin": [
+            "zhōng",
+            "nán",
+            "hé",
+            "yǒu",
+            "",
+            "yǒu",
+            "tiáo",
+            "yǒu",
+            "méi",
+            ""
+          ]
+        },
+        {
+          "t": "君子至止，錦衣狐裘。",
+          "s": "君子至止，锦衣狐裘。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "jǐn",
+            "yī",
+            "hú",
+            "qiú",
+            ""
+          ]
+        },
+        {
+          "t": "顏如渥丹，其君也哉。",
+          "s": "颜如渥丹，其君也哉。",
+          "pinyin": [
+            "yán",
+            "rú",
+            "wò",
+            "dān",
+            "",
+            "qí",
+            "jūn",
+            "yě",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "终南山上有什么？有条树、有梅树。君子来到，锦衣配狐裘，面色如浓朱，这真像一位君主。",
+        "t": "終南山上有什麼？有條樹、有梅樹。君子來到，錦衣配狐裘，面色如濃朱，這真像一位君主。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "渥丹",
+            "t": "渥丹"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "wò dān",
+          "meaning": {
+            "s": "浓厚的红色。",
+            "t": "濃厚的紅色。"
+          }
+        },
+        {
+          "word": {
+            "s": "狐裘",
+            "t": "狐裘"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "hú qiú",
+          "meaning": {
+            "s": "狐皮衣裘。",
+            "t": "狐皮衣裘。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也終南周之名山中南也條槄梅枏也宜以戒不宜也",
+          "s": "兴也终南周之名山中南也条槄梅枏也宜以戒不宜也"
+        },
+        "zhengJian": {
+          "t": "問何有者意以為名山高大宜有茂木也興者喻人君有盛德乃宜有顯服猶山之木有大小也此之謂戒勸",
+          "s": "问何有者意以为名山高大宜有茂木也兴者喻人君有盛德乃宜有显服犹山之木有大小也此之谓戒劝"
+        },
+        "zhuXi": {
+          "t": "興也終南山名在今京兆府南條山楸也皮葉白色亦",
+          "s": "兴也终南山名在今京兆府南条山楸也皮叶白色亦"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "終南何有，有紀有堂。",
+          "s": "终南何有，有纪有堂。",
+          "pinyin": [
+            "zhōng",
+            "nán",
+            "hé",
+            "yǒu",
+            "",
+            "yǒu",
+            "jì",
+            "yǒu",
+            "táng",
+            ""
+          ]
+        },
+        {
+          "t": "君子至止，黻衣繡裳。",
+          "s": "君子至止，黻衣绣裳。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhì",
+            "zhǐ",
+            "",
+            "fú",
+            "yī",
+            "xiù",
+            "shang",
+            ""
+          ]
+        },
+        {
+          "t": "佩玉將將，壽考不亡。",
+          "s": "佩玉将将，寿考不亡。",
+          "pinyin": [
+            "pèi",
+            "yù",
+            "jiāng",
+            "jiāng",
+            "",
+            "shòu",
+            "kǎo",
+            "bù",
+            "wáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "终南山上有什么？有纪、有堂。君子来到，穿有礼纹的上衣和绣裳，玉佩锵锵作响，愿他长寿不衰。",
+        "t": "終南山上有什麼？有紀、有堂。君子來到，穿有禮紋的上衣和繡裳，玉佩鏘鏘作響，願他長壽不衰。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "黻衣",
+            "t": "黻衣"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "fú yī",
+          "meaning": {
+            "s": "饰礼纹的上衣。",
+            "t": "飾禮紋的上衣。"
+          }
+        },
+        {
+          "word": {
+            "s": "将将",
+            "t": "將將"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jiāng jiāng",
+          "meaning": {
+            "s": "玉佩相击声。",
+            "t": "玉佩相擊聲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "紀基也堂畢道平如堂也",
+          "s": "纪基也堂毕道平如堂也"
+        },
+        "zhengJian": {
+          "t": "畢也堂也亦高大之山所宜有也畢終南山之道名邊如堂之牆然",
+          "s": "毕也堂也亦高大之山所宜有也毕终南山之道名边如堂之墙然"
+        },
+        "zhuXi": {
+          "t": "興也紀山之亷角也堂山之寛平處也黻之状亞兩已相戾也繡刺繡也將將佩玉聲也壽考",
+          "s": "兴也纪山之亷角也堂山之寛平处也黻之状亚两已相戾也绣刺绣也将将佩玉声也寿考"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mei",
+    "hu"
+  ]
+}

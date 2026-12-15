@@ -1,0 +1,311 @@
+{
+  "id": "102",
+  "num": 102,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "甫田",
+    "t": "甫田"
+  },
+  "themes": [
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "甫田_(齊風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%94%AB%E7%94%B0_(%E9%BD%8A%E9%A2%A8)"
+  },
+  "background": {
+    "s": "这是齐风《甫田》。它并置耕大田、怀远人和多年不见孩子的突然成人。传统亦看作告诫好高骛远。",
+    "t": "這是齊風《甫田》。它並置耕大田、懷遠人和多年不見孩子的突然成人。傳統亦看作告誡好高騖遠。"
+  },
+  "appreciation": {
+    "s": "前两章完全反复两种徒劳，第三章却隔出长时间的缺口：小儿辫发转眼变为成人冠帽。",
+    "t": "前兩章完全反覆兩種徒勞，第三章卻隔出長時間的缺口：小兒辮髮轉眼變爲成人冠帽。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "甫田大夫刺襄公也無禮義而求大功不修德而",
+      "s": "甫田大夫刺襄公也无礼义而求大功不修德而"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "無田甫田，維莠驕驕。",
+          "s": "无田甫田，维莠骄骄。",
+          "pinyin": [
+            "wú",
+            "tián",
+            "fǔ",
+            "tián",
+            "",
+            "wéi",
+            "yǒu",
+            "jiāo",
+            "jiāo",
+            ""
+          ]
+        },
+        {
+          "t": "無思遠人，勞心忉忉。",
+          "s": "无思远人，劳心忉忉。",
+          "pinyin": [
+            "wú",
+            "sī",
+            "yuǎn",
+            "rén",
+            "",
+            "láo",
+            "xīn",
+            "dāo",
+            "dāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "不要耕太广的田，杂草会长得很盛。不要苦想远地的人，只会叫心里烦忧。",
+        "t": "不要耕太廣的田，雜草會長得很盛。不要苦想遠地的人，只會叫心裏煩憂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "田甫田",
+            "t": "田甫田"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 3,
+          "pinyin": "tián fǔ tián",
+          "meaning": {
+            "s": "耕种大田。",
+            "t": "耕種大田。"
+          }
+        },
+        {
+          "word": {
+            "s": "莠",
+            "t": "莠"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yǒu",
+          "meaning": {
+            "s": "田中杂草。",
+            "t": "田中雜草。"
+          }
+        },
+        {
+          "word": {
+            "s": "忉忉",
+            "t": "忉忉"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "dāo dāo",
+          "meaning": {
+            "s": "忧劳。",
+            "t": "憂勞。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也甫大也大田過度而無人功終不能獲",
+          "s": "兴也甫大也大田过度而无人功终不能获"
+        },
+        "zhengJian": {
+          "t": "興者喩人君欲立功致治必勤身脩德積小以成髙大",
+          "s": "兴者喩人君欲立功致治必勤身修德积小以成髙大"
+        },
+        "zhuXi": {
+          "t": "比也田謂耕治之也甫大也莠害苖之草也驕驕張王之意忉忉憂勞也○言",
+          "s": "比也田谓耕治之也甫大也莠害苖之草也骄骄张王之意忉忉忧劳也○言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "無田甫田，維莠桀桀。",
+          "s": "无田甫田，维莠桀桀。",
+          "pinyin": [
+            "wú",
+            "tián",
+            "fǔ",
+            "tián",
+            "",
+            "wéi",
+            "yǒu",
+            "jié",
+            "jié",
+            ""
+          ]
+        },
+        {
+          "t": "無思遠人，勞心怛怛。",
+          "s": "无思远人，劳心怛怛。",
+          "pinyin": [
+            "wú",
+            "sī",
+            "yuǎn",
+            "rén",
+            "",
+            "láo",
+            "xīn",
+            "dá",
+            "dá",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "不要耕太广的田，杂草会高高长起。不要苦想远地的人，只会使心十分悲伤。",
+        "t": "不要耕太廣的田，雜草會高高長起。不要苦想遠地的人，只會使心十分悲傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "怛怛",
+            "t": "怛怛"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "dá dá",
+          "meaning": {
+            "s": "痛伤貌。",
+            "t": "痛傷貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "桀桀猶驕驕也",
+          "s": "桀桀犹骄骄也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "婉兮孌兮，緫角丱兮。",
+          "s": "婉兮娈兮，緫角丱兮。",
+          "pinyin": [
+            "wǎn",
+            "xī",
+            "luán",
+            "xī",
+            "",
+            "zǒng",
+            "jiǎo",
+            "guàn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "未幾見兮，突而弁兮。",
+          "s": "未几见兮，突而弁兮。",
+          "pinyin": [
+            "wèi",
+            "jǐ",
+            "jiàn",
+            "xī",
+            "",
+            "tū",
+            "ér",
+            "biàn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那可爱的孩子，头发还梳成两角；隔了不久未见，忽然戴上成人的帽子。",
+        "t": "那可愛的孩子，頭髮還梳成兩角；隔了不久未見，忽然戴上成人的帽子。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "丱",
+            "t": "丱"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "guàn",
+          "meaning": {
+            "s": "儿童束发如双角。",
+            "t": "兒童束髮如雙角。"
+          }
+        },
+        {
+          "word": {
+            "s": "弁",
+            "t": "弁"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "biàn",
+          "meaning": {
+            "s": "男子冠帽。",
+            "t": "男子冠帽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "婉孌少好貌總角聚兩髦也丱幼稺也弁冠也",
+          "s": "婉娈少好貌总角聚两髦也丱幼稺也弁冠也"
+        },
+        "zhengJian": {
+          "t": "人君内善其身外脩其德居無幾何可以立功猶是婉孌之童子少自脩飾丱然而稚見之無幾何突耳加冠爲成人也",
+          "s": "人君内善其身外修其德居无几何可以立功犹是婉娈之童子少自修饰丱然而稚见之无几何突耳加冠为成人也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

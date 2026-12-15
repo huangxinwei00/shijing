@@ -1,0 +1,224 @@
+{
+  "id": "092",
+  "num": 92,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "扬之水",
+    "t": "揚之水"
+  },
+  "themes": [
+    "爱情",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "揚之水_(鄭風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%8F%9A%E4%B9%8B%E6%B0%B4_(%E9%84%AD%E9%A2%A8)"
+  },
+  "background": {
+    "s": "这首郑风《扬之水》是两人互相劝告不要听信他言。原诗只说兄弟少，不交代流言内容。",
+    "t": "這首鄭風《揚之水》是兩人互相勸告不要聽信他言。原詩只說兄弟少，不交代流言內容。"
+  },
+  "appreciation": {
+    "s": "水推不动一捆荆柴，像是喻流言不能拆散两人。两次“无信”在章末把护持变为直白叮嘱。",
+    "t": "水推不動一捆荊柴，像是喻流言不能拆散兩人。兩次“無信”在章末把護持變爲直白叮囑。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "揚之水閔無臣也君子閔忽之無忠臣良士終以",
+      "s": "扬之水闵无臣也君子闵忽之无忠臣良士终以"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "揚之水，不流束楚，終鮮兄弟，維予與女，無信人之言，人實迋女。",
+          "s": "扬之水，不流束楚，终鲜兄弟，维予与女，无信人之言，人实迋女。",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bù",
+            "liú",
+            "shù",
+            "chǔ",
+            "",
+            "zhōng",
+            "xiǎn",
+            "xiōng",
+            "dì",
+            "",
+            "wéi",
+            "yǔ",
+            "yǔ",
+            "nǚ",
+            "",
+            "wú",
+            "xìn",
+            "rén",
+            "zhī",
+            "yán",
+            "",
+            "rén",
+            "shí",
+            "kuáng",
+            "nǚ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "激扬的水推不走捆好的荆枝。兄弟本来少，只有我同你。不要信别人的话，他在欺哄你。",
+        "t": "激揚的水推不走捆好的荊枝。兄弟本來少，只有我同你。不要信別人的話，他在欺哄你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鲜",
+            "t": "鮮"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "xiǎn",
+          "meaning": {
+            "s": "少。",
+            "t": "少。"
+          }
+        },
+        {
+          "word": {
+            "s": "迋",
+            "t": "迋"
+          },
+          "lineIndex": 0,
+          "start": 27,
+          "length": 1,
+          "pinyin": "kuáng",
+          "meaning": {
+            "s": "欺骗。",
+            "t": "欺騙。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "揚激揚也激揚之水可謂不能流漂束楚乎",
+          "s": "扬激扬也激扬之水可谓不能流漂束楚乎"
+        },
+        "zhengJian": {
+          "t": "鮮寡也忽兄弟争國親戚相疑後竞寡於兄弟之㤙獨我與女有耳作此詩者同姓臣也",
+          "s": "鲜寡也忽兄弟争国亲戚相疑后竞寡于兄弟之㤙独我与女有耳作此诗者同姓臣也"
+        },
+        "zhuXi": {
+          "t": "興也兄弟婚姻之稱禮所謂不得嗣為兄弟是也子女男女自相謂也人",
+          "s": "兴也兄弟婚姻之称礼所谓不得嗣为兄弟是也子女男女自相谓也人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "揚之水，不流束薪，終鮮兄弟，維予二人，無信人之言，人實不信！",
+          "s": "扬之水，不流束薪，终鲜兄弟，维予二人，无信人之言，人实不信！",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bù",
+            "liú",
+            "shù",
+            "xīn",
+            "",
+            "zhōng",
+            "xiān",
+            "xiōng",
+            "dì",
+            "",
+            "wéi",
+            "yǔ",
+            "èr",
+            "rén",
+            "",
+            "wú",
+            "xìn",
+            "rén",
+            "zhī",
+            "yán",
+            "",
+            "rén",
+            "shí",
+            "bú",
+            "xìn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "激扬的水推不走一捆柴。兄弟本来少，只此我俩。不要相信那些话，别人确实不可信！",
+        "t": "激揚的水推不走一捆柴。兄弟本來少，只此我倆。不要相信那些話，別人確實不可信！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "束薪",
+            "t": "束薪"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "shù xīn",
+          "meaning": {
+            "s": "成束的柴。",
+            "t": "成束的柴。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "二人同心也",
+          "s": "二人同心也"
+        },
+        "zhuXi": {
+          "t": "賦也如雲美且衆也縞白色綦蒼艾色縞衣綦巾女服之貧陋者此人",
+          "s": "赋也如云美且众也缟白色綦苍艾色缟衣綦巾女服之贫陋者此人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

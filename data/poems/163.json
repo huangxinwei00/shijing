@@ -1,0 +1,442 @@
+{
+  "id": "163",
+  "num": 163,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "皇皇者华",
+    "t": "皇皇者華"
+  },
+  "themes": [
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "皇皇者華",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%9A%87%E7%9A%87%E8%80%85%E8%8F%AF"
+  },
+  "background": {
+    "s": "描写使臣出行并向各方咨访。",
+    "t": "描寫使臣出行並向各方諮訪。"
+  },
+  "appreciation": {
+    "s": "首章写怕来不及，后四章换马与辔，每章以一个表示询问的词收尾。",
+    "t": "首章寫怕來不及，後四章換馬與轡，每章以一個表示詢問的詞收尾。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "皇皇者華君遣使臣也送之以禮樂言逺而有光",
+      "s": "皇皇者华君遣使臣也送之以礼乐言逺而有光"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "皇皇者華，于彼原隰。",
+          "s": "皇皇者华，于彼原隰。",
+          "pinyin": [
+            "huáng",
+            "huáng",
+            "zhě",
+            "huá",
+            "",
+            "yú",
+            "bǐ",
+            "yuán",
+            "xí",
+            ""
+          ]
+        },
+        {
+          "t": "駪駪征夫，每懷靡及。",
+          "s": "𬳽𬳽征夫，每怀靡及。",
+          "pinyin": [
+            "shēn",
+            "shēn",
+            "zhēng",
+            "fū",
+            "",
+            "měi",
+            "huái",
+            "mí",
+            "jí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "花在原野高低处开得鲜明。出使的人奔走不息，常怕来不及办好差事。",
+        "t": "花在原野高低處開得鮮明。出使的人奔走不息，常怕來不及辦好差事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "原隰",
+            "t": "原隰"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yuán xí",
+          "meaning": {
+            "s": "高平地和低湿地",
+            "t": "高平地和低溼地"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "駪駪衆多之貌征夫行人也每雖懐和也",
+          "s": "𬳽𬳽众多之貌征夫行人也每虽懐和也"
+        },
+        "zhengJian": {
+          "t": "春秋外𫝊曰懐私為每懐也和當為私衆行夫既受君命當速行每人懐其私相稽畱則於事將無所及",
+          "s": "春秋外𫝊曰懐私为每懐也和当为私众行夫既受君命当速行每人懐其私相稽畱则于事将无所及"
+        },
+        "zhuXi": {
+          "t": "興也皇皇",
+          "s": "兴也皇皇"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "我馬維駒，六轡如濡。",
+          "s": "我马维驹，六辔如濡。",
+          "pinyin": [
+            "wǒ",
+            "mǎ",
+            "wéi",
+            "jū",
+            "",
+            "liù",
+            "pèi",
+            "rú",
+            "rú",
+            ""
+          ]
+        },
+        {
+          "t": "載馳載驅，周爰咨諏。",
+          "s": "载驰载驱，周爰咨诹。",
+          "pinyin": [
+            "zǎi",
+            "chí",
+            "zǎi",
+            "qū",
+            "",
+            "zhōu",
+            "yuán",
+            "zī",
+            "zōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "马是少壮的青驹，六条缰绳像润过似的。我纵马奔走，四处咨访。",
+        "t": "馬是少壯的青駒，六條繮繩像潤過似的。我縱馬奔走，四處諮訪。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "咨诹",
+            "t": "咨諏"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zī zōu",
+          "meaning": {
+            "s": "询问意见",
+            "t": "詢問意見"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "如濡言鮮澤也",
+          "s": "如濡言鲜泽也"
+        },
+        "maoZhuan": {
+          "t": "忠信為周訪問於善為咨咨事為諏",
+          "s": "忠信为周访问于善为咨咨事为诹"
+        },
+        "zhuXi": {
+          "t": "賦也如濡鮮澤也周徧爰於也咨諏訪問也○使臣自以每懐",
+          "s": "赋也如濡鲜泽也周徧爰于也咨诹访问也○使臣自以每懐"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "我馬維騏，六轡如絲。",
+          "s": "我马维骐，六辔如丝。",
+          "pinyin": [
+            "wǒ",
+            "mǎ",
+            "wéi",
+            "qí",
+            "",
+            "liù",
+            "pèi",
+            "rú",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "載馳載驅，周爰咨謀。",
+          "s": "载驰载驱，周爰咨谋。",
+          "pinyin": [
+            "zǎi",
+            "chí",
+            "zǎi",
+            "qū",
+            "",
+            "zhōu",
+            "yuán",
+            "zī",
+            "móu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我驾青黑斑纹的马，缰绳光滑如丝。我纵马奔走，四处询问谋略。",
+        "t": "我駕青黑斑紋的馬，繮繩光滑如絲。我縱馬奔走，四處詢問謀略。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骐",
+            "t": "騏"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "有青黑斑纹的马",
+            "t": "有青黑斑紋的馬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言調忍也",
+          "s": "言调忍也"
+        },
+        "zhuXi": {
+          "t": "賦也如絲調忍也謀猶諏也",
+          "s": "赋也如丝调忍也谋犹诹也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "我馬維駱，六轡沃若。",
+          "s": "我马维骆，六辔沃若。",
+          "pinyin": [
+            "wǒ",
+            "mǎ",
+            "wéi",
+            "luò",
+            "",
+            "liù",
+            "pèi",
+            "wò",
+            "ruò",
+            ""
+          ]
+        },
+        {
+          "t": "載馳載驅，周爰咨度。",
+          "s": "载驰载驱，周爰咨度。",
+          "pinyin": [
+            "zǎi",
+            "chí",
+            "zǎi",
+            "qū",
+            "",
+            "zhōu",
+            "yuán",
+            "zī",
+            "dù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我骑黑鬃白马，缰绳润泽。我纵马奔驰，四处请人筹度。",
+        "t": "我騎黑鬃白馬，繮繩潤澤。我縱馬奔馳，四處請人籌度。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "咨度",
+            "t": "咨度"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zī dù",
+          "meaning": {
+            "s": "询问裁度之法",
+            "t": "詢問裁度之法"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "咨禮義所宜為度",
+          "s": "咨礼义所宜为度"
+        },
+        "zhuXi": {
+          "t": "賦也沃若猶如濡也度猶謀也",
+          "s": "赋也沃若犹如濡也度犹谋也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "我馬維駰，六轡既均。",
+          "s": "我马维骃，六辔既均。",
+          "pinyin": [
+            "wǒ",
+            "mǎ",
+            "wéi",
+            "yīn",
+            "",
+            "liù",
+            "pèi",
+            "jì",
+            "jūn",
+            ""
+          ]
+        },
+        {
+          "t": "載馳載驅，周爰咨詢。",
+          "s": "载驰载驱，周爰咨询。",
+          "pinyin": [
+            "zǎi",
+            "chí",
+            "zǎi",
+            "qū",
+            "",
+            "zhōu",
+            "yuán",
+            "zī",
+            "xún",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我驾有黑杂纹的浅色马，缰绳齐整。我纵马奔驰，四处请教。",
+        "t": "我駕有黑雜紋的淺色馬，繮繩齊整。我縱馬奔馳，四處請教。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "咨询",
+            "t": "咨詢"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zī xún",
+          "meaning": {
+            "s": "求问",
+            "t": "求問"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "隂白雜毛曰駰均調也",
+          "s": "隂白杂毛曰骃均调也"
+        },
+        "zhengJian": {
+          "t": "中和謂忠信也五者咨也諏也謀也度也詢也雖得此於忠信之賢人猶當云已將無所及於事則成六徳言愼其事",
+          "s": "中和谓忠信也五者咨也诹也谋也度也询也虽得此于忠信之贤人犹当云已将无所及于事则成六徳言愼其事"
+        },
+        "zhuXi": {
+          "t": "賦也隂白雜毛曰駰均調也詢猶度也",
+          "s": "赋也隂白杂毛曰骃均调也询犹度也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

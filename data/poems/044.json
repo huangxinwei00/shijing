@@ -1,0 +1,191 @@
+{
+  "id": "044",
+  "num": 44,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "二子乘舟",
+    "t": "二子乘舟"
+  },
+  "themes": [
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "二子乘舟",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BA%8C%E5%AD%90%E4%B9%98%E8%88%9F"
+  },
+  "background": {
+    "s": "诗写两人乘舟远去，岸上的人思念他们，担心遭遇灾害。传统将二人联系到卫国公子，但诗中没有叙明来由。",
+    "t": "詩寫兩人乘舟遠去，岸上的人思念他們，擔心遭遇災害。傳統將二人聯繫到衛國公子，但詩中沒有敘明來由。"
+  },
+  "appreciation": {
+    "s": "两章先以浮摇的船影向远处移动，然后以“愿言思子”拉回送行者心头。结句只说担忧，使事件悬而未决。",
+    "t": "兩章先以浮搖的船影向遠處移動，然後以“願言思子”拉回送行者心頭。結句只說擔憂，使事件懸而未決。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "二子乘舟思伋壽也衞宣公之二子爭相為死國",
+      "s": "二子乘舟思伋寿也衞宣公之二子争相为死国"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "二子乘舟，汎汎其景，願言思子，中心養養。",
+          "s": "二子乘舟，泛泛其景，愿言思子，中心养养。",
+          "pinyin": [
+            "èr",
+            "zǐ",
+            "chéng",
+            "zhōu",
+            "",
+            "fàn",
+            "fàn",
+            "qí",
+            "jǐng",
+            "",
+            "yuàn",
+            "yán",
+            "sī",
+            "zǐ",
+            "",
+            "zhōng",
+            "xīn",
+            "yǎng",
+            "yǎng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "两个人乘舟出发，船影在水面漂动。我想着你们，心中忐忑难安。",
+        "t": "兩個人乘舟出發，船影在水面漂動。我想着你們，心中忐忑難安。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "养养",
+            "t": "養養"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "yǎng yǎng",
+          "meaning": {
+            "s": "忧而不安。",
+            "t": "憂而不安。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "二子伋壽也宣公為伋娶於齊女而美公奪之生壽及朔朔與其母愬伋於公公令伋之齊使賊先待於隘而殺之壽知之以告伋使去之伋曰君命也不可以逃壽竊其節而先徃賊殺之伋至曰君命殺我夀有何罪賊又殺之國人傷其渉危遂徃如乘舟而無所薄汎汎然迅疾而不礙也願言思之",
+          "s": "二子伋寿也宣公为伋娶于齐女而美公夺之生寿及朔朔与其母愬伋于公公令伋之齐使贼先待于隘而杀之寿知之以告伋使去之伋曰君命也不可以逃寿窃其节而先徃贼杀之伋至曰君命杀我夀有何罪贼又杀之国人伤其渉危遂徃如乘舟而无所薄泛泛然迅疾而不碍也愿言思之"
+        },
+        "zhengJian": {
+          "t": "願念也念我思此二子心為之憂養養然",
+          "s": "愿念也念我思此二子心为之忧养养然"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "二子乘舟，汎汎其逝，願言思子，不瑕有害。",
+          "s": "二子乘舟，泛泛其逝，愿言思子，不瑕有害。",
+          "pinyin": [
+            "èr",
+            "zǐ",
+            "chéng",
+            "zhōu",
+            "",
+            "fàn",
+            "fàn",
+            "qí",
+            "shì",
+            "",
+            "yuàn",
+            "yán",
+            "sī",
+            "zǐ",
+            "",
+            "bù",
+            "xiá",
+            "yǒu",
+            "hài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "两个人乘船走了，水上漂荡着远去。我一再想念你们，但愿别遇到什么祸患。",
+        "t": "兩個人乘船走了，水上漂盪着遠去。我一再想念你們，但願別遇到什麼禍患。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "不瑕",
+            "t": "不瑕"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 2,
+          "pinyin": "bù xiá",
+          "meaning": {
+            "s": "岂不，带有担忧语气。",
+            "t": "豈不，帶有擔憂語氣。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "逝往也願言思之",
+          "s": "逝往也愿言思之"
+        },
+        "zhengJian": {
+          "t": "瑕猶過也我思念此二子之事於行無過差有何不可而不去也",
+          "s": "瑕犹过也我思念此二子之事于行无过差有何不可而不去也"
+        },
+        "zhuXi": {
+          "t": "賦也逝徃也不瑕疑辭義見泉水此",
+          "s": "赋也逝徃也不瑕疑辞义见泉水此"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "zhou"
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "040",
+  "num": 40,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "北门",
+    "t": "北門"
+  },
+  "themes": [
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "北門",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8C%97%E9%96%80"
+  },
+  "background": {
+    "s": "说话人承担王事与政事，出门受压，归家又遭责备。传统也据此指为困苦的臣吏。",
+    "t": "說話人承擔王事與政事，出門受壓，歸家又遭責備。傳統也據此指爲困苦的臣吏。"
+  },
+  "appreciation": {
+    "s": "每章都用相同的天命感叹收束。反复的“已焉哉”与逐章增加的工作、家庭压力连在一起，使无可奈何成为全诗节奏。",
+    "t": "每章都用相同的天命感嘆收束。反覆的“已焉哉”與逐章增加的工作、家庭壓力連在一起，使無可奈何成爲全詩節奏。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "北門刺仕不得志也言衞之忠臣不得其志爾",
+      "s": "北门刺仕不得志也言衞之忠臣不得其志尔"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "出自北門，憂心殷殷，終窶且貧，莫知我艱，已焉哉，天實為之，謂之何哉。",
+          "s": "出自北门，忧心殷殷，终窭且贫，莫知我艰，已焉哉，天实为之，谓之何哉。",
+          "pinyin": [
+            "chū",
+            "zì",
+            "běi",
+            "mén",
+            "",
+            "yōu",
+            "xīn",
+            "yīn",
+            "yīn",
+            "",
+            "zhōng",
+            "jù",
+            "qiě",
+            "pín",
+            "",
+            "mò",
+            "zhī",
+            "wǒ",
+            "jiān",
+            "",
+            "yǐ",
+            "yān",
+            "zāi",
+            "",
+            "tiān",
+            "shí",
+            "wèi",
+            "zhī",
+            "",
+            "wèi",
+            "zhī",
+            "hé",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我走出北门，心中满是忧愁。一直穷困又贫寒，没有人知道我的艰难。罢了吧，老天让它这样，又能有什么办法？",
+        "t": "我走出北門，心中滿是憂愁。一直窮困又貧寒，沒有人知道我的艱難。罷了吧，老天讓它這樣，又能有什麼辦法？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "窭",
+            "t": "窶"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 1,
+          "pinyin": "jù",
+          "meaning": {
+            "s": "贫穷。",
+            "t": "貧窮。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也北門背明鄉陰",
+          "s": "兴也北门背明乡阴"
+        },
+        "zhengJian": {
+          "t": "自從也興者喻已仕於闇君猶行而出北門心為之憂殷殷然",
+          "s": "自从也兴者喻已仕于暗君犹行而出北门心为之忧殷殷然"
+        },
+        "zhuXi": {
+          "t": "比也北門背陽向隂殷殷憂也窶者",
+          "s": "比也北门背阳向隂殷殷忧也窭者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "王事適我，政事一埤益我，我入自外，室人交徧讁我，已焉哉，天實為之，謂之何哉。",
+          "s": "王事适我，政事一埤益我，我入自外，室人交徧讁我，已焉哉，天实为之，谓之何哉。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "shì",
+            "wǒ",
+            "",
+            "zhèng",
+            "shì",
+            "yì",
+            "pí",
+            "yì",
+            "wǒ",
+            "",
+            "wǒ",
+            "rù",
+            "zì",
+            "wài",
+            "",
+            "shì",
+            "rén",
+            "jiāo",
+            "biàn",
+            "zhé",
+            "wǒ",
+            "",
+            "yǐ",
+            "yān",
+            "zāi",
+            "",
+            "tiān",
+            "shí",
+            "wèi",
+            "zhī",
+            "",
+            "wèi",
+            "zhī",
+            "hé",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王家的差事派给我，政务又一并加给我。我从外面回来，家人轮番责怪我。算了吧，天使它这样，我又能怎么办？",
+        "t": "王家的差事派給我，政務又一併加給我。我從外面回來，家人輪番責怪我。算了吧，天使它這樣，我又能怎麼辦？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "埤益",
+            "t": "埤益"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 2,
+          "pinyin": "pí yì",
+          "meaning": {
+            "s": "增加。",
+            "t": "增加。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "適之埤厚也",
+          "s": "适之埤厚也"
+        },
+        "zhengJian": {
+          "t": "國有王命役使之事則不以之彼必來之我有賦稅之事則減彼一而以益我言君政偏已兼其苦",
+          "s": "国有王命役使之事则不以之彼必来之我有赋税之事则减彼一而以益我言君政偏已兼其苦"
+        },
+        "zhuXi": {
+          "t": "賦也王事王命",
+          "s": "赋也王事王命"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "王事敦我，政事一埤遺我，我入自外，室人交徧摧我，已焉哉，天實為之，謂之何哉。",
+          "s": "王事敦我，政事一埤遗我，我入自外，室人交徧摧我，已焉哉，天实为之，谓之何哉。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "dūn",
+            "wǒ",
+            "",
+            "zhèng",
+            "shì",
+            "yì",
+            "pí",
+            "yí",
+            "wǒ",
+            "",
+            "wǒ",
+            "rù",
+            "zì",
+            "wài",
+            "",
+            "shì",
+            "rén",
+            "jiāo",
+            "biàn",
+            "cuī",
+            "wǒ",
+            "",
+            "yǐ",
+            "yān",
+            "zāi",
+            "",
+            "tiān",
+            "shí",
+            "wèi",
+            "zhī",
+            "",
+            "wèi",
+            "zhī",
+            "hé",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王事催逼，政事全都交给我。我从外头归来，家中人又一齐斥责。算了吧，老天让它如此，又能怎么样？",
+        "t": "王事催逼，政事全都交給我。我從外頭歸來，家中人又一齊斥責。算了吧，老天讓它如此，又能怎麼樣？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "摧",
+            "t": "摧"
+          },
+          "lineIndex": 0,
+          "start": 21,
+          "length": 1,
+          "pinyin": "cuī",
+          "meaning": {
+            "s": "此处写责难、挫伤。",
+            "t": "此處寫責難、挫傷。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "敦厚遺加也",
+          "s": "敦厚遗加也"
+        },
+        "zhengJian": {
+          "t": "敦猶投擲也",
+          "s": "敦犹投掷也"
+        },
+        "zhuXi": {
+          "t": "賦也敦猶投擲也遺加摧沮也",
+          "s": "赋也敦犹投掷也遗加摧沮也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

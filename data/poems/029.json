@@ -1,0 +1,385 @@
+{
+  "id": "029",
+  "num": 29,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "日月",
+    "t": "日月"
+  },
+  "themes": [
+    "思念",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "日月",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%97%A5%E6%9C%88"
+  },
+  "background": {
+    "s": "篇中用日月作见证，写一段失去信任的关系。把“乃如之人”指实为某个历史人物，属于解释传统。",
+    "t": "篇中用日月作見證，寫一段失去信任的關係。把“乃如之人”指實爲某個歷史人物，屬於解釋傳統。"
+  },
+  "appreciation": {
+    "s": "四次呼告日月，后文分别落在不顾、不相报、德音不良和不守旧道。反复问“胡能有定”，把摇摆不定变成全诗听觉上的回环。",
+    "t": "四次呼告日月，後文分別落在不顧、不相報、德音不良和不守舊道。反覆問“胡能有定”，把搖擺不定變成全詩聽覺上的迴環。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "日月衞莊姜傷己也遭州吁之難傷己不見答於",
+      "s": "日月衞庄姜伤己也遭州吁之难伤己不见答于"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "日居月諸，照臨下土，乃如之人兮，逝不古處，胡能有定，寧不我顧。",
+          "s": "日居月诸，照临下土，乃如之人兮，逝不古处，胡能有定，宁不我顾。",
+          "pinyin": [
+            "rì",
+            "jū",
+            "yuè",
+            "zhū",
+            "",
+            "zhào",
+            "lín",
+            "xià",
+            "tǔ",
+            "",
+            "nǎi",
+            "rú",
+            "zhī",
+            "rén",
+            "xī",
+            "",
+            "shì",
+            "bù",
+            "gǔ",
+            "chù",
+            "",
+            "hú",
+            "néng",
+            "yǒu",
+            "dìng",
+            "",
+            "níng",
+            "bù",
+            "wǒ",
+            "gù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "太阳啊月亮啊，你们照临大地。却有这样一个人，一去就不按旧日的常道同我相处。何时才能安定下来？难道就不顾念我？",
+        "t": "太陽啊月亮啊，你們照臨大地。卻有這樣一個人，一去就不按舊日的常道同我相處。何時才能安定下來？難道就不顧念我？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "古处",
+            "t": "古處"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 2,
+          "pinyin": "gǔ chù",
+          "meaning": {
+            "s": "依旧有的情义与常道相处。",
+            "t": "依舊有的情義與常道相處。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "逝逮古故也",
+          "s": "逝逮古故也"
+        },
+        "zhengJian": {
+          "t": "之人是人也謂莊公也其所以接及我者不以故處甚違其初時",
+          "s": "之人是人也谓庄公也其所以接及我者不以故处甚违其初时"
+        },
+        "zhuXi": {
+          "t": "賦也日居月諸呼而訴之也之人指莊公也逝發語辭古處未詳或云以古",
+          "s": "赋也日居月诸呼而诉之也之人指庄公也逝发语辞古处未详或云以古"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "日居月諸，下土是冒，乃如之人兮，逝不相好，胡能有定，寧不我報。",
+          "s": "日居月诸，下土是冒，乃如之人兮，逝不相好，胡能有定，宁不我报。",
+          "pinyin": [
+            "rì",
+            "jū",
+            "yuè",
+            "zhū",
+            "",
+            "xià",
+            "tǔ",
+            "shì",
+            "mào",
+            "",
+            "nǎi",
+            "rú",
+            "zhī",
+            "rén",
+            "xī",
+            "",
+            "shì",
+            "bù",
+            "xiāng",
+            "hǎo",
+            "",
+            "hú",
+            "néng",
+            "yǒu",
+            "dìng",
+            "",
+            "níng",
+            "bù",
+            "wǒ",
+            "bào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "太阳啊月亮啊，你们照遍大地。却有这样一个人，从此不再和我相好。何时才能有定准？难道就不给我回应？",
+        "t": "太陽啊月亮啊，你們照遍大地。卻有這樣一個人，從此不再和我相好。何時纔能有定準？難道就不給我回應？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "冒",
+            "t": "冒"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "mào",
+          "meaning": {
+            "s": "覆盖。",
+            "t": "覆蓋。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不及我以相好",
+          "s": "不及我以相好"
+        },
+        "zhengJian": {
+          "t": "其所以接及我者不以相好之恩情甚於已薄也",
+          "s": "其所以接及我者不以相好之恩情甚于已薄也"
+        },
+        "zhuXi": {
+          "t": "賦也冒覆也報答也",
+          "s": "赋也冒覆也报答也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "日居月諸，出自東方，乃如之人兮，德音無良，胡能有定，俾也可忘。",
+          "s": "日居月诸，出自东方，乃如之人兮，德音无良，胡能有定，俾也可忘。",
+          "pinyin": [
+            "rì",
+            "jū",
+            "yuè",
+            "zhū",
+            "",
+            "chū",
+            "zì",
+            "dōng",
+            "fāng",
+            "",
+            "nǎi",
+            "rú",
+            "zhī",
+            "rén",
+            "xī",
+            "",
+            "dé",
+            "yīn",
+            "wú",
+            "liáng",
+            "",
+            "hú",
+            "néng",
+            "yǒu",
+            "dìng",
+            "",
+            "bǐ",
+            "yě",
+            "kě",
+            "wàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "太阳啊月亮啊，你们自东方升起。却有这样一个人，所传来的言行实在不善。何时才能安定，让我忘掉这番忧伤？",
+        "t": "太陽啊月亮啊，你們自東方升起。卻有這樣一個人，所傳來的言行實在不善。何時才能安定，讓我忘掉這番憂傷？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "德音",
+            "t": "德音"
+          },
+          "lineIndex": 0,
+          "start": 16,
+          "length": 2,
+          "pinyin": "dé yīn",
+          "meaning": {
+            "s": "有德的言语或声誉，这里带反诘意味。",
+            "t": "有德的言語或聲譽，這裏帶反詰意味。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "音聲良善也",
+          "s": "音声良善也"
+        },
+        "zhengJian": {
+          "t": "無善恩意之聲語於我也",
+          "s": "无善恩意之声语于我也"
+        },
+        "zhuXi": {
+          "t": "賦也日旦",
+          "s": "赋也日旦"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "日居月諸，東方自出，父兮母兮，畜我不卒，胡能有定，報我不述。",
+          "s": "日居月诸，东方自出，父兮母兮，畜我不卒，胡能有定，报我不述。",
+          "pinyin": [
+            "rì",
+            "jū",
+            "yuè",
+            "zhū",
+            "",
+            "dōng",
+            "fāng",
+            "zì",
+            "chū",
+            "",
+            "fù",
+            "xī",
+            "mǔ",
+            "xī",
+            "",
+            "xù",
+            "wǒ",
+            "bù",
+            "zú",
+            "",
+            "hú",
+            "néng",
+            "yǒu",
+            "dìng",
+            "",
+            "bào",
+            "wǒ",
+            "bú",
+            "shù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "太阳啊月亮啊，你们从东方出来。我的父母啊，不能养我庇护我到底。何时才有定准？那个人报答我的方式竟不循旧道。",
+        "t": "太陽啊月亮啊，你們從東方出來。我的父母啊，不能養我庇護我到底。何時纔有定準？那個人報答我的方式竟不循舊道。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "畜",
+            "t": "畜"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "xù",
+          "meaning": {
+            "s": "养育、爱护。",
+            "t": "養育、愛護。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "畜養卒終也",
+          "s": "畜养卒终也"
+        },
+        "zhuXi": {
+          "t": "賦也畜飬卒終也不得其夫而歎父母養我之不終蓋憂患疾痛之極必呼父母人之至情也述循也言",
+          "s": "赋也畜飬卒终也不得其夫而叹父母养我之不终盖忧患疾痛之极必呼父母人之至情也述循也言"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

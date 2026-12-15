@@ -1,0 +1,296 @@
+{
+  "id": "139",
+  "num": 139,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "东门之池",
+    "t": "東門之池"
+  },
+  "themes": [
+    "爱情",
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "東門之池",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%B1%E9%96%80%E4%B9%8B%E6%B1%A0"
+  },
+  "background": {
+    "s": "《陈风》在沤洗纤维的劳动场景中描写愿与女子相亲相谈。",
+    "t": "《陳風》在漚洗纖維的勞動場景中描寫願與女子相親相談。"
+  },
+  "appreciation": {
+    "s": "由合唱换到说话，三种可沤的植物让同一个水边场景反复出现。",
+    "t": "由合唱換到說話，三種可漚的植物讓同一個水邊場景反覆出現。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "東門之池刺時也疾其君之淫昏而思賢女以配",
+      "s": "东门之池刺时也疾其君之淫昏而思贤女以配"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "東門之池，可以漚麻。",
+          "s": "东门之池，可以沤麻。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "chí",
+            "",
+            "kě",
+            "yǐ",
+            "ōu",
+            "má",
+            ""
+          ]
+        },
+        {
+          "t": "彼美淑姬，可與晤歌。",
+          "s": "彼美淑姬，可与晤歌。",
+          "pinyin": [
+            "bǐ",
+            "měi",
+            "shū",
+            "jī",
+            "",
+            "kě",
+            "yǔ",
+            "wù",
+            "gē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门的池塘，适合泡麻。那位美好贤淑的姬姓女子，可以同她相对歌唱。",
+        "t": "東門的池塘，適合泡麻。那位美好賢淑的姬姓女子，可以同她相對歌唱。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沤",
+            "t": "漚"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "ōu",
+          "meaning": {
+            "s": "久浸以取纤维。",
+            "t": "久浸以取纖維。"
+          }
+        },
+        {
+          "word": {
+            "s": "晤歌",
+            "t": "晤歌"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wù gē",
+          "meaning": {
+            "s": "相对而歌。",
+            "t": "相對而歌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也池城池也漚柔也",
+          "s": "兴也池城池也沤柔也"
+        },
+        "zhengJian": {
+          "t": "於池中柔麻使可緝績作衣服興者喻賢女能柔順君子成其德教彼羙淑姬",
+          "s": "于池中柔麻使可缉绩作衣服兴者喻贤女能柔顺君子成其德教彼羙淑姬"
+        },
+        "zhuXi": {
+          "t": "興也池城池也漚漬也治麻者必先以水漬之晤猶解也○此亦男女㑹遇之辭蓋因其㑹遇之地所見之物",
+          "s": "兴也池城池也沤渍也治麻者必先以水渍之晤犹解也○此亦男女㑹遇之辞盖因其㑹遇之地所见之物"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "東門之池，可以漚紵。",
+          "s": "东门之池，可以沤纻。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "chí",
+            "",
+            "kě",
+            "yǐ",
+            "ōu",
+            "zhù",
+            ""
+          ]
+        },
+        {
+          "t": "彼美淑姬，可與晤語。",
+          "s": "彼美淑姬，可与晤语。",
+          "pinyin": [
+            "bǐ",
+            "měi",
+            "shū",
+            "jī",
+            "",
+            "kě",
+            "yǔ",
+            "wù",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门的池塘，可以浸泡苎麻。那位美好的女子，可以同她相对谈话。",
+        "t": "東門的池塘，可以浸泡苧麻。那位美好的女子，可以同她相對談話。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "纻",
+            "t": "紵"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhù",
+          "meaning": {
+            "s": "苎麻。",
+            "t": "苧麻。"
+          }
+        },
+        {
+          "word": {
+            "s": "晤语",
+            "t": "晤語"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wù yǔ",
+          "meaning": {
+            "s": "相对交谈。",
+            "t": "相對交談。"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "東門之池，可以漚菅。",
+          "s": "东门之池，可以沤菅。",
+          "pinyin": [
+            "dōng",
+            "mén",
+            "zhī",
+            "chí",
+            "",
+            "kě",
+            "yǐ",
+            "ōu",
+            "jiān",
+            ""
+          ]
+        },
+        {
+          "t": "彼美淑姬，可與晤言。",
+          "s": "彼美淑姬，可与晤言。",
+          "pinyin": [
+            "bǐ",
+            "měi",
+            "shū",
+            "jī",
+            "",
+            "kě",
+            "yǔ",
+            "wù",
+            "yán",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东门的池塘，可以浸泡茅草。那位美好的女子，可以同她面对面地说话。",
+        "t": "東門的池塘，可以浸泡茅草。那位美好的女子，可以同她面對面地說話。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "菅",
+            "t": "菅"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiān",
+          "meaning": {
+            "s": "茅草一类。",
+            "t": "茅草一類。"
+          }
+        },
+        {
+          "word": {
+            "s": "晤言",
+            "t": "晤言"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wù yán",
+          "meaning": {
+            "s": "相向说话。",
+            "t": "相向說話。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也菅葉似茅而滑澤莖有白粉柔韌宜為索也",
+          "s": "兴也菅叶似茅而滑泽茎有白粉柔韧宜为索也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

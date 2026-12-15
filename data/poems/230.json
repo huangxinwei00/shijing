@@ -1,0 +1,373 @@
+{
+  "id": "230",
+  "num": 230,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "绵蛮",
+    "t": "緜蠻"
+  },
+  "themes": [
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "緜蠻",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B7%9C%E8%A0%BB"
+  },
+  "background": {
+    "s": "写远行者疲惫，盼有人饮食教诲并让他搭车。",
+    "t": "寫遠行者疲憊，盼有人飲食教誨並讓他搭車。"
+  },
+  "appreciation": {
+    "s": "黄鸟总能在山丘停下，行路人却发愁不能继续走，反复的请求表现对帮助的渴望。",
+    "t": "黃鳥總能在山丘停下，行路人卻發愁不能繼續走，反覆的請求表現對幫助的渴望。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "緜蠻微臣刺亂也大臣不用仁心遺忘微賤不肯",
+      "s": "緜蛮微臣刺乱也大臣不用仁心遗忘微贱不肯"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "緜蠻黃鳥，止于丘阿。",
+          "s": "緜蛮黄鸟，止于丘阿。",
+          "pinyin": [
+            "mián",
+            "mán",
+            "huáng",
+            "niǎo",
+            "",
+            "zhǐ",
+            "yú",
+            "qiū",
+            "ā",
+            ""
+          ]
+        },
+        {
+          "t": "道之云遠，我勞如何！",
+          "s": "道之云远，我劳如何！",
+          "pinyin": [
+            "dào",
+            "zhī",
+            "yún",
+            "yuǎn",
+            "",
+            "wǒ",
+            "láo",
+            "rú",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "飲之食之，教之誨之。",
+          "s": "饮之食之，教之诲之。",
+          "pinyin": [
+            "yǐn",
+            "zhī",
+            "shí",
+            "zhī",
+            "",
+            "jiào",
+            "zhī",
+            "huì",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "命彼後車，謂之載之。",
+          "s": "命彼后车，谓之载之。",
+          "pinyin": [
+            "mìng",
+            "bǐ",
+            "hòu",
+            "chē",
+            "",
+            "wèi",
+            "zhī",
+            "zǎi",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黄鸟细鸣，停在丘陵曲处。道路实在太远，我已太累。愿有人给吃喝、指教我，并让后面的车载我。",
+        "t": "黃鳥細鳴，停在丘陵曲處。道路實在太遠，我已太累。願有人給喫喝、指教我，並讓後面的車載我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "丘阿",
+            "t": "丘阿"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qiū ā",
+          "meaning": {
+            "s": "丘陵的曲处",
+            "t": "丘陵的曲處"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也緜蠻小鳥貎丘阿曲阿也鳥止於阿人止於仁",
+          "s": "兴也緜蛮小鸟貎丘阿曲阿也鸟止于阿人止于仁"
+        },
+        "zhuXi": {
+          "t": "比也緜蠻鳥聲阿曲阿也後車副車也○",
+          "s": "比也緜蛮鸟声阿曲阿也后车副车也○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "緜蠻黃鳥，止于丘隅。",
+          "s": "緜蛮黄鸟，止于丘隅。",
+          "pinyin": [
+            "mián",
+            "mán",
+            "huáng",
+            "niǎo",
+            "",
+            "zhǐ",
+            "yú",
+            "qiū",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "豈敢憚行？",
+          "s": "岂敢惮行？",
+          "pinyin": [
+            "qǐ",
+            "gǎn",
+            "dàn",
+            "xíng",
+            ""
+          ]
+        },
+        {
+          "t": "畏不能趨。",
+          "s": "畏不能趋。",
+          "pinyin": [
+            "wèi",
+            "bù",
+            "néng",
+            "qū",
+            ""
+          ]
+        },
+        {
+          "t": "飲之食之，教之誨之。",
+          "s": "饮之食之，教之诲之。",
+          "pinyin": [
+            "yǐn",
+            "zhī",
+            "shí",
+            "zhī",
+            "",
+            "jiào",
+            "zhī",
+            "huì",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "命彼後車，謂之載之。",
+          "s": "命彼后车，谓之载之。",
+          "pinyin": [
+            "mìng",
+            "bǐ",
+            "hòu",
+            "chē",
+            "",
+            "wèi",
+            "zhī",
+            "zǎi",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小黄鸟停在山角。岂敢怕走，只担心赶不上。给我饮食和指导，再请后车载我吧。",
+        "t": "小黃鳥停在山角。豈敢怕走，只擔心趕不上。給我飲食和指導，再請後車載我吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "丘隅",
+            "t": "丘隅"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qiū yú",
+          "meaning": {
+            "s": "丘陵角落",
+            "t": "丘陵角落"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "丘隅丘角也",
+          "s": "丘隅丘角也"
+        },
+        "zhuXi": {
+          "t": "比也隅角憚畏也趨&KR1282;行也",
+          "s": "比也隅角惮畏也趋&KR1282;行也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "緜蠻黃鳥，止于丘側。",
+          "s": "緜蛮黄鸟，止于丘侧。",
+          "pinyin": [
+            "mián",
+            "mán",
+            "huáng",
+            "niǎo",
+            "",
+            "zhǐ",
+            "yú",
+            "qiū",
+            "cè",
+            ""
+          ]
+        },
+        {
+          "t": "豈敢憚行，畏不能極。",
+          "s": "岂敢惮行，畏不能极。",
+          "pinyin": [
+            "qǐ",
+            "gǎn",
+            "dàn",
+            "xíng",
+            "",
+            "wèi",
+            "bù",
+            "néng",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "飲之食之，教之誨之。",
+          "s": "饮之食之，教之诲之。",
+          "pinyin": [
+            "yǐn",
+            "zhī",
+            "shí",
+            "zhī",
+            "",
+            "jiào",
+            "zhī",
+            "huì",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "命彼後車，謂之載之。",
+          "s": "命彼后车，谓之载之。",
+          "pinyin": [
+            "mìng",
+            "bǐ",
+            "hòu",
+            "chē",
+            "",
+            "wèi",
+            "zhī",
+            "zǎi",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小黄鸟停在丘侧。不是怕走，只怕走不到头。给我饮食和指教，让后车搭我一程。",
+        "t": "小黃鳥停在丘側。不是怕走，只怕走不到頭。給我飲食和指教，讓後車搭我一程。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "极",
+            "t": "極"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "到达终点",
+            "t": "到達終點"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "丘側丘旁也",
+          "s": "丘侧丘旁也"
+        },
+        "zhuXi": {
+          "t": "比也側旁極至也國語云齊朝駕則夕極于魯國",
+          "s": "比也侧旁极至也国语云齐朝驾则夕极于鲁国"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "huangniao"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "122",
+  "num": 122,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "无衣",
+    "t": "無衣"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "無衣_(唐風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%84%A1%E8%A1%A3_(%E5%94%90%E9%A2%A8)"
+  },
+  "background": {
+    "s": "《唐风》同题篇目，称赞对方所给衣服。古注也有把衣服理解为王室命服的读法。",
+    "t": "《唐風》同題篇目，稱讚對方所給衣服。古注也有把衣服理解爲王室命服的讀法。"
+  },
+  "appreciation": {
+    "s": "篇幅短，数量和舒适感换字，对方的衣服在两次比较里占上风。",
+    "t": "篇幅短，數量和舒適感換字，對方的衣服在兩次比較裏佔上風。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "無衣美晉武公也武公始并晉國其大夫為之請",
+      "s": "无衣美晋武公也武公始并晋国其大夫为之请"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "豈曰無衣七兮、不如子之衣、安且吉兮。",
+          "s": "岂曰无衣七兮、不如子之衣、安且吉兮。",
+          "pinyin": [
+            "qǐ",
+            "yuē",
+            "wú",
+            "yī",
+            "qī",
+            "xī",
+            "",
+            "bù",
+            "rú",
+            "zǐ",
+            "zhī",
+            "yī",
+            "",
+            "ān",
+            "qiě",
+            "jí",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "怎么会说没有七件衣服？都比不上你的衣，穿着舒适又妥帖。",
+        "t": "怎麼會說沒有七件衣服？都比不上你的衣，穿着舒適又妥帖。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "吉",
+            "t": "吉"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "善好",
+            "t": "善好"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "諸侯不命於天子則不成為君",
+          "s": "诸侯不命于天子则不成为君"
+        },
+        "zhengJian": {
+          "t": "武公初并晉國心未自安故以得命服為安",
+          "s": "武公初并晋国心未自安故以得命服为安"
+        },
+        "zhuXi": {
+          "t": "賦也侯伯七命其車旗衣服皆",
+          "s": "赋也侯伯七命其车旗衣服皆"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "豈曰無衣六兮、不如子之衣、安且燠兮。",
+          "s": "岂曰无衣六兮、不如子之衣、安且燠兮。",
+          "pinyin": [
+            "qǐ",
+            "yuē",
+            "wú",
+            "yī",
+            "liù",
+            "xī",
+            "",
+            "bù",
+            "rú",
+            "zǐ",
+            "zhī",
+            "yī",
+            "",
+            "ān",
+            "qiě",
+            "yù",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "怎么会说没有六件衣服？都没有你的衣服那样舒服温暖。",
+        "t": "怎麼會說沒有六件衣服？都沒有你的衣服那樣舒服溫暖。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "燠",
+            "t": "燠"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "暖",
+            "t": "暖"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "天子之卿六命車旗衣服以六為節",
+          "s": "天子之卿六命车旗衣服以六为节"
+        },
+        "zhengJian": {
+          "t": "變七言六者謙也不敢必當侯伯得受六命之服列於天子之卿猶愈乎不",
+          "s": "变七言六者谦也不敢必当侯伯得受六命之服列于天子之卿犹愈乎不"
+        },
+        "zhuXi": {
+          "t": "賦也天子之卿六命變七言六者謙也不敢以當侯伯之命得受六命之服比",
+          "s": "赋也天子之卿六命变七言六者谦也不敢以当侯伯之命得受六命之服比"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

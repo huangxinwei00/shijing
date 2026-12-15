@@ -1,0 +1,142 @@
+{
+  "id": "268",
+  "num": 268,
+  "category": "颂",
+  "section": "周颂·清庙之什",
+  "title": {
+    "s": "维清",
+    "t": "維清"
+  },
+  "themes": [
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "維清",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B6%AD%E6%B8%85"
+  },
+  "background": {
+    "s": "本篇颂扬文王留下的典章，并将禋祭的开创与周的福祉联系起来。",
+    "t": "本篇頌揚文王留下的典章，並將禋祭的開創與周的福祉聯繫起來。"
+  },
+  "appreciation": {
+    "s": "一章只有寥寥数句，前有清明的典范，中有初设的仪式，后有历久而成的成果，浓缩了一段周人追溯礼制的叙述。",
+    "t": "一章只有寥寥數句，前有清明的典範，中有初設的儀式，後有歷久而成的成果，濃縮了一段周人追溯禮制的敘述。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "維清奏象舞也",
+      "s": "维清奏象舞也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_026.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "維清緝熙，文王之典。",
+          "s": "维清缉熙，文王之典。",
+          "pinyin": [
+            "wéi",
+            "qīng",
+            "jī",
+            "xī",
+            "",
+            "wén",
+            "wáng",
+            "zhī",
+            "diǎn",
+            ""
+          ]
+        },
+        {
+          "t": "肇禋。",
+          "s": "肇禋。",
+          "pinyin": [
+            "zhào",
+            "yīn",
+            ""
+          ]
+        },
+        {
+          "t": "迄用有成，維周之禎。",
+          "s": "迄用有成，维周之祯。",
+          "pinyin": [
+            "qì",
+            "yòng",
+            "yǒu",
+            "chéng",
+            "",
+            "wéi",
+            "zhōu",
+            "zhī",
+            "zhēn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "何等清明而光辉，正是文王的典章。开创洁敬的禋祭，直到如今终于成就，这就是周邦的吉祥。",
+        "t": "何等清明而光輝，正是文王的典章。開創潔敬的禋祭，直到如今終於成就，這就是周邦的吉祥。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缉熙",
+            "t": "緝熙"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jī xī",
+          "meaning": {
+            "s": "光明且持续。",
+            "t": "光明且持續。"
+          }
+        },
+        {
+          "word": {
+            "s": "肇禋",
+            "t": "肇禋"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "zhào yīn",
+          "meaning": {
+            "s": "开始举行洁敬的祭礼。",
+            "t": "開始舉行潔敬的祭禮。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "緝熙光明也天下之所以無敗亂之政而清明者乃文王有征伐之法故也文王受命七年五伐也肇禋",
+          "s": "缉熙光明也天下之所以无败乱之政而清明者乃文王有征伐之法故也文王受命七年五伐也肇禋"
+        },
+        "maoZhuan": {
+          "t": "迄至禎祥也",
+          "s": "迄至祯祥也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_026.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_026.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

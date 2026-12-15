@@ -1,0 +1,847 @@
+{
+  "id": "244",
+  "num": 244,
+  "category": "大雅",
+  "section": "文王之什",
+  "title": {
+    "s": "文王有声",
+    "t": "文王有聲"
+  },
+  "themes": [
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "文王有聲",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%96%87%E7%8E%8B%E6%9C%89%E8%81%B2"
+  },
+  "background": {
+    "s": "《大雅》把伐崇、作丰和定都镐京串成周人建都过程。",
+    "t": "《大雅》把伐崇、作豐和定都鎬京串成周人建都過程。"
+  },
+  "appreciation": {
+    "s": "每章以赞叹句作结，从文王、王后唱到皇王、武王，突出事业的递续。",
+    "t": "每章以讚歎句作結，從文王、王后唱到皇王、武王，突出事業的遞續。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "文王有聲繼伐也武王能廣文王之聲卒其伐功",
+      "s": "文王有声继伐也武王能广文王之声卒其伐功"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "文王有聲，遹駿有聲。",
+          "s": "文王有声，遹骏有声。",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yǒu",
+            "shēng",
+            "",
+            "yù",
+            "jùn",
+            "yǒu",
+            "shēng",
+            ""
+          ]
+        },
+        {
+          "t": "遹求遹寧，遹觀厥成。",
+          "s": "遹求遹宁，遹观厥成。",
+          "pinyin": [
+            "yù",
+            "qiú",
+            "yù",
+            "níng",
+            "",
+            "yù",
+            "guān",
+            "jué",
+            "chéng",
+            ""
+          ]
+        },
+        {
+          "t": "文王烝哉。",
+          "s": "文王烝哉。",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王声名昭著，又使声誉发扬。他求得安定，众人看到事业成就。赞美文王！",
+        "t": "文王聲名昭著，又使聲譽發揚。他求得安定，衆人看到事業成就。讚美文王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "遹",
+            "t": "遹"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "此处多用作语助。",
+            "t": "此處多用作語助。"
+          }
+        },
+        {
+          "word": {
+            "s": "烝",
+            "t": "烝"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 1,
+          "pinyin": "zhēng",
+          "meaning": {
+            "s": "美盛。",
+            "t": "美盛。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "遹述駿大求終觀多也文王有令聞之聲者乃述行有令聞之聲之道所致也所述者謂太王王季也又述行終其安民之道又述行多其成民之德言周德之世益盛",
+          "s": "遹述骏大求终观多也文王有令闻之声者乃述行有令闻之声之道所致也所述者谓太王王季也又述行终其安民之道又述行多其成民之德言周德之世益盛"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "文王受命，有此武功。",
+          "s": "文王受命，有此武功。",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "shòu",
+            "mìng",
+            "",
+            "yǒu",
+            "cǐ",
+            "wǔ",
+            "gōng",
+            ""
+          ]
+        },
+        {
+          "t": "既伐于崇，作邑于豐。",
+          "s": "既伐于崇，作邑于丰。",
+          "pinyin": [
+            "jì",
+            "fá",
+            "yú",
+            "chóng",
+            "",
+            "zuò",
+            "yì",
+            "yú",
+            "fēng",
+            ""
+          ]
+        },
+        {
+          "t": "文王烝哉。",
+          "s": "文王烝哉。",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王承受天命，建立武功，征伐崇国后，在丰地营建城邑。赞美文王！",
+        "t": "文王承受天命，建立武功，征伐崇國後，在豐地營建城邑。讚美文王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "崇",
+            "t": "崇"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chóng",
+          "meaning": {
+            "s": "古国名。",
+            "t": "古國名。"
+          }
+        },
+        {
+          "word": {
+            "s": "邑",
+            "t": "邑"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "城邑。",
+            "t": "城邑。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "武功謂伐四國及崇之功也作邑者徙都于豐以應天命",
+          "s": "武功谓伐四国及崇之功也作邑者徙都于丰以应天命"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "築城伊淢，作豐伊匹。",
+          "s": "筑城伊淢，作丰伊匹。",
+          "pinyin": [
+            "zhù",
+            "chéng",
+            "yī",
+            "yù",
+            "",
+            "zuò",
+            "fēng",
+            "yī",
+            "pǐ",
+            ""
+          ]
+        },
+        {
+          "t": "匪棘其欲，遹追來孝。",
+          "s": "匪棘其欲，遹追来孝。",
+          "pinyin": [
+            "fěi",
+            "jí",
+            "qí",
+            "yù",
+            "",
+            "yù",
+            "zhuī",
+            "lái",
+            "xiào",
+            ""
+          ]
+        },
+        {
+          "t": "王后烝哉。",
+          "s": "王后烝哉。",
+          "pinyin": [
+            "wáng",
+            "hòu",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "筑出城郭沟壕，建丰城与之相配。他并非急着满足个人愿望，而是追念并继承孝道。赞美君王！",
+        "t": "築出城郭溝壕，建豐城與之相配。他並非急着滿足個人願望，而是追念並繼承孝道。讚美君王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "淢",
+            "t": "淢"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "城沟。",
+            "t": "城溝。"
+          }
+        },
+        {
+          "word": {
+            "s": "棘",
+            "t": "棘"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "急。",
+            "t": "急。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "淢成溝也匹配也",
+          "s": "淢成沟也匹配也"
+        },
+        "zhengJian": {
+          "t": "方十里曰成淢其溝也廣深各八尺棘急來勤也文王受命而猶不自足築豐邑之城大小適與城偶大於諸侯小於天子之制此非以急成從己之欲欲廣都邑乃述追王季勤孝之行進其業也",
+          "s": "方十里曰成淢其沟也广深各八尺棘急来勤也文王受命而犹不自足筑丰邑之城大小适与城偶大于诸侯小于天子之制此非以急成从己之欲欲广都邑乃述追王季勤孝之行进其业也"
+        },
+        "zhuXi": {
+          "t": "賦也淢城溝也",
+          "s": "赋也淢城沟也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "王公伊濯，維豐之垣。",
+          "s": "王公伊濯，维丰之垣。",
+          "pinyin": [
+            "wáng",
+            "gōng",
+            "yī",
+            "zhuó",
+            "",
+            "wéi",
+            "fēng",
+            "zhī",
+            "yuán",
+            ""
+          ]
+        },
+        {
+          "t": "四方攸同，王后維翰。",
+          "s": "四方攸同，王后维翰。",
+          "pinyin": [
+            "sì",
+            "fāng",
+            "yōu",
+            "tóng",
+            "",
+            "wáng",
+            "hòu",
+            "wéi",
+            "hàn",
+            ""
+          ]
+        },
+        {
+          "t": "王后烝哉。",
+          "s": "王后烝哉。",
+          "pinyin": [
+            "wáng",
+            "hòu",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君王功业光明显赫，丰城的城墙便是见证。四方来会，君王是众邦的支柱。赞美君王！",
+        "t": "君王功業光明顯赫，豐城的城牆便是見證。四方來會，君王是衆邦的支柱。讚美君王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "濯",
+            "t": "濯"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "zhuó",
+          "meaning": {
+            "s": "盛明显著。",
+            "t": "盛明顯著。"
+          }
+        },
+        {
+          "word": {
+            "s": "翰",
+            "t": "翰"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "hàn",
+          "meaning": {
+            "s": "支干。",
+            "t": "支幹。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "濯大翰幹也",
+          "s": "濯大翰干也"
+        },
+        "zhengJian": {
+          "t": "公事也文王述行大王王季之王業其事益大作邑於豐城之既成又垣之立宫室乃為天下所同心而歸之王后為之幹者正其政敎定其法度",
+          "s": "公事也文王述行大王王季之王业其事益大作邑于丰城之既成又垣之立宫室乃为天下所同心而归之王后为之干者正其政教定其法度"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "豐水東注，維禹之績。",
+          "s": "丰水东注，维禹之绩。",
+          "pinyin": [
+            "fēng",
+            "shuǐ",
+            "dōng",
+            "zhù",
+            "",
+            "wéi",
+            "yǔ",
+            "zhī",
+            "jì",
+            ""
+          ]
+        },
+        {
+          "t": "四方攸同，皇王維辟。",
+          "s": "四方攸同，皇王维辟。",
+          "pinyin": [
+            "sì",
+            "fāng",
+            "yōu",
+            "tóng",
+            "",
+            "huáng",
+            "wáng",
+            "wéi",
+            "pì",
+            ""
+          ]
+        },
+        {
+          "t": "皇王烝哉。",
+          "s": "皇王烝哉。",
+          "pinyin": [
+            "huáng",
+            "wáng",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丰水东流，是大禹治水留下的功绩。四方归同，都尊皇王为君。赞美皇王！",
+        "t": "豐水東流，是大禹治水留下的功績。四方歸同，都尊皇王爲君。讚美皇王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绩",
+            "t": "績"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jì",
+          "meaning": {
+            "s": "功业。",
+            "t": "功業。"
+          }
+        },
+        {
+          "word": {
+            "s": "辟",
+            "t": "辟"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "pì",
+          "meaning": {
+            "s": "君主。",
+            "t": "君主。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "績業皇大也",
+          "s": "绩业皇大也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "鎬京辟廱，自西自東。",
+          "s": "镐京辟廱，自西自东。",
+          "pinyin": [
+            "hào",
+            "jīng",
+            "pì",
+            "yōng",
+            "",
+            "zì",
+            "xī",
+            "zì",
+            "dōng",
+            ""
+          ]
+        },
+        {
+          "t": "自南自北，無思不服。",
+          "s": "自南自北，无思不服。",
+          "pinyin": [
+            "zì",
+            "nán",
+            "zì",
+            "běi",
+            "",
+            "wú",
+            "sī",
+            "bù",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "皇王烝哉。",
+          "s": "皇王烝哉。",
+          "pinyin": [
+            "huáng",
+            "wáng",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "镐京有礼乐之所，东西南北的人都归服。赞美皇王！",
+        "t": "鎬京有禮樂之所，東西南北的人都歸服。讚美皇王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "辟廱",
+            "t": "辟廱"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "pì yōng",
+          "meaning": {
+            "s": "辟雍，周代礼乐之所。",
+            "t": "辟雍，周代禮樂之所。"
+          }
+        },
+        {
+          "word": {
+            "s": "服",
+            "t": "服"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "fú",
+          "meaning": {
+            "s": "归服。",
+            "t": "歸服。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "武王作邑於鎬京",
+          "s": "武王作邑于镐京"
+        },
+        "zhengJian": {
+          "t": "自由也武王於鎬京行辟廱之禮自四方來觀者皆感化其德心無不歸服者",
+          "s": "自由也武王于镐京行辟廱之礼自四方来观者皆感化其德心无不归服者"
+        },
+        "zhuXi": {
+          "t": "賦也鎬京武王所營也在豐水",
+          "s": "赋也镐京武王所营也在丰水"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "考卜維王，宅是鎬京。",
+          "s": "考卜维王，宅是镐京。",
+          "pinyin": [
+            "kǎo",
+            "bǔ",
+            "wéi",
+            "wáng",
+            "",
+            "zhái",
+            "shì",
+            "hào",
+            "jīng",
+            ""
+          ]
+        },
+        {
+          "t": "維龜正之，武王成之。",
+          "s": "维龟正之，武王成之。",
+          "pinyin": [
+            "wéi",
+            "guī",
+            "zhèng",
+            "zhī",
+            "",
+            "wǔ",
+            "wáng",
+            "chéng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "武王烝哉。",
+          "s": "武王烝哉。",
+          "pinyin": [
+            "wǔ",
+            "wáng",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王考察卜兆，选定镐京为居。龟兆证实其可，武王把它建成。赞美武王！",
+        "t": "王考察卜兆，選定鎬京爲居。龜兆證實其可，武王把它建成。讚美武王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "考卜",
+            "t": "考卜"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "kǎo bǔ",
+          "meaning": {
+            "s": "考察卜兆。",
+            "t": "考察卜兆。"
+          }
+        },
+        {
+          "word": {
+            "s": "宅",
+            "t": "宅"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "zhái",
+          "meaning": {
+            "s": "定居。",
+            "t": "定居。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "云考猶稽也宅居也稽疑之法必契灼龜而卜之武王卜居是鎬京之地龜則正之謂得吉兆武王遂居之脩三后之德以伐紂定天下成龜兆之占功莫大於此",
+          "s": "云考犹稽也宅居也稽疑之法必契灼龟而卜之武王卜居是镐京之地龟则正之谓得吉兆武王遂居之修三后之德以伐纣定天下成龟兆之占功莫大于此"
+        },
+        "zhuXi": {
+          "t": "賦也考稽宅居正決也成之作邑居也張子曰此舉諡者",
+          "s": "赋也考稽宅居正决也成之作邑居也张子曰此举谥者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "豐水有芑，武王豈不仕。",
+          "s": "丰水有芑，武王岂不仕。",
+          "pinyin": [
+            "fēng",
+            "shuǐ",
+            "yǒu",
+            "qǐ",
+            "",
+            "wǔ",
+            "wáng",
+            "qǐ",
+            "bú",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "詒厥孫謀，以燕翼子。",
+          "s": "诒厥孙谋，以燕翼子。",
+          "pinyin": [
+            "yí",
+            "jué",
+            "sūn",
+            "móu",
+            "",
+            "yǐ",
+            "yàn",
+            "yì",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "武王烝哉。",
+          "s": "武王烝哉。",
+          "pinyin": [
+            "wǔ",
+            "wáng",
+            "zhēng",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丰水边有芑菜，武王勤于国事，为后代谋划，使子孙安居而有辅翼。赞美武王！",
+        "t": "豐水邊有芑菜，武王勤於國事，爲後代謀劃，使子孫安居而有輔翼。讚美武王！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "芑",
+            "t": "芑"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "qǐ",
+          "meaning": {
+            "s": "植物名，古注有不同解释。",
+            "t": "植物名，古注有不同解釋。"
+          }
+        },
+        {
+          "word": {
+            "s": "诒",
+            "t": "詒"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "遗给。",
+            "t": "遺給。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "芑草也仕事燕及翼敬也",
+          "s": "芑草也仕事燕及翼敬也"
+        },
+        "zhengJian": {
+          "t": "詒猶傳也孫順也豐水猶以其潤澤生草武王豈不以其功業為事乎以之為事故",
+          "s": "诒犹传也孙顺也丰水犹以其润泽生草武王岂不以其功业为事乎以之为事故"
+        },
+        "zhuXi": {
+          "t": "興也芑草名仕事詒遺燕安翼敬也子成王也○鎬京猶在豐水下流故",
+          "s": "兴也芑草名仕事诒遗燕安翼敬也子成王也○镐京犹在丰水下流故"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jimu"
+  ]
+}

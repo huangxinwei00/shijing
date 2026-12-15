@@ -1,0 +1,305 @@
+{
+  "id": "041",
+  "num": 41,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "北风",
+    "t": "北風"
+  },
+  "themes": [
+    "劝诫",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "北風",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8C%97%E9%A2%A8"
+  },
+  "background": {
+    "s": "风雪中一群人相约同行、同归、同车。传统常把急归解释为离开暴虐政局。",
+    "t": "風雪中一羣人相約同行、同歸、同車。傳統常把急歸解釋爲離開暴虐政局。"
+  },
+  "appreciation": {
+    "s": "前两章冷风与大雪交替，末章忽见狐赤乌黑。三次邀约由携手到同车，配合同一催促句，使紧迫感逐层加重。",
+    "t": "前兩章冷風與大雪交替，末章忽見狐赤烏黑。三次邀約由攜手到同車，配合同一催促句，使緊迫感逐層加重。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "北風刺虐也衛國並為威虐百姓不親莫不相攜",
+      "s": "北风刺虐也卫国并为威虐百姓不亲莫不相携"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "北風其涼，雨雪其雱，惠而好我，攜手同行，其虛其邪，既亟只且。",
+          "s": "北风其凉，雨雪其雱，惠而好我，携手同行，其虚其邪，既亟只且。",
+          "pinyin": [
+            "běi",
+            "fēng",
+            "qí",
+            "liáng",
+            "",
+            "yù",
+            "xuě",
+            "qí",
+            "pāng",
+            "",
+            "huì",
+            "ér",
+            "hǎo",
+            "wǒ",
+            "",
+            "xié",
+            "shǒu",
+            "tóng",
+            "háng",
+            "",
+            "qí",
+            "xū",
+            "qí",
+            "xié",
+            "",
+            "jì",
+            "jí",
+            "zhī",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "北风寒凉，大雪密密地下。爱护我的人，一起携手走吧。还能从容拖延吗？已经十分紧迫！",
+        "t": "北風寒涼，大雪密密地下。愛護我的人，一起攜手走吧。還能從容拖延嗎？已經十分緊迫！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "雨雪",
+            "t": "雨雪"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yù xuě",
+          "meaning": {
+            "s": "下雪。",
+            "t": "下雪。"
+          }
+        },
+        {
+          "word": {
+            "s": "雱",
+            "t": "雱"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "pāng",
+          "meaning": {
+            "s": "雪下得盛。",
+            "t": "雪下得盛。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也北風寒涼之風雱盛貌",
+          "s": "兴也北风寒凉之风雱盛貌"
+        },
+        "zhengJian": {
+          "t": "寒涼之風病害萬物興者喻君政教酷暴使民散亂恵而好我",
+          "s": "寒凉之风病害万物兴者喻君政教酷暴使民散乱恵而好我"
+        },
+        "zhuXi": {
+          "t": "比也北風寒涼之風也涼寒氣也雱雪",
+          "s": "比也北风寒凉之风也凉寒气也雱雪"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "北風其喈，雨雪其霏，惠而好我，攜手同歸，其虛其邪，既亟只且。",
+          "s": "北风其喈，雨雪其霏，惠而好我，携手同归，其虚其邪，既亟只且。",
+          "pinyin": [
+            "běi",
+            "fēng",
+            "qí",
+            "jiē",
+            "",
+            "yù",
+            "xuě",
+            "qí",
+            "fēi",
+            "",
+            "huì",
+            "ér",
+            "hǎo",
+            "wǒ",
+            "",
+            "xié",
+            "shǒu",
+            "tóng",
+            "guī",
+            "",
+            "qí",
+            "xū",
+            "qí",
+            "xié",
+            "",
+            "jì",
+            "jí",
+            "zhī",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "北风呼啸，碎雪飞扬。与我相好的人，咱们携手同归。还慢等什么？事情已急了！",
+        "t": "北風呼嘯，碎雪飛揚。與我相好的人，咱們攜手同歸。還慢等什麼？事情已急了！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "喈",
+            "t": "喈"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jiē",
+          "meaning": {
+            "s": "风疾声。",
+            "t": "風疾聲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "喈疾貌霏甚貌恵而好我",
+          "s": "喈疾貌霏甚貌恵而好我"
+        },
+        "zhuXi": {
+          "t": "比也喈疾聲也霏雨雪分散之狀歸者去而不反之辭也",
+          "s": "比也喈疾声也霏雨雪分散之状归者去而不反之辞也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "莫赤匪狐，莫黑匪烏，惠而好我，攜手同車，其虛其邪，既亟只且。",
+          "s": "莫赤匪狐，莫黑匪乌，惠而好我，携手同车，其虚其邪，既亟只且。",
+          "pinyin": [
+            "mò",
+            "chì",
+            "fěi",
+            "hú",
+            "",
+            "mò",
+            "hēi",
+            "fěi",
+            "wū",
+            "",
+            "huì",
+            "ér",
+            "hǎo",
+            "wǒ",
+            "",
+            "xié",
+            "shǒu",
+            "tóng",
+            "chē",
+            "",
+            "qí",
+            "xū",
+            "qí",
+            "xié",
+            "",
+            "jì",
+            "jí",
+            "zhī",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "赤红的哪只不是狐，乌黑的哪只不是乌？爱护我的人，请与我同车。莫迟延，已经十分紧急！",
+        "t": "赤紅的哪隻不是狐，烏黑的哪隻不是烏？愛護我的人，請與我同車。莫遲延，已經十分緊急！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "亟",
+            "t": "亟"
+          },
+          "lineIndex": 0,
+          "start": 26,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "急迫。",
+            "t": "急迫。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "狐赤烏黑莫能别也",
+          "s": "狐赤乌黑莫能别也"
+        },
+        "zhengJian": {
+          "t": "赤則狐也黑則烏也猶今君臣相承為惡如一",
+          "s": "赤则狐也黑则乌也犹今君臣相承为恶如一"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hu"
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "id": "210",
+  "num": 210,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "信南山",
+    "t": "信南山"
+  },
+  "themes": [
+    "农事",
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "信南山",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BF%A1%E5%8D%97%E5%B1%B1"
+  },
+  "background": {
+    "s": "小雅祭祖诗，由禹治理过的南山原隰、雨雪润土一路写到谷酒、祭牲、行礼。",
+    "t": "小雅祭祖詩，由禹治理過的南山原隰、雨雪潤土一路寫到谷酒、祭牲、行禮。"
+  },
+  "appreciation": {
+    "s": "耕田、天象和礼食依次推进，第四章的小屋与田瓜特别具体。篇末大福来自收获后的奉献，田间日常因此进入宗庙记忆。",
+    "t": "耕田、天象和禮食依次推進，第四章的小屋與田瓜特別具體。篇末大福來自收穫後的奉獻，田間日常因此進入宗廟記憶。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "信南山刺幽王也不能脩成王之業疆理天下以",
+      "s": "信南山刺幽王也不能修成王之业疆理天下以"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "信彼南山，維禹甸之。",
+          "s": "信彼南山，维禹甸之。",
+          "pinyin": [
+            "xìn",
+            "bǐ",
+            "nán",
+            "shān",
+            "",
+            "wéi",
+            "yǔ",
+            "diàn",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "畇畇原隰，曾孫田之。",
+          "s": "畇畇原隰，曾孙田之。",
+          "pinyin": [
+            "yún",
+            "yún",
+            "yuán",
+            "xí",
+            "",
+            "zēng",
+            "sūn",
+            "tián",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "我疆我理，南東其畝。",
+          "s": "我疆我理，南东其亩。",
+          "pinyin": [
+            "wǒ",
+            "jiāng",
+            "wǒ",
+            "lǐ",
+            "",
+            "nán",
+            "dōng",
+            "qí",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "长远相接的终南山，是禹治理过的地方。整平的原隰如今由后人耕种。划好疆界，整治沟垄，有的田亩向南，有的向东。",
+        "t": "長遠相接的終南山，是禹治理過的地方。整平的原隰如今由後人耕種。劃好疆界，整治溝壟，有的田畝向南，有的向東。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "甸",
+            "t": "甸"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "diàn",
+          "meaning": {
+            "s": "治理土地。",
+            "t": "治理土地。"
+          }
+        },
+        {
+          "word": {
+            "s": "畇畇",
+            "t": "畇畇"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "yún yún",
+          "meaning": {
+            "s": "田地平整的样子。",
+            "t": "田地平整的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "甸治也畇畇墾辟貌曽孫成王也",
+          "s": "甸治也畇畇垦辟貌曽孙成王也"
+        },
+        "zhengJian": {
+          "t": "信乎彼南山之野禹治而丘甸之今原隰墾辟則又成王之所佃言成王乃逺脩禹之功今王反不脩其業乎六十四井為甸甸方八里居一成之中成方十里出兵車一乗以為賦法",
+          "s": "信乎彼南山之野禹治而丘甸之今原隰垦辟则又成王之所佃言成王乃逺修禹之功今王反不修其业乎六十四井为甸甸方八里居一成之中成方十里出兵车一乗以为赋法"
+        },
+        "zhuXi": {
+          "t": "賦也南山終南山也甸治也畇畇墾辟貌曾孫主",
+          "s": "赋也南山终南山也甸治也畇畇垦辟貌曾孙主"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "上天同雲，雨雪雰雰。",
+          "s": "上天同云，雨雪雰雰。",
+          "pinyin": [
+            "shàng",
+            "tiān",
+            "tóng",
+            "yún",
+            "",
+            "yù",
+            "xuě",
+            "fēn",
+            "fēn",
+            ""
+          ]
+        },
+        {
+          "t": "益之以霢霂，既優既渥。",
+          "s": "益之以霡霂，既优既渥。",
+          "pinyin": [
+            "yì",
+            "zhī",
+            "yǐ",
+            "mài",
+            "mù",
+            "",
+            "jì",
+            "yōu",
+            "jì",
+            "wò",
+            ""
+          ]
+        },
+        {
+          "t": "既霑既足，生我百穀。",
+          "s": "既沾既足，生我百谷。",
+          "pinyin": [
+            "jì",
+            "zhān",
+            "jì",
+            "zú",
+            "",
+            "shēng",
+            "wǒ",
+            "bǎi",
+            "gǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "上天云聚同色，雪片纷纷飘落，再给它细细的雨。雨水丰饶又润泽，土地吸透水分，养成我们的百谷。",
+        "t": "上天雲聚同色，雪片紛紛飄落，再給它細細的雨。雨水豐饒又潤澤，土地吸透水分，養成我們的百穀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "同云",
+            "t": "同雲"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "tóng yún",
+          "meaning": {
+            "s": "空中云气成片相连。",
+            "t": "空中雲氣成片相連。"
+          }
+        },
+        {
+          "word": {
+            "s": "雨雪",
+            "t": "雨雪"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yù xuě",
+          "meaning": {
+            "s": "降雪，雨作动词。",
+            "t": "降雪，雨作動詞。"
+          }
+        },
+        {
+          "word": {
+            "s": "霡霂",
+            "t": "霢霂"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 2,
+          "pinyin": "mài mù",
+          "meaning": {
+            "s": "细小的雨。",
+            "t": "細小的雨。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "小雨曰霡霂",
+          "s": "小雨曰霡霂"
+        },
+        "zhengJian": {
+          "t": "成王之時隂陽和風雨時冬有積雪春而益之以小雨潤澤則饒洽",
+          "s": "成王之时隂阳和风雨时冬有积雪春而益之以小雨润泽则饶洽"
+        },
+        "zhuXi": {
+          "t": "賦也同雲雲一色也將雪之侯如此",
+          "s": "赋也同云云一色也将雪之侯如此"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "疆埸翼翼，黍稷彧彧。",
+          "s": "疆埸翼翼，黍稷彧彧。",
+          "pinyin": [
+            "jiāng",
+            "yì",
+            "yì",
+            "yì",
+            "",
+            "shǔ",
+            "jì",
+            "yù",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "曾孫之穡，以為酒食。",
+          "s": "曾孙之穑，以为酒食。",
+          "pinyin": [
+            "zēng",
+            "sūn",
+            "zhī",
+            "sè",
+            "",
+            "yǐ",
+            "wéi",
+            "jiǔ",
+            "shí",
+            ""
+          ]
+        },
+        {
+          "t": "畀我屍賓，壽考萬年。",
+          "s": "畀我尸宾，寿考万年。",
+          "pinyin": [
+            "bì",
+            "wǒ",
+            "shī",
+            "bīn",
+            "",
+            "shòu",
+            "kǎo",
+            "wàn",
+            "nián",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "田界整齐，田中黍稷茂盛。后人收来的谷物，做成酒和食。赐给代表祖先受享的尸与客人，祝其长寿万年。",
+        "t": "田界整齊，田中黍稷茂盛。後人收來的穀物，做成酒和食。賜給代表祖先受享的屍與客人，祝其長壽萬年。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "疆埸",
+            "t": "疆埸"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jiāng yì",
+          "meaning": {
+            "s": "田地的边界。",
+            "t": "田地的邊界。"
+          }
+        },
+        {
+          "word": {
+            "s": "彧彧",
+            "t": "彧彧"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yù yù",
+          "meaning": {
+            "s": "茂美。",
+            "t": "茂美。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "埸畔也翼翼讓畔也彧彧茂盛貌㑹孫之穡",
+          "s": "埸畔也翼翼让畔也彧彧茂盛貌㑹孙之穑"
+        },
+        "zhengJian": {
+          "t": "歛稅曰穡畀子也成王以黍稷之稅為酒食至祭祀齊戒則以賜尸與賔尊尸與賔所以敬神也敬神則得",
+          "s": "歛税曰穑畀子也成王以黍稷之税为酒食至祭祀齐戒则以赐尸与賔尊尸与賔所以敬神也敬神则得"
+        },
+        "zhuXi": {
+          "t": "賦也埸畔也翼翼整飭貌彧彧茂盛貌畀與也○言其田整飭而",
+          "s": "赋也埸畔也翼翼整饬貌彧彧茂盛貌畀与也○言其田整饬而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "中田有廬，疆埸有瓜。",
+          "s": "中田有庐，疆埸有瓜。",
+          "pinyin": [
+            "zhōng",
+            "tián",
+            "yǒu",
+            "lú",
+            "",
+            "jiāng",
+            "yì",
+            "yǒu",
+            "guā",
+            ""
+          ]
+        },
+        {
+          "t": "是剝是菹，獻之皇祖。",
+          "s": "是剥是菹，献之皇祖。",
+          "pinyin": [
+            "shì",
+            "bāo",
+            "shì",
+            "zū",
+            "",
+            "xiàn",
+            "zhī",
+            "huáng",
+            "zǔ",
+            ""
+          ]
+        },
+        {
+          "t": "曾孫壽考，受天之祜。",
+          "s": "曾孙寿考，受天之祜。",
+          "pinyin": [
+            "zēng",
+            "sūn",
+            "shòu",
+            "kǎo",
+            "",
+            "shòu",
+            "tiān",
+            "zhī",
+            "hù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "田中有临时的庐舍，地界旁长着瓜。剥皮切开做成腌菜，献给尊敬的祖先。后代因此长寿，得到上天的福。",
+        "t": "田中有臨時的廬舍，地界旁長着瓜。剝皮切開做成醃菜，獻給尊敬的祖先。後代因此長壽，得到上天的福。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "菹",
+            "t": "菹"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "zū",
+          "meaning": {
+            "s": "腌的菜。",
+            "t": "醃的菜。"
+          }
+        },
+        {
+          "word": {
+            "s": "祜",
+            "t": "祜"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "hù",
+          "meaning": {
+            "s": "福。",
+            "t": "福。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "剝瓜為菹也",
+          "s": "剥瓜为菹也"
+        },
+        "zhengJian": {
+          "t": "中田田中也農人作廬焉以便其田事於畔上種瓜瓜成又入其稅天子剝削淹漬以為菹貴四時之異物",
+          "s": "中田田中也农人作庐焉以便其田事于畔上种瓜瓜成又入其税天子剥削淹渍以为菹贵四时之异物"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "祭以清酒，從以騂牡，享於祖考。",
+          "s": "祭以清酒，从以骍牡，享于祖考。",
+          "pinyin": [
+            "jì",
+            "yǐ",
+            "qīng",
+            "jiǔ",
+            "",
+            "cóng",
+            "yǐ",
+            "xīng",
+            "mǔ",
+            "",
+            "xiǎng",
+            "yú",
+            "zǔ",
+            "kǎo",
+            ""
+          ]
+        },
+        {
+          "t": "執其鸞刀，以啟其毛，取其血膋。",
+          "s": "执其鸾刀，以启其毛，取其血膋。",
+          "pinyin": [
+            "zhí",
+            "qí",
+            "luán",
+            "dāo",
+            "",
+            "yǐ",
+            "qǐ",
+            "qí",
+            "máo",
+            "",
+            "qǔ",
+            "qí",
+            "xuè",
+            "liáo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "祭祀献上清酒，还带来赤色公牛，以敬奉祖先。拿起装有鸾铃的祭刀，割开牛皮，取它的血和脂膏。",
+        "t": "祭祀獻上清酒，還帶來赤色公牛，以敬奉祖先。拿起裝有鸞鈴的祭刀，割開牛皮，取它的血和脂膏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骍牡",
+            "t": "騂牡"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xīng mǔ",
+          "meaning": {
+            "s": "赤色公牛。",
+            "t": "赤色公牛。"
+          }
+        },
+        {
+          "word": {
+            "s": "鸾刀",
+            "t": "鸞刀"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "luán dāo",
+          "meaning": {
+            "s": "铃饰祭刀。",
+            "t": "鈴飾祭刀。"
+          }
+        },
+        {
+          "word": {
+            "s": "膋",
+            "t": "膋"
+          },
+          "lineIndex": 1,
+          "start": 13,
+          "length": 1,
+          "pinyin": "liáo",
+          "meaning": {
+            "s": "脂膏。",
+            "t": "脂膏。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "周尚赤也",
+          "s": "周尚赤也"
+        },
+        "zhengJian": {
+          "t": "清謂𤣥酒也酒鬱鬯五齊三酒也祭之禮先以鬱鬯降神然後迎牲",
+          "s": "清谓𤣥酒也酒郁鬯五齐三酒也祭之礼先以郁鬯降神然后迎牲"
+        },
+        "zhuXi": {
+          "t": "賦也清酒清潔之酒鬱鬯之屬也騂赤色周所尚也祭禮先以鬱鬯灌地求神於隂然後迎牲執者",
+          "s": "赋也清酒清洁之酒郁鬯之属也骍赤色周所尚也祭礼先以郁鬯灌地求神于隂然后迎牲执者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "是烝是享，苾苾芬芬。",
+          "s": "是烝是享，苾苾芬芬。",
+          "pinyin": [
+            "shì",
+            "zhēng",
+            "shì",
+            "xiǎng",
+            "",
+            "bì",
+            "bì",
+            "fēn",
+            "fēn",
+            ""
+          ]
+        },
+        {
+          "t": "祀事孔明，先祖是皇。",
+          "s": "祀事孔明，先祖是皇。",
+          "pinyin": [
+            "sì",
+            "shì",
+            "kǒng",
+            "míng",
+            "",
+            "xiān",
+            "zǔ",
+            "shì",
+            "huáng",
+            ""
+          ]
+        },
+        {
+          "t": "報以介福，萬壽無疆。",
+          "s": "报以介福，万寿无疆。",
+          "pinyin": [
+            "bào",
+            "yǐ",
+            "jiè",
+            "fú",
+            "",
+            "wàn",
+            "shòu",
+            "wú",
+            "jiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "冬祭进献，一室香气浓盛。祭祀整明，尊奉祖先，所得回报是厚大的福，长寿而无穷尽。",
+        "t": "冬祭進獻，一室香氣濃盛。祭祀整明，尊奉祖先，所得回報是厚大的福，長壽而無窮盡。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "烝",
+            "t": "烝"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "zhēng",
+          "meaning": {
+            "s": "冬祭。",
+            "t": "冬祭。"
+          }
+        },
+        {
+          "word": {
+            "s": "苾苾芬芬",
+            "t": "苾苾芬芬"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 4,
+          "pinyin": "bì bì fēn fēn",
+          "meaning": {
+            "s": "供品香气浓厚。",
+            "t": "供品香氣濃厚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "既有牲物而進獻之",
+          "s": "既有牲物而进献之"
+        },
+        "zhuXi": {
+          "t": "賦也烝進也或曰冬祭名",
+          "s": "赋也烝进也或曰冬祭名"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "shu",
+    "ji"
+  ]
+}

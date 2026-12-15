@@ -1,0 +1,330 @@
+{
+  "id": "038",
+  "num": 38,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "简兮",
+    "t": "簡兮"
+  },
+  "themes": [
+    "礼乐",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "簡兮",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B0%A1%E5%85%AE"
+  },
+  "background": {
+    "s": "前两章写公庭上的仪式舞蹈，末章改用山榛泽苓和西方美人。舞者、说话人和所思之人是否相同，有不同读法。",
+    "t": "前兩章寫公庭上的儀式舞蹈，末章改用山榛澤苓和西方美人。舞者、說話人和所思之人是否相同，有不同讀法。"
+  },
+  "appreciation": {
+    "s": "舞前的明日、舞中的红脸与授酒，给表演三段动势。末章由可见的舞者转入远方所思，出现一次明显的视角切换。",
+    "t": "舞前的明日、舞中的紅臉與授酒，給表演三段動勢。末章由可見的舞者轉入遠方所思，出現一次明顯的視角切換。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "簡兮刺不用賢也衛之賢者仕於伶官皆可以承",
+      "s": "简兮刺不用贤也卫之贤者仕于伶官皆可以承"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "簡兮簡兮，方將萬舞，日之方中，在前上處，碩人俁俁，公庭萬舞。",
+          "s": "简兮简兮，方将万舞，日之方中，在前上处，硕人俣俣，公庭万舞。",
+          "pinyin": [
+            "jiǎn",
+            "xī",
+            "jiǎn",
+            "xī",
+            "",
+            "fāng",
+            "jiāng",
+            "wàn",
+            "wǔ",
+            "",
+            "rì",
+            "zhī",
+            "fāng",
+            "zhōng",
+            "",
+            "zài",
+            "qián",
+            "shàng",
+            "chù",
+            "",
+            "shuò",
+            "rén",
+            "yǔ",
+            "yǔ",
+            "",
+            "gōng",
+            "tíng",
+            "wàn",
+            "wǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "舞姿盛大啊，正要开始万舞。太阳正当中天，他站在最前列，高大的壮士，在公庭上领舞。",
+        "t": "舞姿盛大啊，正要開始萬舞。太陽正當中天，他站在最前列，高大的壯士，在公庭上領舞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "万舞",
+            "t": "萬舞"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wàn wǔ",
+          "meaning": {
+            "s": "古代仪式中的舞蹈。",
+            "t": "古代儀式中的舞蹈。"
+          }
+        },
+        {
+          "word": {
+            "s": "俣俣",
+            "t": "俁俁"
+          },
+          "lineIndex": 0,
+          "start": 22,
+          "length": 2,
+          "pinyin": "yǔ yǔ",
+          "meaning": {
+            "s": "高大健壮。",
+            "t": "高大健壯。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "簡大也方四方也將行也以干羽為萬舞用之宗廟山川故言於四方",
+          "s": "简大也方四方也将行也以干羽为万舞用之宗庙山川故言于四方"
+        },
+        "zhengJian": {
+          "t": "簡擇將且也擇兮擇兮者為且祭祀當萬舞也萬舞干舞也",
+          "s": "简择将且也择兮择兮者为且祭祀当万舞也万舞干舞也"
+        },
+        "zhuXi": {
+          "t": "賦也簡簡易不恭",
+          "s": "赋也简简易不恭"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有力如虎，執轡如組，左手執籥，右手秉翟，赫如渥赭，公言錫爵。",
+          "s": "有力如虎，执辔如组，左手执籥，右手秉翟，赫如渥赭，公言锡爵。",
+          "pinyin": [
+            "yǒu",
+            "lì",
+            "rú",
+            "hǔ",
+            "",
+            "zhí",
+            "pèi",
+            "rú",
+            "zǔ",
+            "",
+            "zuǒ",
+            "shǒu",
+            "zhí",
+            "yuè",
+            "",
+            "yòu",
+            "shǒu",
+            "bǐng",
+            "dí",
+            "",
+            "hè",
+            "rú",
+            "wò",
+            "zhě",
+            "",
+            "gōng",
+            "yán",
+            "xī",
+            "jué",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "他有虎一般的力量，握马缰如持丝带。左手拿管，右手执雉羽，脸红得像浓烈的赭色。君上开口赐他酒爵。",
+        "t": "他有虎一般的力量，握馬繮如持絲帶。左手拿管，右手執雉羽，臉紅得像濃烈的赭色。君上開口賜他酒爵。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "籥",
+            "t": "籥"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "yuè",
+          "meaning": {
+            "s": "竹管乐器。",
+            "t": "竹管樂器。"
+          }
+        },
+        {
+          "word": {
+            "s": "翟",
+            "t": "翟"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "dí",
+          "meaning": {
+            "s": "雉羽。",
+            "t": "雉羽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "組織組也武力比於虎可以御亂御衆有文章言能治衆動於近成於逺也",
+          "s": "组织组也武力比于虎可以御乱御众有文章言能治众动于近成于逺也"
+        },
+        "zhengJian": {
+          "t": "碩人有御亂御衆之徳可任為王臣",
+          "s": "硕人有御乱御众之徳可任为王臣"
+        },
+        "zhuXi": {
+          "t": "賦也碩大也俁俁大貌轡今之韁也組織絲為之言其柔也",
+          "s": "赋也硕大也俣俣大貌辔今之缰也组织丝为之言其柔也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "山有榛，隰有苓，云誰之思，西方美人，彼美人兮，西方之人兮。",
+          "s": "山有榛，隰有苓，云谁之思，西方美人，彼美人兮，西方之人兮。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "zhēn",
+            "",
+            "xí",
+            "yǒu",
+            "líng",
+            "",
+            "yún",
+            "shuí",
+            "zhī",
+            "sī",
+            "",
+            "xī",
+            "fāng",
+            "měi",
+            "rén",
+            "",
+            "bǐ",
+            "měi",
+            "rén",
+            "xī",
+            "",
+            "xī",
+            "fāng",
+            "zhī",
+            "rén",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上有榛树，低湿地有苓草。心中所思是谁？那位西方的美人。美人啊，就是那西方来的人。",
+        "t": "山上有榛樹，低溼地有苓草。心中所思是誰？那位西方的美人。美人啊，就是那西方來的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "隰",
+            "t": "隰"
+          },
+          "lineIndex": 0,
+          "start": 4,
+          "length": 1,
+          "pinyin": "xí",
+          "meaning": {
+            "s": "低而湿的地。",
+            "t": "低而溼的地。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "乃宜在王室",
+          "s": "乃宜在王室"
+        },
+        "zhengJian": {
+          "t": "彼美人謂碩人也",
+          "s": "彼美人谓硕人也"
+        },
+        "zhuXi": {
+          "t": "興也榛似栗而小下濕曰隰苓一名大苦葉似地黄即今甘草也",
+          "s": "兴也榛似栗而小下湿曰隰苓一名大苦叶似地黄即今甘草也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,314 @@
+{
+  "id": "138",
+  "num": 138,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "衡门",
+    "t": "衡門"
+  },
+  "themes": [
+    "爱情",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "衡門",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%A1%A1%E9%96%80"
+  },
+  "background": {
+    "s": "《陈风》写人在简陋居处也能自适，并用饮食婚娶说明选择不必拘于名贵。",
+    "t": "《陳風》寫人在簡陋居處也能自適，並用飲食婚娶說明選擇不必拘於名貴。"
+  },
+  "appreciation": {
+    "s": "反复的“岂必”把清贫的安顿转为主动选择，有轻快的反问声调。",
+    "t": "反覆的“豈必”把清貧的安頓轉爲主動選擇，有輕快的反問聲調。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "衡門誘僖公也愿而無立志故作是詩以誘掖其",
+      "s": "衡门诱僖公也愿而无立志故作是诗以诱掖其"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "衡門之下，可以棲遲。",
+          "s": "衡门之下，可以栖迟。",
+          "pinyin": [
+            "héng",
+            "mén",
+            "zhī",
+            "xià",
+            "",
+            "kě",
+            "yǐ",
+            "qī",
+            "chí",
+            ""
+          ]
+        },
+        {
+          "t": "泌之洋洋，可以樂飢。",
+          "s": "泌之洋洋，可以乐饥。",
+          "pinyin": [
+            "mì",
+            "zhī",
+            "yáng",
+            "yáng",
+            "",
+            "kě",
+            "yǐ",
+            "lè",
+            "jī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "简陋的横木门下，也可以从容歇息。泌水宽广清长，也足以令人忘却饥意。",
+        "t": "簡陋的橫木門下，也可以從容歇息。泌水寬廣清長，也足以令人忘卻飢意。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "衡门",
+            "t": "衡門"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "héng mén",
+          "meaning": {
+            "s": "以横木作的简陋门。",
+            "t": "以橫木作的簡陋門。"
+          }
+        },
+        {
+          "word": {
+            "s": "栖迟",
+            "t": "棲遲"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qī chí",
+          "meaning": {
+            "s": "停留休息。",
+            "t": "停留休息。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "衡門横木為門言淺陋也棲遲遊息也",
+          "s": "衡门横木为门言浅陋也栖迟游息也"
+        },
+        "zhengJian": {
+          "t": "賢者不以衡門之淺陋則不遊息於其下以喻人君不可以國小則不興治致政化",
+          "s": "贤者不以衡门之浅陋则不游息于其下以喻人君不可以国小则不兴治致政化"
+        },
+        "zhuXi": {
+          "t": "賦也衡門",
+          "s": "赋也衡门"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "豈其食魚，必河之魴。",
+          "s": "岂其食鱼，必河之鲂。",
+          "pinyin": [
+            "qǐ",
+            "qí",
+            "shí",
+            "yú",
+            "",
+            "bì",
+            "hé",
+            "zhī",
+            "fáng",
+            ""
+          ]
+        },
+        {
+          "t": "豈其取妻，必齊之姜。",
+          "s": "岂其取妻，必齐之姜。",
+          "pinyin": [
+            "qǐ",
+            "qí",
+            "qǔ",
+            "qī",
+            "",
+            "bì",
+            "qí",
+            "zhī",
+            "jiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "难道吃鱼一定要吃黄河的鲂鱼？难道娶妻一定要娶齐国姜姓女子？",
+        "t": "難道喫魚一定要喫黃河的魴魚？難道娶妻一定要娶齊國姜姓女子？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鲂",
+            "t": "魴"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "fáng",
+          "meaning": {
+            "s": "一种淡水鱼。",
+            "t": "一種淡水魚。"
+          }
+        },
+        {
+          "word": {
+            "s": "齐之姜",
+            "t": "齊之姜"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 3,
+          "pinyin": "qí zhī jiāng",
+          "meaning": {
+            "s": "齐国姜姓女子。",
+            "t": "齊國姜姓女子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "此言何必河之魴然後可食取其羙口而已何必大國之女然後可妻亦取貞順而已以喻君任臣何必至人亦取忠孝而已齊姜姓",
+          "s": "此言何必河之鲂然后可食取其羙口而已何必大国之女然后可妻亦取贞顺而已以喻君任臣何必至人亦取忠孝而已齐姜姓"
+        },
+        "zhuXi": {
+          "t": "賦也姜齊姓",
+          "s": "赋也姜齐姓"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "豈其食魚，必河之鯉。",
+          "s": "岂其食鱼，必河之鲤。",
+          "pinyin": [
+            "qǐ",
+            "qí",
+            "shí",
+            "yú",
+            "",
+            "bì",
+            "hé",
+            "zhī",
+            "lǐ",
+            ""
+          ]
+        },
+        {
+          "t": "豈其取妻，必宋之子。",
+          "s": "岂其取妻，必宋之子。",
+          "pinyin": [
+            "qǐ",
+            "qí",
+            "qǔ",
+            "qī",
+            "",
+            "bì",
+            "sòng",
+            "zhī",
+            "zǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "难道吃鱼非吃黄河的鲤鱼不可？难道成婚非娶宋国子姓女子不可？",
+        "t": "難道喫魚非喫黃河的鯉魚不可？難道成婚非娶宋國子姓女子不可？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鲤",
+            "t": "鯉"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lǐ",
+          "meaning": {
+            "s": "鲤鱼。",
+            "t": "鯉魚。"
+          }
+        },
+        {
+          "word": {
+            "s": "宋之子",
+            "t": "宋之子"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 3,
+          "pinyin": "sòng zhī zǐ",
+          "meaning": {
+            "s": "宋国子姓女子。",
+            "t": "宋國子姓女子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也子宋姓",
+          "s": "赋也子宋姓"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "li"
+  ]
+}

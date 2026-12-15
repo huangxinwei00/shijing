@@ -1,0 +1,973 @@
+{
+  "id": "167",
+  "num": 167,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "采薇",
+    "t": "采薇"
+  },
+  "themes": [
+    "战争",
+    "思乡",
+    "行役",
+    "抒情"
+  ],
+  "reviewed": true,
+  "contentStatus": "reviewed",
+  "source": {
+    "wiki": true,
+    "wikisource": "采薇",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%87%E8%96%87"
+  },
+  "background": {
+    "s": "《小雅》写戍役与归途，诗中提到玁狁。对于具体年代，古来有不同系年，本页不限定某一次出征。",
+    "t": "《小雅》寫戍役與歸途，詩中提到玁狁。對於具體年代，古來有不同系年，本頁不限定某一次出征。"
+  },
+  "appreciation": {
+    "s": "前三章以薇菜的萌生、柔嫩、老硬计时。中间两章突然转向战车与马匹。末章又把整支队伍缩成一个走得很慢的人。去时的柳和归时的雪给漫长岁月标出两端。",
+    "t": "前三章以薇菜的萌生、柔嫩、老硬計時。中間兩章突然轉向戰車與馬匹。末章又把整支隊伍縮成一個走得很慢的人。去時的柳和歸時的雪給漫長歲月標出兩端。"
+  },
+  "variantNotes": {
+    "s": "《毛诗序》以遣戍为背景。末章也可从归来者回望往事的角度读。“雨雪”的雨用作动词，朗读时应与名词的读音区别。",
+    "t": "《毛詩序》以遣戍爲背景。末章也可從歸來者回望往事的角度讀。“雨雪”的雨用作動詞，朗讀時應與名詞的讀音區別。"
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "采薇遣戍役也文王之時西有昆夷之患北有玁",
+      "s": "采薇遣戍役也文王之时西有昆夷之患北有玁"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "採薇採薇，薇亦作止。",
+          "s": "采薇采薇，薇亦作止。",
+          "pinyin": [
+            "cǎi",
+            "wēi",
+            "cǎi",
+            "wēi",
+            "",
+            "wēi",
+            "yì",
+            "zuò",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "曰歸曰歸，歲亦莫止。",
+          "s": "曰归曰归，岁亦莫止。",
+          "pinyin": [
+            "yuē",
+            "guī",
+            "yuē",
+            "guī",
+            "",
+            "suì",
+            "yì",
+            "mù",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "靡室靡家，玁狁之故。",
+          "s": "靡室靡家，𤞤狁之故。",
+          "pinyin": [
+            "mí",
+            "shì",
+            "mí",
+            "jiā",
+            "",
+            "xiǎn",
+            "yǔn",
+            "zhī",
+            "gù",
+            ""
+          ]
+        },
+        {
+          "t": "不遑啟居，玁狁之故。",
+          "s": "不遑启居，𤞤狁之故。",
+          "pinyin": [
+            "bù",
+            "huáng",
+            "qǐ",
+            "jū",
+            "",
+            "xiǎn",
+            "yǔn",
+            "zhī",
+            "gù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "采薇啊，薇刚冒出。说要回去，一年却快过完。因为玁狁，顾不上家室，连坐下休息都没空。",
+        "t": "采薇啊，薇剛冒出。說要回去，一年卻快過完。因爲玁狁，顧不上家室，連坐下休息都沒空。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "薇",
+            "t": "薇"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "wēi",
+          "meaning": {
+            "s": "野菜",
+            "t": "野菜"
+          }
+        },
+        {
+          "word": {
+            "s": "莫",
+            "t": "莫"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "mù",
+          "meaning": {
+            "s": "暮",
+            "t": "暮"
+          }
+        },
+        {
+          "word": {
+            "s": "𤞤狁",
+            "t": "玁狁"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 2,
+          "pinyin": "xiǎn yǔn",
+          "meaning": {
+            "s": "古族名",
+            "t": "古族名"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "作指生出。薇菜的生长起了标记时令的作用。",
+          "t": "作指生出。薇菜的生長起了標記時令的作用。"
+        },
+        "maoZhuan": {
+          "t": "薇菜作生也",
+          "s": "薇菜作生也"
+        },
+        "zhengJian": {
+          "t": "西伯將遣戍役先與之期以采薇之時今薇生矣先輩可以行也重言采薇者丁寧行期也",
+          "s": "西伯将遣戍役先与之期以采薇之时今薇生矣先辈可以行也重言采薇者丁宁行期也"
+        },
+        "zhuXi": {
+          "t": "興也薇菜名作",
+          "s": "兴也薇菜名作"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·首章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "薇（wēi），野菜。莫（mù），暮。玁狁（xiǎn yǔn），古族名。",
+        "t": "薇（wēi），野菜。莫（mù），暮。玁狁（xiǎn yǔn），古族名。"
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "採薇採薇，薇亦柔止。",
+          "s": "采薇采薇，薇亦柔止。",
+          "pinyin": [
+            "cǎi",
+            "wēi",
+            "cǎi",
+            "wēi",
+            "",
+            "wēi",
+            "yì",
+            "róu",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "曰歸曰歸，心亦憂止。",
+          "s": "曰归曰归，心亦忧止。",
+          "pinyin": [
+            "yuē",
+            "guī",
+            "yuē",
+            "guī",
+            "",
+            "xīn",
+            "yì",
+            "yōu",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "憂心烈烈，載飢載渴。",
+          "s": "忧心烈烈，载饥载渴。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "liè",
+            "liè",
+            "",
+            "zǎi",
+            "jī",
+            "zǎi",
+            "kě",
+            ""
+          ]
+        },
+        {
+          "t": "我戍未定，靡使歸聘。",
+          "s": "我戍未定，靡使归聘。",
+          "pinyin": [
+            "wǒ",
+            "shù",
+            "wèi",
+            "dìng",
+            "",
+            "mí",
+            "shǐ",
+            "guī",
+            "pìn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "薇菜柔嫩了，说着回去，内心焦灼。又饿又渴，驻地未定，没法托人回家问候。",
+        "t": "薇菜柔嫩了，說着回去，內心焦灼。又餓又渴，駐地未定，沒法託人回家問候。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "烈烈",
+            "t": "烈烈"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "liè liè",
+          "meaning": {
+            "s": "忧心如焚",
+            "t": "憂心如焚"
+          }
+        },
+        {
+          "word": {
+            "s": "聘",
+            "t": "聘"
+          },
+          "lineIndex": 3,
+          "start": 8,
+          "length": 1,
+          "pinyin": "pìn",
+          "meaning": {
+            "s": "问候",
+            "t": "問候"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "以问候解释聘，这里牵挂的是家中音讯。",
+          "t": "以問候解釋聘，這裏牽掛的是家中音訊。"
+        },
+        "maoZhuan": {
+          "t": "柔始生也",
+          "s": "柔始生也"
+        },
+        "zhengJian": {
+          "t": "柔謂脃脕之時",
+          "s": "柔谓脃脕之时"
+        },
+        "zhuXi": {
+          "t": "興也柔始生而弱也烈烈",
+          "s": "兴也柔始生而弱也烈烈"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·二章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "烈烈，忧心如焚。聘（pìn），问候。",
+        "t": "烈烈，憂心如焚。聘（pìn），問候。"
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "採薇採薇，薇亦剛止。",
+          "s": "采薇采薇，薇亦刚止。",
+          "pinyin": [
+            "cǎi",
+            "wēi",
+            "cǎi",
+            "wēi",
+            "",
+            "wēi",
+            "yì",
+            "gāng",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "曰歸曰歸，歲亦陽止。",
+          "s": "曰归曰归，岁亦阳止。",
+          "pinyin": [
+            "yuē",
+            "guī",
+            "yuē",
+            "guī",
+            "",
+            "suì",
+            "yì",
+            "yáng",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不遑啟處。",
+          "s": "王事靡盬，不遑启处。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "huáng",
+            "qǐ",
+            "chǔ",
+            ""
+          ]
+        },
+        {
+          "t": "憂心孔疚，我行不來。",
+          "s": "忧心孔疚，我行不来。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "kǒng",
+            "jiù",
+            "",
+            "wǒ",
+            "xíng",
+            "bù",
+            "lái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "薇菜变硬了，又说回去，十月已到。王事不能停，没空安坐。忧思成病，我仍没回家。",
+        "t": "薇菜變硬了，又說回去，十月已到。王事不能停，沒空安坐。憂思成病，我仍沒回家。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阳",
+            "t": "陽"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yáng",
+          "meaning": {
+            "s": "农历十月",
+            "t": "農曆十月"
+          }
+        },
+        {
+          "word": {
+            "s": "盬",
+            "t": "盬"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gǔ",
+          "meaning": {
+            "s": "松懈",
+            "t": "鬆懈"
+          }
+        },
+        {
+          "word": {
+            "s": "疚",
+            "t": "疚"
+          },
+          "lineIndex": 3,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jiù",
+          "meaning": {
+            "s": "病痛",
+            "t": "病痛"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "阳指十月，与薇菜由柔转刚相互照应。",
+          "t": "陽指十月，與薇菜由柔轉剛相互照應。"
+        },
+        "maoZhuan": {
+          "t": "少而剛也",
+          "s": "少而刚也"
+        },
+        "zhengJian": {
+          "t": "剛謂少堅忍時",
+          "s": "刚谓少坚忍时"
+        },
+        "zhuXi": {
+          "t": "興也剛既成而剛",
+          "s": "兴也刚既成而刚"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·三章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "阳，农历十月。盬（gǔ），松懈。疚（jiù），病痛。",
+        "t": "陽，農曆十月。盬（gǔ），鬆懈。疚（jiù），病痛。"
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "彼爾維何？",
+          "s": "彼尔维何？",
+          "pinyin": [
+            "bǐ",
+            "ěr",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "維常之華。",
+          "s": "维常之华。",
+          "pinyin": [
+            "wéi",
+            "cháng",
+            "zhī",
+            "huá",
+            ""
+          ]
+        },
+        {
+          "t": "彼路斯何？",
+          "s": "彼路斯何？",
+          "pinyin": [
+            "bǐ",
+            "lù",
+            "sī",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "君子之車。",
+          "s": "君子之车。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhī",
+            "chē",
+            ""
+          ]
+        },
+        {
+          "t": "戎車既駕，四牡業業。",
+          "s": "戎车既驾，四牡业业。",
+          "pinyin": [
+            "róng",
+            "chē",
+            "jì",
+            "jià",
+            "",
+            "sì",
+            "mǔ",
+            "yè",
+            "yè",
+            ""
+          ]
+        },
+        {
+          "t": "豈敢定居？",
+          "s": "岂敢定居？",
+          "pinyin": [
+            "qǐ",
+            "gǎn",
+            "dìng",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "一月三捷。",
+          "s": "一月三捷。",
+          "pinyin": [
+            "yī",
+            "yuè",
+            "sān",
+            "jié",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "盛开的是什么？是常棣花。那大车是谁的？将帅的车。战车驾起，四匹雄马高大。哪里敢安居？一月中屡次作战得胜。",
+        "t": "盛開的是什麼？是常棣花。那大車是誰的？將帥的車。戰車駕起，四匹雄馬高大。哪裏敢安居？一月中屢次作戰得勝。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "尔",
+            "t": "爾"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "ěr",
+          "meaning": {
+            "s": "花盛貌",
+            "t": "花盛貌"
+          }
+        },
+        {
+          "word": {
+            "s": "路",
+            "t": "路"
+          },
+          "lineIndex": 2,
+          "start": 1,
+          "length": 1,
+          "pinyin": "lù",
+          "meaning": {
+            "s": "大车",
+            "t": "大車"
+          }
+        },
+        {
+          "word": {
+            "s": "牡",
+            "t": "牡"
+          },
+          "lineIndex": 4,
+          "start": 6,
+          "length": 1,
+          "pinyin": "mǔ",
+          "meaning": {
+            "s": "雄马",
+            "t": "雄馬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "常为常棣，业业形容马高大，花与车马相继入画。",
+          "t": "常爲常棣，業業形容馬高大，花與車馬相繼入畫。"
+        },
+        "maoZhuan": {
+          "t": "爾華盛貌常常棣也",
+          "s": "尔华盛貌常常棣也"
+        },
+        "zhengJian": {
+          "t": "此言彼爾者乃常棣之華以興將率車馬服飾之盛",
+          "s": "此言彼尔者乃常棣之华以兴将率车马服饰之盛"
+        },
+        "zhuXi": {
+          "t": "興也爾華盛貎常常棣也",
+          "s": "兴也尔华盛貎常常棣也"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·四章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "尔，花盛貌。路，大车。牡（mǔ），雄马。",
+        "t": "爾，花盛貌。路，大車。牡（mǔ），雄馬。"
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "駕彼四牡，四牡騤騤。",
+          "s": "驾彼四牡，四牡骙骙。",
+          "pinyin": [
+            "jià",
+            "bǐ",
+            "sì",
+            "mǔ",
+            "",
+            "sì",
+            "mǔ",
+            "kuí",
+            "kuí",
+            ""
+          ]
+        },
+        {
+          "t": "君子所依，小人所腓。",
+          "s": "君子所依，小人所腓。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "suǒ",
+            "yī",
+            "",
+            "xiǎo",
+            "rén",
+            "suǒ",
+            "féi",
+            ""
+          ]
+        },
+        {
+          "t": "四牡翼翼，象弭魚服。",
+          "s": "四牡翼翼，象弭鱼服。",
+          "pinyin": [
+            "sì",
+            "mǔ",
+            "yì",
+            "yì",
+            "",
+            "xiàng",
+            "mǐ",
+            "yú",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "豈不日戒，玁狁孔棘！",
+          "s": "岂不日戒，𤞤狁孔棘！",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "rì",
+            "jiè",
+            "",
+            "xiǎn",
+            "yǔn",
+            "kǒng",
+            "jí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四匹雄马强壮，车是将帅的凭依，也是士卒的掩护。马队整齐，备有象牙弓梢和鱼皮箭袋。敌情紧急，怎能不天天警戒？",
+        "t": "四匹雄馬強壯，車是將帥的憑依，也是士卒的掩護。馬隊整齊，備有象牙弓梢和魚皮箭袋。敵情緊急，怎能不天天警戒？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骙",
+            "t": "騤"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "kuí",
+          "meaning": {
+            "s": "强壮",
+            "t": "強壯"
+          }
+        },
+        {
+          "word": {
+            "s": "腓",
+            "t": "腓"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "féi",
+          "meaning": {
+            "s": "庇护",
+            "t": "庇護"
+          }
+        },
+        {
+          "word": {
+            "s": "弭",
+            "t": "弭"
+          },
+          "lineIndex": 2,
+          "start": 6,
+          "length": 1,
+          "pinyin": "mǐ",
+          "meaning": {
+            "s": "弓端",
+            "t": "弓端"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "君子与小人分别指将帅和士卒，依、腓写战车的两种作用。",
+          "t": "君子與小人分別指將帥和士卒，依、腓寫戰車的兩種作用。"
+        },
+        "maoZhuan": {
+          "t": "騤騤彊也腓辟也",
+          "s": "骙骙彊也腓辟也"
+        },
+        "zhengJian": {
+          "t": "腓當作芘此言戎車者將率之所依乘戍役之所芘倚",
+          "s": "腓当作芘此言戎车者将率之所依乘戍役之所芘倚"
+        },
+        "zhuXi": {
+          "t": "賦也騤騤强也依猶乗也腓湭芘也程子曰腓隨動",
+          "s": "赋也骙骙强也依犹乗也腓湭芘也程子曰腓随动"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·五章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "骙（kuí），强壮。腓（féi），庇护。弭（mǐ），弓端。",
+        "t": "騤（kuí），強壯。腓（féi），庇護。弭（mǐ），弓端。"
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "昔我往矣，楊柳依依。",
+          "s": "昔我往矣，杨柳依依。",
+          "pinyin": [
+            "xī",
+            "wǒ",
+            "wǎng",
+            "yǐ",
+            "",
+            "yáng",
+            "liǔ",
+            "yī",
+            "yī",
+            ""
+          ]
+        },
+        {
+          "t": "今我來思，雨雪霏霏。",
+          "s": "今我来思，雨雪霏霏。",
+          "pinyin": [
+            "jīn",
+            "wǒ",
+            "lái",
+            "sī",
+            "",
+            "yù",
+            "xuě",
+            "fēi",
+            "fēi",
+            ""
+          ]
+        },
+        {
+          "t": "行道遲遲，載渴載飢。",
+          "s": "行道迟迟，载渴载饥。",
+          "pinyin": [
+            "háng",
+            "dào",
+            "chí",
+            "chí",
+            "",
+            "zǎi",
+            "kě",
+            "zǎi",
+            "jī",
+            ""
+          ]
+        },
+        {
+          "t": "我心傷悲，莫知我哀！",
+          "s": "我心伤悲，莫知我哀！",
+          "pinyin": [
+            "wǒ",
+            "xīn",
+            "shāng",
+            "bēi",
+            "",
+            "mò",
+            "zhī",
+            "wǒ",
+            "āi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从前离家，杨柳轻拂。如今归来，大雪纷飞。脚步缓慢，又渴又饿。我的心这样悲伤，没有人懂我的哀痛。",
+        "t": "從前離家，楊柳輕拂。如今歸來，大雪紛飛。腳步緩慢，又渴又餓。我的心這樣悲傷，沒有人懂我的哀痛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "思",
+            "t": "思"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "sī",
+          "meaning": {
+            "s": "语气词",
+            "t": "語氣詞"
+          }
+        },
+        {
+          "word": {
+            "s": "雨",
+            "t": "雨"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "降下",
+            "t": "降下"
+          }
+        },
+        {
+          "word": {
+            "s": "霏霏",
+            "t": "霏霏"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "fēi fēi",
+          "meaning": {
+            "s": "雪盛貌",
+            "t": "雪盛貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "以雪势盛大解释霏霏，以行走缓慢说明迟迟。",
+          "t": "以雪勢盛大解釋霏霏，以行走緩慢說明遲遲。"
+        },
+        "maoZhuan": {
+          "t": "楊柳蒲柳也霏霏甚也",
+          "s": "杨柳蒲柳也霏霏甚也"
+        },
+        "zhengJian": {
+          "t": "我來戍止而謂始反時也上三章言戍役次二章言將率之行故此章重序其徃反之時極言其苦以說之",
+          "s": "我来戍止而谓始反时也上三章言戍役次二章言将率之行故此章重序其徃反之时极言其苦以说之"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·末章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "思，语气词。雨（yù），降下。霏霏（fēi fēi），雪盛貌。",
+        "t": "思，語氣詞。雨（yù），降下。霏霏（fēi fēi），雪盛貌。"
+      }
+    }
+  ],
+  "glossaryIds": [
+    "caiwei",
+    "che",
+    "jimu",
+    "liu"
+  ]
+}

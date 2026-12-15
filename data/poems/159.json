@@ -1,0 +1,390 @@
+{
+  "id": "159",
+  "num": 159,
+  "category": "国风",
+  "section": "豳风",
+  "title": {
+    "s": "九罭",
+    "t": "九罭"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "九罭",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%B9%9D%E7%BD%AD"
+  },
+  "background": {
+    "s": "《豳风》写对着盛服贵人想要挽留之情，传统上多将“公”与周公相联。",
+    "t": "《豳風》寫對着盛服貴人想要挽留之情，傳統上多將“公”與周公相聯。"
+  },
+  "appreciation": {
+    "s": "鱼落入网、水鸟沿洲而行，一个可留一个欲去，铺垫最后一句直接求公留下。",
+    "t": "魚落入網、水鳥沿洲而行，一個可留一個欲去，鋪墊最後一句直接求公留下。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "九罭美周公也周大夫刺朝廷之不知也",
+      "s": "九罭美周公也周大夫刺朝廷之不知也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "九罭之魚，鱒魴。",
+          "s": "九罭之鱼，鳟鲂。",
+          "pinyin": [
+            "jiǔ",
+            "yù",
+            "zhī",
+            "yú",
+            "",
+            "zūn",
+            "fáng",
+            ""
+          ]
+        },
+        {
+          "t": "我覯之子，袞衣繡裳。",
+          "s": "我觏之子，衮衣绣裳。",
+          "pinyin": [
+            "wǒ",
+            "gòu",
+            "zhī",
+            "zǐ",
+            "",
+            "gǔn",
+            "yī",
+            "xiù",
+            "shang",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "细眼网捕到的是鳟、鲂。我见到这位贵人，穿着衮衣和刺绣下裳。",
+        "t": "細眼網捕到的是鱒、魴。我見到這位貴人，穿着袞衣和刺繡下裳。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "九罭",
+            "t": "九罭"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jiǔ yù",
+          "meaning": {
+            "s": "眼细的捕鱼网。",
+            "t": "眼細的捕魚網。"
+          }
+        },
+        {
+          "word": {
+            "s": "衮衣",
+            "t": "袞衣"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "gǔn yī",
+          "meaning": {
+            "s": "画有礼纹的服装。",
+            "t": "畫有禮紋的服裝。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "所以見周公也衮衣卷龍也",
+          "s": "所以见周公也衮衣卷龙也"
+        },
+        "zhengJian": {
+          "t": "王迎周公當以上公之服徃見之",
+          "s": "王迎周公当以上公之服徃见之"
+        },
+        "zhuXi": {
+          "t": "興也九罭九囊之網也鱒",
+          "s": "兴也九罭九囊之网也鳟"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鴻飛遵渚，公歸無所。",
+          "s": "鸿飞遵渚，公归无所。",
+          "pinyin": [
+            "hóng",
+            "fēi",
+            "zūn",
+            "zhǔ",
+            "",
+            "gōng",
+            "guī",
+            "wú",
+            "suǒ",
+            ""
+          ]
+        },
+        {
+          "t": "於女信處。",
+          "s": "于女信处。",
+          "pinyin": [
+            "yú",
+            "nǚ",
+            "xìn",
+            "chù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雁沿洲飞去，公归去没有可去的地方吗？还请在这里住上一些时日。",
+        "t": "大雁沿洲飛去，公歸去沒有可去的地方嗎？還請在這裏住上一些時日。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "遵",
+            "t": "遵"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "zūn",
+          "meaning": {
+            "s": "沿着。",
+            "t": "沿着。"
+          }
+        },
+        {
+          "word": {
+            "s": "信处",
+            "t": "信處"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "xìn chù",
+          "meaning": {
+            "s": "连住两夜，亦可泛解为小住。",
+            "t": "連住兩夜，亦可泛解爲小住。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "周公未得禮也再宿曰信",
+          "s": "周公未得礼也再宿曰信"
+        },
+        "zhengJian": {
+          "t": "信誠也時東都之人欲周公畱不去故曉之云公西歸而無所居則可就女誠處是東都也今公當歸復其位不得畱也",
+          "s": "信诚也时东都之人欲周公畱不去故晓之云公西归而无所居则可就女诚处是东都也今公当归复其位不得畱也"
+        },
+        "zhuXi": {
+          "t": "興也遵循也渚小洲也女東人自相女也再宿曰信○東人聞成王將迎周公又自相謂而言鴻飛",
+          "s": "兴也遵循也渚小洲也女东人自相女也再宿曰信○东人闻成王将迎周公又自相谓而言鸿飞"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鴻飛遵陸，公歸不復。",
+          "s": "鸿飞遵陆，公归不复。",
+          "pinyin": [
+            "hóng",
+            "fēi",
+            "zūn",
+            "lù",
+            "",
+            "gōng",
+            "guī",
+            "bú",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "於女信宿。",
+          "s": "于女信宿。",
+          "pinyin": [
+            "yú",
+            "nǚ",
+            "xìn",
+            "sù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雁沿陆地飞行，公一回去便不再来。还请留在这里再住两夜。",
+        "t": "大雁沿陸地飛行，公一回去便不再來。還請留在這裏再住兩夜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "信宿",
+            "t": "信宿"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "xìn sù",
+          "meaning": {
+            "s": "连宿两夜。",
+            "t": "連宿兩夜。"
+          }
+        },
+        {
+          "word": {
+            "s": "复",
+            "t": "復"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "fù",
+          "meaning": {
+            "s": "再来。",
+            "t": "再來。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "宿猶處也",
+          "s": "宿犹处也"
+        },
+        "zhuXi": {
+          "t": "興也高平曰陸不復言將留相王室而不復來東也",
+          "s": "兴也高平曰陆不复言将留相王室而不复来东也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "是以有袞衣兮，無以我公歸兮，無使我心悲兮。",
+          "s": "是以有衮衣兮，无以我公归兮，无使我心悲兮。",
+          "pinyin": [
+            "shì",
+            "yǐ",
+            "yǒu",
+            "gǔn",
+            "yī",
+            "xī",
+            "",
+            "wú",
+            "yǐ",
+            "wǒ",
+            "gōng",
+            "guī",
+            "xī",
+            "",
+            "wú",
+            "shǐ",
+            "wǒ",
+            "xīn",
+            "bēi",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "因而这里还能见到衮衣。不要让我们的君公归去，莫让我心悲。",
+        "t": "因而這裏還能見到袞衣。不要讓我們的君公歸去，莫讓我心悲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "衮衣",
+            "t": "袞衣"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 2,
+          "pinyin": "gǔn yī",
+          "meaning": {
+            "s": "指贵人的礼服，也用服饰代人。",
+            "t": "指貴人的禮服，也用服飾代人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "無與公歸之道也",
+          "s": "无与公归之道也"
+        },
+        "zhengJian": {
+          "t": "是是東都也東都之人欲周公留之為君故云是以有衮衣謂成王所齎來衮衣願其封周公於此以衮衣命留之無以公西歸",
+          "s": "是是东都也东都之人欲周公留之为君故云是以有衮衣谓成王所赍来衮衣愿其封周公于此以衮衣命留之无以公西归"
+        },
+        "zhuXi": {
+          "t": "賦也承上二章言周公信處信宿於此是以東方有此服袞衣",
+          "s": "赋也承上二章言周公信处信宿于此是以东方有此服衮衣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

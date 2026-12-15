@@ -1,0 +1,450 @@
+{
+  "id": "169",
+  "num": 169,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "杕杜",
+    "t": "杕杜"
+  },
+  "themes": [
+    "思念",
+    "战争"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "杕杜_(小雅)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9D%95%E6%9D%9C_(%E5%B0%8F%E9%9B%85)"
+  },
+  "background": {
+    "s": "以独生的杜树和时序变化写等待征夫。",
+    "t": "以獨生的杜樹和時序變化寫等待征夫。"
+  },
+  "appreciation": {
+    "s": "从看树、上山到占卜，等待始终伴着日期落空和重新燃起的希望。",
+    "t": "從看樹、上山到占卜，等待始終伴着日期落空和重新燃起的希望。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "杕杜勞還役也",
+      "s": "杕杜劳还役也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有杕之杜，有睆其實。",
+          "s": "有杕之杜，有睆其实。",
+          "pinyin": [
+            "yǒu",
+            "dì",
+            "zhī",
+            "dù",
+            "",
+            "yǒu",
+            "huàn",
+            "qí",
+            "shí",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，繼嗣我日。",
+          "s": "王事靡盬，继嗣我日。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "jì",
+            "sì",
+            "wǒ",
+            "rì",
+            ""
+          ]
+        },
+        {
+          "t": "日月陽止，女心傷止，征夫遑止。",
+          "s": "日月阳止，女心伤止，征夫遑止。",
+          "pinyin": [
+            "rì",
+            "yuè",
+            "yáng",
+            "zhǐ",
+            "",
+            "nǚ",
+            "xīn",
+            "shāng",
+            "zhǐ",
+            "",
+            "zhēng",
+            "fū",
+            "huáng",
+            "zhǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "孤杜结了果。差役未了，一日接一日。十月到了，等候的人伤心，征夫该得空了吧。",
+        "t": "孤杜結了果。差役未了，一日接一日。十月到了，等候的人傷心，征夫該得空了吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "杕",
+            "t": "杕"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "dì",
+          "meaning": {
+            "s": "孤立貌",
+            "t": "孤立貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也睆實貌枤杜猶得其時蕃滋役夫勞苦不得盡其天性",
+          "s": "兴也睆实貌枤杜犹得其时蕃滋役夫劳苦不得尽其天性"
+        },
+        "zhengJian": {
+          "t": "嗣續也王事無不堅固我行役續嗣其日言常勞苦無休息",
+          "s": "嗣续也王事无不坚固我行役续嗣其日言常劳苦无休息"
+        },
+        "zhuXi": {
+          "t": "賦也睆實貌嗣續也陽十月也遑暇也○此勞還役之詩故追",
+          "s": "赋也睆实貌嗣续也阳十月也遑暇也○此劳还役之诗故追"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有杕之杜，其葉萋萋。",
+          "s": "有杕之杜，其叶萋萋。",
+          "pinyin": [
+            "yǒu",
+            "dì",
+            "zhī",
+            "dù",
+            "",
+            "qí",
+            "yè",
+            "qī",
+            "qī",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，我心傷悲。",
+          "s": "王事靡盬，我心伤悲。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "wǒ",
+            "xīn",
+            "shāng",
+            "bēi",
+            ""
+          ]
+        },
+        {
+          "t": "卉木萋止，女心悲止，征夫歸止。",
+          "s": "卉木萋止，女心悲止，征夫归止。",
+          "pinyin": [
+            "huì",
+            "mù",
+            "qī",
+            "zhǐ",
+            "",
+            "nǚ",
+            "xīn",
+            "bēi",
+            "zhǐ",
+            "",
+            "zhēng",
+            "fū",
+            "guī",
+            "zhǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "孤杜叶子浓密，王事无休，我心悲伤。百草繁茂，征夫该回来了吧。",
+        "t": "孤杜葉子濃密，王事無休，我心悲傷。百草繁茂，征夫該回來了吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "萋萋",
+            "t": "萋萋"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qī qī",
+          "meaning": {
+            "s": "草木繁茂",
+            "t": "草木繁茂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "傷悲者念其君子於今勞苦",
+          "s": "伤悲者念其君子于今劳苦"
+        },
+        "maoZhuan": {
+          "t": "室家踰時則思",
+          "s": "室家逾时则思"
+        },
+        "zhuXi": {
+          "t": "賦也萋萋盛貌春將暮之時也歸止可以歸也",
+          "s": "赋也萋萋盛貌春将暮之时也归止可以归也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "陟彼北山，言采其杞。",
+          "s": "陟彼北山，言采其杞。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "běi",
+            "shān",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "qǐ",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，憂我父母。",
+          "s": "王事靡盬，忧我父母。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "yōu",
+            "wǒ",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        },
+        {
+          "t": "檀車幝幝，四牡痯痯，征夫不遠。",
+          "s": "檀车𪩷𪩷，四牡痯痯，征夫不远。",
+          "pinyin": [
+            "tán",
+            "chē",
+            "chǎn",
+            "chǎn",
+            "",
+            "sì",
+            "mǔ",
+            "guǎn",
+            "guǎn",
+            "",
+            "zhēng",
+            "fū",
+            "bù",
+            "yuǎn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登北山采杞，公务牵挂着父母。檀车和四马仿佛已疲倦地走近，远人应该不远。",
+        "t": "登北山採杞，公務牽掛着父母。檀車和四馬彷彿已疲倦地走近，遠人應該不遠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "痯痯",
+            "t": "痯痯"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "guǎn guǎn",
+          "meaning": {
+            "s": "疲病貌",
+            "t": "疲病貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "杞非常菜也而升北山采之託有事以望君子",
+          "s": "杞非常菜也而升北山采之托有事以望君子"
+        },
+        "zhuXi": {
+          "t": "賦也檀木堅宜為車幝幝敝貌痯痯罷貌",
+          "s": "赋也檀木坚宜为车幝幝敝貌痯痯罢貌"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "匪載匪來，憂心孔疚。",
+          "s": "匪载匪来，忧心孔疚。",
+          "pinyin": [
+            "fěi",
+            "zǎi",
+            "fěi",
+            "lái",
+            "",
+            "yōu",
+            "xīn",
+            "kǒng",
+            "jiù",
+            ""
+          ]
+        },
+        {
+          "t": "期逝不至，而多為恤。",
+          "s": "期逝不至，而多为恤。",
+          "pinyin": [
+            "qī",
+            "shì",
+            "bú",
+            "zhì",
+            "",
+            "ér",
+            "duō",
+            "wèi",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "卜筮偕止，會言近止，征夫邇止。",
+          "s": "卜筮偕止，会言近止，征夫迩止。",
+          "pinyin": [
+            "bǔ",
+            "shì",
+            "xié",
+            "zhǐ",
+            "",
+            "huì",
+            "yán",
+            "jìn",
+            "zhǐ",
+            "",
+            "zhēng",
+            "fū",
+            "ěr",
+            "zhǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "不见车载人归，也不见人来，心里忧伤。归期过了仍未到，卜筮却都说他快到了。",
+        "t": "不見車載人歸，也不見人來，心裏憂傷。歸期過了仍未到，卜筮卻都說他快到了。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "迩",
+            "t": "邇"
+          },
+          "lineIndex": 2,
+          "start": 12,
+          "length": 1,
+          "pinyin": "ěr",
+          "meaning": {
+            "s": "近",
+            "t": "近"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "匪非疚病也君子至期不裝載意不為來我念之憂心甚病",
+          "s": "匪非疚病也君子至期不装载意不为来我念之忧心甚病"
+        },
+        "maoZhuan": {
+          "t": "逝徃恤憂也逺行不必如期室家之情以期望之",
+          "s": "逝徃恤忧也逺行不必如期室家之情以期望之"
+        },
+        "zhuXi": {
+          "t": "賦也載裝疚病逝往恤憂偕俱㑹合也○言征夫不装載而來歸固已使我念之而",
+          "s": "赋也载装疚病逝往恤忧偕俱㑹合也○言征夫不装载而来归固已使我念之而"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

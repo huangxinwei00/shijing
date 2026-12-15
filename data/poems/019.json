@@ -1,0 +1,289 @@
+{
+  "id": "019",
+  "num": 19,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "殷其雷",
+    "t": "殷其靁"
+  },
+  "themes": [
+    "思念",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "殷其靁",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%AE%B7%E5%85%B6%E9%9D%81"
+  },
+  "background": {
+    "s": "雷声引起对久未归来者的牵挂。",
+    "t": "雷聲引起對久未歸來者的牽掛。"
+  },
+  "appreciation": {
+    "s": "南山三次改变方位，末句却同样盼归，形成呼应。",
+    "t": "南山三次改變方位，末句卻同樣盼歸，形成呼應。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "殷其靁勸以義也召南之大夫逺行從政不遑寧",
+      "s": "殷其靁劝以义也召南之大夫逺行从政不遑宁"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "殷其靁，在南山之陽，何斯違斯，莫敢或遑，振振君子，歸哉歸哉。",
+          "s": "殷其靁，在南山之阳，何斯违斯，莫敢或遑，振振君子，归哉归哉。",
+          "pinyin": [
+            "yīn",
+            "qí",
+            "léi",
+            "",
+            "zài",
+            "nán",
+            "shān",
+            "zhī",
+            "yáng",
+            "",
+            "hé",
+            "sī",
+            "wéi",
+            "sī",
+            "",
+            "mò",
+            "gǎn",
+            "huò",
+            "huáng",
+            "",
+            "zhèn",
+            "zhèn",
+            "jūn",
+            "zǐ",
+            "",
+            "guī",
+            "zāi",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雷声响在南山南面，为何离开这里，竟不敢稍歇？好君子，回来吧。",
+        "t": "雷聲響在南山南面，爲何離開這裏，竟不敢稍歇？好君子，回來吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阳",
+            "t": "陽"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yáng",
+          "meaning": {
+            "s": "山南",
+            "t": "山南"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "殷靁聲也山南曰陽靁出地奮震驚百里山出雲雨以潤天下",
+          "s": "殷靁声也山南曰阳靁出地奋震惊百里山出云雨以润天下"
+        },
+        "zhengJian": {
+          "t": "靁以喻號令於南山之陽又喻其在外也召南大夫以王命施號令於四方猶靁殷殷然發聲於山之陽",
+          "s": "靁以喻号令于南山之阳又喻其在外也召南大夫以王命施号令于四方犹靁殷殷然发声于山之阳"
+        },
+        "zhuXi": {
+          "t": "興也殷靁聲也山南曰陽何斯斯此人也違斯斯此所也遑暇也振振信厚也○南",
+          "s": "兴也殷靁声也山南曰阳何斯斯此人也违斯斯此所也遑暇也振振信厚也○南"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "殷其靁，在南山之側，何斯違斯，莫敢遑息，振振君子，歸哉歸哉。",
+          "s": "殷其靁，在南山之侧，何斯违斯，莫敢遑息，振振君子，归哉归哉。",
+          "pinyin": [
+            "yīn",
+            "qí",
+            "léi",
+            "",
+            "zài",
+            "nán",
+            "shān",
+            "zhī",
+            "cè",
+            "",
+            "hé",
+            "sī",
+            "wéi",
+            "sī",
+            "",
+            "mò",
+            "gǎn",
+            "huáng",
+            "xī",
+            "",
+            "zhèn",
+            "zhèn",
+            "jūn",
+            "zǐ",
+            "",
+            "guī",
+            "zāi",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雷声响在南山侧面，为何离开这里，连歇息的工夫也没有？快回来吧。",
+        "t": "雷聲響在南山側面，爲何離開這裏，連歇息的工夫也沒有？快回來吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "遑",
+            "t": "遑"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "huáng",
+          "meaning": {
+            "s": "闲暇",
+            "t": "閒暇"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "亦在其隂與左右也",
+          "s": "亦在其隂与左右也"
+        },
+        "zhuXi": {
+          "t": "興也息止也",
+          "s": "兴也息止也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "殷其靁，在南山之下，何斯違斯，莫或遑處，振振君子，歸哉歸哉。",
+          "s": "殷其靁，在南山之下，何斯违斯，莫或遑处，振振君子，归哉归哉。",
+          "pinyin": [
+            "yīn",
+            "qí",
+            "léi",
+            "",
+            "zài",
+            "nán",
+            "shān",
+            "zhī",
+            "xià",
+            "",
+            "hé",
+            "sī",
+            "wéi",
+            "sī",
+            "",
+            "mò",
+            "huò",
+            "huáng",
+            "chù",
+            "",
+            "zhèn",
+            "zhèn",
+            "jūn",
+            "zǐ",
+            "",
+            "guī",
+            "zāi",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雷声响在山脚，人仍无暇安坐。好君子啊，回来吧。",
+        "t": "雷聲響在山腳，人仍無暇安坐。好君子啊，回來吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "处",
+            "t": "處"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "chù",
+          "meaning": {
+            "s": "安居",
+            "t": "安居"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "或在其下",
+          "s": "或在其下"
+        },
+        "zhengJian": {
+          "t": "下謂山足",
+          "s": "下谓山足"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

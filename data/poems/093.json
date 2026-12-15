@@ -1,0 +1,261 @@
+{
+  "id": "093",
+  "num": 93,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "出其东门",
+    "t": "出其東門"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "出其東門",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%87%BA%E5%85%B6%E6%9D%B1%E9%96%80"
+  },
+  "background": {
+    "s": "说话人从东门往外看见许多女子，心中只爱穿素衣、佩家常饰品的一人。",
+    "t": "說話人從東門往外看見許多女子，心中只愛穿素衣、佩家常飾品的一人。"
+  },
+  "appreciation": {
+    "s": "人如云、人如花的繁盛，衬出一身素衣的辨识度。每章以愿相娱结尾，情意回到具体一人。",
+    "t": "人如雲、人如花的繁盛，襯出一身素衣的辨識度。每章以願相娛結尾，情意回到具體一人。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "出其東門閔亂也公子五争兵革不息男女相棄",
+      "s": "出其东门闵乱也公子五争兵革不息男女相弃"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "出其東門，有女如雲。",
+          "s": "出其东门，有女如云。",
+          "pinyin": [
+            "chū",
+            "qí",
+            "dōng",
+            "mén",
+            "",
+            "yǒu",
+            "nǚ",
+            "rú",
+            "yún",
+            ""
+          ]
+        },
+        {
+          "t": "雖則如雲，匪我思存。",
+          "s": "虽则如云，匪我思存。",
+          "pinyin": [
+            "suī",
+            "zé",
+            "rú",
+            "yún",
+            "",
+            "fěi",
+            "wǒ",
+            "sī",
+            "cún",
+            ""
+          ]
+        },
+        {
+          "t": "縞衣綦巾，聊樂我員。",
+          "s": "缟衣綦巾，聊乐我员。",
+          "pinyin": [
+            "gǎo",
+            "yī",
+            "qí",
+            "jīn",
+            "",
+            "liáo",
+            "lè",
+            "wǒ",
+            "yuán",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "出那东门，女子多如云。虽然人多如云，都不是我心中所思。素衣和深绿头巾的那位，才叫我欢喜。",
+        "t": "出那東門，女子多如雲。雖然人多如雲，都不是我心中所思。素衣和深綠頭巾的那位，才叫我歡喜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缟",
+            "t": "縞"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 1,
+          "pinyin": "gǎo",
+          "meaning": {
+            "s": "白色绢。",
+            "t": "白色絹。"
+          }
+        },
+        {
+          "word": {
+            "s": "綦巾",
+            "t": "綦巾"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "qí jīn",
+          "meaning": {
+            "s": "暗绿色一类的头巾。",
+            "t": "暗綠色一類的頭巾。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "如雲衆多也",
+          "s": "如云众多也"
+        },
+        "zhengJian": {
+          "t": "有女謂諸見棄者也如雲者如其從風東西南北心無有定",
+          "s": "有女谓诸见弃者也如云者如其从风东西南北心无有定"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "出其闉闍，有女如荼。",
+          "s": "出其𬮱阇，有女如荼。",
+          "pinyin": [
+            "chū",
+            "qí",
+            "yīn",
+            "dū",
+            "",
+            "yǒu",
+            "nǚ",
+            "rú",
+            "tú",
+            ""
+          ]
+        },
+        {
+          "t": "雖則如荼，匪我思且。",
+          "s": "虽则如荼，匪我思且。",
+          "pinyin": [
+            "suī",
+            "zé",
+            "rú",
+            "tú",
+            "",
+            "fěi",
+            "wǒ",
+            "sī",
+            "qiě",
+            ""
+          ]
+        },
+        {
+          "t": "縞衣茹藘，聊可與娛。",
+          "s": "缟衣茹藘，聊可与娱。",
+          "pinyin": [
+            "gǎo",
+            "yī",
+            "rú",
+            "lǘ",
+            "",
+            "liáo",
+            "kě",
+            "yǔ",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "出了城门外，有许多女子如白茅花。虽如此众多，都不在我心头。穿雪白衣裳、佩茜红饰物的那位，才是我愿同乐的人。",
+        "t": "出了城門外，有許多女子如白茅花。雖如此衆多，都不在我心頭。穿雪白衣裳、佩茜紅飾物的那位，纔是我願同樂的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "𬮱阇",
+            "t": "闉闍"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yīn dū",
+          "meaning": {
+            "s": "城门外门或门台。",
+            "t": "城門外門或門臺。"
+          }
+        },
+        {
+          "word": {
+            "s": "荼",
+            "t": "荼"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tú",
+          "meaning": {
+            "s": "茅的白花，一说苦菜。",
+            "t": "茅的白花，一說苦菜。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "闉曲城也闍城臺也荼英荼也言皆䘮服也",
+          "s": "𬮱曲城也阇城台也荼英荼也言皆䘮服也"
+        },
+        "zhengJian": {
+          "t": "闍讀當如彼都人士之都謂國外曲城之中市里也荼茅秀物之輕者飛行無常",
+          "s": "阇读当如彼都人士之都谓国外曲城之中市里也荼茅秀物之轻者飞行无常"
+        },
+        "zhuXi": {
+          "t": "賦也闉曲城也闍城臺也荼茅",
+          "s": "赋也𬮱曲城也阇城台也荼茅"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

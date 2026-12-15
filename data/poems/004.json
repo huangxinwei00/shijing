@@ -1,0 +1,267 @@
+{
+  "id": "004",
+  "num": 4,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "樛木",
+    "t": "樛木"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "樛木",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A8%9B%E6%9C%A8"
+  },
+  "background": {
+    "s": "用树与藤起兴，反复祝福君子。",
+    "t": "用樹與藤起興，反覆祝福君子。"
+  },
+  "appreciation": {
+    "s": "三章随着藤蔓缠绕、覆盖、萦回变换祝辞。",
+    "t": "三章隨着藤蔓纏繞、覆蓋、縈迴變換祝辭。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "樛木后妃逮下也言能逮下而無嫉妬之心焉",
+      "s": "樛木后妃逮下也言能逮下而无嫉妬之心焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "南有樛木，葛藟纍之，樂只君子，福履綏之。",
+          "s": "南有樛木，葛藟累之，乐只君子，福履绥之。",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "jiū",
+            "mù",
+            "",
+            "gě",
+            "lěi",
+            "lèi",
+            "zhī",
+            "",
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "fú",
+            "lǚ",
+            "suí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南方有枝条下垂的树，葛藤缠着它。愿君子快乐，福禄使他安宁。",
+        "t": "南方有枝條下垂的樹，葛藤纏着它。願君子快樂，福祿使他安寧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "樛木",
+            "t": "樛木"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jiū mù",
+          "meaning": {
+            "s": "枝向下弯的树",
+            "t": "枝向下彎的樹"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也南南土也木下曲曰樛南土之葛藟茂盛",
+          "s": "兴也南南土也木下曲曰樛南土之葛藟茂盛"
+        },
+        "zhengJian": {
+          "t": "木枝以下垂之故故葛也藟也得纍而蔓之而上下俱盛興者喻后妃能以恩意下逮衆妾使得其次序則衆妾上附事之而禮義亦俱盛南土謂荆揚之域",
+          "s": "木枝以下垂之故故葛也藟也得累而蔓之而上下俱盛兴者喻后妃能以恩意下逮众妾使得其次序则众妾上附事之而礼义亦俱盛南土谓荆扬之域"
+        },
+        "zhuXi": {
+          "t": "興也南南山也木下曲曰樛藟葛類纍猶繫也只語助辭君子自衆妾而指后妃猶言小君内子也履禄綏安",
+          "s": "兴也南南山也木下曲曰樛藟葛类累犹系也只语助辞君子自众妾而指后妃犹言小君内子也履禄绥安"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "南有樛木，葛藟荒之，樂只君子，福履將之。",
+          "s": "南有樛木，葛藟荒之，乐只君子，福履将之。",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "jiū",
+            "mù",
+            "",
+            "gě",
+            "lěi",
+            "huāng",
+            "zhī",
+            "",
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "fú",
+            "lǚ",
+            "jiāng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南方的垂枝树被葛藤覆盖。愿君子快乐，福禄扶助他。",
+        "t": "南方的垂枝樹被葛藤覆蓋。願君子快樂，福祿扶助他。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "荒",
+            "t": "荒"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "huāng",
+          "meaning": {
+            "s": "覆盖",
+            "t": "覆蓋"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "荒奄将大也",
+          "s": "荒奄将大也"
+        },
+        "zhengJian": {
+          "t": "此章申殷勤之意将猶扶助也",
+          "s": "此章申殷勤之意将犹扶助也"
+        },
+        "zhuXi": {
+          "t": "興也荒奄也將",
+          "s": "兴也荒奄也将"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "南有樛木，葛藟縈之，樂只君子，福履成之。",
+          "s": "南有樛木，葛藟萦之，乐只君子，福履成之。",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "jiū",
+            "mù",
+            "",
+            "gě",
+            "lěi",
+            "yíng",
+            "zhī",
+            "",
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "fú",
+            "lǚ",
+            "chéng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "葛藤绕着南方的垂枝树。愿君子快乐，福禄成就他。",
+        "t": "葛藤繞着南方的垂枝樹。願君子快樂，福祿成就他。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "萦",
+            "t": "縈"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yíng",
+          "meaning": {
+            "s": "缠绕",
+            "t": "纏繞"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "縈旋也成就也",
+          "s": "萦旋也成就也"
+        },
+        "zhuXi": {
+          "t": "興也縈旋成就也",
+          "s": "兴也萦旋成就也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "ge"
+  ]
+}

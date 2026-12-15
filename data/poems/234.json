@@ -1,0 +1,380 @@
+{
+  "id": "234",
+  "num": 234,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "何草不黄",
+    "t": "何草不黃"
+  },
+  "themes": [
+    "战争",
+    "思乡",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "何草不黃",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BD%95%E8%8D%89%E4%B8%8D%E9%BB%83"
+  },
+  "background": {
+    "s": "写久役不息的行人对待遇的控诉。",
+    "t": "寫久役不息的行人對待遇的控訴。"
+  },
+  "appreciation": {
+    "s": "前两章连续问草、日、人，把无休止的奔走写成常态，末后再用狐狸和行车作对照。",
+    "t": "前兩章連續問草、日、人，把無休止的奔走寫成常態，末後再用狐狸和行車作對照。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "何草不黄下國刺幽王也四夷交侵中國背叛用",
+      "s": "何草不黄下国刺幽王也四夷交侵中国背叛用"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "何草不黃？",
+          "s": "何草不黄？",
+          "pinyin": [
+            "hé",
+            "cǎo",
+            "bù",
+            "huáng",
+            ""
+          ]
+        },
+        {
+          "t": "何日不行？",
+          "s": "何日不行？",
+          "pinyin": [
+            "hé",
+            "rì",
+            "bù",
+            "xíng",
+            ""
+          ]
+        },
+        {
+          "t": "何人不將？",
+          "s": "何人不将？",
+          "pinyin": [
+            "hé",
+            "rén",
+            "bù",
+            "jiāng",
+            ""
+          ]
+        },
+        {
+          "t": "經營四方。",
+          "s": "经营四方。",
+          "pinyin": [
+            "jīng",
+            "yíng",
+            "sì",
+            "fāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "哪种草不会枯黄，哪一日不行走，谁不被驱去服役，奔驰四方？",
+        "t": "哪種草不會枯黃，哪一日不行走，誰不被驅去服役，奔馳四方？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "经营",
+            "t": "經營"
+          },
+          "lineIndex": 3,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jīng yíng",
+          "meaning": {
+            "s": "奔走往来",
+            "t": "奔走往來"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "用兵不息軍旅自歳始草生而出至歳晚矣何草而不黄乎言草皆黄也於是之間將率",
+          "s": "用兵不息军旅自歳始草生而出至歳晚矣何草而不黄乎言草皆黄也于是之间将率"
+        },
+        "maoZhuan": {
+          "t": "言萬民無不從役",
+          "s": "言万民无不从役"
+        },
+        "zhuXi": {
+          "t": "興也草衰則黄",
+          "s": "兴也草衰则黄"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "何草不玄？",
+          "s": "何草不玄？",
+          "pinyin": [
+            "hé",
+            "cǎo",
+            "bù",
+            "xuán",
+            ""
+          ]
+        },
+        {
+          "t": "何人不矜？",
+          "s": "何人不矜？",
+          "pinyin": [
+            "hé",
+            "rén",
+            "bù",
+            "jīn",
+            ""
+          ]
+        },
+        {
+          "t": "哀我征夫，獨為匪民。",
+          "s": "哀我征夫，独为匪民。",
+          "pinyin": [
+            "āi",
+            "wǒ",
+            "zhēng",
+            "fū",
+            "",
+            "dú",
+            "wèi",
+            "fěi",
+            "mín",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "哪种草不枯黑，谁不可怜？可怜我们出征之人，独被当作非民。",
+        "t": "哪種草不枯黑，誰不可憐？可憐我們出征之人，獨被當作非民。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "矜",
+            "t": "矜"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jīn",
+          "meaning": {
+            "s": "可怜",
+            "t": "可憐"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "征夫從役者也古者師出不踰時所以厚民之性也今則草𤣥至於黄黄至於𤣥此豈非民乎",
+          "s": "征夫从役者也古者师出不逾时所以厚民之性也今则草𤣥至于黄黄至于𤣥此岂非民乎"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "匪兕匪虎，率彼曠野。",
+          "s": "匪兕匪虎，率彼旷野。",
+          "pinyin": [
+            "fěi",
+            "sì",
+            "fěi",
+            "hǔ",
+            "",
+            "lǜ",
+            "bǐ",
+            "kuàng",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "哀我征夫，朝夕不暇。",
+          "s": "哀我征夫，朝夕不暇。",
+          "pinyin": [
+            "āi",
+            "wǒ",
+            "zhēng",
+            "fū",
+            "",
+            "zhāo",
+            "xī",
+            "bù",
+            "xiá",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我们不是野牛老虎，却沿着旷野奔走。可怜出征的人，早晚无暇休息。",
+        "t": "我們不是野牛老虎，卻沿着曠野奔走。可憐出征的人，早晚無暇休息。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "率",
+            "t": "率"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "lǜ",
+          "meaning": {
+            "s": "沿循",
+            "t": "沿循"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "兕虎野獸也曠空也",
+          "s": "兕虎野兽也旷空也"
+        },
+        "zhengJian": {
+          "t": "兕虎比戰士也",
+          "s": "兕虎比战士也"
+        },
+        "zhuXi": {
+          "t": "賦也率循也曠空也○言征夫非兕非虎何為使之循曠野而朝夕不得閒暇也",
+          "s": "赋也率循也旷空也○言征夫非兕非虎何为使之循旷野而朝夕不得闲暇也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "有芃者狐，率彼幽草。",
+          "s": "有芃者狐，率彼幽草。",
+          "pinyin": [
+            "yǒu",
+            "péng",
+            "zhě",
+            "hú",
+            "",
+            "lǜ",
+            "bǐ",
+            "yōu",
+            "cǎo",
+            ""
+          ]
+        },
+        {
+          "t": "有棧之車，行彼周道。",
+          "s": "有栈之车，行彼周道。",
+          "pinyin": [
+            "yǒu",
+            "zhàn",
+            "zhī",
+            "chē",
+            "",
+            "xíng",
+            "bǐ",
+            "zhōu",
+            "dào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蓬尾的狐狸钻过幽草，有栅栏的役车走上周道。",
+        "t": "蓬尾的狐狸鑽過幽草，有柵欄的役車走上週道。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "周道",
+            "t": "周道"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhōu dào",
+          "meaning": {
+            "s": "大道",
+            "t": "大道"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "芃小獸貎棧車役車也",
+          "s": "芃小兽貎栈车役车也"
+        },
+        "zhengJian": {
+          "t": "狐草行草止故以比棧車輦者",
+          "s": "狐草行草止故以比栈车辇者"
+        },
+        "zhuXi": {
+          "t": "興也芃尾長貌",
+          "s": "兴也芃尾长貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hu"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "278",
+  "num": 278,
+  "category": "颂",
+  "section": "周颂·臣工之什",
+  "title": {
+    "s": "振鹭",
+    "t": "振鷺"
+  },
+  "themes": [
+    "祭祀",
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "振鷺",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%8C%AF%E9%B7%BA"
+  },
+  "background": {
+    "s": "宾客来到周地参加礼仪。古注多联系前朝后裔作为王室礼宾的身份。",
+    "t": "賓客來到周地參加禮儀。古注多聯繫前朝後裔作爲王室禮賓的身份。"
+  },
+  "appreciation": {
+    "s": "开篇白鹭成群而来，紧接来客也有那样风仪。末了成对写“在彼”“在此”，把相处之道放进两个不同的场合。",
+    "t": "開篇白鷺成羣而來，緊接來客也有那樣風儀。末了成對寫“在彼”“在此”，把相處之道放進兩個不同的場合。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "振鷺二王之後來助祭也",
+      "s": "振鹭二王之后来助祭也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "振鷺于飛，于彼西雝。",
+          "s": "振鹭于飞，于彼西雝。",
+          "pinyin": [
+            "zhèn",
+            "lù",
+            "yú",
+            "fēi",
+            "",
+            "yú",
+            "bǐ",
+            "xī",
+            "yōng",
+            ""
+          ]
+        },
+        {
+          "t": "我客戾止，亦有斯容。",
+          "s": "我客戾止，亦有斯容。",
+          "pinyin": [
+            "wǒ",
+            "kè",
+            "lì",
+            "zhǐ",
+            "",
+            "yì",
+            "yǒu",
+            "sī",
+            "róng",
+            ""
+          ]
+        },
+        {
+          "t": "在彼無惡，在此無斁。",
+          "s": "在彼无恶，在此无斁。",
+          "pinyin": [
+            "zài",
+            "bǐ",
+            "wú",
+            "è",
+            "",
+            "zài",
+            "cǐ",
+            "wú",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "庶幾夙夜，以永終譽。",
+          "s": "庶几夙夜，以永终誉。",
+          "pinyin": [
+            "shù",
+            "jī",
+            "sù",
+            "yè",
+            "",
+            "yǐ",
+            "yǒng",
+            "zhōng",
+            "yù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白鹭群飞，飞往西边的水泽。我们的贵客到了，也是这样整肃的仪容。他在原处不遭厌恶，在这里也无人厌弃。愿日夜保持这种行谊，长久保全美好的声名。",
+        "t": "白鷺羣飛，飛往西邊的水澤。我們的貴客到了，也是這樣整肅的儀容。他在原處不遭厭惡，在這裏也無人厭棄。願日夜保持這種行誼，長久保全美好的聲名。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "西雝",
+            "t": "西雝"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xī yōng",
+          "meaning": {
+            "s": "西面的泽地。",
+            "t": "西面的澤地。"
+          }
+        },
+        {
+          "word": {
+            "s": "戾止",
+            "t": "戾止"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "lì zhǐ",
+          "meaning": {
+            "s": "到达，“止”是语气词。",
+            "t": "到達，“止”是語氣詞。"
+          }
+        },
+        {
+          "word": {
+            "s": "无斁",
+            "t": "無斁"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wú yì",
+          "meaning": {
+            "s": "不厌倦。",
+            "t": "不厭倦。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也振振羣飛貌鷺白鳥也雝澤也客二王之後",
+          "s": "兴也振振群飞貌鹭白鸟也雝泽也客二王之后"
+        },
+        "zhengJian": {
+          "t": "在彼謂居其國無怨惡之者在此謂其來朝人皆愛敬之無厭之者永長也譽聲美也",
+          "s": "在彼谓居其国无怨恶之者在此谓其来朝人皆爱敬之无厌之者永长也誉声美也"
+        },
+        "zhuXi": {
+          "t": "賦也振羣飛貌鷺白鳥雝",
+          "s": "赋也振群飞貌鹭白鸟雝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

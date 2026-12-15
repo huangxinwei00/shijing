@@ -1,0 +1,508 @@
+{
+  "id": "129",
+  "num": 129,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "蒹葭",
+    "t": "蒹葭"
+  },
+  "themes": [
+    "爱情",
+    "思念",
+    "追寻",
+    "起兴",
+    "意境"
+  ],
+  "reviewed": true,
+  "contentStatus": "reviewed",
+  "source": {
+    "wiki": true,
+    "wikisource": "蒹葭",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%92%B9%E8%91%AD"
+  },
+  "background": {
+    "s": "《秦风》以深秋水岸为场景，寻找者与被寻找的人都没有名字。水道、芦苇和白露是仅有的定位线索。",
+    "t": "《秦風》以深秋水岸爲場景，尋找者與被尋找的人都沒有名字。水道、蘆葦和白露是僅有的定位線索。"
+  },
+  "appreciation": {
+    "s": "霜、未干的露、尚未消散的露，给人清晨渐深的感觉。反复出现的“宛”又使每次看见都带着不确定。路程在推进，人与人的距离却始终没有缩短。",
+    "t": "霜、未乾的露、尚未消散的露，給人清晨漸深的感覺。反覆出現的“宛”又使每次看見都帶着不確定。路程在推進，人與人的距離卻始終沒有縮短。"
+  },
+  "variantNotes": {
+    "s": "《毛诗序》将本篇系于秦襄公与周礼。另一种读法把伊人看作所思之人。两种读法的关键差异在于是否给伊人指定历史身份。",
+    "t": "《毛詩序》將本篇繫於秦襄公與周禮。另一種讀法把伊人看作所思之人。兩種讀法的關鍵差異在於是否給伊人指定歷史身份。"
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蒹葭刺襄公也未能用周禮將無以固其國焉",
+      "s": "蒹葭刺襄公也未能用周礼将无以固其国焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蒹葭蒼蒼，白露為霜。",
+          "s": "蒹葭苍苍，白露为霜。",
+          "pinyin": [
+            "jiān",
+            "jiā",
+            "cāng",
+            "cāng",
+            "",
+            "bái",
+            "lù",
+            "wèi",
+            "shuāng",
+            ""
+          ]
+        },
+        {
+          "t": "所謂伊人，在水一方。",
+          "s": "所谓伊人，在水一方。",
+          "pinyin": [
+            "suǒ",
+            "wèi",
+            "yī",
+            "rén",
+            "",
+            "zài",
+            "shuǐ",
+            "yì",
+            "fāng",
+            ""
+          ]
+        },
+        {
+          "t": "溯洄從之，道阻且長。",
+          "s": "溯洄从之，道阻且长。",
+          "pinyin": [
+            "sù",
+            "huí",
+            "cóng",
+            "zhī",
+            "",
+            "dào",
+            "zǔ",
+            "qiě",
+            "cháng",
+            ""
+          ]
+        },
+        {
+          "t": "溯游從之，宛在水中央。",
+          "s": "溯游从之，宛在水中央。",
+          "pinyin": [
+            "sù",
+            "yóu",
+            "cóng",
+            "zhī",
+            "",
+            "wǎn",
+            "zài",
+            "shuǐ",
+            "zhōng",
+            "yāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "芦苇一片青苍，白露结霜。我说的那个人在水的另一边。逆流找去，路险而长。顺流找去，仿佛就在水中央。",
+        "t": "蘆葦一片青蒼，白露結霜。我說的那個人在水的另一邊。逆流找去，路險而長。順流找去，彷彿就在水中央。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蒹葭",
+            "t": "蒹葭"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jiān jiā",
+          "meaning": {
+            "s": "芦苇",
+            "t": "蘆葦"
+          }
+        },
+        {
+          "word": {
+            "s": "溯洄",
+            "t": "溯洄"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "sù huí",
+          "meaning": {
+            "s": "逆流而上",
+            "t": "逆流而上"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "分辨逆流与顺流两个方向，突出两路相求。",
+          "t": "分辨逆流與順流兩個方向，突出兩路相求。"
+        },
+        "maoZhuan": {
+          "t": "順流而渉曰遡游順禮求濟道來迎之",
+          "s": "顺流而渉曰溯游顺礼求济道来迎之"
+        },
+        "zhengJian": {
+          "t": "宛坐見貌以敬順求之則近耳易得見也",
+          "s": "宛坐见貌以敬顺求之则近耳易得见也"
+        },
+        "zhuXi": {
+          "t": "賦也蒹似萑而細高數尺",
+          "s": "赋也蒹似萑而细高数尺"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·首章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "蒹葭（jiān jiā），芦苇。溯洄（sù huí），逆流而上。",
+        "t": "蒹葭（jiān jiā），蘆葦。溯洄（sù huí），逆流而上。"
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蒹葭萋萋，白露未晞。",
+          "s": "蒹葭萋萋，白露未晞。",
+          "pinyin": [
+            "jiān",
+            "jiā",
+            "qī",
+            "qī",
+            "",
+            "bái",
+            "lù",
+            "wèi",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "所謂伊人，在水之湄。",
+          "s": "所谓伊人，在水之湄。",
+          "pinyin": [
+            "suǒ",
+            "wèi",
+            "yī",
+            "rén",
+            "",
+            "zài",
+            "shuǐ",
+            "zhī",
+            "méi",
+            ""
+          ]
+        },
+        {
+          "t": "溯洄從之，道阻且躋。",
+          "s": "溯洄从之，道阻且跻。",
+          "pinyin": [
+            "sù",
+            "huí",
+            "cóng",
+            "zhī",
+            "",
+            "dào",
+            "zǔ",
+            "qiě",
+            "jī",
+            ""
+          ]
+        },
+        {
+          "t": "溯游從之，宛在水中坻。",
+          "s": "溯游从之，宛在水中坻。",
+          "pinyin": [
+            "sù",
+            "yóu",
+            "cóng",
+            "zhī",
+            "",
+            "wǎn",
+            "zài",
+            "shuǐ",
+            "zhōng",
+            "chí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "芦苇繁密，露水还没干。那人在水边。逆流的路险而高，顺流去找，仿佛就在水中高地。",
+        "t": "蘆葦繁密，露水還沒幹。那人在水邊。逆流的路險而高，順流去找，彷彿就在水中高地。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "晞",
+            "t": "晞"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "干",
+            "t": "幹"
+          }
+        },
+        {
+          "word": {
+            "s": "湄",
+            "t": "湄"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "méi",
+          "meaning": {
+            "s": "岸边",
+            "t": "岸邊"
+          }
+        },
+        {
+          "word": {
+            "s": "跻",
+            "t": "躋"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jī",
+          "meaning": {
+            "s": "升高",
+            "t": "升高"
+          }
+        },
+        {
+          "word": {
+            "s": "坻",
+            "t": "坻"
+          },
+          "lineIndex": 3,
+          "start": 9,
+          "length": 1,
+          "pinyin": "chí",
+          "meaning": {
+            "s": "小洲",
+            "t": "小洲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "以高起的地势说明跻，以水中高地说明坻。",
+          "t": "以高起的地勢說明躋，以水中高地說明坻。"
+        },
+        "maoZhuan": {
+          "t": "坻小渚也",
+          "s": "坻小渚也"
+        },
+        "zhengJian": {
+          "t": "升者言其難至如升阪",
+          "s": "升者言其难至如升阪"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·二章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "晞（xī），干。湄（méi），岸边。跻（jī），升高。坻（chí），小洲。",
+        "t": "晞（xī），幹。湄（méi），岸邊。躋（jī），升高。坻（chí），小洲。"
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "蒹葭采采，白露未已。",
+          "s": "蒹葭采采，白露未已。",
+          "pinyin": [
+            "jiān",
+            "jiā",
+            "cǎi",
+            "cǎi",
+            "",
+            "bái",
+            "lù",
+            "wèi",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "所謂伊人，在水之涘。",
+          "s": "所谓伊人，在水之涘。",
+          "pinyin": [
+            "suǒ",
+            "wèi",
+            "yī",
+            "rén",
+            "",
+            "zài",
+            "shuǐ",
+            "zhī",
+            "sì",
+            ""
+          ]
+        },
+        {
+          "t": "溯洄從之，道阻且右。",
+          "s": "溯洄从之，道阻且右。",
+          "pinyin": [
+            "sù",
+            "huí",
+            "cóng",
+            "zhī",
+            "",
+            "dào",
+            "zǔ",
+            "qiě",
+            "yòu",
+            ""
+          ]
+        },
+        {
+          "t": "溯游從之，宛在水中沚。",
+          "s": "溯游从之，宛在水中沚。",
+          "pinyin": [
+            "sù",
+            "yóu",
+            "cóng",
+            "zhī",
+            "",
+            "wǎn",
+            "zài",
+            "shuǐ",
+            "zhōng",
+            "zhǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "芦苇茂盛，露水还未消尽。那人在水岸。逆流的路险而迂回，顺流去找，仿佛就在水中小洲。",
+        "t": "蘆葦茂盛，露水還未消盡。那人在水岸。逆流的路險而迂迴，順流去找，彷彿就在水中小洲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "涘",
+            "t": "涘"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "sì",
+          "meaning": {
+            "s": "水边",
+            "t": "水邊"
+          }
+        },
+        {
+          "word": {
+            "s": "右",
+            "t": "右"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yòu",
+          "meaning": {
+            "s": "迂曲",
+            "t": "迂曲"
+          }
+        },
+        {
+          "word": {
+            "s": "沚",
+            "t": "沚"
+          },
+          "lineIndex": 3,
+          "start": 9,
+          "length": 1,
+          "pinyin": "zhǐ",
+          "meaning": {
+            "s": "水中小块陆地",
+            "t": "水中小塊陸地"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "涘指水涯，沚指小洲，分别点出岸边与水中的位置。",
+          "t": "涘指水涯，沚指小洲，分別點出岸邊與水中的位置。"
+        },
+        "maoZhuan": {
+          "t": "小渚曰沚",
+          "s": "小渚曰沚"
+        },
+        "zhengJian": {
+          "t": "右者言其迂廻也",
+          "s": "右者言其迂廻也"
+        },
+        "zhuXi": {
+          "t": "賦也采采",
+          "s": "赋也采采"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·末章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "涘（sì），水边。右，迂曲。沚（zhǐ），水中小块陆地。",
+        "t": "涘（sì），水邊。右，迂曲。沚（zhǐ），水中小塊陸地。"
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jianjia"
+  ]
+}

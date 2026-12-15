@@ -1,0 +1,230 @@
+{
+  "id": "083",
+  "num": 83,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "有女同车",
+    "t": "有女同車"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "有女同車",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9C%89%E5%A5%B3%E5%90%8C%E8%BB%8A"
+  },
+  "background": {
+    "s": "郑风写同行佳人的容貌、佩玉和美名。传统对事件和褒贬有不同解释。",
+    "t": "鄭風寫同行佳人的容貌、佩玉和美名。傳統對事件和褒貶有不同解釋。"
+  },
+  "appreciation": {
+    "s": "花的颜色先入目，佩玉的鸣响续之，末句才明言德音。欢悦不止是赞美颜色。",
+    "t": "花的顏色先入目，佩玉的鳴響續之，末句才明言德音。歡悅不止是讚美顏色。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "有女同車刺忽也鄭人刺忽之不昏于齊大子忽",
+      "s": "有女同车刺忽也郑人刺忽之不昏于齐大子忽"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有女同車，顏如舜華，將翱將翔，佩玉瓊琚，彼美孟姜，洵美且都。",
+          "s": "有女同车，颜如舜华，将翱将翔，佩玉琼琚，彼美孟姜，洵美且都。",
+          "pinyin": [
+            "yǒu",
+            "nǚ",
+            "tóng",
+            "chē",
+            "",
+            "yán",
+            "rú",
+            "shùn",
+            "huá",
+            "",
+            "jiāng",
+            "áo",
+            "jiāng",
+            "xiáng",
+            "",
+            "pèi",
+            "yù",
+            "qióng",
+            "jū",
+            "",
+            "bǐ",
+            "měi",
+            "mèng",
+            "jiāng",
+            "",
+            "xún",
+            "měi",
+            "qiě",
+            "dōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有位姑娘同乘车，脸如木槿花。举止轻盈，佩着琼琚美玉。美丽的孟姜，确实好看又娴雅。",
+        "t": "有位姑娘同乘車，臉如木槿花。舉止輕盈，佩着瓊琚美玉。美麗的孟姜，確實好看又嫺雅。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "舜华",
+            "t": "舜華"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "shùn huá",
+          "meaning": {
+            "s": "木槿花。",
+            "t": "木槿花。"
+          }
+        },
+        {
+          "word": {
+            "s": "都",
+            "t": "都"
+          },
+          "lineIndex": 0,
+          "start": 28,
+          "length": 1,
+          "pinyin": "dōu",
+          "meaning": {
+            "s": "娴雅美好。",
+            "t": "嫺雅美好。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "親迎同車也舜木槿也",
+          "s": "亲迎同车也舜木槿也"
+        },
+        "zhengJian": {
+          "t": "鄭人刺忽不娶齊女親迎與之同車故稱同車之禮齊女之羙將翺將翔",
+          "s": "郑人刺忽不娶齐女亲迎与之同车故称同车之礼齐女之羙将翺将翔"
+        },
+        "zhuXi": {
+          "t": "賦也舜木槿也樹如李其華朝生暮落孟字姜姓洵信都閑雅也○此疑亦淫奔之",
+          "s": "赋也舜木槿也树如李其华朝生暮落孟字姜姓洵信都闲雅也○此疑亦淫奔之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有女同行，顏如舜英，將翱將翔，佩玉將將，彼美孟姜，德音不忘。",
+          "s": "有女同行，颜如舜英，将翱将翔，佩玉将将，彼美孟姜，德音不忘。",
+          "pinyin": [
+            "yǒu",
+            "nǚ",
+            "tóng",
+            "háng",
+            "",
+            "yán",
+            "rú",
+            "shùn",
+            "yīng",
+            "",
+            "jiāng",
+            "áo",
+            "jiāng",
+            "xiáng",
+            "",
+            "pèi",
+            "yù",
+            "qiāng",
+            "qiāng",
+            "",
+            "bǐ",
+            "měi",
+            "mèng",
+            "jiāng",
+            "",
+            "dé",
+            "yīn",
+            "bú",
+            "wàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有位姑娘同我走，容颜如木槿花。行动轻快，玉佩叮当。美丽的孟姜，她的好名声叫人不忘。",
+        "t": "有位姑娘同我走，容顏如木槿花。行動輕快，玉佩叮噹。美麗的孟姜，她的好名聲叫人不忘。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将将",
+            "t": "將將"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "qiāng qiāng",
+          "meaning": {
+            "s": "佩玉相碰的声音。",
+            "t": "佩玉相碰的聲音。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "行行道也英猶華也",
+          "s": "行行道也英犹华也"
+        },
+        "zhengJian": {
+          "t": "女始乘車壻御輪三周御者代壻將翺將翔",
+          "s": "女始乘车壻御轮三周御者代壻将翺将翔"
+        },
+        "zhuXi": {
+          "t": "賦也英猶華也將將聲也",
+          "s": "赋也英犹华也将将声也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

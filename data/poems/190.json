@@ -1,0 +1,510 @@
+{
+  "id": "190",
+  "num": 190,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "无羊",
+    "t": "無羊"
+  },
+  "themes": [
+    "农事"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "無羊",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%84%A1%E7%BE%8A"
+  },
+  "background": {
+    "s": "写牛羊众多、牧人有序放牧，最后以梦祝丰年。",
+    "t": "寫牛羊衆多、牧人有序放牧，最後以夢祝豐年。"
+  },
+  "appreciation": {
+    "s": "前半细写角耳、雨具和驱赶动作，末章改用鱼和旗的梦兆，转入丰收与人口繁盛的祝愿。",
+    "t": "前半細寫角耳、雨具和驅趕動作，末章改用魚和旗的夢兆，轉入豐收與人口繁盛的祝願。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "無羊宣王考牧也",
+      "s": "无羊宣王考牧也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "誰謂爾無羊？",
+          "s": "谁谓尔无羊？",
+          "pinyin": [
+            "shuí",
+            "wèi",
+            "ěr",
+            "wú",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "三百維羣。",
+          "s": "三百维群。",
+          "pinyin": [
+            "sān",
+            "bǎi",
+            "wéi",
+            "qún",
+            ""
+          ]
+        },
+        {
+          "t": "誰謂爾無牛？",
+          "s": "谁谓尔无牛？",
+          "pinyin": [
+            "shuí",
+            "wèi",
+            "ěr",
+            "wú",
+            "niú",
+            ""
+          ]
+        },
+        {
+          "t": "九十其犉。",
+          "s": "九十其犉。",
+          "pinyin": [
+            "jiǔ",
+            "shí",
+            "qí",
+            "chún",
+            ""
+          ]
+        },
+        {
+          "t": "爾羊來思，其角濈濈，爾牛來思，其耳濕濕。",
+          "s": "尔羊来思，其角濈濈，尔牛来思，其耳湿湿。",
+          "pinyin": [
+            "ěr",
+            "yáng",
+            "lái",
+            "sī",
+            "",
+            "qí",
+            "jiǎo",
+            "jí",
+            "jí",
+            "",
+            "ěr",
+            "niú",
+            "lái",
+            "sī",
+            "",
+            "qí",
+            "ěr",
+            "shī",
+            "shī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁说没有羊？已有三百成群。谁说没有牛？黄牛黑唇的也有九十。羊群角密，牛群双耳翕动而来。",
+        "t": "誰說沒有羊？已有三百成羣。誰說沒有牛？黃牛黑脣的也有九十。羊羣角密，牛羣雙耳翕動而來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "犉",
+            "t": "犉"
+          },
+          "lineIndex": 3,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chún",
+          "meaning": {
+            "s": "黄毛黑唇的牛",
+            "t": "黃毛黑脣的牛"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "黄牛黒脣曰犉",
+          "s": "黄牛黒唇曰犉"
+        },
+        "zhengJian": {
+          "t": "爾女也女宣王也宣王復古之牧法汲汲於其數故歌此詩以觧之也誰謂女無羊今乃三百頭為一羣誰謂女無牛今乃犉者九十頭言其多矣足如古也",
+          "s": "尔女也女宣王也宣王复古之牧法汲汲于其数故歌此诗以觧之也谁谓女无羊今乃三百头为一群谁谓女无牛今乃犉者九十头言其多矣足如古也"
+        },
+        "zhuXi": {
+          "t": "賦也黄牛黑唇曰犉羊以三百",
+          "s": "赋也黄牛黑唇曰犉羊以三百"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "或降於阿，或飲於池。",
+          "s": "或降于阿，或饮于池。",
+          "pinyin": [
+            "huò",
+            "jiàng",
+            "yú",
+            "ā",
+            "",
+            "huò",
+            "yǐn",
+            "yú",
+            "chí",
+            ""
+          ]
+        },
+        {
+          "t": "或寢或訛，爾牧來思。",
+          "s": "或寝或讹，尔牧来思。",
+          "pinyin": [
+            "huò",
+            "qǐn",
+            "huò",
+            "é",
+            "",
+            "ěr",
+            "mù",
+            "lái",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "何蓑何笠，或負其餱。",
+          "s": "何蓑何笠，或负其糇。",
+          "pinyin": [
+            "hé",
+            "suō",
+            "hé",
+            "lì",
+            "",
+            "huò",
+            "fù",
+            "qí",
+            "hóu",
+            ""
+          ]
+        },
+        {
+          "t": "三十維物，爾牲則具。",
+          "s": "三十维物，尔牲则具。",
+          "pinyin": [
+            "sān",
+            "shí",
+            "wéi",
+            "wù",
+            "",
+            "ěr",
+            "shēng",
+            "zé",
+            "jù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有的牲口下坡，有的池边饮水，有的卧下有的走动。牧人披蓑戴笠，背着干粮，祭用的各色牲畜齐备。",
+        "t": "有的牲口下坡，有的池邊飲水，有的臥下有的走動。牧人披蓑戴笠，揹着乾糧，祭用的各色牲畜齊備。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "糇",
+            "t": "餱"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "hóu",
+          "meaning": {
+            "s": "干粮",
+            "t": "乾糧"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "言此者美其無所驚畏也",
+          "s": "言此者美其无所惊畏也"
+        },
+        "maoZhuan": {
+          "t": "何揭也蓑所以備雨笠所以禦暑",
+          "s": "何揭也蓑所以备雨笠所以御暑"
+        },
+        "zhuXi": {
+          "t": "賦也訛動何揭也蓑笠所以備雨",
+          "s": "赋也讹动何揭也蓑笠所以备雨"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "爾牧來思，以薪以蒸。",
+          "s": "尔牧来思，以薪以蒸。",
+          "pinyin": [
+            "ěr",
+            "mù",
+            "lái",
+            "sī",
+            "",
+            "yǐ",
+            "xīn",
+            "yǐ",
+            "zhēng",
+            ""
+          ]
+        },
+        {
+          "t": "以雌以雄，爾羊來思。",
+          "s": "以雌以雄，尔羊来思。",
+          "pinyin": [
+            "yǐ",
+            "cí",
+            "yǐ",
+            "xióng",
+            "",
+            "ěr",
+            "yáng",
+            "lái",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "矜矜兢兢，不騫不崩。",
+          "s": "矜矜兢兢，不骞不崩。",
+          "pinyin": [
+            "jīn",
+            "jīn",
+            "jīng",
+            "jīng",
+            "",
+            "bù",
+            "qiān",
+            "bù",
+            "bēng",
+            ""
+          ]
+        },
+        {
+          "t": "麾之以肱，畢來既升。",
+          "s": "麾之以肱，毕来既升。",
+          "pinyin": [
+            "huī",
+            "zhī",
+            "yǐ",
+            "gōng",
+            "",
+            "bì",
+            "lái",
+            "jì",
+            "shēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "牧人回来带来粗细柴禾和雌雄猎物。羊群谨慎成行，没有走散损失，只把手一挥便一起进来。",
+        "t": "牧人回來帶來粗細柴禾和雌雄獵物。羊羣謹慎成行，沒有走散損失，只把手一揮便一起進來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "肱",
+            "t": "肱"
+          },
+          "lineIndex": 3,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gōng",
+          "meaning": {
+            "s": "上臂",
+            "t": "上臂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "此言牧人有餘力則取薪蒸搏禽獸以來歸也麤曰薪細曰蒸",
+          "s": "此言牧人有余力则取薪蒸搏禽兽以来归也麤曰薪细曰蒸"
+        },
+        "maoZhuan": {
+          "t": "矜矜兢兢以言堅彊也騫虧也崩羣疾也",
+          "s": "矜矜兢兢以言坚彊也骞亏也崩群疾也"
+        },
+        "zhuXi": {
+          "t": "賦也麤曰薪細曰蒸雌雄禽獸也矜",
+          "s": "赋也麤曰薪细曰蒸雌雄禽兽也矜"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "牧人乃夢，衆維魚矣。",
+          "s": "牧人乃梦，众维鱼矣。",
+          "pinyin": [
+            "mù",
+            "rén",
+            "nǎi",
+            "mèng",
+            "",
+            "zhòng",
+            "wéi",
+            "yú",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "旐維旟矣，大人占之。",
+          "s": "旐维旟矣，大人占之。",
+          "pinyin": [
+            "zhào",
+            "wéi",
+            "yú",
+            "yǐ",
+            "",
+            "dà",
+            "rén",
+            "zhàn",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "衆維魚矣，實維豐年。",
+          "s": "众维鱼矣，实维丰年。",
+          "pinyin": [
+            "zhòng",
+            "wéi",
+            "yú",
+            "yǐ",
+            "",
+            "shí",
+            "wéi",
+            "fēng",
+            "nián",
+            ""
+          ]
+        },
+        {
+          "t": "旐維旟矣，室家溱溱。",
+          "s": "旐维旟矣，室家溱溱。",
+          "pinyin": [
+            "zhào",
+            "wéi",
+            "yú",
+            "yǐ",
+            "",
+            "shì",
+            "jiā",
+            "zhēn",
+            "zhēn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "牧人梦见许多鱼，又梦见龟蛇旗变成鸟旗。占梦者说，鱼预兆丰年，换旗预兆家族人口繁盛。",
+        "t": "牧人夢見許多魚，又夢見龜蛇旗變成鳥旗。占夢者說，魚預兆豐年，換旗預兆家族人口繁盛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "旐",
+            "t": "旐"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "zhào",
+          "meaning": {
+            "s": "画龟蛇的旗",
+            "t": "畫龜蛇的旗"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "牧人乃夣見人衆相與捕魚又夣見旐與旟占夣之官得而獻之於宣王將以占國事也",
+          "s": "牧人乃夣见人众相与捕鱼又夣见旐与旟占夣之官得而献之于宣王将以占国事也"
+        },
+        "maoZhuan": {
+          "t": "隂陽和則魚衆多矣",
+          "s": "隂阳和则鱼众多矣"
+        },
+        "zhuXi": {
+          "t": "賦也占夢之説未詳溱溱衆也或曰衆謂人也旐郊野所建統人少旟州",
+          "s": "赋也占梦之说未详溱溱众也或曰众谓人也旐郊野所建统人少旟州"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "yang"
+  ]
+}

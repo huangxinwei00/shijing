@@ -1,0 +1,338 @@
+{
+  "id": "188",
+  "num": 188,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "我行其野",
+    "t": "我行其野"
+  },
+  "themes": [
+    "思乡"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "我行其野",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%88%91%E8%A1%8C%E5%85%B6%E9%87%8E"
+  },
+  "background": {
+    "s": "说话者因婚姻关系投奔对方，却被拒绝收留。",
+    "t": "說話者因婚姻關係投奔對方，卻被拒絕收留。"
+  },
+  "appreciation": {
+    "s": "三章都从行在郊野写起，植物换了，投奔与回返的方向也被说清，最后点出另寻新偶。",
+    "t": "三章都從行在郊野寫起，植物換了，投奔與回返的方向也被說清，最後點出另尋新偶。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "我行其野刺宣王也",
+      "s": "我行其野刺宣王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "我行其野，蔽芾其樗。",
+          "s": "我行其野，蔽芾其樗。",
+          "pinyin": [
+            "wǒ",
+            "xíng",
+            "qí",
+            "yě",
+            "",
+            "bì",
+            "fèi",
+            "qí",
+            "chū",
+            ""
+          ]
+        },
+        {
+          "t": "昏姻之故，言就爾居。",
+          "s": "昏姻之故，言就尔居。",
+          "pinyin": [
+            "hūn",
+            "yīn",
+            "zhī",
+            "gù",
+            "",
+            "yán",
+            "jiù",
+            "ěr",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "爾不我畜，復我邦家。",
+          "s": "尔不我畜，复我邦家。",
+          "pinyin": [
+            "ěr",
+            "bù",
+            "wǒ",
+            "chù",
+            "",
+            "fù",
+            "wǒ",
+            "bāng",
+            "jiā",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "走在野地，矮小的臭椿在眼前。因婚亲来你家，你不收留，我只能回乡。",
+        "t": "走在野地，矮小的臭椿在眼前。因婚親來你家，你不收留，我只能回鄉。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "樗",
+            "t": "樗"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chū",
+          "meaning": {
+            "s": "臭椿",
+            "t": "臭椿"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "樗惡木也",
+          "s": "樗恶木也"
+        },
+        "zhengJian": {
+          "t": "樗之蔽芾始生謂仲春之時嫁娶之月婦之父壻之父相謂昏姻言我也我乃以此二父之命故我就女居我豈其無禮來乎責之也",
+          "s": "樗之蔽芾始生谓仲春之时嫁娶之月妇之父壻之父相谓昏姻言我也我乃以此二父之命故我就女居我岂其无礼来乎责之也"
+        },
+        "zhuXi": {
+          "t": "賦也樗惡木也壻之父婦之父相謂曰昏姻畜養也○民適異國依其",
+          "s": "赋也樗恶木也壻之父妇之父相谓曰昏姻畜养也○民适异国依其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "我行其野，言采其蓫。",
+          "s": "我行其野，言采其蓫。",
+          "pinyin": [
+            "wǒ",
+            "xíng",
+            "qí",
+            "yě",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "zhú",
+            ""
+          ]
+        },
+        {
+          "t": "昏姻之故，言就爾宿。",
+          "s": "昏姻之故，言就尔宿。",
+          "pinyin": [
+            "hūn",
+            "yīn",
+            "zhī",
+            "gù",
+            "",
+            "yán",
+            "jiù",
+            "ěr",
+            "sù",
+            ""
+          ]
+        },
+        {
+          "t": "爾不我畜，言歸斯復。",
+          "s": "尔不我畜，言归斯复。",
+          "pinyin": [
+            "ěr",
+            "bù",
+            "wǒ",
+            "chù",
+            "",
+            "yán",
+            "guī",
+            "sī",
+            "fù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "走在野地采蓫。因婚亲来你家借住，你不养我，我便回去。",
+        "t": "走在野地採蓫。因婚親來你家借住，你不養我，我便回去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "畜",
+            "t": "畜"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chù",
+          "meaning": {
+            "s": "收留养护",
+            "t": "收留養護"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蓫惡菜也",
+          "s": "蓫恶菜也"
+        },
+        "zhengJian": {
+          "t": "遂牛蘈也亦仲春時生可采也",
+          "s": "遂牛蘈也亦仲春时生可采也"
+        },
+        "zhuXi": {
+          "t": "賦也蓫牛蘈惡菜也今人謂之羊蹄菜",
+          "s": "赋也蓫牛蘈恶菜也今人谓之羊蹄菜"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "我行其野，言采其葍。",
+          "s": "我行其野，言采其葍。",
+          "pinyin": [
+            "wǒ",
+            "xíng",
+            "qí",
+            "yě",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "不思舊姻，求爾新特。",
+          "s": "不思旧姻，求尔新特。",
+          "pinyin": [
+            "bù",
+            "sī",
+            "jiù",
+            "yīn",
+            "",
+            "qiú",
+            "ěr",
+            "xīn",
+            "tè",
+            ""
+          ]
+        },
+        {
+          "t": "成不以富，亦祗以異。",
+          "s": "成不以富，亦祗以异。",
+          "pinyin": [
+            "chéng",
+            "bù",
+            "yǐ",
+            "fù",
+            "",
+            "yì",
+            "zhī",
+            "yǐ",
+            "yì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "走在野地采葍。你不顾旧婚亲，又找新的匹偶。也许并非求富，只图换个新人。",
+        "t": "走在野地採葍。你不顧舊婚親，又找新的匹偶。也許並非求富，只圖換個新人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "特",
+            "t": "特"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tè",
+          "meaning": {
+            "s": "匹配的对象",
+            "t": "匹配的對象"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "葍惡菜也新特外昏也",
+          "s": "葍恶菜也新特外昏也"
+        },
+        "zhengJian": {
+          "t": "葍䔰也亦仲春時生可采也壻之父曰姻我采葍之時以禮來嫁女女不思女老父之命而棄我而求女新外昏特來之女責之也不以禮嫁必無肻媵之",
+          "s": "葍䔰也亦仲春时生可采也壻之父曰姻我采葍之时以礼来嫁女女不思女老父之命而弃我而求女新外昏特来之女责之也不以礼嫁必无肻媵之"
+        },
+        "zhuXi": {
+          "t": "賦也葍䔰惡菜也特匹也○言爾之",
+          "s": "赋也葍䔰恶菜也特匹也○言尔之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

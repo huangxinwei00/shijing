@@ -1,0 +1,267 @@
+{
+  "id": "012",
+  "num": 12,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "鹊巢",
+    "t": "鵲巢"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鵲巢",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B5%B2%E5%B7%A2"
+  },
+  "background": {
+    "s": "写婚嫁的迎送车队。",
+    "t": "寫婚嫁的迎送車隊。"
+  },
+  "appreciation": {
+    "s": "从鸠入巢到满巢，车队从迎接、护送到成礼，铺陈一场婚礼。",
+    "t": "從鳩入巢到滿巢，車隊從迎接、護送到成禮，鋪陳一場婚禮。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鵲巢夫人之德也國君積行累功以致爵位夫人",
+      "s": "鹊巢夫人之德也国君积行累功以致爵位夫人"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "維鵲有巢，維鳩居之，之子于歸，百兩御之。",
+          "s": "维鹊有巢，维鸠居之，之子于归，百两御之。",
+          "pinyin": [
+            "wéi",
+            "què",
+            "yǒu",
+            "cháo",
+            "",
+            "wéi",
+            "jiū",
+            "jū",
+            "zhī",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "bǎi",
+            "liǎng",
+            "yù",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "喜鹊筑巢，鸠住进去。姑娘出嫁，上百辆车去迎。",
+        "t": "喜鵲築巢，鳩住進去。姑娘出嫁，上百輛車去迎。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "两",
+            "t": "兩"
+          },
+          "lineIndex": 0,
+          "start": 16,
+          "length": 1,
+          "pinyin": "liǎng",
+          "meaning": {
+            "s": "车辆的量词",
+            "t": "車輛的量詞"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也鳩鳲鳩秸鞠也鳲鳩不自為巢居鵲之成巢",
+          "s": "兴也鸠鸤鸠秸鞠也鸤鸠不自为巢居鹊之成巢"
+        },
+        "zhengJian": {
+          "t": "鵲之作巢冬至架之至春乃成猶國君積行累功故以興焉興者鳲鳩因鵲成巢而居有之而有均壹之徳猶國君夫人來嫁居君子之室其德亦然也室燕寢也",
+          "s": "鹊之作巢冬至架之至春乃成犹国君积行累功故以兴焉兴者鸤鸠因鹊成巢而居有之而有均壹之徳犹国君夫人来嫁居君子之室其德亦然也室燕寝也"
+        },
+        "zhuXi": {
+          "t": "興也鵲鳩皆鳥名鵲善為巢其巢最為完固鳩性拙不能為巢或有居鵲之成巢者之子指夫",
+          "s": "兴也鹊鸠皆鸟名鹊善为巢其巢最为完固鸠性拙不能为巢或有居鹊之成巢者之子指夫"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "維鵲有巢，維鳩方之，之子于歸，百兩將之。",
+          "s": "维鹊有巢，维鸠方之，之子于归，百两将之。",
+          "pinyin": [
+            "wéi",
+            "què",
+            "yǒu",
+            "cháo",
+            "",
+            "wéi",
+            "jiū",
+            "fāng",
+            "zhī",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "bǎi",
+            "liǎng",
+            "jiāng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "喜鹊筑巢，鸠来占住。姑娘出嫁，上百辆车相送。",
+        "t": "喜鵲築巢，鳩來佔住。姑娘出嫁，上百輛車相送。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将",
+            "t": "將"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "jiāng",
+          "meaning": {
+            "s": "送行",
+            "t": "送行"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "方有之也",
+          "s": "方有之也"
+        },
+        "zhuXi": {
+          "t": "興也方有之也將送也",
+          "s": "兴也方有之也将送也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "維鵲有巢，維鳩盈之，之子于歸，百兩成之。",
+          "s": "维鹊有巢，维鸠盈之，之子于归，百两成之。",
+          "pinyin": [
+            "wéi",
+            "què",
+            "yǒu",
+            "cháo",
+            "",
+            "wéi",
+            "jiū",
+            "yíng",
+            "zhī",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "bǎi",
+            "liǎng",
+            "chéng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "喜鹊筑巢，鸠占满了巢。姑娘出嫁，上百辆车助成婚礼。",
+        "t": "喜鵲築巢，鳩佔滿了巢。姑娘出嫁，上百輛車助成婚禮。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "盈",
+            "t": "盈"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yíng",
+          "meaning": {
+            "s": "满",
+            "t": "滿"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "滿者言衆媵姪娣之多",
+          "s": "满者言众媵姪娣之多"
+        },
+        "maoZhuan": {
+          "t": "能成百兩之禮也",
+          "s": "能成百两之礼也"
+        },
+        "zhuXi": {
+          "t": "興也盈滿也謂衆媵姪娣之多成成其禮也",
+          "s": "兴也盈满也谓众媵姪娣之多成成其礼也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "que"
+  ]
+}

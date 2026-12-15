@@ -1,0 +1,492 @@
+{
+  "id": "249",
+  "num": 249,
+  "category": "大雅",
+  "section": "生民之什",
+  "title": {
+    "s": "假乐",
+    "t": "假樂"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "假樂",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%81%87%E6%A8%82"
+  },
+  "background": {
+    "s": "《大雅》赞颂君王令德、礼仪和政事勤勉。",
+    "t": "《大雅》讚頌君王令德、禮儀和政事勤勉。"
+  },
+  "appreciation": {
+    "s": "祝颂并非止于求福，末章把君王勤政收在人们何处安息上。",
+    "t": "祝頌並非止於求福，末章把君王勤政收在人們何處安息上。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "假樂嘉成王也",
+      "s": "假乐嘉成王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "假樂君子，顯顯令德。",
+          "s": "假乐君子，显显令德。",
+          "pinyin": [
+            "jiǎ",
+            "lè",
+            "jūn",
+            "zǐ",
+            "",
+            "xiǎn",
+            "xiǎn",
+            "lìng",
+            "dé",
+            ""
+          ]
+        },
+        {
+          "t": "宜民宜人，受祿於天。",
+          "s": "宜民宜人，受禄于天。",
+          "pinyin": [
+            "yí",
+            "mín",
+            "yí",
+            "rén",
+            "",
+            "shòu",
+            "lù",
+            "yú",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "保右命之，自天申之。",
+          "s": "保右命之，自天申之。",
+          "pinyin": [
+            "bǎo",
+            "yòu",
+            "mìng",
+            "zhī",
+            "",
+            "zì",
+            "tiān",
+            "shēn",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "嘉美和乐的君子具备昭显美德，使民得宜、人各得所。上天赐福，保佑他并申命。",
+        "t": "嘉美和樂的君子具備昭顯美德，使民得宜、人各得所。上天賜福，保佑他並申命。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "假乐",
+            "t": "假樂"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jiǎ lè",
+          "meaning": {
+            "s": "嘉美而有乐。",
+            "t": "嘉美而有樂。"
+          }
+        },
+        {
+          "word": {
+            "s": "右",
+            "t": "右"
+          },
+          "lineIndex": 2,
+          "start": 1,
+          "length": 1,
+          "pinyin": "yòu",
+          "meaning": {
+            "s": "佑助。",
+            "t": "佑助。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "假嘉也宜民宜人宜安民宜官人也",
+          "s": "假嘉也宜民宜人宜安民宜官人也"
+        },
+        "zhengJian": {
+          "t": "顯光也天嘉樂成王有光光之善徳安民官人皆得其宜以受福禄於天",
+          "s": "显光也天嘉乐成王有光光之善徳安民官人皆得其宜以受福禄于天"
+        },
+        "zhuXi": {
+          "t": "賦也嘉美也君子指王也民庶民也人在位者",
+          "s": "赋也嘉美也君子指王也民庶民也人在位者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "干祿百福，子孫千億。",
+          "s": "干禄百福，子孙千亿。",
+          "pinyin": [
+            "gān",
+            "lù",
+            "bǎi",
+            "fú",
+            "",
+            "zǐ",
+            "sūn",
+            "qiān",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "穆穆皇皇，宜君宜王。",
+          "s": "穆穆皇皇，宜君宜王。",
+          "pinyin": [
+            "mù",
+            "mù",
+            "huáng",
+            "huáng",
+            "",
+            "yí",
+            "jūn",
+            "yí",
+            "wáng",
+            ""
+          ]
+        },
+        {
+          "t": "不愆不忘，率由舊章。",
+          "s": "不愆不忘，率由旧章。",
+          "pinyin": [
+            "bù",
+            "qiān",
+            "bú",
+            "wàng",
+            "",
+            "shuài",
+            "yóu",
+            "jiù",
+            "zhāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "求得百福，子孙繁多。仪容庄严显盛，宜君宜王。没有过失、不忘旧典，遵循已有的法度。",
+        "t": "求得百福，子孫繁多。儀容莊嚴顯盛，宜君宜王。沒有過失、不忘舊典，遵循已有的法度。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "干",
+            "t": "干"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "gān",
+          "meaning": {
+            "s": "求。",
+            "t": "求。"
+          }
+        },
+        {
+          "word": {
+            "s": "旧章",
+            "t": "舊章"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiù zhāng",
+          "meaning": {
+            "s": "历来奉行的典章。",
+            "t": "歷來奉行的典章。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "宜君王天下也",
+          "s": "宜君王天下也"
+        },
+        "zhengJian": {
+          "t": "干求也十萬曰億天子穆穆諸侯皇皇成王行顯顯之令徳求禄得百福其子孫亦勤行而求之得禄千億故或為諸侯或為天子言皆相勗以道",
+          "s": "干求也十万曰亿天子穆穆诸侯皇皇成王行显显之令徳求禄得百福其子孙亦勤行而求之得禄千亿故或为诸侯或为天子言皆相勗以道"
+        },
+        "zhuXi": {
+          "t": "賦也穆穆敬也皇皇美也君諸侯也",
+          "s": "赋也穆穆敬也皇皇美也君诸侯也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "威儀抑抑，德音秩秩。",
+          "s": "威仪抑抑，德音秩秩。",
+          "pinyin": [
+            "wēi",
+            "yí",
+            "yì",
+            "yì",
+            "",
+            "dé",
+            "yīn",
+            "zhì",
+            "zhì",
+            ""
+          ]
+        },
+        {
+          "t": "無怨無惡，率由羣匹。",
+          "s": "无怨无恶，率由群匹。",
+          "pinyin": [
+            "wú",
+            "yuàn",
+            "wú",
+            "è",
+            "",
+            "lǜ",
+            "yóu",
+            "qún",
+            "pǐ",
+            ""
+          ]
+        },
+        {
+          "t": "受福無疆，四方之綱。",
+          "s": "受福无疆，四方之纲。",
+          "pinyin": [
+            "shòu",
+            "fú",
+            "wú",
+            "jiāng",
+            "",
+            "sì",
+            "fāng",
+            "zhī",
+            "gāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "举止有度，美名有序。不怨不恶，与众多同列相和，获得无尽之福，为四方纲领。",
+        "t": "舉止有度，美名有序。不怨不惡，與衆多同列相和，獲得無盡之福，爲四方綱領。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "秩秩",
+            "t": "秩秩"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhì zhì",
+          "meaning": {
+            "s": "有条理貌。",
+            "t": "有條理貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "群匹",
+            "t": "羣匹"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qún pǐ",
+          "meaning": {
+            "s": "众多同列。",
+            "t": "衆多同列。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "抑抑美也秩秩有常也",
+          "s": "抑抑美也秩秩有常也"
+        },
+        "zhengJian": {
+          "t": "抑抑密也秩秩清也成王立朝之威儀緻密無所失教令又清明天下皆樂仰之無有怨惡循用羣臣之賢者其行能匹耦己之心",
+          "s": "抑抑密也秩秩清也成王立朝之威仪致密无所失教令又清明天下皆乐仰之无有怨恶循用群臣之贤者其行能匹耦己之心"
+        },
+        "zhuXi": {
+          "t": "賦也抑抑密也秩秩有常也匹類也",
+          "s": "赋也抑抑密也秩秩有常也匹类也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "之綱之紀，燕及朋友。",
+          "s": "之纲之纪，燕及朋友。",
+          "pinyin": [
+            "zhī",
+            "gāng",
+            "zhī",
+            "jì",
+            "",
+            "yàn",
+            "jí",
+            "péng",
+            "yǒu",
+            ""
+          ]
+        },
+        {
+          "t": "百辟卿士，媚於天子。",
+          "s": "百辟卿士，媚于天子。",
+          "pinyin": [
+            "bǎi",
+            "pì",
+            "qīng",
+            "shì",
+            "",
+            "mèi",
+            "yú",
+            "tiān",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "不解於位，民之攸塈。",
+          "s": "不解于位，民之攸塈。",
+          "pinyin": [
+            "bù",
+            "jiě",
+            "yú",
+            "wèi",
+            "",
+            "mín",
+            "zhī",
+            "yōu",
+            "jì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "既为纲纪，恩泽及于朋友。诸侯卿士亲爱天子。君王在位不懈，百姓因此安息。",
+        "t": "既爲綱紀，恩澤及於朋友。諸侯卿士親愛天子。君王在位不懈，百姓因此安息。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "百辟",
+            "t": "百辟"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "bǎi pì",
+          "meaning": {
+            "s": "诸侯。",
+            "t": "諸侯。"
+          }
+        },
+        {
+          "word": {
+            "s": "塈",
+            "t": "塈"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jì",
+          "meaning": {
+            "s": "休息。",
+            "t": "休息。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "朋友羣臣也",
+          "s": "朋友群臣也"
+        },
+        "zhengJian": {
+          "t": "成王能為天下之綱紀謂立法度以理治之也其燕飲常與羣臣非徒樂族人而已",
+          "s": "成王能为天下之纲纪谓立法度以理治之也其燕饮常与群臣非徒乐族人而已"
+        },
+        "zhuXi": {
+          "t": "賦也燕安也",
+          "s": "赋也燕安也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

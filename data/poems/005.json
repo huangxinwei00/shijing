@@ -1,0 +1,251 @@
+{
+  "id": "005",
+  "num": 5,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "螽斯",
+    "t": "螽斯"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "螽斯",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%9E%BD%E6%96%AF"
+  },
+  "background": {
+    "s": "用群虫聚集表达多子的祝愿。",
+    "t": "用羣蟲聚集表達多子的祝願。"
+  },
+  "appreciation": {
+    "s": "虫群的形态和声音轮流出现，每章都从虫群转入祝愿。",
+    "t": "蟲羣的形態和聲音輪流出現，每章都從蟲羣轉入祝願。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "螽斯后妃子孫衆多也言若螽斯不妬忌則子孫",
+      "s": "螽斯后妃子孙众多也言若螽斯不妬忌则子孙"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "螽斯羽，詵詵兮，宜爾子孫，振振兮！",
+          "s": "螽斯羽，诜诜兮，宜尔子孙，振振兮！",
+          "pinyin": [
+            "zhōng",
+            "sī",
+            "yǔ",
+            "",
+            "shēn",
+            "shēn",
+            "xī",
+            "",
+            "yí",
+            "ěr",
+            "zǐ",
+            "sūn",
+            "",
+            "zhèn",
+            "zhèn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "螽斯振翅聚来，愿你的子孙众多兴盛。",
+        "t": "螽斯振翅聚來，願你的子孫衆多興盛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "诜诜",
+            "t": "詵詵"
+          },
+          "lineIndex": 0,
+          "start": 4,
+          "length": 2,
+          "pinyin": "shēn shēn",
+          "meaning": {
+            "s": "众多貌",
+            "t": "衆多貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "振振仁厚也",
+          "s": "振振仁厚也"
+        },
+        "zhengJian": {
+          "t": "后妃之徳寛容不嫉妬則宜女之子孫使其無不仁厚",
+          "s": "后妃之徳寛容不嫉妬则宜女之子孙使其无不仁厚"
+        },
+        "zhuXi": {
+          "t": "比也螽斯蝗屬長而青長",
+          "s": "比也螽斯蝗属长而青长"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "螽斯羽，薨薨兮，宜爾子孫，繩繩兮！",
+          "s": "螽斯羽，薨薨兮，宜尔子孙，绳绳兮！",
+          "pinyin": [
+            "zhōng",
+            "sī",
+            "yǔ",
+            "",
+            "hōng",
+            "hōng",
+            "xī",
+            "",
+            "yí",
+            "ěr",
+            "zǐ",
+            "sūn",
+            "",
+            "shéng",
+            "shéng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "螽斯振翅作响，愿你的子孙绵延。",
+        "t": "螽斯振翅作響，願你的子孫綿延。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "薨薨",
+            "t": "薨薨"
+          },
+          "lineIndex": 0,
+          "start": 4,
+          "length": 2,
+          "pinyin": "hōng hōng",
+          "meaning": {
+            "s": "众虫振翅声",
+            "t": "衆蟲振翅聲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "薨薨衆多也繩繩戒慎也",
+          "s": "薨薨众多也绳绳戒慎也"
+        },
+        "zhuXi": {
+          "t": "比也薨薨羣飛聲繩繩不絶貎",
+          "s": "比也薨薨群飞声绳绳不绝貎"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "螽斯羽，揖揖兮，宜爾子孫，蟄蟄兮！",
+          "s": "螽斯羽，揖揖兮，宜尔子孙，蛰蛰兮！",
+          "pinyin": [
+            "zhōng",
+            "sī",
+            "yǔ",
+            "",
+            "yī",
+            "yī",
+            "xī",
+            "",
+            "yí",
+            "ěr",
+            "zǐ",
+            "sūn",
+            "",
+            "zhé",
+            "zhé",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "螽斯群聚，愿你的子孙众多和集。",
+        "t": "螽斯羣聚，願你的子孫衆多和集。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蛰蛰",
+            "t": "蟄蟄"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 2,
+          "pinyin": "zhé zhé",
+          "meaning": {
+            "s": "聚集众多",
+            "t": "聚集衆多"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "揖揖㑹聚也蟄蟄和集也",
+          "s": "揖揖㑹聚也蛰蛰和集也"
+        },
+        "zhuXi": {
+          "t": "比也揖揖㑹聚也蟄蟄亦多意",
+          "s": "比也揖揖㑹聚也蛰蛰亦多意"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "zhongsi"
+  ]
+}

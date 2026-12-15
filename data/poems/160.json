@@ -1,0 +1,201 @@
+{
+  "id": "160",
+  "num": 160,
+  "category": "国风",
+  "section": "豳风",
+  "title": {
+    "s": "狼跋",
+    "t": "狼跋"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "狼跋",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%8B%BC%E8%B7%8B"
+  },
+  "background": {
+    "s": "《豳风》把老狼前后受绊与贵人从容行走、德声无损并置。",
+    "t": "《豳風》把老狼前後受絆與貴人從容行走、德聲無損並置。"
+  },
+  "appreciation": {
+    "s": "两章交换狼进退失措的次序，而后赞公孙的话依旧，形成处境与风度之间的反衬。",
+    "t": "兩章交換狼進退失措的次序，而後贊公孫的話依舊，形成處境與風度之間的反襯。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {},
+  "sourceNotes": {},
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "狼跋其胡，載疐其尾。",
+          "s": "狼跋其胡，载疐其尾。",
+          "pinyin": [
+            "láng",
+            "bá",
+            "qí",
+            "hú",
+            "",
+            "zǎi",
+            "dì",
+            "qí",
+            "wěi",
+            ""
+          ]
+        },
+        {
+          "t": "公孫碩膚，赤舄几几。",
+          "s": "公孙硕肤，赤舄几几。",
+          "pinyin": [
+            "gōng",
+            "sūn",
+            "shuò",
+            "fū",
+            "",
+            "chì",
+            "xì",
+            "jǐ",
+            "jǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "狼向前踩着颔下垂肉，又向后绊到尾巴。公孙身形丰硕，红色礼鞋的样子安舒端整。",
+        "t": "狼向前踩着頷下垂肉，又向後絆到尾巴。公孫身形豐碩，紅色禮鞋的樣子安舒端整。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "胡",
+            "t": "胡"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "hú",
+          "meaning": {
+            "s": "狼颔下垂肉。",
+            "t": "狼頷下垂肉。"
+          }
+        },
+        {
+          "word": {
+            "s": "赤舄",
+            "t": "赤舄"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "chì xì",
+          "meaning": {
+            "s": "红色礼鞋。",
+            "t": "紅色禮鞋。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也跋躐",
+          "s": "兴也跋躐"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "狼疐其尾，載跋其胡。",
+          "s": "狼疐其尾，载跋其胡。",
+          "pinyin": [
+            "láng",
+            "dì",
+            "qí",
+            "wěi",
+            "",
+            "zǎi",
+            "bá",
+            "qí",
+            "hú",
+            ""
+          ]
+        },
+        {
+          "t": "公孫碩膚，德音不瑕。",
+          "s": "公孙硕肤，德音不瑕。",
+          "pinyin": [
+            "gōng",
+            "sūn",
+            "shuò",
+            "fū",
+            "",
+            "dé",
+            "yīn",
+            "bù",
+            "xiá",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "狼绊着尾巴，又踩到颔下垂肉。公孙身形丰硕，他的德声没有瑕疵。",
+        "t": "狼絆着尾巴，又踩到頷下垂肉。公孫身形豐碩，他的德聲沒有瑕疵。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "疐",
+            "t": "疐"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "dì",
+          "meaning": {
+            "s": "绊倒。",
+            "t": "絆倒。"
+          }
+        },
+        {
+          "word": {
+            "s": "德音",
+            "t": "德音"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "dé yīn",
+          "meaning": {
+            "s": "德行带来的声誉。",
+            "t": "德行帶來的聲譽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也德音猶令聞也瑕疪病也○程子曰周公之",
+          "s": "兴也德音犹令闻也瑕疪病也○程子曰周公之"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,321 @@
+{
+  "id": "079",
+  "num": 79,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "清人",
+    "t": "清人"
+  },
+  "themes": [
+    "战争",
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "清人",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B8%85%E4%BA%BA"
+  },
+  "background": {
+    "s": "清邑兵车沿河驻扎，在彭、消、轴三处练兵。诗序将其联系高克带兵久留河上。",
+    "t": "清邑兵車沿河駐紮，在彭、消、軸三處練兵。詩序將其聯繫高克帶兵久留河上。"
+  },
+  "appreciation": {
+    "s": "前两章写甲马持矛却闲游，末章突然突出左旋右抽的操演动作。装束的壮盛与缺乏明确战事可以读出张力。",
+    "t": "前兩章寫甲馬持矛卻閒遊，末章突然突出左旋右抽的操演動作。裝束的壯盛與缺乏明確戰事可以讀出張力。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "清人刺文公也髙克好利而不顧其君文公惡而",
+      "s": "清人刺文公也髙克好利而不顾其君文公恶而"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "清人在彭，駟介旁旁。",
+          "s": "清人在彭，驷介旁旁。",
+          "pinyin": [
+            "qīng",
+            "rén",
+            "zài",
+            "péng",
+            "",
+            "sì",
+            "jiè",
+            "páng",
+            "páng",
+            ""
+          ]
+        },
+        {
+          "t": "二矛重英，河上乎翱翔。",
+          "s": "二矛重英，河上乎翱翔。",
+          "pinyin": [
+            "èr",
+            "máo",
+            "zhòng",
+            "yīng",
+            "",
+            "hé",
+            "shàng",
+            "hū",
+            "áo",
+            "xiáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "清邑的人驻在彭，四匹披甲的马强壮。双矛缀着重重朱饰，在河上来回游走。",
+        "t": "清邑的人駐在彭，四匹披甲的馬強壯。雙矛綴着重重朱飾，在河上來回遊走。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "驷介",
+            "t": "駟介"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "sì jiè",
+          "meaning": {
+            "s": "四匹披甲战马。",
+            "t": "四匹披甲戰馬。"
+          }
+        },
+        {
+          "word": {
+            "s": "重英",
+            "t": "重英"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "zhòng yīng",
+          "meaning": {
+            "s": "矛上成重的装饰。",
+            "t": "矛上成重的裝飾。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "清邑也彭衞之河上鄭之郊也介甲也",
+          "s": "清邑也彭衞之河上郑之郊也介甲也"
+        },
+        "zhengJian": {
+          "t": "清者髙克所帥衆之邑也駟四馬也",
+          "s": "清者髙克所帅众之邑也驷四马也"
+        },
+        "zhuXi": {
+          "t": "賦也清邑名清人清邑之人也彭河上地名駟介四馬而被甲也旁旁馳驅不息之貌二",
+          "s": "赋也清邑名清人清邑之人也彭河上地名驷介四马而被甲也旁旁驰驱不息之貌二"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "清人在消，駟介麃麃。",
+          "s": "清人在消，驷介麃麃。",
+          "pinyin": [
+            "qīng",
+            "rén",
+            "zài",
+            "xiāo",
+            "",
+            "sì",
+            "jiè",
+            "biāo",
+            "biāo",
+            ""
+          ]
+        },
+        {
+          "t": "二矛重喬，河上乎逍遙。",
+          "s": "二矛重乔，河上乎逍遥。",
+          "pinyin": [
+            "èr",
+            "máo",
+            "zhòng",
+            "qiáo",
+            "",
+            "hé",
+            "shàng",
+            "hū",
+            "xiāo",
+            "yáo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "清邑的人驻在消，四匹甲马威武。双矛上挂着羽饰，在河上来往逍遥。",
+        "t": "清邑的人駐在消，四匹甲馬威武。雙矛上掛着羽飾，在河上來往逍遙。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "麃麃",
+            "t": "麃麃"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "biāo biāo",
+          "meaning": {
+            "s": "武壮貌。",
+            "t": "武壯貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "重乔",
+            "t": "重喬"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "zhòng qiáo",
+          "meaning": {
+            "s": "矛尾的重羽或饰物。",
+            "t": "矛尾的重羽或飾物。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "重喬累荷也",
+          "s": "重乔累荷也"
+        },
+        "zhengJian": {
+          "t": "喬矛矜近上及室題所以縣毛羽",
+          "s": "乔矛矜近上及室题所以县毛羽"
+        },
+        "zhuXi": {
+          "t": "賦也消亦河上地名麃麃武貌矛之上句曰喬所以懸英",
+          "s": "赋也消亦河上地名麃麃武貌矛之上句曰乔所以悬英"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "清人在軸，駟介陶陶。",
+          "s": "清人在轴，驷介陶陶。",
+          "pinyin": [
+            "qīng",
+            "rén",
+            "zài",
+            "zhóu",
+            "",
+            "sì",
+            "jiè",
+            "táo",
+            "táo",
+            ""
+          ]
+        },
+        {
+          "t": "左旋右抽，中軍作好。",
+          "s": "左旋右抽，中军作好。",
+          "pinyin": [
+            "zuǒ",
+            "xuán",
+            "yòu",
+            "chōu",
+            "",
+            "zhōng",
+            "jūn",
+            "zuò",
+            "hǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "清邑的人驻在轴，四匹披甲战马行进从容。车左绕、车右抽兵，居中指挥者展现操演之美。",
+        "t": "清邑的人駐在軸，四匹披甲戰馬行進從容。車左繞、車右抽兵，居中指揮者展現操演之美。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "抽",
+            "t": "抽"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chōu",
+          "meaning": {
+            "s": "抽出兵器。",
+            "t": "抽出兵器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "軸河上地也陶陶驅馳之貌",
+          "s": "轴河上地也陶陶驱驰之貌"
+        },
+        "zhengJian": {
+          "t": "左左人謂御者右車右也中軍為將也髙克之為將久不得歸日使其御者習旋車車右抽刃自居中央為軍之容好而已兵車之法將居鼔下故御者在左",
+          "s": "左左人谓御者右车右也中军为将也髙克之为将久不得归日使其御者习旋车车右抽刃自居中央为军之容好而已兵车之法将居鼔下故御者在左"
+        },
+        "zhuXi": {
+          "t": "賦也軸亦河上地名陶陶樂而自適之貌左謂御在將",
+          "s": "赋也轴亦河上地名陶陶乐而自适之貌左谓御在将"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

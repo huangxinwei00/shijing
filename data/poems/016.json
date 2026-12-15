@@ -1,0 +1,236 @@
+{
+  "id": "016",
+  "num": 16,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "甘棠",
+    "t": "甘棠"
+  },
+  "themes": [
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "甘棠",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%94%98%E6%A3%A0"
+  },
+  "background": {
+    "s": "人们爱护召伯曾经停留的一株甘棠。",
+    "t": "人們愛護召伯曾經停留的一株甘棠。"
+  },
+  "appreciation": {
+    "s": "三章逐次请求人们不要剪树、毁树或折枝，纪念落在一株可见的树上。",
+    "t": "三章逐次請求人們不要剪樹、毀樹或折枝，紀念落在一株可見的樹上。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "甘棠美召伯也召伯之教明於南國",
+      "s": "甘棠美召伯也召伯之教明于南国"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蔽芾甘棠，勿翦勿伐，召伯所茇。",
+          "s": "蔽芾甘棠，勿翦勿伐，召伯所茇。",
+          "pinyin": [
+            "bì",
+            "fèi",
+            "gān",
+            "táng",
+            "",
+            "wù",
+            "jiǎn",
+            "wù",
+            "fá",
+            "",
+            "zhào",
+            "bó",
+            "suǒ",
+            "bá",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小小的甘棠不要剪伐，召伯曾在这里歇息。",
+        "t": "小小的甘棠不要剪伐，召伯曾在這裏歇息。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "茇",
+            "t": "茇"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "bá",
+          "meaning": {
+            "s": "草舍歇息",
+            "t": "草舍歇息"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蔽芾小貌甘棠杜也翦去伐擊也茇草舍也",
+          "s": "蔽芾小貌甘棠杜也翦去伐击也茇草舍也"
+        },
+        "zhengJian": {
+          "t": "召伯聽男女之訟不重煩勞百姓止舍小棠之下而聽斷焉國人被其徳說其化思其人敬其樹",
+          "s": "召伯听男女之讼不重烦劳百姓止舍小棠之下而听断焉国人被其徳说其化思其人敬其树"
+        },
+        "zhuXi": {
+          "t": "賦也蔽芾盛貌甘棠杜棃也白者",
+          "s": "赋也蔽芾盛貌甘棠杜棃也白者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蔽芾甘棠，勿翦勿敗，召伯所憇。",
+          "s": "蔽芾甘棠，勿翦勿败，召伯所憇。",
+          "pinyin": [
+            "bì",
+            "fèi",
+            "gān",
+            "táng",
+            "",
+            "wù",
+            "jiǎn",
+            "wù",
+            "bài",
+            "",
+            "zhào",
+            "bó",
+            "suǒ",
+            "qì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小小的甘棠不要剪坏，召伯曾在这里休息。",
+        "t": "小小的甘棠不要剪壞，召伯曾在這裏休息。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "败",
+            "t": "敗"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "bài",
+          "meaning": {
+            "s": "损毁",
+            "t": "損毀"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也敗折憩息也勿敗則非特勿伐而已愛之愈乆而愈深也下章放此",
+          "s": "赋也败折憩息也勿败则非特勿伐而已爱之愈乆而愈深也下章放此"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "蔽芾甘棠，勿翦勿拜，召伯所說。",
+          "s": "蔽芾甘棠，勿翦勿拜，召伯所说。",
+          "pinyin": [
+            "bì",
+            "fèi",
+            "gān",
+            "táng",
+            "",
+            "wù",
+            "jiǎn",
+            "wù",
+            "bài",
+            "",
+            "zhào",
+            "bó",
+            "suǒ",
+            "shuō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小小的甘棠不要折弯，召伯曾停留在这里。",
+        "t": "小小的甘棠不要折彎，召伯曾停留在這裏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "说",
+            "t": "說"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "shuō",
+          "meaning": {
+            "s": "停歇",
+            "t": "停歇"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "拜之言拔也",
+          "s": "拜之言拔也"
+        },
+        "zhuXi": {
+          "t": "賦也拜屈說舍也勿拜則非特勿",
+          "s": "赋也拜屈说舍也勿拜则非特勿"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

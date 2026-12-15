@@ -1,0 +1,796 @@
+{
+  "id": "263",
+  "num": 263,
+  "category": "大雅",
+  "section": "荡之什",
+  "title": {
+    "s": "常武",
+    "t": "常武"
+  },
+  "themes": [
+    "战争",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "常武",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B8%B8%E6%AD%A6"
+  },
+  "background": {
+    "s": "《常武》写天子命卿士整军征徐，传统上多联系周宣王。",
+    "t": "《常武》寫天子命卿士整軍徵徐，傳統上多聯繫周宣王。"
+  },
+  "appreciation": {
+    "s": "雷霆、虎与江河接连比画军势，末章从奔袭收拢到徐方归服、天子班师。",
+    "t": "雷霆、虎與江河接連比畫軍勢，末章從奔襲收攏到徐方歸服、天子班師。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "常武召穆公美宣王也有常徳以立武事因以為",
+      "s": "常武召穆公美宣王也有常徳以立武事因以为"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "赫赫明明，王命卿士。",
+          "s": "赫赫明明，王命卿士。",
+          "pinyin": [
+            "hè",
+            "hè",
+            "míng",
+            "míng",
+            "",
+            "wáng",
+            "mìng",
+            "qīng",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "南仲大祖，大師皇父，整我六師，以脩我戎。",
+          "s": "南仲大祖，大师皇父，整我六师，以修我戎。",
+          "pinyin": [
+            "nán",
+            "zhòng",
+            "dà",
+            "zǔ",
+            "",
+            "dà",
+            "shī",
+            "huáng",
+            "fù",
+            "",
+            "zhěng",
+            "wǒ",
+            "liù",
+            "shī",
+            "",
+            "yǐ",
+            "xiū",
+            "wǒ",
+            "róng",
+            ""
+          ]
+        },
+        {
+          "t": "既敬既戒，惠此南國。",
+          "s": "既敬既戒，惠此南国。",
+          "pinyin": [
+            "jì",
+            "jìng",
+            "jì",
+            "jiè",
+            "",
+            "huì",
+            "cǐ",
+            "nán",
+            "guó",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王威显明，命臣下以南仲为先祖、太师皇父主持，整饬六军和兵器，敬慎警戒，以安南方。",
+        "t": "王威顯明，命臣下以南仲爲先祖、太師皇父主持，整飭六軍和兵器，敬慎警戒，以安南方。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "皇父",
+            "t": "皇父"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "huáng fù",
+          "meaning": {
+            "s": "周卿士之称。",
+            "t": "周卿士之稱。"
+          }
+        },
+        {
+          "word": {
+            "s": "惠",
+            "t": "惠"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 1,
+          "pinyin": "huì",
+          "meaning": {
+            "s": "安抚施惠。",
+            "t": "安撫施惠。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "赫赫然盛也明明然察也王命南仲於大祖皇甫為大師",
+          "s": "赫赫然盛也明明然察也王命南仲于大祖皇甫为大师"
+        },
+        "zhengJian": {
+          "t": "敬之言警也警戒六軍之衆以惠淮浦之旁國謂勑以無暴掠為之害也每軍各有将中軍之将尊也",
+          "s": "敬之言警也警戒六军之众以惠淮浦之旁国谓勑以无暴掠为之害也每军各有将中军之将尊也"
+        },
+        "zhuXi": {
+          "t": "賦也卿士即皇父之官也南仲見出車篇大祖始祖也",
+          "s": "赋也卿士即皇父之官也南仲见出车篇大祖始祖也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "王謂尹氏，命程伯休父，左右陳行，戒我師旅。",
+          "s": "王谓尹氏，命程伯休父，左右陈行，戒我师旅。",
+          "pinyin": [
+            "wáng",
+            "wèi",
+            "yǐn",
+            "shì",
+            "",
+            "mìng",
+            "chéng",
+            "bó",
+            "xiū",
+            "fù",
+            "",
+            "zuǒ",
+            "yòu",
+            "chén",
+            "xíng",
+            "",
+            "jiè",
+            "wǒ",
+            "shī",
+            "lǚ",
+            ""
+          ]
+        },
+        {
+          "t": "率彼淮浦，省此徐土。",
+          "s": "率彼淮浦，省此徐土。",
+          "pinyin": [
+            "lǜ",
+            "bǐ",
+            "huái",
+            "pǔ",
+            "",
+            "shěng",
+            "cǐ",
+            "xú",
+            "tǔ",
+            ""
+          ]
+        },
+        {
+          "t": "不留不處，三事就緒。",
+          "s": "不留不处，三事就绪。",
+          "pinyin": [
+            "bù",
+            "liú",
+            "bú",
+            "chù",
+            "",
+            "sān",
+            "shì",
+            "jiù",
+            "xù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王告尹氏，命程伯休父左右成阵，警戒诸军。沿淮水踏察徐地，不拖延停留，使军务就绪。",
+        "t": "王告尹氏，命程伯休父左右成陣，警戒諸軍。沿淮水踏察徐地，不拖延停留，使軍務就緒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "陈行",
+            "t": "陳行"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 2,
+          "pinyin": "chén xíng",
+          "meaning": {
+            "s": "布置行列。",
+            "t": "佈置行列。"
+          }
+        },
+        {
+          "word": {
+            "s": "浦",
+            "t": "浦"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "pǔ",
+          "meaning": {
+            "s": "水边。",
+            "t": "水邊。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "尹氏掌命卿士程伯休父始命為大司馬浦涯也",
+          "s": "尹氏掌命卿士程伯休父始命为大司马浦涯也"
+        },
+        "zhengJian": {
+          "t": "尹氏天子世大夫也率循也王使大夫尹氏䇿",
+          "s": "尹氏天子世大夫也率循也王使大夫尹氏䇿"
+        },
+        "zhuXi": {
+          "t": "賦也尹氏吉甫也蓋為内史掌策命卿大夫",
+          "s": "赋也尹氏吉甫也盖为内史掌策命卿大夫"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "赫赫業業，有嚴天子。",
+          "s": "赫赫业业，有严天子。",
+          "pinyin": [
+            "hè",
+            "hè",
+            "yè",
+            "yè",
+            "",
+            "yǒu",
+            "yán",
+            "tiān",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "王舒保作，匪紹匪遊。",
+          "s": "王舒保作，匪绍匪游。",
+          "pinyin": [
+            "wáng",
+            "shū",
+            "bǎo",
+            "zuò",
+            "",
+            "fěi",
+            "shào",
+            "fěi",
+            "yóu",
+            ""
+          ]
+        },
+        {
+          "t": "徐方繹騷，震驚徐方。",
+          "s": "徐方绎骚，震惊徐方。",
+          "pinyin": [
+            "xú",
+            "fāng",
+            "yì",
+            "sāo",
+            "",
+            "zhèn",
+            "jīng",
+            "xú",
+            "fāng",
+            ""
+          ]
+        },
+        {
+          "t": "如雷如霆，徐方震驚。",
+          "s": "如雷如霆，徐方震惊。",
+          "pinyin": [
+            "rú",
+            "léi",
+            "rú",
+            "tíng",
+            "",
+            "xú",
+            "fāng",
+            "zhèn",
+            "jīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "显赫威严的天子从容行事，出师有其正事，并非游乐。徐方因军威而骚动震惊，如遇雷霆。",
+        "t": "顯赫威嚴的天子從容行事，出師有其正事，並非遊樂。徐方因軍威而騷動震驚，如遇雷霆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绎骚",
+            "t": "繹騷"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yì sāo",
+          "meaning": {
+            "s": "接连骚动。",
+            "t": "接連騷動。"
+          }
+        },
+        {
+          "word": {
+            "s": "霆",
+            "t": "霆"
+          },
+          "lineIndex": 3,
+          "start": 3,
+          "length": 1,
+          "pinyin": "tíng",
+          "meaning": {
+            "s": "暴雷。",
+            "t": "暴雷。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "赫赫然盛也業業然動也嚴然而威舒徐也保安也",
+          "s": "赫赫然盛也业业然动也严然而威舒徐也保安也"
+        },
+        "zhengJian": {
+          "t": "作行也紹緩也繹當作驛王之軍行其貌",
+          "s": "作行也绍缓也绎当作驿王之军行其貌"
+        },
+        "zhuXi": {
+          "t": "賦也赫赫顯也業業大也嚴威也天子自將其威可畏也",
+          "s": "赋也赫赫显也业业大也严威也天子自将其威可畏也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "王奮厥武，如震如怒。",
+          "s": "王奋厥武，如震如怒。",
+          "pinyin": [
+            "wáng",
+            "fèn",
+            "jué",
+            "wǔ",
+            "",
+            "rú",
+            "zhèn",
+            "rú",
+            "nù",
+            ""
+          ]
+        },
+        {
+          "t": "進厥虎臣，闞如虓虎。",
+          "s": "进厥虎臣，阚如虓虎。",
+          "pinyin": [
+            "jìn",
+            "jué",
+            "hǔ",
+            "chén",
+            "",
+            "kàn",
+            "rú",
+            "xiāo",
+            "hǔ",
+            ""
+          ]
+        },
+        {
+          "t": "鋪敦淮濆，仍執醜虜。",
+          "s": "铺敦淮𣸣，仍执丑虏。",
+          "pinyin": [
+            "pù",
+            "dūn",
+            "huái",
+            "fén",
+            "",
+            "réng",
+            "zhí",
+            "chǒu",
+            "lǔ",
+            ""
+          ]
+        },
+        {
+          "t": "截彼淮浦，王師之所。",
+          "s": "截彼淮浦，王师之所。",
+          "pinyin": [
+            "jié",
+            "bǐ",
+            "huái",
+            "pǔ",
+            "",
+            "wáng",
+            "shī",
+            "zhī",
+            "suǒ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王振奋武威，如雷怒发，勇臣上前如猛虎吼叫。军队陈列淮水岸边，俘获敌人，控制了沿岸。",
+        "t": "王振奮武威，如雷怒發，勇臣上前如猛虎吼叫。軍隊陳列淮水岸邊，俘獲敵人，控制了沿岸。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阚",
+            "t": "闞"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "kàn",
+          "meaning": {
+            "s": "吼叫。",
+            "t": "吼叫。"
+          }
+        },
+        {
+          "word": {
+            "s": "虓虎",
+            "t": "虓虎"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xiāo hǔ",
+          "meaning": {
+            "s": "怒吼的虎。",
+            "t": "怒吼的虎。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "虎之自怒虓然濆涯仍就虜服也",
+          "s": "虎之自怒虓然𣸣涯仍就虏服也"
+        },
+        "zhengJian": {
+          "t": "進前也敦當作屯醜衆也王奮揚其威武而震雷其聲而勃怒其色前其虎臣之将闞然如虎之怒陳屯其兵於淮水大防之上以臨敵就執其衆之降服者也",
+          "s": "进前也敦当作屯丑众也王奋扬其威武而震雷其声而勃怒其色前其虎臣之将阚然如虎之怒陈屯其兵于淮水大防之上以临敌就执其众之降服者也"
+        },
+        "zhuXi": {
+          "t": "賦也進鼔而進之也闞奮怒之",
+          "s": "赋也进鼔而进之也阚奋怒之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "王旅嘽嘽，如飛如翰，如江如漢。",
+          "s": "王旅啴啴，如飞如翰，如江如汉。",
+          "pinyin": [
+            "wáng",
+            "lǚ",
+            "tān",
+            "tān",
+            "",
+            "rú",
+            "fēi",
+            "rú",
+            "hàn",
+            "",
+            "rú",
+            "jiāng",
+            "rú",
+            "hàn",
+            ""
+          ]
+        },
+        {
+          "t": "如山之苞，如川之流。",
+          "s": "如山之苞，如川之流。",
+          "pinyin": [
+            "rú",
+            "shān",
+            "zhī",
+            "bāo",
+            "",
+            "rú",
+            "chuān",
+            "zhī",
+            "liú",
+            ""
+          ]
+        },
+        {
+          "t": "緜緜翼翼，不測不克，濯征徐國。",
+          "s": "緜緜翼翼，不测不克，濯征徐国。",
+          "pinyin": [
+            "mián",
+            "mián",
+            "yì",
+            "yì",
+            "",
+            "bú",
+            "cè",
+            "bú",
+            "kè",
+            "",
+            "zhuó",
+            "zhēng",
+            "xú",
+            "guó",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王军盛多，像鸟翻飞，像江汉奔涌，既稳如山根又迅如流水，绵密严整，威势不可测，显耀出征徐国。",
+        "t": "王軍盛多，像鳥翻飛，像江漢奔湧，既穩如山根又迅如流水，綿密嚴整，威勢不可測，顯耀出征徐國。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "啴啴",
+            "t": "嘽嘽"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "tān tān",
+          "meaning": {
+            "s": "众盛貌。",
+            "t": "衆盛貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "翼翼",
+            "t": "翼翼"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yì yì",
+          "meaning": {
+            "s": "整齐貌。",
+            "t": "整齊貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "嘽嘽然盛也疾如飛摯如翰苞本也",
+          "s": "啴啴然盛也疾如飞挚如翰苞本也"
+        },
+        "zhengJian": {
+          "t": "嘽嘽閒暇有餘力之貌其行疾自發舉如鳥之飛也翰其中豪俊也江漢以喻盛大也山本以喻不可驚動也川流以喻不可禦也",
+          "s": "啴啴闲暇有余力之貌其行疾自发举如鸟之飞也翰其中豪俊也江汉以喻盛大也山本以喻不可惊动也川流以喻不可御也"
+        },
+        "zhuXi": {
+          "t": "賦也嘽嘽衆盛貌",
+          "s": "赋也啴啴众盛貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "王猶允塞，徐方既來。",
+          "s": "王犹允塞，徐方既来。",
+          "pinyin": [
+            "wáng",
+            "yóu",
+            "yǔn",
+            "sāi",
+            "",
+            "xú",
+            "fāng",
+            "jì",
+            "lái",
+            ""
+          ]
+        },
+        {
+          "t": "徐方既同，天子之功。",
+          "s": "徐方既同，天子之功。",
+          "pinyin": [
+            "xú",
+            "fāng",
+            "jì",
+            "tóng",
+            "",
+            "tiān",
+            "zǐ",
+            "zhī",
+            "gōng",
+            ""
+          ]
+        },
+        {
+          "t": "四方既平，徐方來庭。",
+          "s": "四方既平，徐方来庭。",
+          "pinyin": [
+            "sì",
+            "fāng",
+            "jì",
+            "píng",
+            "",
+            "xú",
+            "fāng",
+            "lái",
+            "tíng",
+            ""
+          ]
+        },
+        {
+          "t": "徐方不回，王曰還歸。",
+          "s": "徐方不回，王曰还归。",
+          "pinyin": [
+            "xú",
+            "fāng",
+            "bù",
+            "huí",
+            "",
+            "wáng",
+            "yuē",
+            "hái",
+            "guī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王的谋略充实周密，徐方已来归附，四方平定。徐人到王廷，不再违逆，王于是下令班师。",
+        "t": "王的謀略充實周密，徐方已來歸附，四方平定。徐人到王廷，不再違逆，王於是下令班師。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "允塞",
+            "t": "允塞"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yǔn sāi",
+          "meaning": {
+            "s": "确实充实。",
+            "t": "確實充實。"
+          }
+        },
+        {
+          "word": {
+            "s": "来庭",
+            "t": "來庭"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "lái tíng",
+          "meaning": {
+            "s": "到朝廷归附。",
+            "t": "到朝廷歸附。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "猶尚允信也王重兵兵雖臨之尚守信自實滿兵未陳而徐國已來告服所謂善戰者不陳",
+          "s": "犹尚允信也王重兵兵虽临之尚守信自实满兵未陈而徐国已来告服所谓善战者不陈"
+        },
+        "maoZhuan": {
+          "t": "來王庭也徐方不囘",
+          "s": "来王庭也徐方不囘"
+        },
+        "zhuXi": {
+          "t": "賦也猶道允信塞實庭朝回違也還歸班師而歸也○前篇召公帥師以出歸告成功故備載其",
+          "s": "赋也犹道允信塞实庭朝回违也还归班师而归也○前篇召公帅师以出归告成功故备载其"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

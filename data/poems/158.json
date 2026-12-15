@@ -1,0 +1,256 @@
+{
+  "id": "158",
+  "num": 158,
+  "category": "国风",
+  "section": "豳风",
+  "title": {
+    "s": "伐柯",
+    "t": "伐柯"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "伐柯",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%BC%90%E6%9F%AF"
+  },
+  "background": {
+    "s": "《豳风》用砍伐斧柄引出娶妻须凭媒人的比喻，末句写礼器列设。",
+    "t": "《豳風》用砍伐斧柄引出娶妻須憑媒人的比喻，末句寫禮器列設。"
+  },
+  "appreciation": {
+    "s": "以斧柄作斧柄的近在手中之法，映照社会礼仪也有可遵循的法则。",
+    "t": "以斧柄作斧柄的近在手中之法，映照社會禮儀也有可遵循的法則。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "伐柯美周公也周大夫刺朝廷之不知也",
+      "s": "伐柯美周公也周大夫刺朝廷之不知也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "伐柯如何？",
+          "s": "伐柯如何？",
+          "pinyin": [
+            "fá",
+            "kē",
+            "rú",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "匪斧不克。",
+          "s": "匪斧不克。",
+          "pinyin": [
+            "fěi",
+            "fǔ",
+            "bú",
+            "kè",
+            ""
+          ]
+        },
+        {
+          "t": "取妻如何？",
+          "s": "取妻如何？",
+          "pinyin": [
+            "qǔ",
+            "qī",
+            "rú",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "匪媒不得。",
+          "s": "匪媒不得。",
+          "pinyin": [
+            "fěi",
+            "méi",
+            "bù",
+            "dé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "怎样砍木做斧柄？没有斧就办不到。怎样娶妻？没有媒人便办不成。",
+        "t": "怎樣砍木做斧柄？沒有斧就辦不到。怎樣娶妻？沒有媒人便辦不成。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "柯",
+            "t": "柯"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "kē",
+          "meaning": {
+            "s": "斧柄。",
+            "t": "斧柄。"
+          }
+        },
+        {
+          "word": {
+            "s": "克",
+            "t": "克"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "kè",
+          "meaning": {
+            "s": "能够。",
+            "t": "能夠。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "柯斧柄也禮義者亦治國之柄",
+          "s": "柯斧柄也礼义者亦治国之柄"
+        },
+        "zhengJian": {
+          "t": "克能也伐柯之道唯斧乃能之此以類求其類也以喻成王欲迎周公當使賢者先徃娶妻如何",
+          "s": "克能也伐柯之道唯斧乃能之此以类求其类也以喻成王欲迎周公当使贤者先徃娶妻如何"
+        },
+        "zhuXi": {
+          "t": "比也柯斧柄也克能",
+          "s": "比也柯斧柄也克能"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "伐柯伐柯，其則不遠。",
+          "s": "伐柯伐柯，其则不远。",
+          "pinyin": [
+            "fá",
+            "kē",
+            "fá",
+            "kē",
+            "",
+            "qí",
+            "zé",
+            "bù",
+            "yuǎn",
+            ""
+          ]
+        },
+        {
+          "t": "我覯之子？",
+          "s": "我觏之子？",
+          "pinyin": [
+            "wǒ",
+            "gòu",
+            "zhī",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "籩豆有踐。",
+          "s": "笾豆有践。",
+          "pinyin": [
+            "biān",
+            "dòu",
+            "yǒu",
+            "jiàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "用一柄斧去砍新的柄，取法就在手边。见到这位女子时，笾和豆整齐地陈列起来。",
+        "t": "用一柄斧去砍新的柄，取法就在手邊。見到這位女子時，籩和豆整齊地陳列起來。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "觏",
+            "t": "覯"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "gòu",
+          "meaning": {
+            "s": "遇见、看见。",
+            "t": "遇見、看見。"
+          }
+        },
+        {
+          "word": {
+            "s": "笾豆",
+            "t": "籩豆"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 2,
+          "pinyin": "biān dòu",
+          "meaning": {
+            "s": "两类盛祭品或宴食的礼器。",
+            "t": "兩類盛祭品或宴食的禮器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "踐行列貌",
+          "s": "践行列貌"
+        },
+        "zhengJian": {
+          "t": "覯見也之子是子也斥周公也王欲迎周公當以饗燕之饌行至則歡樂以説之",
+          "s": "觏见也之子是子也斥周公也王欲迎周公当以飨燕之馔行至则欢乐以说之"
+        },
+        "zhuXi": {
+          "t": "比也則法也我東人自我也之子指其",
+          "s": "比也则法也我东人自我也之子指其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "fu"
+  ]
+}

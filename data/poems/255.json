@@ -1,0 +1,1062 @@
+{
+  "id": "255",
+  "num": 255,
+  "category": "大雅",
+  "section": "荡之什",
+  "title": {
+    "s": "荡",
+    "t": "蕩"
+  },
+  "themes": [
+    "讽刺",
+    "天命",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蕩",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%95%A9"
+  },
+  "background": {
+    "s": "《荡》以文王告诫殷商的口吻警戒后世的统治者。",
+    "t": "《蕩》以文王告誡殷商的口吻警戒後世的統治者。"
+  },
+  "appreciation": {
+    "s": "七章以同一声嗟叹开头，最终用树根先拔、枝叶暂存写衰败被外观掩盖。",
+    "t": "七章以同一聲嗟嘆開頭，最終用樹根先拔、枝葉暫存寫衰敗被外觀掩蓋。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蕩召穆公傷周至大壊也厲王無道天下蕩蕩無",
+      "s": "荡召穆公伤周至大壊也厉王无道天下荡荡无"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蕩蕩上帝，下民之辟。",
+          "s": "荡荡上帝，下民之辟。",
+          "pinyin": [
+            "dàng",
+            "dàng",
+            "shàng",
+            "dì",
+            "",
+            "xià",
+            "mín",
+            "zhī",
+            "pì",
+            ""
+          ]
+        },
+        {
+          "t": "疾威上帝，其命多辟。",
+          "s": "疾威上帝，其命多辟。",
+          "pinyin": [
+            "jí",
+            "wēi",
+            "shàng",
+            "dì",
+            "",
+            "qí",
+            "mìng",
+            "duō",
+            "pì",
+            ""
+          ]
+        },
+        {
+          "t": "天生烝民，其命匪諶。",
+          "s": "天生烝民，其命匪谌。",
+          "pinyin": [
+            "tiān",
+            "shēng",
+            "zhēng",
+            "mín",
+            "",
+            "qí",
+            "mìng",
+            "fěi",
+            "chén",
+            ""
+          ]
+        },
+        {
+          "t": "靡不有初，鮮克有終。",
+          "s": "靡不有初，鲜克有终。",
+          "pinyin": [
+            "mí",
+            "bù",
+            "yǒu",
+            "chū",
+            "",
+            "xiān",
+            "kè",
+            "yǒu",
+            "zhōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "浩荡的上帝是下民的主宰，威厉降下多有变故的命。天生众民，天命不可恃。人多有好开始，少能善终。",
+        "t": "浩蕩的上帝是下民的主宰，威厲降下多有變故的命。天生衆民，天命不可恃。人多有好開始，少能善終。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "辟",
+            "t": "辟"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "pì",
+          "meaning": {
+            "s": "首句指君主，后句作邪僻或变故理解。",
+            "t": "首句指君主，後句作邪僻或變故理解。"
+          }
+        },
+        {
+          "word": {
+            "s": "谌",
+            "t": "諶"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chén",
+          "meaning": {
+            "s": "信。",
+            "t": "信。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "上帝以託君王也辟君也",
+          "s": "上帝以托君王也辟君也"
+        },
+        "zhengJian": {
+          "t": "蕩蕩法度廢壊之貌厲王乃以此居人上為天下之君言其無可則象之甚",
+          "s": "荡荡法度废壊之貌厉王乃以此居人上为天下之君言其无可则象之甚"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，曾是彊禦，曾是掊克。",
+          "s": "咨女殷商，曾是彊御，曾是掊克。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "céng",
+            "shì",
+            "qiáng",
+            "yù",
+            "",
+            "céng",
+            "shì",
+            "póu",
+            "kè",
+            ""
+          ]
+        },
+        {
+          "t": "曾是在位，曾是在服。",
+          "s": "曾是在位，曾是在服。",
+          "pinyin": [
+            "céng",
+            "shì",
+            "zài",
+            "wèi",
+            "",
+            "céng",
+            "shì",
+            "zài",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "天降滔德，女興是力。",
+          "s": "天降滔德，女兴是力。",
+          "pinyin": [
+            "tiān",
+            "jiàng",
+            "tāo",
+            "dé",
+            "",
+            "nǚ",
+            "xīng",
+            "shì",
+            "lì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：那些强暴掠夺的人，竟占据官位、掌了职事。狂暴之德已起，你却用力助长它。",
+        "t": "文王嘆殷商：那些強暴掠奪的人，竟佔據官位、掌了職事。狂暴之德已起，你卻用力助長它。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "彊御",
+            "t": "彊禦"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qiáng yù",
+          "meaning": {
+            "s": "强横。",
+            "t": "強橫。"
+          }
+        },
+        {
+          "word": {
+            "s": "掊克",
+            "t": "掊克"
+          },
+          "lineIndex": 1,
+          "start": 12,
+          "length": 2,
+          "pinyin": "póu kè",
+          "meaning": {
+            "s": "聚敛掠夺。",
+            "t": "聚斂掠奪。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "咨嗟也彊禦彊梁禦善也掊克自伐而好勝人也服服政事也",
+          "s": "咨嗟也彊御彊梁御善也掊克自伐而好胜人也服服政事也"
+        },
+        "zhengJian": {
+          "t": "厲王弭謗穆公朝廷之臣不敢斥言王之惡故上陳文王咨嗟殷紂以切刺之女曾任用是惡人使之處位執職事也",
+          "s": "厉王弭谤穆公朝廷之臣不敢斥言王之恶故上陈文王咨嗟殷纣以切刺之女曾任用是恶人使之处位执职事也"
+        },
+        "zhuXi": {
+          "t": "賦也此設為文王之言也咨嗟也殷商紂也疆禦暴虐之臣也",
+          "s": "赋也此设为文王之言也咨嗟也殷商纣也疆御暴虐之臣也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，而秉義類，彊禦多懟。",
+          "s": "咨女殷商，而秉义类，彊御多怼。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "ér",
+            "bǐng",
+            "yì",
+            "lèi",
+            "",
+            "qiáng",
+            "yù",
+            "duō",
+            "duì",
+            ""
+          ]
+        },
+        {
+          "t": "流言以對，寇攘式內。",
+          "s": "流言以对，寇攘式内。",
+          "pinyin": [
+            "liú",
+            "yán",
+            "yǐ",
+            "duì",
+            "",
+            "kòu",
+            "rǎng",
+            "shì",
+            "nèi",
+            ""
+          ]
+        },
+        {
+          "t": "侯作侯祝，靡屆靡究。",
+          "s": "侯作侯祝，靡届靡究。",
+          "pinyin": [
+            "hóu",
+            "zuò",
+            "hóu",
+            "zhù",
+            "",
+            "mí",
+            "jiè",
+            "mí",
+            "jiū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：口称持守善义，强暴者却满怀怨恨。以流言应事，容纳盗贼，诅咒纷起而无休。",
+        "t": "文王嘆殷商：口稱持守善義，強暴者卻滿懷怨恨。以流言應事，容納盜賊，詛咒紛起而無休。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "寇攘",
+            "t": "寇攘"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 2,
+          "pinyin": "kòu rǎng",
+          "meaning": {
+            "s": "盗掠者。",
+            "t": "盜掠者。"
+          }
+        },
+        {
+          "word": {
+            "s": "届",
+            "t": "屆"
+          },
+          "lineIndex": 3,
+          "start": 6,
+          "length": 1,
+          "pinyin": "jiè",
+          "meaning": {
+            "s": "终止。",
+            "t": "終止。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "作祝詛也屆極究窮也",
+          "s": "作祝诅也届极究穷也"
+        },
+        "zhengJian": {
+          "t": "侯維也王與羣臣乖争而相疑日祝詛求其凶咎無極己",
+          "s": "侯维也王与群臣乖争而相疑日祝诅求其凶咎无极己"
+        },
+        "zhuXi": {
+          "t": "賦也而亦女也義善懟怨",
+          "s": "赋也而亦女也义善怼怨"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，女炰烋於中國，斂怨以為德。",
+          "s": "咨女殷商，女炰烋于中国，敛怨以为德。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "nǚ",
+            "páo",
+            "xiāo",
+            "yú",
+            "zhōng",
+            "guó",
+            "",
+            "liǎn",
+            "yuàn",
+            "yǐ",
+            "wéi",
+            "dé",
+            ""
+          ]
+        },
+        {
+          "t": "不明爾德，時無背無側。",
+          "s": "不明尔德，时无背无侧。",
+          "pinyin": [
+            "bù",
+            "míng",
+            "ěr",
+            "dé",
+            "",
+            "shí",
+            "wú",
+            "bèi",
+            "wú",
+            "cè",
+            ""
+          ]
+        },
+        {
+          "t": "爾德不明，以無陪無卿。",
+          "s": "尔德不明，以无陪无卿。",
+          "pinyin": [
+            "ěr",
+            "dé",
+            "bù",
+            "míng",
+            "",
+            "yǐ",
+            "wú",
+            "péi",
+            "wú",
+            "qīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：你在国中耀武扬威，把积怨当作品德。不肯明德，便无人前后相护，也无贤臣在旁。",
+        "t": "文王嘆殷商：你在國中耀武揚威，把積怨當作品德。不肯明德，便無人前後相護，也無賢臣在旁。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "炰烋",
+            "t": "炰烋"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 2,
+          "pinyin": "páo xiāo",
+          "meaning": {
+            "s": "自矜而威盛。",
+            "t": "自矜而威盛。"
+          }
+        },
+        {
+          "word": {
+            "s": "陪",
+            "t": "陪"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 1,
+          "pinyin": "péi",
+          "meaning": {
+            "s": "辅臣。",
+            "t": "輔臣。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "炰烋猶彭亨也",
+          "s": "炰烋犹彭亨也"
+        },
+        "zhengJian": {
+          "t": "炰烋自矜氣健之貎斂聚羣不逞作怨之人謂之有徳而任用之",
+          "s": "炰烋自矜气健之貎敛聚群不逞作怨之人谓之有徳而任用之"
+        },
+        "zhuXi": {
+          "t": "賦也炰烋氣健貌",
+          "s": "赋也炰烋气健貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，天不湎爾以酒，不義從式。",
+          "s": "咨女殷商，天不湎尔以酒，不义从式。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "tiān",
+            "bù",
+            "miǎn",
+            "ěr",
+            "yǐ",
+            "jiǔ",
+            "",
+            "bú",
+            "yì",
+            "cóng",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "既愆爾止，靡明靡晦；",
+          "s": "既愆尔止，靡明靡晦；",
+          "pinyin": [
+            "jì",
+            "qiān",
+            "ěr",
+            "zhǐ",
+            "",
+            "mí",
+            "míng",
+            "mí",
+            "huì",
+            ""
+          ]
+        },
+        {
+          "t": "式號式呼，俾晝作夜。",
+          "s": "式号式呼，俾昼作夜。",
+          "pinyin": [
+            "shì",
+            "hào",
+            "shì",
+            "hū",
+            "",
+            "bǐ",
+            "zhòu",
+            "zuò",
+            "yè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：天没有叫你沉湎于酒，你自己只循不义。举止失度，不分早晚，呼号作乐，把白日当作黑夜。",
+        "t": "文王嘆殷商：天沒有叫你沉湎於酒，你自己只循不義。舉止失度，不分早晚，呼號作樂，把白日當作黑夜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "湎",
+            "t": "湎"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "miǎn",
+          "meaning": {
+            "s": "沉溺。",
+            "t": "沉溺。"
+          }
+        },
+        {
+          "word": {
+            "s": "愆",
+            "t": "愆"
+          },
+          "lineIndex": 2,
+          "start": 1,
+          "length": 1,
+          "pinyin": "qiān",
+          "meaning": {
+            "s": "过失。",
+            "t": "過失。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "式法也天不同女顔色以酒有沈湎於酒者是乃過也不宜從而法行之",
+          "s": "式法也天不同女颜色以酒有沉湎于酒者是乃过也不宜从而法行之"
+        },
+        "maoZhuan": {
+          "t": "使晝為夜也",
+          "s": "使昼为夜也"
+        },
+        "zhuXi": {
+          "t": "賦也蜩螗皆蟬",
+          "s": "赋也蜩螗皆蝉"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，如蜩如螗，如沸如羹。",
+          "s": "咨女殷商，如蜩如螗，如沸如羹。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "rú",
+            "tiáo",
+            "rú",
+            "táng",
+            "",
+            "rú",
+            "fèi",
+            "rú",
+            "gēng",
+            ""
+          ]
+        },
+        {
+          "t": "小大近喪，人尚乎由行。",
+          "s": "小大近丧，人尚乎由行。",
+          "pinyin": [
+            "xiǎo",
+            "dà",
+            "jìn",
+            "sàng",
+            "",
+            "rén",
+            "shàng",
+            "hū",
+            "yóu",
+            "xíng",
+            ""
+          ]
+        },
+        {
+          "t": "內奰於中國，覃及鬼方。",
+          "s": "内奰于中国，覃及鬼方。",
+          "pinyin": [
+            "nèi",
+            "bì",
+            "yú",
+            "zhōng",
+            "guó",
+            "",
+            "qín",
+            "jí",
+            "guǐ",
+            "fāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：声音像众蝉喧响，像一锅沸羹。上下近于败亡仍这样行事，怒怨自国中波及远方。",
+        "t": "文王嘆殷商：聲音像衆蟬喧響，像一鍋沸羹。上下近於敗亡仍這樣行事，怒怨自國中波及遠方。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蜩",
+            "t": "蜩"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "tiáo",
+          "meaning": {
+            "s": "蝉。",
+            "t": "蟬。"
+          }
+        },
+        {
+          "word": {
+            "s": "覃",
+            "t": "覃"
+          },
+          "lineIndex": 3,
+          "start": 6,
+          "length": 1,
+          "pinyin": "qín",
+          "meaning": {
+            "s": "延及。",
+            "t": "延及。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "奰怒也不醉而怒曰奰鬼方逺方也",
+          "s": "奰怒也不醉而怒曰奰鬼方逺方也"
+        },
+        "zhengJian": {
+          "t": "此言時人&KR1016;於惡雖不有醉猶好怒也",
+          "s": "此言时人&KR1016;于恶虽不有醉犹好怒也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，匪上帝不時，殷不用舊。",
+          "s": "咨女殷商，匪上帝不时，殷不用旧。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "fěi",
+            "shàng",
+            "dì",
+            "bù",
+            "shí",
+            "",
+            "yīn",
+            "bú",
+            "yòng",
+            "jiù",
+            ""
+          ]
+        },
+        {
+          "t": "雖無老成人，尚有典刑。",
+          "s": "虽无老成人，尚有典刑。",
+          "pinyin": [
+            "suī",
+            "wú",
+            "lǎo",
+            "chéng",
+            "rén",
+            "",
+            "shàng",
+            "yǒu",
+            "diǎn",
+            "xíng",
+            ""
+          ]
+        },
+        {
+          "t": "曾是莫聽，大命以傾。",
+          "s": "曾是莫听，大命以倾。",
+          "pinyin": [
+            "céng",
+            "shì",
+            "mò",
+            "tīng",
+            "",
+            "dà",
+            "mìng",
+            "yǐ",
+            "qīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：天并非失时，是殷不取法旧典。即使没有老成的臣子，成法还在，竟全然不听，所以大命倾覆。",
+        "t": "文王嘆殷商：天並非失時，是殷不取法舊典。即使沒有老成的臣子，成法還在，竟全然不聽，所以大命傾覆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "典刑",
+            "t": "典刑"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 2,
+          "pinyin": "diǎn xíng",
+          "meaning": {
+            "s": "旧有法度。",
+            "t": "舊有法度。"
+          }
+        },
+        {
+          "word": {
+            "s": "时",
+            "t": "時"
+          },
+          "lineIndex": 1,
+          "start": 9,
+          "length": 1,
+          "pinyin": "shí",
+          "meaning": {
+            "s": "善，合宜。",
+            "t": "善，合宜。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "此言紂之亂非其生不得其時乃不用先王之故法之所致",
+          "s": "此言纣之乱非其生不得其时乃不用先王之故法之所致"
+        },
+        "zhuXi": {
+          "t": "賦也老成人舊臣也典刑舊法也○言非上帝為此不善之時但以",
+          "s": "赋也老成人旧臣也典刑旧法也○言非上帝为此不善之时但以"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "文王曰咨！",
+          "s": "文王曰咨！",
+          "pinyin": [
+            "wén",
+            "wáng",
+            "yuē",
+            "zī",
+            ""
+          ]
+        },
+        {
+          "t": "咨女殷商，人亦有言，顛沛之揭。",
+          "s": "咨女殷商，人亦有言，颠沛之揭。",
+          "pinyin": [
+            "zī",
+            "nǚ",
+            "yīn",
+            "shāng",
+            "",
+            "rén",
+            "yì",
+            "yǒu",
+            "yán",
+            "",
+            "diān",
+            "pèi",
+            "zhī",
+            "jiē",
+            ""
+          ]
+        },
+        {
+          "t": "枝葉未有害，本實先撥。",
+          "s": "枝叶未有害，本实先拨。",
+          "pinyin": [
+            "zhī",
+            "yè",
+            "wèi",
+            "yǒu",
+            "hài",
+            "",
+            "běn",
+            "shí",
+            "xiān",
+            "bō",
+            ""
+          ]
+        },
+        {
+          "t": "殷鑒不遠，在夏後之世。",
+          "s": "殷鉴不远，在夏后之世。",
+          "pinyin": [
+            "yīn",
+            "jiàn",
+            "bù",
+            "yuǎn",
+            "",
+            "zài",
+            "xià",
+            "hòu",
+            "zhī",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王叹殷商：大树倾倒，枝叶看似无伤，树根已先拔起。殷可以取鉴的前事并不远，就在夏代灭亡之时。",
+        "t": "文王嘆殷商：大樹傾倒，枝葉看似無傷，樹根已先拔起。殷可以取鑑的前事並不遠，就在夏代滅亡之時。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "本",
+            "t": "本"
+          },
+          "lineIndex": 2,
+          "start": 6,
+          "length": 1,
+          "pinyin": "běn",
+          "meaning": {
+            "s": "根。",
+            "t": "根。"
+          }
+        },
+        {
+          "word": {
+            "s": "夏后",
+            "t": "夏後"
+          },
+          "lineIndex": 3,
+          "start": 6,
+          "length": 2,
+          "pinyin": "xià hòu",
+          "meaning": {
+            "s": "夏朝君王。",
+            "t": "夏朝君王。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "顛仆沛按也揭見根貌",
+          "s": "颠仆沛按也揭见根貌"
+        },
+        "zhengJian": {
+          "t": "揭蹶貌撥猶絶也言大本揭然将蹶枝葉未有折傷其根本實先絶乃相隨俱顛拔喻紂之官職雖俱存紂誅亦皆死",
+          "s": "揭蹶貌拨犹绝也言大本揭然将蹶枝叶未有折伤其根本实先绝乃相随俱颠拔喻纣之官职虽俱存纣诛亦皆死"
+        },
+        "zhuXi": {
+          "t": "賦也顛沛仆拔也揭本根蹶起之貌撥猶絶也鑒視也夏后桀也○言大木揭然將蹶枝",
+          "s": "赋也颠沛仆拔也揭本根蹶起之貌拨犹绝也鉴视也夏后桀也○言大木揭然将蹶枝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_025.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_007.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

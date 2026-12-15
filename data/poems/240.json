@@ -1,0 +1,544 @@
+{
+  "id": "240",
+  "num": 240,
+  "category": "大雅",
+  "section": "文王之什",
+  "title": {
+    "s": "思齐",
+    "t": "思齊"
+  },
+  "themes": [
+    "婚姻",
+    "亲情",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "思齊",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%80%9D%E9%BD%8A"
+  },
+  "background": {
+    "s": "《大雅》以太任、太姜和太姒开篇，写周家德行的承续。",
+    "t": "《大雅》以太任、太姜和太姒開篇，寫周家德行的承續。"
+  },
+  "appreciation": {
+    "s": "篇章把德行从家室推到邦国，再由礼仪表现转到长幼共进。",
+    "t": "篇章把德行從家室推到邦國，再由禮儀表現轉到長幼共進。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "思齊文王所以聖也",
+      "s": "思齐文王所以圣也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "思齊大任，文王之母，思媚周姜。",
+          "s": "思齐大任，文王之母，思媚周姜。",
+          "pinyin": [
+            "sī",
+            "qí",
+            "dà",
+            "rèn",
+            "",
+            "wén",
+            "wáng",
+            "zhī",
+            "mǔ",
+            "",
+            "sī",
+            "mèi",
+            "zhōu",
+            "jiāng",
+            ""
+          ]
+        },
+        {
+          "t": "京室之婦，大姒嗣徽音，則百斯男。",
+          "s": "京室之妇，大姒嗣徽音，则百斯男。",
+          "pinyin": [
+            "jīng",
+            "shì",
+            "zhī",
+            "fù",
+            "",
+            "dà",
+            "sì",
+            "sì",
+            "huī",
+            "yīn",
+            "",
+            "zé",
+            "bǎi",
+            "sī",
+            "nán",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "庄敬的太任是文王的母亲，上得太姜爱重。来自王室婚配的太姒继承美德，子孙众多。",
+        "t": "莊敬的太任是文王的母親，上得太姜愛重。來自王室婚配的太姒繼承美德，子孫衆多。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "周姜",
+            "t": "周姜"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 2,
+          "pinyin": "zhōu jiāng",
+          "meaning": {
+            "s": "周族太姜。",
+            "t": "周族太姜。"
+          }
+        },
+        {
+          "word": {
+            "s": "徽音",
+            "t": "徽音"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 2,
+          "pinyin": "huī yīn",
+          "meaning": {
+            "s": "美德美誉。",
+            "t": "美德美譽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "大姒文王之妃也大姒十子衆妾則宜百子也",
+          "s": "大姒文王之妃也大姒十子众妾则宜百子也"
+        },
+        "zhengJian": {
+          "t": "徽美也嗣大任之美音謂續行其善敎令",
+          "s": "徽美也嗣大任之美音谓续行其善教令"
+        },
+        "zhuXi": {
+          "t": "賦也思語辭齊莊媚愛也周姜大王之妃大姜也京周也大姒文",
+          "s": "赋也思语辞齐庄媚爱也周姜大王之妃大姜也京周也大姒文"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "惠于宗公，神罔時怨，神罔時恫。",
+          "s": "惠于宗公，神罔时怨，神罔时恫。",
+          "pinyin": [
+            "huì",
+            "yú",
+            "zōng",
+            "gōng",
+            "",
+            "shén",
+            "wǎng",
+            "shí",
+            "yuàn",
+            "",
+            "shén",
+            "wǎng",
+            "shí",
+            "dòng",
+            ""
+          ]
+        },
+        {
+          "t": "刑于寡妻，至于兄弟，以御于家邦。",
+          "s": "刑于寡妻，至于兄弟，以御于家邦。",
+          "pinyin": [
+            "xíng",
+            "yú",
+            "guǎ",
+            "qī",
+            "",
+            "zhì",
+            "yú",
+            "xiōng",
+            "dì",
+            "",
+            "yǐ",
+            "yù",
+            "yú",
+            "jiā",
+            "bāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "文王顺敬先公，神灵没有怨恨和不安。他为正妻作表率，推及兄弟，用此治理家和国。",
+        "t": "文王順敬先公，神靈沒有怨恨和不安。他爲正妻作表率，推及兄弟，用此治理家和國。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "刑",
+            "t": "刑"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "xíng",
+          "meaning": {
+            "s": "以身作法。",
+            "t": "以身作法。"
+          }
+        },
+        {
+          "word": {
+            "s": "寡妻",
+            "t": "寡妻"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "guǎ qī",
+          "meaning": {
+            "s": "正妻。",
+            "t": "正妻。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "刑法也寡妻適妻也御迎也",
+          "s": "刑法也寡妻适妻也御迎也"
+        },
+        "zhengJian": {
+          "t": "寡妻寡有之妻言賢也御治也文王以禮法接待其妻至于宗族以此又能為政治于家邦也書曰乃寡兄朂又曰越乃御事",
+          "s": "寡妻寡有之妻言贤也御治也文王以礼法接待其妻至于宗族以此又能为政治于家邦也书曰乃寡兄朂又曰越乃御事"
+        },
+        "zhuXi": {
+          "t": "賦也惠順也宗公宗廟先公",
+          "s": "赋也惠顺也宗公宗庙先公"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "雝雝在宮，肅肅在廟。",
+          "s": "雝雝在宫，肃肃在庙。",
+          "pinyin": [
+            "yōng",
+            "yōng",
+            "zài",
+            "gōng",
+            "",
+            "sù",
+            "sù",
+            "zài",
+            "miào",
+            ""
+          ]
+        },
+        {
+          "t": "不顯亦臨，無射亦保。",
+          "s": "不显亦临，无射亦保。",
+          "pinyin": [
+            "bù",
+            "xiǎn",
+            "yì",
+            "lín",
+            "",
+            "wú",
+            "yì",
+            "yì",
+            "bǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在宫中和乐，在庙中肃敬。幽隐之处也仿佛有神临视，始终不懈地保持敬慎。",
+        "t": "在宮中和樂，在廟中肅敬。幽隱之處也彷彿有神臨視，始終不懈地保持敬慎。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "雝雝",
+            "t": "雝雝"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "yōng yōng",
+          "meaning": {
+            "s": "和谐貌。",
+            "t": "和諧貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "无射",
+            "t": "無射"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "wú yì",
+          "meaning": {
+            "s": "无厌倦。",
+            "t": "無厭倦。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "雝雝和也肅肅敬也",
+          "s": "雝雝和也肃肃敬也"
+        },
+        "zhengJian": {
+          "t": "宫謂辟廱宫也羣臣助文王飬老則尚和助祭於廟則尚敬言得禮之宜",
+          "s": "宫谓辟廱宫也群臣助文王飬老则尚和助祭于庙则尚敬言得礼之宜"
+        },
+        "zhuXi": {
+          "t": "賦也雝雝和之至也肅肅敬之至也不顯幽隱之處也射與斁同厭也保猶守也○言文",
+          "s": "赋也雝雝和之至也肃肃敬之至也不显幽隐之处也射与斁同厌也保犹守也○言文"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "肆戎疾不殄，烈假不遐。",
+          "s": "肆戎疾不殄，烈假不遐。",
+          "pinyin": [
+            "sì",
+            "róng",
+            "jí",
+            "bù",
+            "tiǎn",
+            "",
+            "liè",
+            "jiǎ",
+            "bù",
+            "xiá",
+            ""
+          ]
+        },
+        {
+          "t": "不聞亦式，不諫亦入。",
+          "s": "不闻亦式，不谏亦入。",
+          "pinyin": [
+            "bù",
+            "wén",
+            "yì",
+            "shì",
+            "",
+            "bú",
+            "jiàn",
+            "yì",
+            "rù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "重大祸患尚未尽除，盛德却已感通远方。不待听见训诫也能效法，不待劝谏也能入于正道。",
+        "t": "重大禍患尚未盡除，盛德卻已感通遠方。不待聽見訓誡也能效法，不待勸諫也能入於正道。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "殄",
+            "t": "殄"
+          },
+          "lineIndex": 0,
+          "start": 4,
+          "length": 1,
+          "pinyin": "tiǎn",
+          "meaning": {
+            "s": "灭尽。",
+            "t": "滅盡。"
+          }
+        },
+        {
+          "word": {
+            "s": "式",
+            "t": "式"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "效法。",
+            "t": "效法。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言性與天合也",
+          "s": "言性与天合也"
+        },
+        "zhengJian": {
+          "t": "式用也文王之祀於宗廟有仁義之行而不聞達者亦用之助祭有孝悌之行而不能諫爭者亦得入言其使人器之不求備也肆成人有德小子有造",
+          "s": "式用也文王之祀于宗庙有仁义之行而不闻达者亦用之助祭有孝悌之行而不能谏争者亦得入言其使人器之不求备也肆成人有德小子有造"
+        },
+        "zhuXi": {
+          "t": "賦也肆故今也戎大也疾猶難也大難如羑里之囚及昆夷獫狁之屬也殄絶烈光假大瑕過也此兩句",
+          "s": "赋也肆故今也戎大也疾犹难也大难如羑里之囚及昆夷猃狁之属也殄绝烈光假大瑕过也此两句"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "肆成人有德，小子有造。",
+          "s": "肆成人有德，小子有造。",
+          "pinyin": [
+            "sì",
+            "chéng",
+            "rén",
+            "yǒu",
+            "dé",
+            "",
+            "xiǎo",
+            "zi",
+            "yǒu",
+            "zào",
+            ""
+          ]
+        },
+        {
+          "t": "古之人無斁，譽髦斯士。",
+          "s": "古之人无斁，誉髦斯士。",
+          "pinyin": [
+            "gǔ",
+            "zhī",
+            "rén",
+            "wú",
+            "yì",
+            "",
+            "yù",
+            "máo",
+            "sī",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "因此成年人有德，年少者有所成就。古人从不厌倦，嘉美这些俊秀之士。",
+        "t": "因此成年人有德，年少者有所成就。古人從不厭倦，嘉美這些俊秀之士。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "有造",
+            "t": "有造"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 2,
+          "pinyin": "yǒu zào",
+          "meaning": {
+            "s": "有成。",
+            "t": "有成。"
+          }
+        },
+        {
+          "word": {
+            "s": "无斁",
+            "t": "無斁"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 2,
+          "pinyin": "wú yì",
+          "meaning": {
+            "s": "不厌。",
+            "t": "不厭。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "成人謂大夫士也小子其弟子也文王在於宗廟德如此故大夫士皆有德子弟皆有所造成",
+          "s": "成人谓大夫士也小子其弟子也文王在于宗庙德如此故大夫士皆有德子弟皆有所造成"
+        },
+        "maoZhuan": {
+          "t": "古之人無厭於有名譽之俊士",
+          "s": "古之人无厌于有名誉之俊士"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

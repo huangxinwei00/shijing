@@ -1,0 +1,222 @@
+{
+  "id": "120",
+  "num": 120,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "羔裘",
+    "t": "羔裘"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "羔裘_(唐風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%BE%94%E8%A3%98_(%E5%94%90%E9%A2%A8)"
+  },
+  "background": {
+    "s": "对身着羔裘、豹皮饰袖的对象发怨，仍牵念与他的关系。",
+    "t": "對身着羔裘、豹皮飾袖的對象發怨，仍牽念與他的關係。"
+  },
+  "appreciation": {
+    "s": "两章仅换袖饰的叫法与怠慢的形容，结尾保留责怪和留恋并存的语气。",
+    "t": "兩章僅換袖飾的叫法與怠慢的形容，結尾保留責怪和留戀並存的語氣。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "羔裘刺時也晉人刺其在位不恤其民也",
+      "s": "羔裘刺时也晋人刺其在位不恤其民也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "羔裘豹袪，自我人居居。",
+          "s": "羔裘豹袪，自我人居居。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "bào",
+            "qū",
+            "",
+            "zì",
+            "wǒ",
+            "rén",
+            "jū",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "豈無他人？",
+          "s": "岂无他人？",
+          "pinyin": [
+            "qǐ",
+            "wú",
+            "tā",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "維子之故。",
+          "s": "维子之故。",
+          "pinyin": [
+            "wéi",
+            "zǐ",
+            "zhī",
+            "gù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你穿饰豹皮袖边的羔裘，对我们却傲慢。难道无别人可去亲近？只因与你有旧情。",
+        "t": "你穿飾豹皮袖邊的羔裘，對我們卻傲慢。難道無別人可去親近？只因與你有舊情。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "袪",
+            "t": "袪"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "qū",
+          "meaning": {
+            "s": "衣袖口",
+            "t": "衣袖口"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "袪袂也本末不同在位與民異心自用也居居懷惡不相親比之貎",
+          "s": "袪袂也本末不同在位与民异心自用也居居怀恶不相亲比之貎"
+        },
+        "zhengJian": {
+          "t": "羔裘豹袪在位卿大夫之服也其役使我之民人其意居居然有悖惡之心不恤我之困苦豈無他人",
+          "s": "羔裘豹袪在位卿大夫之服也其役使我之民人其意居居然有悖恶之心不恤我之困苦岂无他人"
+        },
+        "zhuXi": {
+          "t": "賦也羔裘君純",
+          "s": "赋也羔裘君纯"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "羔裘豹褎，自我人究究。",
+          "s": "羔裘豹褎，自我人究究。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "bào",
+            "xiù",
+            "",
+            "zì",
+            "wǒ",
+            "rén",
+            "jiū",
+            "jiū",
+            ""
+          ]
+        },
+        {
+          "t": "豈無他人？",
+          "s": "岂无他人？",
+          "pinyin": [
+            "qǐ",
+            "wú",
+            "tā",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "維子之好。",
+          "s": "维子之好。",
+          "pinyin": [
+            "wéi",
+            "zǐ",
+            "zhī",
+            "hǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你穿豹皮饰袖的羔裘，对我们态度疏慢。难道没有旁人？只因我还眷念你。",
+        "t": "你穿豹皮飾袖的羔裘，對我們態度疏慢。難道沒有旁人？只因我還眷念你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "褎",
+            "t": "褎"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "xiù",
+          "meaning": {
+            "s": "衣袖",
+            "t": "衣袖"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "褎猶袪也究究猶居居也",
+          "s": "褎犹袪也究究犹居居也"
+        },
+        "zhengJian": {
+          "t": "我不去而歸往他人者乃念子而愛好之也民之厚如此亦唐之遺風",
+          "s": "我不去而归往他人者乃念子而爱好之也民之厚如此亦唐之遗风"
+        },
+        "zhuXi": {
+          "t": "賦也褎猶袪也究究亦未詳",
+          "s": "赋也褎犹袪也究究亦未详"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

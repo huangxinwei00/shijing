@@ -1,0 +1,371 @@
+{
+  "id": "118",
+  "num": 118,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "绸缪",
+    "t": "綢繆"
+  },
+  "themes": [
+    "爱情",
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "綢繆",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B6%A2%E7%B9%86"
+  },
+  "background": {
+    "s": "以束薪、束草和星位写美好的夜间相遇，可以视作婚礼歌辞。",
+    "t": "以束薪、束草和星位寫美好的夜間相遇，可以視作婚禮歌辭。"
+  },
+  "appreciation": {
+    "s": "三星从天边到屋隅再到门户，像夜色渐深。反复发问写出相见时的惊喜。",
+    "t": "三星從天邊到屋隅再到門戶，像夜色漸深。反覆發問寫出相見時的驚喜。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "綢繆刺晉亂也國亂則婚姻不得其時焉",
+      "s": "绸缪刺晋乱也国乱则婚姻不得其时焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "綢繆束薪，三星在天。",
+          "s": "绸缪束薪，三星在天。",
+          "pinyin": [
+            "chóu",
+            "móu",
+            "shù",
+            "xīn",
+            "",
+            "sān",
+            "xīng",
+            "zài",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "今夕何夕？",
+          "s": "今夕何夕？",
+          "pinyin": [
+            "jīn",
+            "xī",
+            "hé",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "見此良人！",
+          "s": "见此良人！",
+          "pinyin": [
+            "jiàn",
+            "cǐ",
+            "liáng",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "子兮子兮！",
+          "s": "子兮子兮！",
+          "pinyin": [
+            "zǐ",
+            "xī",
+            "zǐ",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "如此良人何！",
+          "s": "如此良人何！",
+          "pinyin": [
+            "rú",
+            "cǐ",
+            "liáng",
+            "rén",
+            "hé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "紧紧捆起柴薪，三星挂在天上。今夜是怎样的夜，能见到好伴侣？你啊，面对这样的人该如何才好！",
+        "t": "緊緊捆起柴薪，三星掛在天上。今夜是怎樣的夜，能見到好伴侶？你啊，面對這樣的人該如何纔好！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绸缪",
+            "t": "綢繆"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "chóu móu",
+          "meaning": {
+            "s": "缠绕捆扎",
+            "t": "纏繞捆紮"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "子兮者嗟兹也",
+          "s": "子兮者嗟兹也"
+        },
+        "zhengJian": {
+          "t": "子兮子兮者斥嫁取者子取後隂陽交㑹之月當",
+          "s": "子兮子兮者斥嫁取者子取后隂阳交㑹之月当"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "綢繆束芻，三星在隅。",
+          "s": "绸缪束刍，三星在隅。",
+          "pinyin": [
+            "chóu",
+            "móu",
+            "shù",
+            "chú",
+            "",
+            "sān",
+            "xīng",
+            "zài",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "今夕何夕？",
+          "s": "今夕何夕？",
+          "pinyin": [
+            "jīn",
+            "xī",
+            "hé",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "見此邂逅！",
+          "s": "见此邂逅！",
+          "pinyin": [
+            "jiàn",
+            "cǐ",
+            "xiè",
+            "hòu",
+            ""
+          ]
+        },
+        {
+          "t": "子兮子兮！",
+          "s": "子兮子兮！",
+          "pinyin": [
+            "zǐ",
+            "xī",
+            "zǐ",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "如此邂逅何！",
+          "s": "如此邂逅何！",
+          "pinyin": [
+            "rú",
+            "cǐ",
+            "xiè",
+            "hòu",
+            "hé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "缠紧草束，三星到屋角。今夜何夜，竟遇这样一场相逢！你啊，该怎样面对这份相逢？",
+        "t": "纏緊草束，三星到屋角。今夜何夜，竟遇這樣一場相逢！你啊，該怎樣面對這份相逢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "刍",
+            "t": "芻"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chú",
+          "meaning": {
+            "s": "草料",
+            "t": "草料"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "隅東南隅也",
+          "s": "隅东南隅也"
+        },
+        "zhengJian": {
+          "t": "心星在隅謂四月之末五月之中",
+          "s": "心星在隅谓四月之末五月之中"
+        },
+        "zhuXi": {
+          "t": "興也隅東南隅也昏",
+          "s": "兴也隅东南隅也昏"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "綢繆束楚，三星在戶。",
+          "s": "绸缪束楚，三星在户。",
+          "pinyin": [
+            "chóu",
+            "móu",
+            "shù",
+            "chǔ",
+            "",
+            "sān",
+            "xīng",
+            "zài",
+            "hù",
+            ""
+          ]
+        },
+        {
+          "t": "今夕何夕？",
+          "s": "今夕何夕？",
+          "pinyin": [
+            "jīn",
+            "xī",
+            "hé",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "見此粲者！",
+          "s": "见此粲者！",
+          "pinyin": [
+            "jiàn",
+            "cǐ",
+            "càn",
+            "zhě",
+            ""
+          ]
+        },
+        {
+          "t": "子兮子兮！",
+          "s": "子兮子兮！",
+          "pinyin": [
+            "zǐ",
+            "xī",
+            "zǐ",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "如此粲者何！",
+          "s": "如此粲者何！",
+          "pinyin": [
+            "rú",
+            "cǐ",
+            "càn",
+            "zhě",
+            "hé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "把荆条捆紧，三星来到门边。今夜何夜，见到这样光彩的人！你啊，面对她又该怎样？",
+        "t": "把荊條捆緊，三星來到門邊。今夜何夜，見到這樣光彩的人！你啊，面對她又該怎樣？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "粲",
+            "t": "粲"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 1,
+          "pinyin": "càn",
+          "meaning": {
+            "s": "鲜明美好",
+            "t": "鮮明美好"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "參星正月中直户也",
+          "s": "参星正月中直户也"
+        },
+        "zhengJian": {
+          "t": "心星在户謂之五月之末六月之中",
+          "s": "心星在户谓之五月之末六月之中"
+        },
+        "zhuXi": {
+          "t": "興也户室",
+          "s": "兴也户室"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

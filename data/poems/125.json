@@ -1,0 +1,370 @@
+{
+  "id": "125",
+  "num": 125,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "采苓",
+    "t": "采苓"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "采苓",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%87%E8%8B%93"
+  },
+  "background": {
+    "s": "三章分别以采苓、苦、葑起问，劝人不信流言。",
+    "t": "三章分別以采苓、苦、葑起問，勸人不信流言。"
+  },
+  "appreciation": {
+    "s": "从不要信、不要附和到不要跟从，三个动词把识别流言延伸到不传播。",
+    "t": "從不要信、不要附和到不要跟從，三個動詞把識別流言延伸到不傳播。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "采苓刺晉獻公也獻公好聴䜛焉",
+      "s": "采苓刺晋献公也献公好聴䜛焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "采苓采苓，首陽之巔。",
+          "s": "采苓采苓，首阳之巅。",
+          "pinyin": [
+            "cǎi",
+            "líng",
+            "cǎi",
+            "líng",
+            "",
+            "shǒu",
+            "yáng",
+            "zhī",
+            "diān",
+            ""
+          ]
+        },
+        {
+          "t": "人之為言，苟亦無信。",
+          "s": "人之为言，苟亦无信。",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "wèi",
+            "yán",
+            "",
+            "gǒu",
+            "yì",
+            "wú",
+            "xìn",
+            ""
+          ]
+        },
+        {
+          "t": "舍旃舍旃，苟亦無然。",
+          "s": "舍旃舍旃，苟亦无然。",
+          "pinyin": [
+            "shè",
+            "zhān",
+            "shè",
+            "zhān",
+            "",
+            "gǒu",
+            "yì",
+            "wú",
+            "rán",
+            ""
+          ]
+        },
+        {
+          "t": "人之為言，胡得焉！",
+          "s": "人之为言，胡得焉！",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "wèi",
+            "yán",
+            "",
+            "hú",
+            "dé",
+            "yān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在首阳山顶采苓。有人造话，姑且不要信。放下这些话，不要当真；别人何以得到这些说法呢？",
+        "t": "在首陽山頂采苓。有人造話，姑且不要信。放下這些話，不要當真；別人何以得到這些說法呢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "巅",
+            "t": "巔"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "diān",
+          "meaning": {
+            "s": "山顶",
+            "t": "山頂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也苓大苦也首陽山名也采苓細事也首陽幽辟也細事喻小行也幽辟喻無徵也",
+          "s": "兴也苓大苦也首阳山名也采苓细事也首阳幽辟也细事喻小行也幽辟喻无征也"
+        },
+        "zhengJian": {
+          "t": "采苓采苓者言采苓之人衆多非一也皆云采此苓於首陽山之上首陽山之上信有苓矣然而今之采者未必於此山然而人必信之興者喻事有似而非",
+          "s": "采苓采苓者言采苓之人众多非一也皆云采此苓于首阳山之上首阳山之上信有苓矣然而今之采者未必于此山然而人必信之兴者喻事有似而非"
+        },
+        "zhuXi": {
+          "t": "比也首陽首山之南也巔山頂",
+          "s": "比也首阳首山之南也巅山顶"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "采苦采苦，首陽之下。",
+          "s": "采苦采苦，首阳之下。",
+          "pinyin": [
+            "cǎi",
+            "kǔ",
+            "cǎi",
+            "kǔ",
+            "",
+            "shǒu",
+            "yáng",
+            "zhī",
+            "xià",
+            ""
+          ]
+        },
+        {
+          "t": "人之為言，苟亦無與。",
+          "s": "人之为言，苟亦无与。",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "wèi",
+            "yán",
+            "",
+            "gǒu",
+            "yì",
+            "wú",
+            "yǔ",
+            ""
+          ]
+        },
+        {
+          "t": "舍旃舍旃，苟亦無然。",
+          "s": "舍旃舍旃，苟亦无然。",
+          "pinyin": [
+            "shè",
+            "zhān",
+            "shè",
+            "zhān",
+            "",
+            "gǒu",
+            "yì",
+            "wú",
+            "rán",
+            ""
+          ]
+        },
+        {
+          "t": "人之為言，胡得焉！",
+          "s": "人之为言，胡得焉！",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "wèi",
+            "yán",
+            "",
+            "hú",
+            "dé",
+            "yān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "到首阳山下采苦菜。听到流言，不要附和。撇开它，不要当真，别人何从得知？",
+        "t": "到首陽山下采苦菜。聽到流言，不要附和。撇開它，不要當真，別人何從得知？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "与",
+            "t": "與"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yǔ",
+          "meaning": {
+            "s": "赞同、附和",
+            "t": "贊同、附和"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "苦苦菜也",
+          "s": "苦苦菜也"
+        },
+        "zhuXi": {
+          "t": "比也苦苦菜也生山田及澤中得霜甜脆而美與許也",
+          "s": "比也苦苦菜也生山田及泽中得霜甜脆而美与许也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "采葑采葑，首陽之東。",
+          "s": "采葑采葑，首阳之东。",
+          "pinyin": [
+            "cǎi",
+            "fēng",
+            "cǎi",
+            "fēng",
+            "",
+            "shǒu",
+            "yáng",
+            "zhī",
+            "dōng",
+            ""
+          ]
+        },
+        {
+          "t": "人之為言，苟亦無從。",
+          "s": "人之为言，苟亦无从。",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "wèi",
+            "yán",
+            "",
+            "gǒu",
+            "yì",
+            "wú",
+            "cóng",
+            ""
+          ]
+        },
+        {
+          "t": "舍旃舍旃，苟亦無然。",
+          "s": "舍旃舍旃，苟亦无然。",
+          "pinyin": [
+            "shè",
+            "zhān",
+            "shè",
+            "zhān",
+            "",
+            "gǒu",
+            "yì",
+            "wú",
+            "rán",
+            ""
+          ]
+        },
+        {
+          "t": "人之為言，胡得焉！",
+          "s": "人之为言，胡得焉！",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "wèi",
+            "yán",
+            "",
+            "hú",
+            "dé",
+            "yān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "到首阳山东采葑菜。听到流言，不要跟着走。撇开它，不要轻信，说者是从哪里听来的？",
+        "t": "到首陽山東採葑菜。聽到流言，不要跟着走。撇開它，不要輕信，說者是從哪裏聽來的？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "葑",
+            "t": "葑"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "fēng",
+          "meaning": {
+            "s": "蔓菁一类的菜",
+            "t": "蔓菁一類的菜"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "葑菜名也人之為言",
+          "s": "葑菜名也人之为言"
+        },
+        "zhuXi": {
+          "t": "比也從聽也",
+          "s": "比也从听也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,282 @@
+{
+  "id": "066",
+  "num": 66,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "君子于役",
+    "t": "君子于役"
+  },
+  "themes": [
+    "思念",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "君子于役",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%90%9B%E5%AD%90%E4%BA%8E%E5%BD%B9"
+  },
+  "background": {
+    "s": "诗写傍晚想念出外服役的人，归期无从得知。小小村景保留了等待者的日常。",
+    "t": "詩寫傍晚想念出外服役的人，歸期無從得知。小小村景保留了等待者的日常。"
+  },
+  "appreciation": {
+    "s": "鸡入舍、牛羊下山都有定时，只有服役者归来无期。末章由盼归减到只求不饥不渴，心意更显深厚。",
+    "t": "雞入舍、牛羊下山都有定時，只有服役者歸來無期。末章由盼歸減到只求不飢不渴，心意更顯深厚。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "君子于役刺平王也君子行役無期度大夫思其",
+      "s": "君子于役刺平王也君子行役无期度大夫思其"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "君子于役，不知其期。",
+          "s": "君子于役，不知其期。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yú",
+            "yì",
+            "",
+            "bù",
+            "zhī",
+            "qí",
+            "qī",
+            ""
+          ]
+        },
+        {
+          "t": "曷至哉？",
+          "s": "曷至哉？",
+          "pinyin": [
+            "hé",
+            "zhì",
+            "zāi",
+            ""
+          ]
+        },
+        {
+          "t": "雞棲于塒，日之夕矣，羊牛下來。",
+          "s": "鸡栖于埘，日之夕矣，羊牛下来。",
+          "pinyin": [
+            "jī",
+            "qī",
+            "yú",
+            "shí",
+            "",
+            "rì",
+            "zhī",
+            "xī",
+            "yǐ",
+            "",
+            "yáng",
+            "niú",
+            "xià",
+            "lái",
+            ""
+          ]
+        },
+        {
+          "t": "君子于役，如之何勿思！",
+          "s": "君子于役，如之何勿思！",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yú",
+            "yì",
+            "",
+            "rú",
+            "zhī",
+            "hé",
+            "wù",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丈夫服役去了，说不准归期。几时回来呢？鸡归窝，日已向晚，牛羊赶回村来。他在服役，如何能不想念？",
+        "t": "丈夫服役去了，說不準歸期。幾時回來呢？雞歸窩，日已向晚，牛羊趕回村來。他在服役，如何能不想念？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "埘",
+            "t": "塒"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "shí",
+          "meaning": {
+            "s": "墙上凿成的鸡窝。",
+            "t": "牆上鑿成的雞窩。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "行役多危難我誠思之",
+          "s": "行役多危难我诚思之"
+        },
+        "maoZhuan": {
+          "t": "鑿牆而棲曰塒",
+          "s": "凿墙而栖曰埘"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "君子于役，不日不月。",
+          "s": "君子于役，不日不月。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yú",
+            "yì",
+            "",
+            "bú",
+            "rì",
+            "bú",
+            "yuè",
+            ""
+          ]
+        },
+        {
+          "t": "曷其有佸？",
+          "s": "曷其有佸？",
+          "pinyin": [
+            "hé",
+            "qí",
+            "yǒu",
+            "huó",
+            ""
+          ]
+        },
+        {
+          "t": "雞棲于桀，日之夕矣，羊牛下括。",
+          "s": "鸡栖于桀，日之夕矣，羊牛下括。",
+          "pinyin": [
+            "jī",
+            "qī",
+            "yú",
+            "jié",
+            "",
+            "rì",
+            "zhī",
+            "xī",
+            "yǐ",
+            "",
+            "yáng",
+            "niú",
+            "xià",
+            "kuò",
+            ""
+          ]
+        },
+        {
+          "t": "君子于役，苟無飢渴。",
+          "s": "君子于役，苟无饥渴。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yú",
+            "yì",
+            "",
+            "gǒu",
+            "wú",
+            "jī",
+            "kě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丈夫服役去了，算不得日月。什么时候才能相会？鸡宿在木架上，日已向晚，牛羊归在一处。他在服役，只愿莫挨饿受渴。",
+        "t": "丈夫服役去了，算不得日月。什麼時候才能相會？雞宿在木架上，日已向晚，牛羊歸在一處。他在服役，只願莫捱餓受渴。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "佸",
+            "t": "佸"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "huó",
+          "meaning": {
+            "s": "相会。",
+            "t": "相會。"
+          }
+        },
+        {
+          "word": {
+            "s": "桀",
+            "t": "桀"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jié",
+          "meaning": {
+            "s": "鸡栖木架。",
+            "t": "雞棲木架。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "行役反無日月何時而有来㑹期",
+          "s": "行役反无日月何时而有来㑹期"
+        },
+        "maoZhuan": {
+          "t": "雞棲于杙為桀括至也",
+          "s": "鸡栖于杙为桀括至也"
+        },
+        "zhuXi": {
+          "t": "賦也佸㑹桀杙括至苟且也○君子行役之乆不可計",
+          "s": "赋也佸㑹桀杙括至苟且也○君子行役之乆不可计"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "yang"
+  ]
+}

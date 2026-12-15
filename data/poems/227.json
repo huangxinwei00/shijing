@@ -1,0 +1,443 @@
+{
+  "id": "227",
+  "num": 227,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "黍苗",
+    "t": "黍苗"
+  },
+  "themes": [
+    "农事",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "黍苗",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%BB%8D%E8%8B%97"
+  },
+  "background": {
+    "s": "赞召伯整治谢邑并慰劳南行者。",
+    "t": "贊召伯整治謝邑並慰勞南行者。"
+  },
+  "appreciation": {
+    "s": "前两段用苗得及时雨对应人得慰劳，中间列车牛徒御，结尾用清泉和原野整治写成果。",
+    "t": "前兩段用苗得及時雨對應人得慰勞，中間列車牛徒御，結尾用清泉和原野整治寫成果。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "黍苗刺幽王也不能膏潤天下卿士不能行召伯",
+      "s": "黍苗刺幽王也不能膏润天下卿士不能行召伯"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "芃芃黍苗，陰雨膏之。",
+          "s": "芃芃黍苗，阴雨膏之。",
+          "pinyin": [
+            "péng",
+            "péng",
+            "shǔ",
+            "miáo",
+            "",
+            "yīn",
+            "yǔ",
+            "gāo",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "悠悠南行，召伯勞之。",
+          "s": "悠悠南行，召伯劳之。",
+          "pinyin": [
+            "yōu",
+            "yōu",
+            "nán",
+            "xíng",
+            "",
+            "zhào",
+            "bó",
+            "láo",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黍苗茂密，阴雨润泽。南行路远，召伯慰劳我们。",
+        "t": "黍苗茂密，陰雨潤澤。南行路遠，召伯慰勞我們。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "膏",
+            "t": "膏"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "gāo",
+          "meaning": {
+            "s": "润泽",
+            "t": "潤澤"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也芃芃長大貎",
+          "s": "兴也芃芃长大貎"
+        },
+        "zhengJian": {
+          "t": "興者喻天下之民如黍苗然宣王能以㤙澤育養之亦如天之有陰雨之潤",
+          "s": "兴者喻天下之民如黍苗然宣王能以㤙泽育养之亦如天之有阴雨之润"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "我任我輦，我車我牛。",
+          "s": "我任我辇，我车我牛。",
+          "pinyin": [
+            "wǒ",
+            "rèn",
+            "wǒ",
+            "niǎn",
+            "",
+            "wǒ",
+            "chē",
+            "wǒ",
+            "niú",
+            ""
+          ]
+        },
+        {
+          "t": "我行既集，蓋云歸哉。",
+          "s": "我行既集，盖云归哉。",
+          "pinyin": [
+            "wǒ",
+            "xíng",
+            "jì",
+            "jí",
+            "",
+            "gài",
+            "yún",
+            "guī",
+            "zāi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有背负的，有拉车的，有车有牛。行役办妥，想来可以回去了。",
+        "t": "有揹負的，有拉車的，有車有牛。行役辦妥，想來可以回去了。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "辇",
+            "t": "輦"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "niǎn",
+          "meaning": {
+            "s": "人拉的车",
+            "t": "人拉的車"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "任者輦者車者牛者",
+          "s": "任者辇者车者牛者"
+        },
+        "zhengJian": {
+          "t": "集猶成也蓋猶皆也營謝轉餫之役有負任者有輓輦者有將車者有牽傍牛者其所為南行之事既成召伯則皆告之云可歸哉刺今王使民行役曾無休止時",
+          "s": "集犹成也盖犹皆也营谢转餫之役有负任者有挽辇者有将车者有牵傍牛者其所为南行之事既成召伯则皆告之云可归哉刺今王使民行役曾无休止时"
+        },
+        "zhuXi": {
+          "t": "賦也任負任者也輦人輓車也牛所以駕大車也集成",
+          "s": "赋也任负任者也辇人挽车也牛所以驾大车也集成"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "我徒我御，我師我旅。",
+          "s": "我徒我御，我师我旅。",
+          "pinyin": [
+            "wǒ",
+            "tú",
+            "wǒ",
+            "yù",
+            "",
+            "wǒ",
+            "shī",
+            "wǒ",
+            "lǚ",
+            ""
+          ]
+        },
+        {
+          "t": "我行既集，蓋云歸處。",
+          "s": "我行既集，盖云归处。",
+          "pinyin": [
+            "wǒ",
+            "xíng",
+            "jì",
+            "jí",
+            "",
+            "gài",
+            "yún",
+            "guī",
+            "chù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有步行的，有驾车的，军师队旅齐行。差事办完，该归家休息了吧。",
+        "t": "有步行的，有駕車的，軍師隊旅齊行。差事辦完，該歸家休息了吧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "旅",
+            "t": "旅"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lǚ",
+          "meaning": {
+            "s": "军队的编组",
+            "t": "軍隊的編組"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "徒行者御車者師者旅者",
+          "s": "徒行者御车者师者旅者"
+        },
+        "zhengJian": {
+          "t": "歩行曰徒召伯營謝邑以兵衆行其士卒有歩行者有御兵車者五百人為旅五旅為師春秋",
+          "s": "歩行曰徒召伯营谢邑以兵众行其士卒有歩行者有御兵车者五百人为旅五旅为师春秋"
+        },
+        "zhuXi": {
+          "t": "賦也徒步行者御乗車者五百人為旅五旅為師春秋傳曰君行師從卿行旅從",
+          "s": "赋也徒步行者御乗车者五百人为旅五旅为师春秋传曰君行师从卿行旅从"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "肅肅謝功，召伯營之。",
+          "s": "肃肃谢功，召伯营之。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "xiè",
+            "gōng",
+            "",
+            "zhào",
+            "bó",
+            "yíng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "烈烈征師，召伯成之。",
+          "s": "烈烈征师，召伯成之。",
+          "pinyin": [
+            "liè",
+            "liè",
+            "zhēng",
+            "shī",
+            "",
+            "zhào",
+            "bó",
+            "chéng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谢邑营建井然，召伯谋划。出征的队伍壮盛，召伯使任务完成。",
+        "t": "謝邑營建井然，召伯謀劃。出征的隊伍壯盛，召伯使任務完成。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "谢",
+            "t": "謝"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "xiè",
+          "meaning": {
+            "s": "邑名",
+            "t": "邑名"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "肅肅嚴正之貎營治也烈烈威武貎征行也美召伯治謝邑則使之嚴正將師旅行則有威武也原隰既平泉流既清召伯有成王心則寧",
+          "s": "肃肃严正之貎营治也烈烈威武貎征行也美召伯治谢邑则使之严正将师旅行则有威武也原隰既平泉流既清召伯有成王心则宁"
+        },
+        "zhuXi": {
+          "t": "賦也肅肅嚴正之貌謝邑名申伯所封國",
+          "s": "赋也肃肃严正之貌谢邑名申伯所封国"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "原隰既平，泉流既清。",
+          "s": "原隰既平，泉流既清。",
+          "pinyin": [
+            "yuán",
+            "xí",
+            "jì",
+            "píng",
+            "",
+            "quán",
+            "liú",
+            "jì",
+            "qīng",
+            ""
+          ]
+        },
+        {
+          "t": "召伯有成，王心則寧。",
+          "s": "召伯有成，王心则宁。",
+          "pinyin": [
+            "zhào",
+            "bó",
+            "yǒu",
+            "chéng",
+            "",
+            "wáng",
+            "xīn",
+            "zé",
+            "níng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "高原低地都治理平整，泉流清澈。召伯有成，王心才安。",
+        "t": "高原低地都治理平整，泉流清澈。召伯有成，王心才安。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "原隰",
+            "t": "原隰"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "yuán xí",
+          "meaning": {
+            "s": "高地与低湿地",
+            "t": "高地與低溼地"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "土治曰平水治曰清",
+          "s": "土治曰平水治曰清"
+        },
+        "zhengJian": {
+          "t": "召伯營謝邑相其原隰之宜通其水泉之利此功既成宣王之心則安也又刺今王臣無成功而亦心安",
+          "s": "召伯营谢邑相其原隰之宜通其水泉之利此功既成宣王之心则安也又刺今王臣无成功而亦心安"
+        },
+        "zhuXi": {
+          "t": "賦也土治曰平水治曰清○言召伯營謝邑相其原隰之宜通",
+          "s": "赋也土治曰平水治曰清○言召伯营谢邑相其原隰之宜通"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "shu"
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "id": "214",
+  "num": 214,
+  "category": "小雅",
+  "section": "甫田之什",
+  "title": {
+    "s": "裳裳者华",
+    "t": "裳裳者華"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "裳裳者華",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%A3%B3%E8%A3%B3%E8%80%85%E8%8F%AF"
+  },
+  "background": {
+    "s": "小雅以花叶的盛美起兴，写见到有仪容、有福庆的君子。毛诗序将它解释为思念古时贤者。",
+    "t": "小雅以花葉的盛美起興，寫見到有儀容、有福慶的君子。毛詩序將它解釋爲思念古時賢者。"
+  },
+  "appreciation": {
+    "s": "前三章都从花说到“我觏之子”，第三章才让对方的具体出行仪仗入场。末章采用左右成对句式，把仰慕归到举止处处得宜。",
+    "t": "前三章都從花說到“我覯之子”，第三章才讓對方的具體出行儀仗入場。末章採用左右成對句式，把仰慕歸到舉止處處得宜。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "裳裳者華刺幽王也古之仕者世禄小人在位則",
+      "s": "裳裳者华刺幽王也古之仕者世禄小人在位则"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "裳裳者華，其葉湑兮。",
+          "s": "裳裳者华，其叶湑兮。",
+          "pinyin": [
+            "cháng",
+            "cháng",
+            "zhě",
+            "huá",
+            "",
+            "qí",
+            "yè",
+            "xǔ",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "我覯之子，我心寫兮。",
+          "s": "我觏之子，我心写兮。",
+          "pinyin": [
+            "wǒ",
+            "gòu",
+            "zhī",
+            "zǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "xiè",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "我心寫兮，是以有譽處兮。",
+          "s": "我心写兮，是以有誉处兮。",
+          "pinyin": [
+            "wǒ",
+            "xīn",
+            "xiě",
+            "xī",
+            "",
+            "shì",
+            "yǐ",
+            "yǒu",
+            "yù",
+            "chù",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "花朵盛开，叶片润泽。我见到了这位君子，心里舒展喜悦。因为心怀开畅，能够安居相处，彼此喜乐。",
+        "t": "花朵盛開，葉片潤澤。我見到了這位君子，心裏舒展喜悅。因爲心懷開暢，能夠安居相處，彼此喜樂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "裳裳",
+            "t": "裳裳"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "cháng cháng",
+          "meaning": {
+            "s": "花盛美的样子。",
+            "t": "花盛美的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "湑",
+            "t": "湑"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xǔ",
+          "meaning": {
+            "s": "草叶滋润。",
+            "t": "草葉滋潤。"
+          }
+        },
+        {
+          "word": {
+            "s": "写",
+            "t": "寫"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xiè",
+          "meaning": {
+            "s": "宣泄而舒畅。",
+            "t": "宣泄而舒暢。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也裳裳猶堂堂也湑盛貎",
+          "s": "兴也裳裳犹堂堂也湑盛貎"
+        },
+        "zhengJian": {
+          "t": "覯見也之子是子也謂古之明王也言我得見古之明王則我心所憂寫而去矣我心所憂既寫是則君臣相與聲譽常處也憂者憂讒諂竝進",
+          "s": "觏见也之子是子也谓古之明王也言我得见古之明王则我心所忧写而去矣我心所忧既写是则君臣相与声誉常处也忧者忧谗谄竝进"
+        },
+        "zhuXi": {
+          "t": "興也裳裳猶堂堂董氏曰古本作常常棣也湑盛貌覯見處安也○",
+          "s": "兴也裳裳犹堂堂董氏曰古本作常常棣也湑盛貌觏见处安也○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "裳裳者華，芸其黃矣。",
+          "s": "裳裳者华，芸其黄矣。",
+          "pinyin": [
+            "shang",
+            "shang",
+            "zhě",
+            "huá",
+            "",
+            "yún",
+            "qí",
+            "huáng",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "我覯之子，維其有章矣。",
+          "s": "我觏之子，维其有章矣。",
+          "pinyin": [
+            "wǒ",
+            "gòu",
+            "zhī",
+            "zǐ",
+            "",
+            "wéi",
+            "qí",
+            "yǒu",
+            "zhāng",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "維其有章矣，是以有慶矣。",
+          "s": "维其有章矣，是以有庆矣。",
+          "pinyin": [
+            "wéi",
+            "qí",
+            "yǒu",
+            "zhāng",
+            "yǐ",
+            "",
+            "shì",
+            "yǐ",
+            "yǒu",
+            "qìng",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "花朵开得繁美，黄色一片。我遇见这位君子，仪容章采显明。其仪文足以取法，因此获得福庆。",
+        "t": "花朵開得繁美，黃色一片。我遇見這位君子，儀容章採顯明。其儀文足以取法，因此獲得福慶。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "芸",
+            "t": "芸"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yún",
+          "meaning": {
+            "s": "繁盛貌。",
+            "t": "繁盛貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "有章",
+            "t": "有章"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yǒu zhāng",
+          "meaning": {
+            "s": "显有美好的文采仪容。",
+            "t": "顯有美好的文采儀容。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "芸黄盛也",
+          "s": "芸黄盛也"
+        },
+        "zhengJian": {
+          "t": "章禮文也言伐得見古之明王雖無賢臣猶能使其政有禮文法度政有禮文法度是則我有慶賜之榮也",
+          "s": "章礼文也言伐得见古之明王虽无贤臣犹能使其政有礼文法度政有礼文法度是则我有庆赐之荣也"
+        },
+        "zhuXi": {
+          "t": "興也芸黄盛也章文章也有文章斯有福慶矣",
+          "s": "兴也芸黄盛也章文章也有文章斯有福庆矣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "裳裳者華，或黃或白。",
+          "s": "裳裳者华，或黄或白。",
+          "pinyin": [
+            "shang",
+            "shang",
+            "zhě",
+            "huá",
+            "",
+            "huò",
+            "huáng",
+            "huò",
+            "bái",
+            ""
+          ]
+        },
+        {
+          "t": "我覯之子，乘其四駱。",
+          "s": "我觏之子，乘其四骆。",
+          "pinyin": [
+            "wǒ",
+            "gòu",
+            "zhī",
+            "zǐ",
+            "",
+            "chéng",
+            "qí",
+            "sì",
+            "luò",
+            ""
+          ]
+        },
+        {
+          "t": "乘其四駱，六轡沃若。",
+          "s": "乘其四骆，六辔沃若。",
+          "pinyin": [
+            "chéng",
+            "qí",
+            "sì",
+            "luò",
+            "",
+            "liù",
+            "pèi",
+            "wò",
+            "ruò",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "花朵繁盛，有黄也有白。我遇见这位君子，驾着四匹骆马。马车配有六条柔润整齐的缰绳。",
+        "t": "花朵繁盛，有黃也有白。我遇見這位君子，駕着四匹駱馬。馬車配有六條柔潤整齊的繮繩。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骆",
+            "t": "駱"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "luò",
+          "meaning": {
+            "s": "白身黑鬣的一类马。",
+            "t": "白身黑鬣的一類馬。"
+          }
+        },
+        {
+          "word": {
+            "s": "沃若",
+            "t": "沃若"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wò ruò",
+          "meaning": {
+            "s": "缰辔柔顺有光泽。",
+            "t": "繮轡柔順有光澤。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "云華或有黄者或有白者興明",
+          "s": "云华或有黄者或有白者兴明"
+        },
+        "zhengJian": {
+          "t": "我得見明王徳之駁者雖無慶譽猶能免於讒諂之害守我先人之禄位",
+          "s": "我得见明王徳之驳者虽无庆誉犹能免于谗谄之害守我先人之禄位"
+        },
+        "zhuXi": {
+          "t": "興也言其",
+          "s": "兴也言其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "左之左之，君子宜之。",
+          "s": "左之左之，君子宜之。",
+          "pinyin": [
+            "zuǒ",
+            "zhī",
+            "zuǒ",
+            "zhī",
+            "",
+            "jūn",
+            "zǐ",
+            "yí",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "右之右之，君子有之。",
+          "s": "右之右之，君子有之。",
+          "pinyin": [
+            "yòu",
+            "zhī",
+            "yòu",
+            "zhī",
+            "",
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "維其有之，是以似之。",
+          "s": "维其有之，是以似之。",
+          "pinyin": [
+            "wéi",
+            "qí",
+            "yǒu",
+            "zhī",
+            "",
+            "shì",
+            "yǐ",
+            "sì",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "遇到左边该做的事，君子都处置得恰当；遇到右边该做的事，他又能稳当掌握。由他具备这种才能，所以继承已有的事业。",
+        "t": "遇到左邊該做的事，君子都處置得恰當；遇到右邊該做的事，他又能穩當掌握。由他具備這種才能，所以繼承已有的事業。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "宜之",
+            "t": "宜之"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yí zhī",
+          "meaning": {
+            "s": "措置得宜。",
+            "t": "措置得宜。"
+          }
+        },
+        {
+          "word": {
+            "s": "似之",
+            "t": "似之"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "sì zhī",
+          "meaning": {
+            "s": "承继之，“似”也可从“嗣”义理解。",
+            "t": "承繼之，“似”也可從“嗣”義理解。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "左陽道朝祀之事右隂道喪戎之事",
+          "s": "左阳道朝祀之事右隂道丧戎之事"
+        },
+        "zhengJian": {
+          "t": "君子斥其先人也多才多藝有禮於朝有功於國",
+          "s": "君子斥其先人也多才多艺有礼于朝有功于国"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

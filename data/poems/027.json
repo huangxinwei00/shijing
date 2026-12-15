@@ -1,0 +1,349 @@
+{
+  "id": "027",
+  "num": 27,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "绿衣",
+    "t": "綠衣"
+  },
+  "themes": [
+    "思念",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "綠衣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B6%A0%E8%A1%A3"
+  },
+  "background": {
+    "s": "说话人睹衣念旧。传统曾以妾上僭嫡解释绿黄上下，近人亦有悼念亡者的读法。",
+    "t": "說話人睹衣念舊。傳統曾以妾上僭嫡解釋綠黃上下，近人亦有悼念亡者的讀法。"
+  },
+  "appreciation": {
+    "s": "前两章着眼衣色和里外，后两章沿丝与布追及制作者和穿衣时的身体感受。末句把物归于人，承接反复出现的“我思古人”。",
+    "t": "前兩章着眼衣色和裏外，後兩章沿絲與布追及製作者和穿衣時的身體感受。末句把物歸於人，承接反覆出現的“我思古人”。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "綠衣衛莊姜傷己也妾上僣夫人失位而作是詩",
+      "s": "绿衣卫庄姜伤己也妾上僣夫人失位而作是诗"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "綠兮衣兮，綠衣黃裏，心之憂矣，曷維其已。",
+          "s": "绿兮衣兮，绿衣黄里，心之忧矣，曷维其已。",
+          "pinyin": [
+            "lǜ",
+            "xī",
+            "yī",
+            "xī",
+            "",
+            "lǜ",
+            "yī",
+            "huáng",
+            "lǐ",
+            "",
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "hé",
+            "wéi",
+            "qí",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "绿啊这件衣，绿衣配着黄色里子。心中忧愁，何时才会停息？",
+        "t": "綠啊這件衣，綠衣配着黃色裏子。心中憂愁，何時纔會停息？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "曷",
+            "t": "曷"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "hé",
+          "meaning": {
+            "s": "何。",
+            "t": "何。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也綠間色黄正色",
+          "s": "兴也绿间色黄正色"
+        },
+        "zhengJian": {
+          "t": "綠兮衣兮者言褖衣自有禮制也諸侯夫人祭服之下鞠衣為上展衣次之褖衣次之次之者衆妾亦以貴賤之等服之鞠衣黃展衣白褖衣黑皆以素紗為裏今褖衣反以黄為裏非其禮制也故以喻妾上僣",
+          "s": "绿兮衣兮者言褖衣自有礼制也诸侯夫人祭服之下鞠衣为上展衣次之褖衣次之次之者众妾亦以贵贱之等服之鞠衣黄展衣白褖衣黑皆以素纱为里今褖衣反以黄为里非其礼制也故以喻妾上僣"
+        },
+        "zhuXi": {
+          "t": "比也緑蒼勝黄之閒色黄",
+          "s": "比也绿苍胜黄之闲色黄"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "綠兮衣兮，綠衣黃裳，心之憂矣，曷維其亡。",
+          "s": "绿兮衣兮，绿衣黄裳，心之忧矣，曷维其亡。",
+          "pinyin": [
+            "lǜ",
+            "xī",
+            "yī",
+            "xī",
+            "",
+            "lǜ",
+            "yī",
+            "huáng",
+            "cháng",
+            "",
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "hé",
+            "wéi",
+            "qí",
+            "wáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "绿啊这件衣，绿衣配着黄色下裳。心中忧愁，何时才能消散？",
+        "t": "綠啊這件衣，綠衣配着黃色下裳。心中憂愁，何時才能消散？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "裳",
+            "t": "裳"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "cháng",
+          "meaning": {
+            "s": "下身的衣裙。",
+            "t": "下身的衣裙。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "上曰衣下曰裳",
+          "s": "上曰衣下曰裳"
+        },
+        "zhengJian": {
+          "t": "婦人之服不殊衣裳上下同色今衣黑而裳黄喻亂嫡妾之禮",
+          "s": "妇人之服不殊衣裳上下同色今衣黑而裳黄喻乱嫡妾之礼"
+        },
+        "zhuXi": {
+          "t": "比也上曰衣下曰裳記曰衣正色裳閒色今以",
+          "s": "比也上曰衣下曰裳记曰衣正色裳闲色今以"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "綠兮絲兮，女所治兮，我思古人，俾無訧兮。",
+          "s": "绿兮丝兮，女所治兮，我思古人，俾无訧兮。",
+          "pinyin": [
+            "lǜ",
+            "xī",
+            "sī",
+            "xī",
+            "",
+            "nǚ",
+            "suǒ",
+            "zhì",
+            "xī",
+            "",
+            "wǒ",
+            "sī",
+            "gǔ",
+            "rén",
+            "",
+            "bǐ",
+            "wú",
+            "yóu",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "绿绿的丝线，是你亲手理的。我想念那位故人，她使我免于过失。",
+        "t": "綠綠的絲線，是你親手理的。我想念那位故人，她使我免於過失。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "訧",
+            "t": "訧"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "yóu",
+          "meaning": {
+            "s": "过错。",
+            "t": "過錯。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "綠末也絲本也",
+          "s": "绿末也丝本也"
+        },
+        "zhengJian": {
+          "t": "女女妾上僣者先染絲後製衣皆女之所治為也而女反亂之亦喻亂嫡妾之禮責以本末之行禮大夫以上衣織故本於絲也",
+          "s": "女女妾上僣者先染丝后制衣皆女之所治为也而女反乱之亦喻乱嫡妾之礼责以本末之行礼大夫以上衣织故本于丝也"
+        },
+        "zhuXi": {
+          "t": "比也女指其君子而言也治謂理而織之",
+          "s": "比也女指其君子而言也治谓理而织之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "絺兮綌兮，淒其以風，我思古人，實獲我心。",
+          "s": "𫄨兮绤兮，凄其以风，我思古人，实获我心。",
+          "pinyin": [
+            "chī",
+            "xī",
+            "xì",
+            "xī",
+            "",
+            "qī",
+            "qí",
+            "yǐ",
+            "fēng",
+            "",
+            "wǒ",
+            "sī",
+            "gǔ",
+            "rén",
+            "",
+            "shí",
+            "huò",
+            "wǒ",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "细葛布啊粗葛布，冷风吹来一阵寒凉。我想念故人，她曾深知我的心。",
+        "t": "細葛布啊粗葛布，冷風吹來一陣寒涼。我想念故人，她曾深知我的心。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绤",
+            "t": "綌"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "xì",
+          "meaning": {
+            "s": "粗葛布。",
+            "t": "粗葛布。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "淒寒風也",
+          "s": "凄寒风也"
+        },
+        "zhengJian": {
+          "t": "絺綌所以當暑今以待寒喻其失所也我",
+          "s": "𫄨绤所以当暑今以待寒喻其失所也我"
+        },
+        "zhuXi": {
+          "t": "比也淒寒風也○絺綌而遇寒風猶已之過時而見棄也故思",
+          "s": "比也凄寒风也○𫄨绤而遇寒风犹已之过时而见弃也故思"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

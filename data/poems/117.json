@@ -1,0 +1,234 @@
+{
+  "id": "117",
+  "num": 117,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "椒聊",
+    "t": "椒聊"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "椒聊",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A4%92%E8%81%8A"
+  },
+  "background": {
+    "s": "以椒实繁多起兴，颂人高大出众。",
+    "t": "以椒實繁多起興，頌人高大出衆。"
+  },
+  "appreciation": {
+    "s": "前半以升、捧写椒实，后半叹其枝条伸远。椒的繁衍与人的盛壮互为映衬。",
+    "t": "前半以升、捧寫椒實，後半嘆其枝條伸遠。椒的繁衍與人的盛壯互爲映襯。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "椒聊刺晉昭公也君子見沃之盛疆能脩其政知",
+      "s": "椒聊刺晋昭公也君子见沃之盛疆能修其政知"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "椒聊之實，蕃衍盈升。",
+          "s": "椒聊之实，蕃衍盈升。",
+          "pinyin": [
+            "jiāo",
+            "liáo",
+            "zhī",
+            "shí",
+            "",
+            "fān",
+            "yǎn",
+            "yíng",
+            "shēng",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，碩大無朋。",
+          "s": "彼其之子，硕大无朋。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "shuò",
+            "dà",
+            "wú",
+            "péng",
+            ""
+          ]
+        },
+        {
+          "t": "椒聊且！",
+          "s": "椒聊且！",
+          "pinyin": [
+            "jiāo",
+            "liáo",
+            "qiě",
+            ""
+          ]
+        },
+        {
+          "t": "遠條且！",
+          "s": "远条且！",
+          "pinyin": [
+            "yuǎn",
+            "tiáo",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "椒果繁多，装满一升。那个人高大，没有人可与相比。椒树啊，枝条伸得远啊。",
+        "t": "椒果繁多，裝滿一升。那個人高大，沒有人可與相比。椒樹啊，枝條伸得遠啊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "无朋",
+            "t": "無朋"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wú péng",
+          "meaning": {
+            "s": "没有匹比",
+            "t": "沒有匹比"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也椒聊椒也",
+          "s": "兴也椒聊椒也"
+        },
+        "zhengJian": {
+          "t": "椒之性芬香而少實今一捄之實蕃衍滿升非其常也興者喻桓叔晉君之支别耳今其子孫衆多將日以盛也",
+          "s": "椒之性芬香而少实今一捄之实蕃衍满升非其常也兴者喻桓叔晋君之支别耳今其子孙众多将日以盛也"
+        },
+        "zhuXi": {
+          "t": "興也綢繆猶纏綿也三星心也在天昏始見於東方建辰之月也良",
+          "s": "兴也绸缪犹缠绵也三星心也在天昏始见于东方建辰之月也良"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "椒聊之實，蕃衍盈匊。",
+          "s": "椒聊之实，蕃衍盈匊。",
+          "pinyin": [
+            "jiāo",
+            "liáo",
+            "zhī",
+            "shí",
+            "",
+            "fān",
+            "yǎn",
+            "yíng",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，碩大且篤。",
+          "s": "彼其之子，硕大且笃。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "shuò",
+            "dà",
+            "qiě",
+            "dǔ",
+            ""
+          ]
+        },
+        {
+          "t": "椒聊且！",
+          "s": "椒聊且！",
+          "pinyin": [
+            "jiāo",
+            "liáo",
+            "qiě",
+            ""
+          ]
+        },
+        {
+          "t": "遠條且！",
+          "s": "远条且！",
+          "pinyin": [
+            "yuǎn",
+            "tiáo",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "椒果繁衍，装满两手。那个人高大敦厚。椒树啊，枝条伸得远。",
+        "t": "椒果繁衍，裝滿兩手。那個人高大敦厚。椒樹啊，枝條伸得遠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "匊",
+            "t": "匊"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jū",
+          "meaning": {
+            "s": "两手可捧的量",
+            "t": "兩手可捧的量"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "兩手曰匊",
+          "s": "两手曰匊"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

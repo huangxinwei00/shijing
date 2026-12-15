@@ -1,0 +1,391 @@
+{
+  "id": "082",
+  "num": 82,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "女曰鸡鸣",
+    "t": "女曰鷄鳴"
+  },
+  "themes": [
+    "爱情",
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "女曰鷄鳴",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%A5%B3%E6%9B%B0%E9%B7%84%E9%B3%B4"
+  },
+  "background": {
+    "s": "一对男女提及晨起、狩猎、饮酒和赠佩。传统解释偏重劝勤，也可读作家庭生活与情意。",
+    "t": "一對男女提及晨起、狩獵、飲酒和贈佩。傳統解釋偏重勸勤，也可讀作家庭生活與情意。"
+  },
+  "appreciation": {
+    "s": "问答从天色推到射猎所获，再回到相守和馈赠，将一天尚未展开的生活说得有声有色。",
+    "t": "問答從天色推到射獵所獲，再回到相守和饋贈，將一天尚未展開的生活說得有聲有色。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "女曰雞鳴刺不説德也陳古義以刺今不説德而",
+      "s": "女曰鸡鸣刺不说德也陈古义以刺今不说德而"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "女曰鷄鳴，士曰昧旦。",
+          "s": "女曰鸡鸣，士曰昧旦。",
+          "pinyin": [
+            "nǚ",
+            "yuē",
+            "jī",
+            "míng",
+            "",
+            "shì",
+            "yuē",
+            "mèi",
+            "dàn",
+            ""
+          ]
+        },
+        {
+          "t": "子興視夜，明星有爛。",
+          "s": "子兴视夜，明星有烂。",
+          "pinyin": [
+            "zǐ",
+            "xīng",
+            "shì",
+            "yè",
+            "",
+            "míng",
+            "xīng",
+            "yǒu",
+            "làn",
+            ""
+          ]
+        },
+        {
+          "t": "將翱將翔，弋鳧與鴈。",
+          "s": "将翱将翔，弋凫与鴈。",
+          "pinyin": [
+            "jiāng",
+            "áo",
+            "jiāng",
+            "xiáng",
+            "",
+            "yì",
+            "fú",
+            "yǔ",
+            "yàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "女子说鸡叫了，男子说天还蒙蒙亮。起来看看夜色，晨星正亮。水鸟将要飞翔，且用系丝的箭射野鸭和雁。",
+        "t": "女子說雞叫了，男子說天還矇矇亮。起來看看夜色，晨星正亮。水鳥將要飛翔，且用系絲的箭射野鴨和雁。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "昧旦",
+            "t": "昧旦"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "mèi dàn",
+          "meaning": {
+            "s": "将明未明。",
+            "t": "將明未明。"
+          }
+        },
+        {
+          "word": {
+            "s": "弋",
+            "t": "弋"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "用带丝绳的箭射鸟。",
+            "t": "用帶絲繩的箭射鳥。"
+          }
+        },
+        {
+          "word": {
+            "s": "凫",
+            "t": "鳧"
+          },
+          "lineIndex": 2,
+          "start": 6,
+          "length": 1,
+          "pinyin": "fú",
+          "meaning": {
+            "s": "野鸭。",
+            "t": "野鴨。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言小星已不見也",
+          "s": "言小星已不见也"
+        },
+        "zhengJian": {
+          "t": "明星尚爛爛然早於别色時將翺將翔",
+          "s": "明星尚烂烂然早于别色时将翺将翔"
+        },
+        "zhuXi": {
+          "t": "賦也昧晦旦明也昧旦天欲旦昧晦未辨之際也明星啓明之星先日而出者也弋繳射",
+          "s": "赋也昧晦旦明也昧旦天欲旦昧晦未辨之际也明星启明之星先日而出者也弋缴射"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "弋言加之，與子宜之。",
+          "s": "弋言加之，与子宜之。",
+          "pinyin": [
+            "yì",
+            "yán",
+            "jiā",
+            "zhī",
+            "",
+            "yǔ",
+            "zǐ",
+            "yí",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "宜言飲酒，與子偕老。",
+          "s": "宜言饮酒，与子偕老。",
+          "pinyin": [
+            "yí",
+            "yán",
+            "yǐn",
+            "jiǔ",
+            "",
+            "yǔ",
+            "zǐ",
+            "xié",
+            "lǎo",
+            ""
+          ]
+        },
+        {
+          "t": "琴瑟在御，莫不靜好。",
+          "s": "琴瑟在御，莫不静好。",
+          "pinyin": [
+            "qín",
+            "sè",
+            "zài",
+            "yù",
+            "",
+            "mò",
+            "bú",
+            "jìng",
+            "hǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "用弋箭射取鸟，回来给你烹调。我与你饮酒，愿和你一起白头。琴瑟在手，一切都安宁美好。",
+        "t": "用弋箭射取鳥，回來給你烹調。我與你飲酒，願和你一起白頭。琴瑟在手，一切都安寧美好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "宜",
+            "t": "宜"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "调味烹煮，或合宜。",
+            "t": "調味烹煮，或合宜。"
+          }
+        },
+        {
+          "word": {
+            "s": "御",
+            "t": "御"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "奏用。",
+            "t": "奏用。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "言我也子謂賓客也所弋之鳧鴈我以為加豆之實與君子共肴也",
+          "s": "言我也子谓宾客也所弋之凫鴈我以为加豆之实与君子共肴也"
+        },
+        "maoZhuan": {
+          "t": "君子無故不徹琴瑟賓主和樂無不安好",
+          "s": "君子无故不彻琴瑟宾主和乐无不安好"
+        },
+        "zhuXi": {
+          "t": "賦也加中也史記所謂以弱弓微繳加諸鳧鴈之",
+          "s": "赋也加中也史记所谓以弱弓微缴加诸凫鴈之"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "知子之來之，雜佩以贈之。",
+          "s": "知子之来之，杂佩以赠之。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "zhī",
+            "lái",
+            "zhī",
+            "",
+            "zá",
+            "pèi",
+            "yǐ",
+            "zèng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "知子之順之，雜佩以問之。",
+          "s": "知子之顺之，杂佩以问之。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "zhī",
+            "shùn",
+            "zhī",
+            "",
+            "zá",
+            "pèi",
+            "yǐ",
+            "wèn",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "知子之好之，雜佩以報之。",
+          "s": "知子之好之，杂佩以报之。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "zhī",
+            "hǎo",
+            "zhī",
+            "",
+            "zá",
+            "pèi",
+            "yǐ",
+            "bào",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "知道你慰勉我，用各色佩饰赠你；知道你顺意待我，用佩饰慰问你；知道你喜爱我，再佩赠以回报你。",
+        "t": "知道你慰勉我，用各色佩飾贈你；知道你順意待我，用佩飾慰問你；知道你喜愛我，再佩贈以回報你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "杂佩",
+            "t": "雜佩"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "zá pèi",
+          "meaning": {
+            "s": "组合多种玉件的佩饰。",
+            "t": "組合多種玉件的佩飾。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "雜佩者珩璜琚瑀衝牙之類",
+          "s": "杂佩者珩璜琚瑀冲牙之类"
+        },
+        "zhengJian": {
+          "t": "贈送也我若知子之必來我則豫儲雜佩去則以送子也與異國賓客燕時雖無此物猶言之以致其厚意其若有之固將行之士大夫以君命出使主國之臣必以燕禮樂之助君之歡",
+          "s": "赠送也我若知子之必来我则豫储杂佩去则以送子也与异国宾客燕时虽无此物犹言之以致其厚意其若有之固将行之士大夫以君命出使主国之臣必以燕礼乐之助君之欢"
+        },
+        "zhuXi": {
+          "t": "賦也來之",
+          "s": "赋也来之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mingji",
+    "qin2",
+    "se"
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "id": "248",
+  "num": 248,
+  "category": "大雅",
+  "section": "生民之什",
+  "title": {
+    "s": "凫鹥",
+    "t": "鳬鷖"
+  },
+  "themes": [
+    "祭祀",
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鳬鷖",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B3%AC%E9%B7%96"
+  },
+  "background": {
+    "s": "《大雅》中的祭宴歌，公尸代表祖先，在宴饮中接受供献。",
+    "t": "《大雅》中的祭宴歌，公屍代表祖先，在宴飲中接受供獻。"
+  },
+  "appreciation": {
+    "s": "水禽随章换栖地，酒肴与福辞也随之换字，反复声调适合礼仪场合。",
+    "t": "水禽隨章換棲地，酒餚與福辭也隨之換字，反覆聲調適合禮儀場合。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鳧鷖守成也太平之君子能持盈守成神祗祖考",
+      "s": "凫鹥守成也太平之君子能持盈守成神祗祖考"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鳧鷖在涇，公尸來燕來寧。",
+          "s": "凫鹥在泾，公尸来燕来宁。",
+          "pinyin": [
+            "fú",
+            "yī",
+            "zài",
+            "jīng",
+            "",
+            "gōng",
+            "shī",
+            "lái",
+            "yàn",
+            "lái",
+            "níng",
+            ""
+          ]
+        },
+        {
+          "t": "爾酒既清，爾殽既馨。",
+          "s": "尔酒既清，尔殽既馨。",
+          "pinyin": [
+            "ěr",
+            "jiǔ",
+            "jì",
+            "qīng",
+            "",
+            "ěr",
+            "yáo",
+            "jì",
+            "xīn",
+            ""
+          ]
+        },
+        {
+          "t": "公尸燕飲，福祿來成。",
+          "s": "公尸燕饮，福禄来成。",
+          "pinyin": [
+            "gōng",
+            "shī",
+            "yàn",
+            "yǐn",
+            "",
+            "fú",
+            "lù",
+            "lái",
+            "chéng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野鸭与鸥在泾水，公尸来安然饮宴。清酒芬芳，菜肴香美，愿福禄就此成全。",
+        "t": "野鴨與鷗在涇水，公屍來安然飲宴。清酒芬芳，菜餚香美，願福祿就此成全。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "凫鹥",
+            "t": "鳧鷖"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "fú yī",
+          "meaning": {
+            "s": "野鸭与鸥类水鸟。",
+            "t": "野鴨與鷗類水鳥。"
+          }
+        },
+        {
+          "word": {
+            "s": "燕",
+            "t": "燕"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yàn",
+          "meaning": {
+            "s": "宴饮。",
+            "t": "宴飲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鳧水鳥也鷖鳧屬太平則萬物衆多",
+          "s": "凫水鸟也鹥凫属太平则万物众多"
+        },
+        "zhengJian": {
+          "t": "涇水名也水鳥而居水中猶人為公尸之在宗廟也故以喻焉祭祀既畢明日又設禮而與尸燕成王之時尸來燕也其心安不以已實臣之故自嫌言此者美成王事尸之禮備",
+          "s": "泾水名也水鸟而居水中犹人为公尸之在宗庙也故以喻焉祭祀既毕明日又设礼而与尸燕成王之时尸来燕也其心安不以已实臣之故自嫌言此者美成王事尸之礼备"
+        },
+        "zhuXi": {
+          "t": "興也鳧水鳥如鴨者鷖鷗也涇水名爾自歌工而指主人也馨香之逺聞",
+          "s": "兴也凫水鸟如鸭者鹥鸥也泾水名尔自歌工而指主人也馨香之逺闻"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鳧鷖在沙，公尸來燕來宜。",
+          "s": "凫鹥在沙，公尸来燕来宜。",
+          "pinyin": [
+            "fú",
+            "yī",
+            "zài",
+            "shā",
+            "",
+            "gōng",
+            "shī",
+            "lái",
+            "yàn",
+            "lái",
+            "yí",
+            ""
+          ]
+        },
+        {
+          "t": "爾酒既多，爾殽既嘉。",
+          "s": "尔酒既多，尔殽既嘉。",
+          "pinyin": [
+            "ěr",
+            "jiǔ",
+            "jì",
+            "duō",
+            "",
+            "ěr",
+            "yáo",
+            "jì",
+            "jiā",
+            ""
+          ]
+        },
+        {
+          "t": "公尸燕飲，福祿來為。",
+          "s": "公尸燕饮，福禄来为。",
+          "pinyin": [
+            "gōng",
+            "shī",
+            "yàn",
+            "yǐn",
+            "",
+            "fú",
+            "lù",
+            "lái",
+            "wèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野鸭与鸥在沙洲，公尸来席间欢适。美酒丰足，菜肴可口，公尸宴饮，带来福禄。",
+        "t": "野鴨與鷗在沙洲，公屍來席間歡適。美酒豐足，菜餚可口，公屍宴飲，帶來福祿。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "殽",
+            "t": "殽"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yáo",
+          "meaning": {
+            "s": "同“肴”。",
+            "t": "同“餚”。"
+          }
+        },
+        {
+          "word": {
+            "s": "宜",
+            "t": "宜"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "安适。",
+            "t": "安適。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "沙水旁也宜宜其事也",
+          "s": "沙水旁也宜宜其事也"
+        },
+        "zhengJian": {
+          "t": "水鳥以居水中為常今出在水旁喻祭四方萬物之尸也其來燕也心自以為宜亦不以已實臣自嫌也",
+          "s": "水鸟以居水中为常今出在水旁喻祭四方万物之尸也其来燕也心自以为宜亦不以已实臣自嫌也"
+        },
+        "zhuXi": {
+          "t": "興也為猶助也",
+          "s": "兴也为犹助也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鳧鷖在渚，公尸來燕來處。",
+          "s": "凫鹥在渚，公尸来燕来处。",
+          "pinyin": [
+            "fú",
+            "yī",
+            "zài",
+            "zhǔ",
+            "",
+            "gōng",
+            "shī",
+            "lái",
+            "yàn",
+            "lái",
+            "chù",
+            ""
+          ]
+        },
+        {
+          "t": "爾酒既湑，爾殽伊脯。",
+          "s": "尔酒既湑，尔殽伊脯。",
+          "pinyin": [
+            "ěr",
+            "jiǔ",
+            "jì",
+            "xǔ",
+            "",
+            "ěr",
+            "yáo",
+            "yī",
+            "pú",
+            ""
+          ]
+        },
+        {
+          "t": "公尸燕飲，福祿來下。",
+          "s": "公尸燕饮，福禄来下。",
+          "pinyin": [
+            "gōng",
+            "shī",
+            "yàn",
+            "yǐn",
+            "",
+            "fú",
+            "lù",
+            "lái",
+            "xià",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "水禽在水中小洲，公尸来此安处。酒已滤清，菜是干肉，请公尸饮宴，福禄从此降下。",
+        "t": "水禽在水中小洲，公屍來此安處。酒已濾清，菜是乾肉，請公屍飲宴，福祿從此降下。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "湑",
+            "t": "湑"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "xǔ",
+          "meaning": {
+            "s": "滤清酒。",
+            "t": "濾清酒。"
+          }
+        },
+        {
+          "word": {
+            "s": "脯",
+            "t": "脯"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "pú",
+          "meaning": {
+            "s": "干肉。",
+            "t": "乾肉。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "渚沚也處止也",
+          "s": "渚沚也处止也"
+        },
+        "zhengJian": {
+          "t": "水中之有渚猶平地之有丘也喻祭天地之尸也以配至尊之故其來燕似若止得其處",
+          "s": "水中之有渚犹平地之有丘也喻祭天地之尸也以配至尊之故其来燕似若止得其处"
+        },
+        "zhuXi": {
+          "t": "興也渚水中高地也湑酒之泲者也",
+          "s": "兴也渚水中高地也湑酒之泲者也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "鳧鷖在潀，公尸來燕來宗。",
+          "s": "凫鹥在潀，公尸来燕来宗。",
+          "pinyin": [
+            "fú",
+            "yī",
+            "zài",
+            "cóng",
+            "",
+            "gōng",
+            "shī",
+            "lái",
+            "yàn",
+            "lái",
+            "zōng",
+            ""
+          ]
+        },
+        {
+          "t": "既燕于宗，福祿攸降。",
+          "s": "既燕于宗，福禄攸降。",
+          "pinyin": [
+            "jì",
+            "yàn",
+            "yú",
+            "zōng",
+            "",
+            "fú",
+            "lù",
+            "yōu",
+            "jiàng",
+            ""
+          ]
+        },
+        {
+          "t": "公尸燕飲，福祿來崇。",
+          "s": "公尸燕饮，福禄来崇。",
+          "pinyin": [
+            "gōng",
+            "shī",
+            "yàn",
+            "yǐn",
+            "",
+            "fú",
+            "lù",
+            "lái",
+            "chóng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野鸭与鸥在众水交会处，公尸来宗庙行宴礼。宗庙设宴，福禄降下，又层层增厚。",
+        "t": "野鴨與鷗在衆水交會處，公屍來宗廟行宴禮。宗廟設宴，福祿降下，又層層增厚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "潀",
+            "t": "潀"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "cóng",
+          "meaning": {
+            "s": "水流会合处。",
+            "t": "水流會合處。"
+          }
+        },
+        {
+          "word": {
+            "s": "崇",
+            "t": "崇"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chóng",
+          "meaning": {
+            "s": "增厚。",
+            "t": "增厚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "潨水會也宗尊也",
+          "s": "潨水会也宗尊也"
+        },
+        "zhengJian": {
+          "t": "潨水外之髙者也有瘞埋之象喻祭社稷山川之尸其來燕也有尊主人之意",
+          "s": "潨水外之髙者也有瘗埋之象喻祭社稷山川之尸其来燕也有尊主人之意"
+        },
+        "zhuXi": {
+          "t": "興也潨水㑹也來宗之宗尊也于宗之宗廟也崇積而高大也",
+          "s": "兴也潨水㑹也来宗之宗尊也于宗之宗庙也崇积而高大也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "鳧鷖在亹，公尸來止熏熏。",
+          "s": "凫鹥在亹，公尸来止熏熏。",
+          "pinyin": [
+            "fú",
+            "yī",
+            "zài",
+            "wěi",
+            "",
+            "gōng",
+            "shī",
+            "lái",
+            "zhǐ",
+            "xūn",
+            "xūn",
+            ""
+          ]
+        },
+        {
+          "t": "旨酒欣欣，燔炙芬芬。",
+          "s": "旨酒欣欣，燔炙芬芬。",
+          "pinyin": [
+            "zhǐ",
+            "jiǔ",
+            "xīn",
+            "xīn",
+            "",
+            "fán",
+            "zhì",
+            "fēn",
+            "fēn",
+            ""
+          ]
+        },
+        {
+          "t": "公尸燕飲，無有後艱。",
+          "s": "公尸燕饮，无有后艰。",
+          "pinyin": [
+            "gōng",
+            "shī",
+            "yàn",
+            "yǐn",
+            "",
+            "wú",
+            "yǒu",
+            "hòu",
+            "jiān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "水禽在水流如门的地势间，公尸和气地来。美酒爽口，烤肉芬芳，愿宴后再无难事。",
+        "t": "水禽在水流如門的地勢間，公屍和氣地來。美酒爽口，烤肉芬芳，願宴後再無難事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "亹",
+            "t": "亹"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "wěi",
+          "meaning": {
+            "s": "两岸相对如门的水口。",
+            "t": "兩岸相對如門的水口。"
+          }
+        },
+        {
+          "word": {
+            "s": "熏熏",
+            "t": "熏熏"
+          },
+          "lineIndex": 0,
+          "start": 9,
+          "length": 2,
+          "pinyin": "xūn xūn",
+          "meaning": {
+            "s": "和悦貌。",
+            "t": "和悅貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "亹山絶水也熏熏和說也",
+          "s": "亹山绝水也熏熏和说也"
+        },
+        "zhengJian": {
+          "t": "亹之言門也燕七祀之尸於門戸之外故以喻其來也不敢當王之燕禮故變言來止熏熏坐不安之意",
+          "s": "亹之言门也燕七祀之尸于门戸之外故以喻其来也不敢当王之燕礼故变言来止熏熏坐不安之意"
+        },
+        "zhuXi": {
+          "t": "興也亹水流峽中兩岸如門也熏熏和說也欣欣樂也芬芬香也",
+          "s": "兴也亹水流峡中两岸如门也熏熏和说也欣欣乐也芬芬香也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

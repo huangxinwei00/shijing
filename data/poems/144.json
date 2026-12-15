@@ -1,0 +1,236 @@
+{
+  "id": "144",
+  "num": 144,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "株林",
+    "t": "株林"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "株林",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A0%AA%E6%9E%97"
+  },
+  "background": {
+    "s": "《陈风》通过问答与车马往来讽写株林之行，传统多联系陈灵公故事。",
+    "t": "《陳風》通過問答與車馬往來諷寫株林之行，傳統多聯繫陳靈公故事。"
+  },
+  "appreciation": {
+    "s": "第一章答话重复同一个人，第二章说还要赶去吃早饭，寻常口吻中带着讽刺。",
+    "t": "第一章答話重複同一個人，第二章說還要趕去喫早飯，尋常口吻中帶着諷刺。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "株林刺靈公也淫乎夏姬驅馳而往朝夕不休息",
+      "s": "株林刺灵公也淫乎夏姬驱驰而往朝夕不休息"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "胡為乎株林？",
+          "s": "胡为乎株林？",
+          "pinyin": [
+            "hú",
+            "wèi",
+            "hū",
+            "zhū",
+            "lín",
+            ""
+          ]
+        },
+        {
+          "t": "從夏南。",
+          "s": "从夏南。",
+          "pinyin": [
+            "cóng",
+            "xià",
+            "nán",
+            ""
+          ]
+        },
+        {
+          "t": "匪適株林，從夏南。",
+          "s": "匪适株林，从夏南。",
+          "pinyin": [
+            "fěi",
+            "shì",
+            "zhū",
+            "lín",
+            "",
+            "cóng",
+            "xià",
+            "nán",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "为何到株林去？追随夏南罢了。说是去株林，真正要找的是夏南。",
+        "t": "爲何到株林去？追隨夏南罷了。說是去株林，真正要找的是夏南。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "株林",
+            "t": "株林"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 2,
+          "pinyin": "zhū lín",
+          "meaning": {
+            "s": "株地的林野。",
+            "t": "株地的林野。"
+          }
+        },
+        {
+          "word": {
+            "s": "夏南",
+            "t": "夏南"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 2,
+          "pinyin": "xià nán",
+          "meaning": {
+            "s": "陈国人物，传统多以夏徵舒释之。",
+            "t": "陳國人物，傳統多以夏徵舒釋之。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "株林夏氏邑也夏南夏徵舒也",
+          "s": "株林夏氏邑也夏南夏征舒也"
+        },
+        "zhengJian": {
+          "t": "陳人責靈公君何為之株林從夏氏子南之母為淫泆之行",
+          "s": "陈人责灵公君何为之株林从夏氏子南之母为淫泆之行"
+        },
+        "zhuXi": {
+          "t": "賦也説舍也馬六尺以下曰駒",
+          "s": "赋也说舍也马六尺以下曰驹"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "駕我乘馬，說于株野。",
+          "s": "驾我乘马，说于株野。",
+          "pinyin": [
+            "jià",
+            "wǒ",
+            "chéng",
+            "mǎ",
+            "",
+            "shuō",
+            "yú",
+            "zhū",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "乘我乘駒，朝食于株。",
+          "s": "乘我乘驹，朝食于株。",
+          "pinyin": [
+            "chéng",
+            "wǒ",
+            "chéng",
+            "jū",
+            "",
+            "cháo",
+            "shí",
+            "yú",
+            "zhū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "驾起我的四匹马，在株地野外解驾停歇。换骑我的小马，早饭就到株地吃。",
+        "t": "駕起我的四匹馬，在株地野外解駕停歇。換騎我的小馬，早飯就到株地喫。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "说",
+            "t": "說"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "shuō",
+          "meaning": {
+            "s": "通“税”，解下车马停息。",
+            "t": "通“稅”，解下車馬停息。"
+          }
+        },
+        {
+          "word": {
+            "s": "乘驹",
+            "t": "乘駒"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "chéng jū",
+          "meaning": {
+            "s": "用一组小马。",
+            "t": "用一組小馬。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "大夫乗駒",
+          "s": "大夫乗驹"
+        },
+        "zhengJian": {
+          "t": "我國人我君也君親乗君乗馬乗君乗駒變易車乗以至株林或説舎焉或朝食焉又責之也馬六尺以下曰駒",
+          "s": "我国人我君也君亲乗君乗马乗君乗驹变易车乗以至株林或说舎焉或朝食焉又责之也马六尺以下曰驹"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

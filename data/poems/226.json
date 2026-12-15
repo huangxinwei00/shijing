@@ -1,0 +1,367 @@
+{
+  "id": "226",
+  "num": 226,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "采绿",
+    "t": "采綠"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "采綠",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%87%E7%B6%A0"
+  },
+  "background": {
+    "s": "诗中人采草时心神不定，盼望约期已过的远人。",
+    "t": "詩中人採草時心神不定，盼望約期已過的遠人。"
+  },
+  "appreciation": {
+    "s": "首两章用采不满和日期对照，后两章想象给对方整理弓与钓线，牵挂变成主动相助。",
+    "t": "首兩章用採不滿和日期對照，後兩章想像給對方整理弓與釣線，牽掛變成主動相助。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "采緑刺怨曠也幽王之時多怨曠者也",
+      "s": "采绿刺怨旷也幽王之时多怨旷者也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "終朝采綠，不盈一匊。",
+          "s": "终朝采绿，不盈一匊。",
+          "pinyin": [
+            "zhōng",
+            "cháo",
+            "cǎi",
+            "lǜ",
+            "",
+            "bù",
+            "yíng",
+            "yì",
+            "jū",
+            ""
+          ]
+        },
+        {
+          "t": "予髮曲局，薄言歸沐。",
+          "s": "予发曲局，薄言归沐。",
+          "pinyin": [
+            "yǔ",
+            "fā",
+            "qǔ",
+            "jú",
+            "",
+            "báo",
+            "yán",
+            "guī",
+            "mù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "整个早晨采荩草，连一捧都没满。头发卷乱了，我且回去洗发。",
+        "t": "整個早晨採藎草，連一捧都沒滿。頭髮卷亂了，我且回去洗髮。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "匊",
+            "t": "匊"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jū",
+          "meaning": {
+            "s": "两手所捧",
+            "t": "兩手所捧"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也自旦及食時為終朝兩手曰匊",
+          "s": "兴也自旦及食时为终朝两手曰匊"
+        },
+        "zhengJian": {
+          "t": "緑王芻也易得之菜也終朝采之而不滿手怨曠之深憂思不専於事予髪曲局",
+          "s": "绿王刍也易得之菜也终朝采之而不满手怨旷之深忧思不専于事予髪曲局"
+        },
+        "zhuXi": {
+          "t": "賦也自旦及食時為",
+          "s": "赋也自旦及食时为"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "終朝采藍，不盈一襜。",
+          "s": "终朝采蓝，不盈一襜。",
+          "pinyin": [
+            "zhōng",
+            "cháo",
+            "cǎi",
+            "lán",
+            "",
+            "bù",
+            "yíng",
+            "yì",
+            "chān",
+            ""
+          ]
+        },
+        {
+          "t": "五日為期，六日不詹。",
+          "s": "五日为期，六日不詹。",
+          "pinyin": [
+            "wǔ",
+            "rì",
+            "wéi",
+            "qī",
+            "",
+            "liù",
+            "rì",
+            "bù",
+            "zhān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "整个早晨采蓝草，衣襟都采不满。约好第五天，第六天还不见他。",
+        "t": "整個早晨採藍草，衣襟都採不滿。約好第五天，第六天還不見他。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "襜",
+            "t": "襜"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chān",
+          "meaning": {
+            "s": "可以兜物的衣襟",
+            "t": "可以兜物的衣襟"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "詹至也婦人五日一御",
+          "s": "詹至也妇人五日一御"
+        },
+        "zhengJian": {
+          "t": "婦人過於時乃怨曠五日六日者五月之日六月之日也期至五月而歸今六月猶不至是以憂思",
+          "s": "妇人过于时乃怨旷五日六日者五月之日六月之日也期至五月而归今六月犹不至是以忧思"
+        },
+        "zhuXi": {
+          "t": "賦也藍染草也衣",
+          "s": "赋也蓝染草也衣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "之子于狩，言韔其弓。",
+          "s": "之子于狩，言韔其弓。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "yú",
+            "shòu",
+            "",
+            "yán",
+            "chàng",
+            "qí",
+            "gōng",
+            ""
+          ]
+        },
+        {
+          "t": "之子于釣，言綸之繩。",
+          "s": "之子于钓，言纶之绳。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "yú",
+            "diào",
+            "",
+            "yán",
+            "lún",
+            "zhī",
+            "shéng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那人去打猎，我愿替他把弓装袋。他去钓鱼，我愿替他理钓线。",
+        "t": "那人去打獵，我願替他把弓裝袋。他去釣魚，我願替他理釣線。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "韔",
+            "t": "韔"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "chàng",
+          "meaning": {
+            "s": "把弓收入袋中",
+            "t": "把弓收入袋中"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "之子是子也謂其君子也于往也綸釣繳也君子往狩與我當從之為之韔弓其往釣與我當從之為之繩繳今怨曠自恨初行時不然",
+          "s": "之子是子也谓其君子也于往也纶钓缴也君子往狩与我当从之为之韔弓其往钓与我当从之为之绳缴今怨旷自恨初行时不然"
+        },
+        "zhuXi": {
+          "t": "賦也之子謂其君子也理",
+          "s": "赋也之子谓其君子也理"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "其釣維何？",
+          "s": "其钓维何？",
+          "pinyin": [
+            "qí",
+            "diào",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "維魴及鱮。",
+          "s": "维鲂及𫚈。",
+          "pinyin": [
+            "wéi",
+            "fáng",
+            "jí",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "維魴及鱮，薄言觀者。",
+          "s": "维鲂及𫚈，薄言观者。",
+          "pinyin": [
+            "wéi",
+            "fáng",
+            "jí",
+            "xù",
+            "",
+            "báo",
+            "yán",
+            "guān",
+            "zhě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "他钓些什么？是鲂鱼和鲌鱼。我且去看看这些鱼。",
+        "t": "他釣些什麼？是魴魚和鮊魚。我且去看看這些魚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鲂",
+            "t": "魴"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "fáng",
+          "meaning": {
+            "s": "鱼名",
+            "t": "魚名"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "觀多也此美其君子之有技藝也釣必得魴鱮魴鱮是云其多者耳其衆雜魚乃衆多矣",
+          "s": "观多也此美其君子之有技艺也钓必得鲂鱮鲂鱮是云其多者耳其众杂鱼乃众多矣"
+        },
+        "zhuXi": {
+          "t": "賦也於其釣而有獲也又將從而觀之亦上章之意也",
+          "s": "赋也于其钓而有获也又将从而观之亦上章之意也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "gong"
+  ]
+}

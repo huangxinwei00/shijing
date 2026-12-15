@@ -1,0 +1,360 @@
+{
+  "id": "215",
+  "num": 215,
+  "category": "小雅",
+  "section": "甫田之什",
+  "title": {
+    "s": "桑扈",
+    "t": "桑扈"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "桑扈",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A1%91%E6%89%88"
+  },
+  "background": {
+    "s": "承宴时称颂贤者，兼以谦敬为福祉的前提。",
+    "t": "承宴時稱頌賢者，兼以謙敬爲福祉的前提。"
+  },
+  "appreciation": {
+    "s": "先写羽、领的光泽，再用屏障和栋干比君子的作用，末章回到觥与酒。",
+    "t": "先寫羽、領的光澤，再用屏障和棟幹比君子的作用，末章回到觥與酒。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "桑扈刺幽王也君臣上下動無禮文焉",
+      "s": "桑扈刺幽王也君臣上下动无礼文焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "交交桑扈，有鶯其羽。",
+          "s": "交交桑扈，有莺其羽。",
+          "pinyin": [
+            "jiāo",
+            "jiāo",
+            "sāng",
+            "hù",
+            "",
+            "yǒu",
+            "yīng",
+            "qí",
+            "yǔ",
+            ""
+          ]
+        },
+        {
+          "t": "君子樂胥，受天之祜。",
+          "s": "君子乐胥，受天之祜。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "lè",
+            "xū",
+            "",
+            "shòu",
+            "tiān",
+            "zhī",
+            "hù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桑扈交相鸣叫，翅羽斑斓。欢悦的君子受天赐福。",
+        "t": "桑扈交相鳴叫，翅羽斑斕。歡悅的君子受天賜福。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "祜",
+            "t": "祜"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "hù",
+          "meaning": {
+            "s": "福",
+            "t": "福"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也鶯然有文章",
+          "s": "兴也莺然有文章"
+        },
+        "zhengJian": {
+          "t": "交交猶佼佼飛往來貎桑扈竊脂也興者竊脂飛而往來有文章人觀視而愛之喻君臣以禮法威儀升降於朝廷則天下亦觀視而仰樂之",
+          "s": "交交犹佼佼飞往来貎桑扈窃脂也兴者窃脂飞而往来有文章人观视而爱之喻君臣以礼法威仪升降于朝廷则天下亦观视而仰乐之"
+        },
+        "zhuXi": {
+          "t": "興也交交飛徃來之貌桑扈竊脂也鶯然冇文章也君子指諸侯胥語辭祜福也○此亦天子燕諸侯之詩",
+          "s": "兴也交交飞徃来之貌桑扈窃脂也莺然冇文章也君子指诸侯胥语辞祜福也○此亦天子燕诸侯之诗"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "交交桑扈，有鶯其領。",
+          "s": "交交桑扈，有莺其领。",
+          "pinyin": [
+            "jiāo",
+            "jiāo",
+            "sāng",
+            "hù",
+            "",
+            "yǒu",
+            "yīng",
+            "qí",
+            "lǐng",
+            ""
+          ]
+        },
+        {
+          "t": "君子樂胥，萬邦之屏。",
+          "s": "君子乐胥，万邦之屏。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "lè",
+            "xū",
+            "",
+            "wàn",
+            "bāng",
+            "zhī",
+            "píng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桑扈齐鸣，颈羽明亮。快乐的君子是万邦的屏障。",
+        "t": "桑扈齊鳴，頸羽明亮。快樂的君子是萬邦的屏障。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "屏",
+            "t": "屏"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "píng",
+          "meaning": {
+            "s": "保护屏障",
+            "t": "保護屏障"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "領頸也君子樂胥",
+          "s": "领颈也君子乐胥"
+        },
+        "zhengJian": {
+          "t": "王者之徳樂賢知在位則能為天下蔽捍四表患難矣蔽捍之者謂蠻夷率服不侵畔",
+          "s": "王者之徳乐贤知在位则能为天下蔽捍四表患难矣蔽捍之者谓蛮夷率服不侵畔"
+        },
+        "zhuXi": {
+          "t": "興也領頸屏蔽也言其能為小國之藩衛蓋任方伯連",
+          "s": "兴也领颈屏蔽也言其能为小国之藩卫盖任方伯连"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "之屏之翰，百辟為憲。",
+          "s": "之屏之翰，百辟为宪。",
+          "pinyin": [
+            "zhī",
+            "píng",
+            "zhī",
+            "hàn",
+            "",
+            "bǎi",
+            "pì",
+            "wèi",
+            "xiàn",
+            ""
+          ]
+        },
+        {
+          "t": "不戢不難，受福不那。",
+          "s": "不戢不难，受福不那。",
+          "pinyin": [
+            "bù",
+            "jí",
+            "bù",
+            "nán",
+            "",
+            "shòu",
+            "fú",
+            "bú",
+            "nà",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "他们是邦国栋干，诸侯视为榜样。和敛谨敬，才能多受福。",
+        "t": "他們是邦國棟幹，諸侯視爲榜樣。和斂謹敬，才能多受福。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "宪",
+            "t": "憲"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xiàn",
+          "meaning": {
+            "s": "法则、榜样",
+            "t": "法則、榜樣"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "翰幹憲法也",
+          "s": "翰干宪法也"
+        },
+        "zhengJian": {
+          "t": "辟君也王者之徳外能捍蔽四表之患難内能立功立事為之楨幹則百辟卿士莫不修職而法象之",
+          "s": "辟君也王者之徳外能捍蔽四表之患难内能立功立事为之桢干则百辟卿士莫不修职而法象之"
+        },
+        "zhuXi": {
+          "t": "賦也翰幹也所以當牆兩邊障土者也辟君憲法也言其所統之諸侯皆以之為法",
+          "s": "赋也翰干也所以当墙两边障土者也辟君宪法也言其所统之诸侯皆以之为法"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "兕觥其觩，旨酒思柔。",
+          "s": "兕觥其觩，旨酒思柔。",
+          "pinyin": [
+            "sì",
+            "gōng",
+            "qí",
+            "qiú",
+            "",
+            "zhǐ",
+            "jiǔ",
+            "sī",
+            "róu",
+            ""
+          ]
+        },
+        {
+          "t": "彼交匪敖，萬福來求。",
+          "s": "彼交匪敖，万福来求。",
+          "pinyin": [
+            "bǐ",
+            "jiāo",
+            "fěi",
+            "áo",
+            "",
+            "wàn",
+            "fú",
+            "lái",
+            "qiú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "犀角杯弯弯，美酒和柔。他们相交而不傲慢，诸福因而来到。",
+        "t": "犀角杯彎彎，美酒和柔。他們相交而不傲慢，諸福因而來到。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "敖",
+            "t": "敖"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "áo",
+          "meaning": {
+            "s": "傲慢",
+            "t": "傲慢"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "彼彼賢者也賢者居處恭執事敬與人交必以禮則萬福之禄就而求之謂登用爵命加以慶賜",
+          "s": "彼彼贤者也贤者居处恭执事敬与人交必以礼则万福之禄就而求之谓登用爵命加以庆赐"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "046",
+  "num": 46,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "墙有茨",
+    "t": "牆有茨"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "牆有茨",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%89%86%E6%9C%89%E8%8C%A8"
+  },
+  "background": {
+    "s": "鄘风讽喻诗。它把庭墙生蒺藜和闺门内的隐语放在一起，所指传说纷纭。",
+    "t": "鄘風諷喻詩。它把庭牆生蒺藜和閨門內的隱語放在一起，所指傳說紛紜。"
+  },
+  "appreciation": {
+    "s": "一连说三次不可，理由越来越严重。刻意不说的叙述方式反而让读者看见丑闻的压力。",
+    "t": "一連說三次不可，理由越來越嚴重。刻意不說的敘述方式反而讓讀者看見醜聞的壓力。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "牆有茨衞人刺其上也公子頑通乎君母國人疾",
+      "s": "墙有茨衞人刺其上也公子顽通乎君母国人疾"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "牆有茨，不可埽也，中冓之言，不可道也，所可道也，言之醜也。",
+          "s": "墙有茨，不可埽也，中冓之言，不可道也，所可道也，言之丑也。",
+          "pinyin": [
+            "qiáng",
+            "yǒu",
+            "cí",
+            "",
+            "bù",
+            "kě",
+            "sào",
+            "yě",
+            "",
+            "zhōng",
+            "gòu",
+            "zhī",
+            "yán",
+            "",
+            "bù",
+            "kě",
+            "dào",
+            "yě",
+            "",
+            "suǒ",
+            "kě",
+            "dào",
+            "yě",
+            "",
+            "yán",
+            "zhī",
+            "chǒu",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "墙生蒺藜，扫不能去。内室的话不能往外说，即使说得出，一说也只觉丑。",
+        "t": "牆生蒺藜，掃不能去。內室的話不能往外說，即使說得出，一說也只覺醜。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "茨",
+            "t": "茨"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "cí",
+          "meaning": {
+            "s": "蒺藜。",
+            "t": "蒺藜。"
+          }
+        },
+        {
+          "word": {
+            "s": "中冓",
+            "t": "中冓"
+          },
+          "lineIndex": 0,
+          "start": 9,
+          "length": 2,
+          "pinyin": "zhōng gòu",
+          "meaning": {
+            "s": "内室。",
+            "t": "內室。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "中冓内冓也",
+          "s": "中冓内冓也"
+        },
+        "zhengJian": {
+          "t": "内冓之言謂宫中所冓成頑與夫人淫昏之語",
+          "s": "内冓之言谓宫中所冓成顽与夫人淫昏之语"
+        },
+        "zhuXi": {
+          "t": "興也茨蒺藜也蔓生細葉子有三角刺人中冓謂舍之交積材木也道言",
+          "s": "兴也茨蒺藜也蔓生细叶子有三角刺人中冓谓舍之交积材木也道言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "牆有茨，不可襄也，中冓之言，不可詳也，所可詳也，言之長也。",
+          "s": "墙有茨，不可襄也，中冓之言，不可详也，所可详也，言之长也。",
+          "pinyin": [
+            "qiáng",
+            "yǒu",
+            "cí",
+            "",
+            "bù",
+            "kě",
+            "xiāng",
+            "yě",
+            "",
+            "zhōng",
+            "gòu",
+            "zhī",
+            "yán",
+            "",
+            "bù",
+            "kě",
+            "xiáng",
+            "yě",
+            "",
+            "suǒ",
+            "kě",
+            "xiáng",
+            "yě",
+            "",
+            "yán",
+            "zhī",
+            "cháng",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "墙上长蒺藜，拔不能去。内室的话不能细讲，即使讲出来，篇幅也实在长。",
+        "t": "牆上長蒺藜，拔不能去。內室的話不能細講，即使講出來，篇幅也實在長。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "襄",
+            "t": "襄"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "xiāng",
+          "meaning": {
+            "s": "除去。",
+            "t": "除去。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "詳審也所可詳也",
+          "s": "详审也所可详也"
+        },
+        "zhuXi": {
+          "t": "興也襄除也詳詳言之也言之長者不欲言而託以語長難竟也",
+          "s": "兴也襄除也详详言之也言之长者不欲言而托以语长难竟也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "牆有茨，不可束也，中冓之言，不可讀也，所可讀也，言之辱也。",
+          "s": "墙有茨，不可束也，中冓之言，不可读也，所可读也，言之辱也。",
+          "pinyin": [
+            "qiáng",
+            "yǒu",
+            "cí",
+            "",
+            "bù",
+            "kě",
+            "shù",
+            "yě",
+            "",
+            "zhōng",
+            "gòu",
+            "zhī",
+            "yán",
+            "",
+            "bù",
+            "kě",
+            "dú",
+            "yě",
+            "",
+            "suǒ",
+            "kě",
+            "dú",
+            "yě",
+            "",
+            "yán",
+            "zhī",
+            "rǔ",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "墙上长蒺藜，束不能去。内室的话不能公开宣说，即使读出来，也只让人蒙羞。",
+        "t": "牆上長蒺藜，束不能去。內室的話不能公開宣說，即使讀出來，也只讓人蒙羞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "读",
+            "t": "讀"
+          },
+          "lineIndex": 0,
+          "start": 16,
+          "length": 1,
+          "pinyin": "dú",
+          "meaning": {
+            "s": "宣读、说出。",
+            "t": "宣讀、說出。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "辱辱君也",
+          "s": "辱辱君也"
+        },
+        "zhengJian": {
+          "t": "抽猶出也",
+          "s": "抽犹出也"
+        },
+        "zhuXi": {
+          "t": "興也束束而去之也讀誦言也辱猶醜也",
+          "s": "兴也束束而去之也读诵言也辱犹丑也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,368 @@
+{
+  "id": "121",
+  "num": 121,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "鸨羽",
+    "t": "鴇羽"
+  },
+  "themes": [
+    "思念",
+    "战争",
+    "农事",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鴇羽",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B4%87%E7%BE%BD"
+  },
+  "background": {
+    "s": "出役者因公务不休而不能耕种奉养父母。",
+    "t": "出役者因公務不休而不能耕種奉養父母。"
+  },
+  "appreciation": {
+    "s": "每章换鸨栖的树和不能种的作物，末句向上天追问役期何时了结。",
+    "t": "每章換鴇棲的樹和不能種的作物，末句向上天追問役期何時了結。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鴇羽刺時也昭公之後大亂五世君子下從征役",
+      "s": "鸨羽刺时也昭公之后大乱五世君子下从征役"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "肅肅鴇羽，集于苞栩。",
+          "s": "肃肃鸨羽，集于苞栩。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "bǎo",
+            "yǔ",
+            "",
+            "jí",
+            "yú",
+            "bāo",
+            "xǔ",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不能蓺稷黍。",
+          "s": "王事靡盬，不能蓺稷黍。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "néng",
+            "yì",
+            "jì",
+            "shǔ",
+            ""
+          ]
+        },
+        {
+          "t": "父母何怙？",
+          "s": "父母何怙？",
+          "pinyin": [
+            "fù",
+            "mǔ",
+            "hé",
+            "hù",
+            ""
+          ]
+        },
+        {
+          "t": "悠悠蒼天，曷其有所。",
+          "s": "悠悠苍天，曷其有所。",
+          "pinyin": [
+            "yōu",
+            "yōu",
+            "cāng",
+            "tiān",
+            "",
+            "hé",
+            "qí",
+            "yǒu",
+            "suǒ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸨羽肃肃，停在柞树丛。王差不停，我不能种稷黍。父母靠谁？苍天啊，什么时候才有安身处？",
+        "t": "鴇羽肅肅，停在柞樹叢。王差不停，我不能種稷黍。父母靠誰？蒼天啊，什麼時候纔有安身處？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蓺",
+            "t": "蓺"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "种植",
+            "t": "種植"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "盬不攻緻也怙恃也",
+          "s": "盬不攻致也怙恃也"
+        },
+        "zhengJian": {
+          "t": "蓺樹也我迫王事無不攻致故盡力焉既則罷倦不能播種五榖今我父母將何怙乎",
+          "s": "蓺树也我迫王事无不攻致故尽力焉既则罢倦不能播种五榖今我父母将何怙乎"
+        },
+        "zhuXi": {
+          "t": "比也肅肅羽聲鴇鳥名似鴈而大無後趾集止也苞",
+          "s": "比也肃肃羽声鸨鸟名似鴈而大无后趾集止也苞"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "肅肅鴇翼，集于苞棘。",
+          "s": "肃肃鸨翼，集于苞棘。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "bǎo",
+            "yì",
+            "",
+            "jí",
+            "yú",
+            "bāo",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不能蓺黍稷。",
+          "s": "王事靡盬，不能蓺黍稷。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "néng",
+            "yì",
+            "shǔ",
+            "jì",
+            ""
+          ]
+        },
+        {
+          "t": "父母何食？",
+          "s": "父母何食？",
+          "pinyin": [
+            "fù",
+            "mǔ",
+            "hé",
+            "shí",
+            ""
+          ]
+        },
+        {
+          "t": "悠悠蒼天，曷其有極。",
+          "s": "悠悠苍天，曷其有极。",
+          "pinyin": [
+            "yōu",
+            "yōu",
+            "cāng",
+            "tiān",
+            "",
+            "hé",
+            "qí",
+            "yǒu",
+            "jí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸨鸟扇翅，停在棘丛。王差不停，不能种黍稷。父母吃什么？苍天啊，什么时候才到尽头？",
+        "t": "鴇鳥扇翅，停在棘叢。王差不停，不能種黍稷。父母喫什麼？蒼天啊，什麼時候纔到盡頭？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "极",
+            "t": "極"
+          },
+          "lineIndex": 3,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "终极",
+            "t": "終極"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "極已也肅肅鴇行集于苞桑",
+          "s": "极已也肃肃鸨行集于苞桑"
+        },
+        "zhuXi": {
+          "t": "比也極已也",
+          "s": "比也极已也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "肅肅鴇行，集于苞桑。",
+          "s": "肃肃鸨行，集于苞桑。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "bǎo",
+            "xíng",
+            "",
+            "jí",
+            "yú",
+            "bāo",
+            "sāng",
+            ""
+          ]
+        },
+        {
+          "t": "王事靡盬，不能蓺稻粱。",
+          "s": "王事靡盬，不能蓺稻粱。",
+          "pinyin": [
+            "wáng",
+            "shì",
+            "mí",
+            "gǔ",
+            "",
+            "bù",
+            "néng",
+            "yì",
+            "dào",
+            "liáng",
+            ""
+          ]
+        },
+        {
+          "t": "父母何嘗？",
+          "s": "父母何尝？",
+          "pinyin": [
+            "fù",
+            "mǔ",
+            "hé",
+            "cháng",
+            ""
+          ]
+        },
+        {
+          "t": "悠悠蒼天，曷其有常。",
+          "s": "悠悠苍天，曷其有常。",
+          "pinyin": [
+            "yōu",
+            "yōu",
+            "cāng",
+            "tiān",
+            "",
+            "hé",
+            "qí",
+            "yǒu",
+            "cháng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸨鸟列飞，停上桑丛。王差不停，我不能种稻粱。父母还能尝什么？苍天啊，何时恢复常态？",
+        "t": "鴇鳥列飛，停上桑叢。王差不停，我不能種稻粱。父母還能嘗什麼？蒼天啊，何時恢復常態？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "常",
+            "t": "常"
+          },
+          "lineIndex": 3,
+          "start": 8,
+          "length": 1,
+          "pinyin": "cháng",
+          "meaning": {
+            "s": "常态",
+            "t": "常態"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "行翮也王事靡盬不能蓺稻梁",
+          "s": "行翮也王事靡盬不能蓺稻梁"
+        },
+        "zhuXi": {
+          "t": "比也行列也稻即今南方所食稻米水生而色白者也粱",
+          "s": "比也行列也稻即今南方所食稻米水生而色白者也粱"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "shu",
+    "ji",
+    "jimu",
+    "sang"
+  ]
+}

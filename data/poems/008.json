@@ -1,0 +1,260 @@
+{
+  "id": "008",
+  "num": 8,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "芣苡",
+    "t": "芣苢"
+  },
+  "themes": [
+    "农事"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "芣苢",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%8A%A3%E8%8B%A2"
+  },
+  "background": {
+    "s": "写采车前草的劳动过程。",
+    "t": "寫採車前草的勞動過程。"
+  },
+  "appreciation": {
+    "s": "六个动作从采集写到满载，其余句式保持同一节拍。",
+    "t": "六個動作從採集寫到滿載，其餘句式保持同一節拍。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "芣苢后妃之美也和平則婦人樂有子矣",
+      "s": "芣苢后妃之美也和平则妇人乐有子矣"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "采采芣苢，薄言采之，采采芣苢，薄言有之。",
+          "s": "采采芣苢，薄言采之，采采芣苢，薄言有之。",
+          "pinyin": [
+            "cǎi",
+            "cǎi",
+            "fú",
+            "yǐ",
+            "",
+            "báo",
+            "yán",
+            "cǎi",
+            "zhī",
+            "",
+            "cǎi",
+            "cǎi",
+            "fú",
+            "yǐ",
+            "",
+            "báo",
+            "yán",
+            "yǒu",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "采呀采车前草，把它采下来，收在手里。",
+        "t": "採呀採車前草，把它採下來，收在手裏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "芣苢",
+            "t": "芣苢"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "fú yǐ",
+          "meaning": {
+            "s": "车前草",
+            "t": "車前草"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "采采非一辭也芣苢馬舄馬舄車前也宜懷妊焉薄辭也采取也",
+          "s": "采采非一辞也芣苢马舄马舄车前也宜怀妊焉薄辞也采取也"
+        },
+        "zhengJian": {
+          "t": "薄言我薄也",
+          "s": "薄言我薄也"
+        },
+        "zhuXi": {
+          "t": "賦也芣苢車前也大葉長穂好生道旁采始求之也有既得之也○化行俗美家室和平婦人無事相與",
+          "s": "赋也芣苢车前也大叶长穂好生道旁采始求之也有既得之也○化行俗美家室和平妇人无事相与"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "采采芣苢，薄言掇之，采采芣苢，薄言捋之。",
+          "s": "采采芣苢，薄言掇之，采采芣苢，薄言捋之。",
+          "pinyin": [
+            "cǎi",
+            "cǎi",
+            "fú",
+            "yǐ",
+            "",
+            "báo",
+            "yán",
+            "duō",
+            "zhī",
+            "",
+            "cǎi",
+            "cǎi",
+            "fú",
+            "yǐ",
+            "",
+            "báo",
+            "yán",
+            "lǚ",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "一棵棵拾起来，又沿茎成把捋下。",
+        "t": "一棵棵拾起來，又沿莖成把捋下。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "掇",
+            "t": "掇"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "duō",
+          "meaning": {
+            "s": "拾取",
+            "t": "拾取"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "掇拾也采采芣苢",
+          "s": "掇拾也采采芣苢"
+        },
+        "zhuXi": {
+          "t": "賦也掇拾也捋取其子也",
+          "s": "赋也掇拾也捋取其子也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "采采芣苢，薄言袺之，采采芣苢，薄言襭之。",
+          "s": "采采芣苢，薄言袺之，采采芣苢，薄言襭之。",
+          "pinyin": [
+            "cǎi",
+            "cǎi",
+            "fú",
+            "yǐ",
+            "",
+            "báo",
+            "yán",
+            "jié",
+            "zhī",
+            "",
+            "cǎi",
+            "cǎi",
+            "fú",
+            "yǐ",
+            "",
+            "báo",
+            "yán",
+            "xié",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "用衣襟兜着，掖起衣襟再多装些。",
+        "t": "用衣襟兜着，掖起衣襟再多裝些。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "襭",
+            "t": "襭"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "xié",
+          "meaning": {
+            "s": "把衣襟掖在腰间兜物",
+            "t": "把衣襟掖在腰間兜物"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "袺執衽也",
+          "s": "袺执衽也"
+        },
+        "zhuXi": {
+          "t": "賦也祮以衣貯之而執其",
+          "s": "赋也祮以衣贮之而执其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "fuyi"
+  ]
+}

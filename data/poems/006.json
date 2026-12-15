@@ -1,0 +1,361 @@
+{
+  "id": "006",
+  "num": 6,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "桃夭",
+    "t": "桃夭"
+  },
+  "themes": [
+    "婚姻",
+    "祝福",
+    "起兴"
+  ],
+  "reviewed": true,
+  "contentStatus": "reviewed",
+  "source": {
+    "wiki": true,
+    "wikisource": "桃夭",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A1%83%E5%A4%AD"
+  },
+  "background": {
+    "s": "《周南》中的婚嫁祝歌。三章都出现女子出嫁的套语，诗没有留下新人的姓名。",
+    "t": "《周南》中的婚嫁祝歌。三章都出現女子出嫁的套語，詩沒有留下新人的姓名。"
+  },
+  "appreciation": {
+    "s": "从花到果再到叶，镜头三次移回同一株桃树。末句的“室家”“家室”换位，到“家人”才落到具体的人。朗读时可以试着把重音放在每章新换的字上。",
+    "t": "從花到果再到葉，鏡頭三次移回同一株桃樹。末句的“室家”“家室”換位，到“家人”才落到具體的人。朗讀時可以試着把重音放在每章新換的字上。"
+  },
+  "variantNotes": {
+    "s": "《毛诗序》把适时婚姻归于后妃教化。就歌辞本身，也可把桃花、果实和繁叶读成婚礼中对新生活的连续祝愿。",
+    "t": "《毛詩序》把適時婚姻歸於后妃教化。就歌辭本身，也可把桃花、果實和繁葉讀成婚禮中對新生活的連續祝願。"
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "桃夭后妃之所致也不妬忌則男女以正㛰姻以",
+      "s": "桃夭后妃之所致也不妬忌则男女以正㛰姻以"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "桃之夭夭，灼灼其華，之子于歸，宜其室家。",
+          "s": "桃之夭夭，灼灼其华，之子于归，宜其室家。",
+          "pinyin": [
+            "táo",
+            "zhī",
+            "yāo",
+            "yāo",
+            "",
+            "zhuó",
+            "zhuó",
+            "qí",
+            "huá",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yí",
+            "qí",
+            "shì",
+            "jiā",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桃树长得多么茂盛，花开得明艳。这姑娘出嫁了，愿她使新家和美。",
+        "t": "桃樹長得多麼茂盛，花開得明豔。這姑娘出嫁了，願她使新家和美。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "夭夭",
+            "t": "夭夭"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yāo yāo",
+          "meaning": {
+            "s": "少壮茂盛",
+            "t": "少壯茂盛"
+          }
+        },
+        {
+          "word": {
+            "s": "灼灼",
+            "t": "灼灼"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "zhuó zhuó",
+          "meaning": {
+            "s": "鲜明",
+            "t": "鮮明"
+          }
+        },
+        {
+          "word": {
+            "s": "华",
+            "t": "華"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "huá",
+          "meaning": {
+            "s": "花",
+            "t": "花"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "夭夭写桃树少壮，灼灼写花朵繁盛，分别落在树和花上。",
+          "t": "夭夭寫桃樹少壯，灼灼寫花朵繁盛，分別落在樹和花上。"
+        },
+        "maoZhuan": {
+          "t": "興也桃有華之盛者夭夭其少壮也灼灼華之盛也",
+          "s": "兴也桃有华之盛者夭夭其少壮也灼灼华之盛也"
+        },
+        "zhengJian": {
+          "t": "興者喻時婦人皆得以年盛時行也",
+          "s": "兴者喻时妇人皆得以年盛时行也"
+        },
+        "zhuXi": {
+          "t": "興也桃木名華",
+          "s": "兴也桃木名华"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·首章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "夭夭（yāo yāo），少壮茂盛。灼灼（zhuó zhuó），鲜明。华，花。",
+        "t": "夭夭（yāo yāo），少壯茂盛。灼灼（zhuó zhuó），鮮明。華，花。"
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "桃之夭夭，有蕡其實，之子于歸，宜其家室。",
+          "s": "桃之夭夭，有蕡其实，之子于归，宜其家室。",
+          "pinyin": [
+            "táo",
+            "zhī",
+            "yāo",
+            "yāo",
+            "",
+            "yǒu",
+            "fén",
+            "qí",
+            "shí",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yí",
+            "qí",
+            "jiā",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桃树正当盛时，果子结得饱满。这姑娘出嫁了，愿一家和顺。",
+        "t": "桃樹正當盛時，果子結得飽滿。這姑娘出嫁了，願一家和順。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蕡",
+            "t": "蕡"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "fén",
+          "meaning": {
+            "s": "果实盛大的样子",
+            "t": "果實盛大的樣子"
+          }
+        },
+        {
+          "word": {
+            "s": "于归",
+            "t": "于歸"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 2,
+          "pinyin": "yú guī",
+          "meaning": {
+            "s": "女子出嫁",
+            "t": "女子出嫁"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "蕡形容果实之盛。家室与上章室家同义。",
+          "t": "蕡形容果實之盛。家室與上章室家同義。"
+        },
+        "maoZhuan": {
+          "t": "蕡實貌非但有華色又有婦徳",
+          "s": "蕡实貌非但有华色又有妇徳"
+        },
+        "zhuXi": {
+          "t": "興也蕡實之盛也家室猶室家",
+          "s": "兴也蕡实之盛也家室犹室家"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·二章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "蕡（fén），果实盛大的样子。于归，女子出嫁。",
+        "t": "蕡（fén），果實盛大的樣子。于歸，女子出嫁。"
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "桃之夭夭，其葉蓁蓁，之子于歸，宜其家人。",
+          "s": "桃之夭夭，其叶蓁蓁，之子于归，宜其家人。",
+          "pinyin": [
+            "táo",
+            "zhī",
+            "yāo",
+            "yāo",
+            "",
+            "qí",
+            "yè",
+            "zhēn",
+            "zhēn",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yí",
+            "qí",
+            "jiā",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桃树欣欣向荣，叶片稠密。这姑娘出嫁了，愿她与一家人相处融洽。",
+        "t": "桃樹欣欣向榮，葉片稠密。這姑娘出嫁了，願她與一家人相處融洽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蓁蓁",
+            "t": "蓁蓁"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhēn zhēn",
+          "meaning": {
+            "s": "草木繁密",
+            "t": "草木繁密"
+          }
+        },
+        {
+          "word": {
+            "s": "宜",
+            "t": "宜"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "和顺相合",
+            "t": "和順相合"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "蓁蓁写叶盛，以枝叶繁茂收束桃树的描绘。",
+          "t": "蓁蓁寫葉盛，以枝葉繁茂收束桃樹的描繪。"
+        },
+        "maoZhuan": {
+          "t": "蓁蓁至盛貌有色有徳形體至盛也",
+          "s": "蓁蓁至盛貌有色有徳形体至盛也"
+        },
+        "zhengJian": {
+          "t": "家人猶室家也",
+          "s": "家人犹室家也"
+        },
+        "zhuXi": {
+          "t": "興也蓁蓁",
+          "s": "兴也蓁蓁"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·末章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "蓁蓁（zhēn zhēn），草木繁密。宜，和顺相合。",
+        "t": "蓁蓁（zhēn zhēn），草木繁密。宜，和順相合。"
+      }
+    }
+  ],
+  "glossaryIds": [
+    "tao"
+  ]
+}

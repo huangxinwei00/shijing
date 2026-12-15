@@ -1,0 +1,276 @@
+{
+  "id": "221",
+  "num": 221,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "鱼藻",
+    "t": "魚藻"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "魚藻",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%AD%9A%E8%97%BB"
+  },
+  "background": {
+    "s": "以鱼得其所映照王在镐京的安居。",
+    "t": "以魚得其所映照王在鎬京的安居。"
+  },
+  "appreciation": {
+    "s": "前两章只改鱼的头尾和饮酒语序，最后从水藻旁写到王的居处。",
+    "t": "前兩章只改魚的頭尾和飲酒語序，最後從水藻旁寫到王的居處。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "魚藻刺幽王也言萬物失其性王居鎬京將不能",
+      "s": "鱼藻刺幽王也言万物失其性王居镐京将不能"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "魚在在藻，有頒其首。",
+          "s": "鱼在在藻，有颁其首。",
+          "pinyin": [
+            "yú",
+            "zài",
+            "zài",
+            "zǎo",
+            "",
+            "yǒu",
+            "bān",
+            "qí",
+            "shǒu",
+            ""
+          ]
+        },
+        {
+          "t": "王在在鎬，豈樂飲酒。",
+          "s": "王在在镐，岂乐饮酒。",
+          "pinyin": [
+            "wáng",
+            "zài",
+            "zài",
+            "hào",
+            "",
+            "qǐ",
+            "lè",
+            "yǐn",
+            "jiǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鱼在藻中，头显得宽大。王在镐京，饮酒和乐。",
+        "t": "魚在藻中，頭顯得寬大。王在鎬京，飲酒和樂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "颁",
+            "t": "頒"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "bān",
+          "meaning": {
+            "s": "头大的样子",
+            "t": "頭大的樣子"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "頒大首貌魚以依蒲藻為得其性",
+          "s": "颁大首貌鱼以依蒲藻为得其性"
+        },
+        "zhengJian": {
+          "t": "豈亦樂也天下平安萬物得其性武王何所處乎處於鎬京樂八音之樂與羣臣飲酒而已今幽王惑於褒姒萬物失其性方有危亡之禍而亦",
+          "s": "岂亦乐也天下平安万物得其性武王何所处乎处于镐京乐八音之乐与群臣饮酒而已今幽王惑于褒姒万物失其性方有危亡之祸而亦"
+        },
+        "zhuXi": {
+          "t": "興也藻水",
+          "s": "兴也藻水"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "魚在在藻，有莘其尾。",
+          "s": "鱼在在藻，有莘其尾。",
+          "pinyin": [
+            "yú",
+            "zài",
+            "zài",
+            "zǎo",
+            "",
+            "yǒu",
+            "shēn",
+            "qí",
+            "wěi",
+            ""
+          ]
+        },
+        {
+          "t": "王在在鎬，飲酒樂豈。",
+          "s": "王在在镐，饮酒乐岂。",
+          "pinyin": [
+            "wáng",
+            "zài",
+            "zài",
+            "hào",
+            "",
+            "yǐn",
+            "jiǔ",
+            "lè",
+            "qǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鱼在藻中，尾巴长长。王在镐京，快乐饮酒。",
+        "t": "魚在藻中，尾巴長長。王在鎬京，快樂飲酒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "莘",
+            "t": "莘"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "shēn",
+          "meaning": {
+            "s": "长貌",
+            "t": "長貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "莘長貎王在在鎬",
+          "s": "莘长貎王在在镐"
+        },
+        "zhuXi": {
+          "t": "興也莘長也",
+          "s": "兴也莘长也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "魚在在藻，依于其蒲。",
+          "s": "鱼在在藻，依于其蒲。",
+          "pinyin": [
+            "yú",
+            "zài",
+            "zài",
+            "zǎo",
+            "",
+            "yī",
+            "yú",
+            "qí",
+            "pú",
+            ""
+          ]
+        },
+        {
+          "t": "王在在鎬，有那其居。",
+          "s": "王在在镐，有那其居。",
+          "pinyin": [
+            "wáng",
+            "zài",
+            "zài",
+            "hào",
+            "",
+            "yǒu",
+            "nà",
+            "qí",
+            "jū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鱼在藻中，倚着香蒲。王在镐京，安居宽绰。",
+        "t": "魚在藻中，倚着香蒲。王在鎬京，安居寬綽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蒲",
+            "t": "蒲"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "pú",
+          "meaning": {
+            "s": "水生香蒲",
+            "t": "水生香蒲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "那安貎天下平安王無西方之虞故其居處那然安也",
+          "s": "那安貎天下平安王无西方之虞故其居处那然安也"
+        },
+        "zhuXi": {
+          "t": "興也那安居處也",
+          "s": "兴也那安居处也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

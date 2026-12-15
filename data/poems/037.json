@@ -1,0 +1,354 @@
+{
+  "id": "037",
+  "num": 37,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "旄丘",
+    "t": "旄丘"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "旄丘",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%97%84%E4%B8%98"
+  },
+  "background": {
+    "s": "传统解释为黎臣流寓卫地，责卫人久不援助。文本可直接读出等待和向叔伯求援。",
+    "t": "傳統解釋爲黎臣流寓衛地，責衛人久不援助。文本可直接讀出等待和向叔伯求援。"
+  },
+  "appreciation": {
+    "s": "从葛藤节长联想到等待时间，后写衣敝及无人同心。末章写对方像塞住耳朵，将迟疑变成有意回避的指责。",
+    "t": "從葛藤節長聯想到等待時間，後寫衣敝及無人同心。末章寫對方像塞住耳朵，將遲疑變成有意迴避的指責。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "旄丘責衛伯也狄人迫逐黎侯黎侯寓于衛衛不",
+      "s": "旄丘责卫伯也狄人迫逐黎侯黎侯寓于卫卫不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "旄丘之葛兮，何誕之節兮，叔兮伯兮，何多日也。",
+          "s": "旄丘之葛兮，何诞之节兮，叔兮伯兮，何多日也。",
+          "pinyin": [
+            "máo",
+            "qiū",
+            "zhī",
+            "gě",
+            "xī",
+            "",
+            "hé",
+            "dàn",
+            "zhī",
+            "jié",
+            "xī",
+            "",
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "hé",
+            "duō",
+            "rì",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "旄丘上的葛藤啊，藤节怎么长得这样长？诸位叔伯啊，怎么一等就是这么多天？",
+        "t": "旄丘上的葛藤啊，藤節怎麼長得這樣長？諸位叔伯啊，怎麼一等就是這麼多天？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "诞",
+            "t": "誕"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "dàn",
+          "meaning": {
+            "s": "延长。",
+            "t": "延長。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也前髙後下曰旄丘諸侯以國相連屬憂患相及如葛之蔓延相連及也誕闊也",
+          "s": "兴也前髙后下曰旄丘诸侯以国相连属忧患相及如葛之蔓延相连及也诞阔也"
+        },
+        "zhengJian": {
+          "t": "土氣緩則葛生濶節興者喻此時衛伯不恤其職故其臣於君事亦",
+          "s": "土气缓则葛生濶节兴者喻此时卫伯不恤其职故其臣于君事亦"
+        },
+        "zhuXi": {
+          "t": "興也前高後下曰旄丘誕闊也叔伯衞之諸臣也○舊説黎之臣子自言久寓於衞時物變矣故登",
+          "s": "兴也前高后下曰旄丘诞阔也叔伯衞之诸臣也○旧说黎之臣子自言久寓于衞时物变矣故登"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "何其處也，必有與也，何其久也，必有以也。",
+          "s": "何其处也，必有与也，何其久也，必有以也。",
+          "pinyin": [
+            "hé",
+            "qí",
+            "chù",
+            "yě",
+            "",
+            "bì",
+            "yǒu",
+            "yǔ",
+            "yě",
+            "",
+            "hé",
+            "qí",
+            "jiǔ",
+            "yě",
+            "",
+            "bì",
+            "yǒu",
+            "yǐ",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "为什么安处不动，一定在等同伴吧？为什么这么长久，一定别有缘故吧？",
+        "t": "爲什麼安處不動，一定在等同伴吧？爲什麼這麼長久，一定別有緣故吧？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "与",
+            "t": "與"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yǔ",
+          "meaning": {
+            "s": "同伴或援助者。",
+            "t": "同伴或援助者。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言與仁義也",
+          "s": "言与仁义也"
+        },
+        "zhengJian": {
+          "t": "我君何以處於此乎必以衛有仁義之道故也責衛今不行仁義何其乆也",
+          "s": "我君何以处于此乎必以卫有仁义之道故也责卫今不行仁义何其乆也"
+        },
+        "zhuXi": {
+          "t": "賦也處安處也與與國也以他故也○因上章何多日也而言何其",
+          "s": "赋也处安处也与与国也以他故也○因上章何多日也而言何其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "狐裘蒙戎，匪車不東，叔兮伯兮，靡所與同。",
+          "s": "狐裘蒙戎，匪车不东，叔兮伯兮，靡所与同。",
+          "pinyin": [
+            "hú",
+            "qiú",
+            "méng",
+            "róng",
+            "",
+            "fěi",
+            "chē",
+            "bù",
+            "dōng",
+            "",
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "mí",
+            "suǒ",
+            "yǔ",
+            "tóng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "狐皮衣裳已经蓬松破旧，车却不是不能向东走。诸位叔伯啊，没有谁肯来与我们一起。",
+        "t": "狐皮衣裳已經蓬鬆破舊，車卻不是不能向東走。諸位叔伯啊，沒有誰肯來與我們一起。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蒙戎",
+            "t": "蒙戎"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "méng róng",
+          "meaning": {
+            "s": "蓬乱的样子。",
+            "t": "蓬亂的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "大夫狐蒼裘蒙戎以言亂也不東言不來東也",
+          "s": "大夫狐苍裘蒙戎以言乱也不东言不来东也"
+        },
+        "zhengJian": {
+          "t": "刺衛諸臣形貌蒙戎然但為昏亂之行女非有戎車乎何不來東迎我君而復之黎國在衛西今所寓在衛東",
+          "s": "刺卫诸臣形貌蒙戎然但为昏乱之行女非有戎车乎何不来东迎我君而复之黎国在卫西今所寓在卫东"
+        },
+        "zhuXi": {
+          "t": "賦也大夫狐蒼",
+          "s": "赋也大夫狐苍"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "瑣兮尾兮，流離之子，叔兮伯兮，褎如充耳。",
+          "s": "琐兮尾兮，流离之子，叔兮伯兮，褎如充耳。",
+          "pinyin": [
+            "suǒ",
+            "xī",
+            "wěi",
+            "xī",
+            "",
+            "liú",
+            "lí",
+            "zhī",
+            "zǐ",
+            "",
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "yòu",
+            "rú",
+            "chōng",
+            "ěr",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "流离在外的人这样卑小可怜，诸位叔伯却摆着高贵样子，仿佛耳中塞着东西。",
+        "t": "流離在外的人這樣卑小可憐，諸位叔伯卻擺着高貴樣子，彷彿耳中塞着東西。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "褎",
+            "t": "褎"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "yòu",
+          "meaning": {
+            "s": "华盛或置若罔闻的样子。",
+            "t": "華盛或置若罔聞的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "瑣尾少好之貎流離鳥也少好長醜始而愉樂終以微弱",
+          "s": "琐尾少好之貎流离鸟也少好长丑始而愉乐终以微弱"
+        },
+        "zhengJian": {
+          "t": "衛之諸臣初有小善終無成功似流離也",
+          "s": "卫之诸臣初有小善终无成功似流离也"
+        },
+        "zhuXi": {
+          "t": "賦也瑣細尾末也流離漂散也褎多笑貌充耳塞耳",
+          "s": "赋也琐细尾末也流离漂散也褎多笑貌充耳塞耳"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "ge",
+    "hu"
+  ]
+}

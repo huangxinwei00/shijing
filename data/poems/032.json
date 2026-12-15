@@ -1,0 +1,368 @@
+{
+  "id": "032",
+  "num": 32,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "凯风",
+    "t": "凱風"
+  },
+  "themes": [
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "凱風",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%87%B1%E9%A2%A8"
+  },
+  "background": {
+    "s": "四章都围绕母亲劳苦和子女未能慰亲来写，七子是篇中明确说出的家庭规模。",
+    "t": "四章都圍繞母親勞苦和子女未能慰親來寫，七子是篇中明確說出的家庭規模。"
+  },
+  "appreciation": {
+    "s": "南风吹棘从嫩芽写到柴薪，子女的成长与母亲的劳苦相伴。后两章借寒泉与黄鸟反照七子的亏欠。",
+    "t": "南風吹棘從嫩芽寫到柴薪，子女的成長與母親的勞苦相伴。後兩章借寒泉與黃鳥反照七子的虧欠。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "凱風美孝子也衞之淫風流行雖有七子之母猶",
+      "s": "凯风美孝子也衞之淫风流行虽有七子之母犹"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "凱風自南，吹彼棘心；",
+          "s": "凯风自南，吹彼棘心；",
+          "pinyin": [
+            "kǎi",
+            "fēng",
+            "zì",
+            "nán",
+            "",
+            "chuī",
+            "bǐ",
+            "jí",
+            "xīn",
+            ""
+          ]
+        },
+        {
+          "t": "棘心夭夭，母氏劬勞。",
+          "s": "棘心夭夭，母氏劬劳。",
+          "pinyin": [
+            "jí",
+            "xīn",
+            "yāo",
+            "yāo",
+            "",
+            "mǔ",
+            "shì",
+            "qú",
+            "láo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "和暖的南风吹来，吹动酸枣树的嫩芽。嫩芽长得茂盛，母亲养育辛劳。",
+        "t": "和暖的南風吹來，吹動酸棗樹的嫩芽。嫩芽長得茂盛，母親養育辛勞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "凯风",
+            "t": "凱風"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "kǎi fēng",
+          "meaning": {
+            "s": "和暖的南风。",
+            "t": "和暖的南風。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也南風謂之凱風樂夏之長養棘難長養者",
+          "s": "兴也南风谓之凯风乐夏之长养棘难长养者"
+        },
+        "zhengJian": {
+          "t": "興者以凱風喻寛仁之母棘猶七子也",
+          "s": "兴者以凯风喻寛仁之母棘犹七子也"
+        },
+        "zhuXi": {
+          "t": "興也聖叡令善也○棘可以為薪則成矣然非美材故以興子之壯大而",
+          "s": "兴也圣叡令善也○棘可以为薪则成矣然非美材故以兴子之壮大而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "凱風自南，吹彼棘薪；",
+          "s": "凯风自南，吹彼棘薪；",
+          "pinyin": [
+            "kǎi",
+            "fēng",
+            "zì",
+            "nán",
+            "",
+            "chuī",
+            "bǐ",
+            "jí",
+            "xīn",
+            ""
+          ]
+        },
+        {
+          "t": "母氏聖善，我無令人。",
+          "s": "母氏圣善，我无令人。",
+          "pinyin": [
+            "mǔ",
+            "shì",
+            "shèng",
+            "shàn",
+            "",
+            "wǒ",
+            "wú",
+            "lìng",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "暖风从南方吹来，吹着已经长成的酸枣枝。母亲贤善，我等却没有一个够好。",
+        "t": "暖風從南方吹來，吹着已經長成的酸棗枝。母親賢善，我等卻沒有一個夠好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "薪",
+            "t": "薪"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xīn",
+          "meaning": {
+            "s": "枝干，可作柴。",
+            "t": "枝幹，可作柴。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "棘薪其成就者",
+          "s": "棘薪其成就者"
+        },
+        "zhengJian": {
+          "t": "叡作聖令善也母乃有叡知之善徳我七子無善人能報之者故母不安我室欲去嫁也",
+          "s": "叡作圣令善也母乃有叡知之善徳我七子无善人能报之者故母不安我室欲去嫁也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "爰有寒泉，在浚之下；",
+          "s": "爰有寒泉，在浚之下；",
+          "pinyin": [
+            "yuán",
+            "yǒu",
+            "hán",
+            "quán",
+            "",
+            "zài",
+            "xùn",
+            "zhī",
+            "xià",
+            ""
+          ]
+        },
+        {
+          "t": "有子七人，母氏勞苦。",
+          "s": "有子七人，母氏劳苦。",
+          "pinyin": [
+            "yǒu",
+            "zǐ",
+            "qī",
+            "rén",
+            "",
+            "mǔ",
+            "shì",
+            "láo",
+            "kǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "哪里有寒泉？就在浚地之下。有七个儿子，母亲依旧劳苦。",
+        "t": "哪裏有寒泉？就在浚地之下。有七個兒子，母親依舊勞苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "浚",
+            "t": "浚"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "xùn",
+          "meaning": {
+            "s": "卫地地名。",
+            "t": "衛地地名。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "浚衞邑也",
+          "s": "浚衞邑也"
+        },
+        "zhengJian": {
+          "t": "爰曰也曰有寒泉者",
+          "s": "爰曰也曰有寒泉者"
+        },
+        "zhuXi": {
+          "t": "興也浚衞邑○諸子自責言寒泉",
+          "s": "兴也浚衞邑○诸子自责言寒泉"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "睍睆黃鳥，載好其音；",
+          "s": "𪾢睆黄鸟，载好其音；",
+          "pinyin": [
+            "xiàn",
+            "huàn",
+            "huáng",
+            "niǎo",
+            "",
+            "zǎi",
+            "hǎo",
+            "qí",
+            "yīn",
+            ""
+          ]
+        },
+        {
+          "t": "有子七人，莫慰母心。",
+          "s": "有子七人，莫慰母心。",
+          "pinyin": [
+            "yǒu",
+            "zǐ",
+            "qī",
+            "rén",
+            "",
+            "mò",
+            "wèi",
+            "mǔ",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黄鸟姿容美好，鸣声也动听。有七个儿子，却没有谁能宽慰母亲的心。",
+        "t": "黃鳥姿容美好，鳴聲也動聽。有七個兒子，卻沒有誰能寬慰母親的心。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "好其音",
+            "t": "好其音"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 3,
+          "pinyin": "hǎo qí yīn",
+          "meaning": {
+            "s": "鸣声美好。",
+            "t": "鳴聲美好。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "睍睆好貎",
+          "s": "𪾢睆好貎"
+        },
+        "zhengJian": {
+          "t": "睍睆以興顔色説也好其音者興其辭令順也以言七子不能如也有",
+          "s": "𪾢睆以兴颜色说也好其音者兴其辞令顺也以言七子不能如也有"
+        },
+        "zhuXi": {
+          "t": "興也睍睆清和圓轉之意○言黄鳥猶能好其音以悦人而我七子獨不能慰悦母心哉",
+          "s": "兴也𪾢睆清和圆转之意○言黄鸟犹能好其音以悦人而我七子独不能慰悦母心哉"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jimu",
+    "huangniao"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "072",
+  "num": 72,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "采葛",
+    "t": "采葛"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "采葛",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%87%E8%91%9B"
+  },
+  "background": {
+    "s": "三章都是想不见的采集者，以相隔时间之短写思念之久。所思之人身份不明。",
+    "t": "三章都是想不見的採集者，以相隔時間之短寫思念之久。所思之人身份不明。"
+  },
+  "appreciation": {
+    "s": "每章都说一日，感受却从三月延展到三秋和三岁。三种采物使句式重复而不滞。",
+    "t": "每章都說一日，感受卻從三月延展到三秋和三歲。三種採物使句式重複而不滯。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "采葛懼讒也",
+      "s": "采葛惧谗也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼采葛兮，一日不見，如三月兮。",
+          "s": "彼采葛兮，一日不见，如三月兮。",
+          "pinyin": [
+            "bǐ",
+            "cǎi",
+            "gě",
+            "xī",
+            "",
+            "yí",
+            "rì",
+            "bú",
+            "jiàn",
+            "",
+            "rú",
+            "sān",
+            "yuè",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那个人去采葛呀，一天没有相见，好像隔了三个月。",
+        "t": "那個人去采葛呀，一天沒有相見，好像隔了三個月。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "葛",
+            "t": "葛"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "gě",
+          "meaning": {
+            "s": "可取纤维制布的藤本。",
+            "t": "可取纖維制布的藤本。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也葛所以為絺綌也事雖小一",
+          "s": "兴也葛所以为𫄨绤也事虽小一"
+        },
+        "zhengJian": {
+          "t": "興者以采葛喻臣以小事使出",
+          "s": "兴者以采葛喻臣以小事使出"
+        },
+        "zhuXi": {
+          "t": "賦也采葛所以為絺綌蓋淫奔者託",
+          "s": "赋也采葛所以为𫄨绤盖淫奔者托"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彼采蕭兮，一日不見，如三秋兮。",
+          "s": "彼采萧兮，一日不见，如三秋兮。",
+          "pinyin": [
+            "bǐ",
+            "cǎi",
+            "xiāo",
+            "xī",
+            "",
+            "yí",
+            "rì",
+            "bú",
+            "jiàn",
+            "",
+            "rú",
+            "sān",
+            "qiū",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那个人去采萧呀，一天不见，好像隔了三个秋天。",
+        "t": "那個人去採蕭呀，一天不見，好像隔了三個秋天。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "萧",
+            "t": "蕭"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "xiāo",
+          "meaning": {
+            "s": "蒿类香草。",
+            "t": "蒿類香草。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蕭所以共祭祀",
+          "s": "萧所以共祭祀"
+        },
+        "zhengJian": {
+          "t": "彼采蕭者喻臣以大事使出",
+          "s": "彼采萧者喻臣以大事使出"
+        },
+        "zhuXi": {
+          "t": "賦也蕭荻也白葉莖麤科生有香氣祭則&KR0778;以報氣故采之曰三秋則不止三月矣",
+          "s": "赋也萧荻也白叶茎麤科生有香气祭则&KR0778;以报气故采之曰三秋则不止三月矣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "彼采艾兮，一日不見，如三歲兮。",
+          "s": "彼采艾兮，一日不见，如三岁兮。",
+          "pinyin": [
+            "bǐ",
+            "cǎi",
+            "ài",
+            "xī",
+            "",
+            "yí",
+            "rì",
+            "bú",
+            "jiàn",
+            "",
+            "rú",
+            "sān",
+            "suì",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那个人去采艾呀，一天不见，好像隔了三年。",
+        "t": "那個人去採艾呀，一天不見，好像隔了三年。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "艾",
+            "t": "艾"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "ài",
+          "meaning": {
+            "s": "蒿类草本。",
+            "t": "蒿類草本。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "艾所以療疾",
+          "s": "艾所以疗疾"
+        },
+        "zhengJian": {
+          "t": "彼采艾者喻臣以急事使出",
+          "s": "彼采艾者喻臣以急事使出"
+        },
+        "zhuXi": {
+          "t": "賦也艾蒿屬乾之可灸故采之",
+          "s": "赋也艾蒿属干之可灸故采之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "ge"
+  ]
+}

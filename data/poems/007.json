@@ -1,0 +1,269 @@
+{
+  "id": "007",
+  "num": 7,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "兔罝",
+    "t": "兔罝"
+  },
+  "themes": [
+    "行役",
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "兔罝",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%85%94%E7%BD%9D"
+  },
+  "background": {
+    "s": "从布置兔网写起，称赞武士。",
+    "t": "從佈置兔網寫起，稱讚武士。"
+  },
+  "appreciation": {
+    "s": "随布网地点变换，对武士的称赞从公侯的护卫渐进到心腹。",
+    "t": "隨佈網地點變換，對武士的稱讚從公侯的護衛漸進到心腹。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "兔罝后妃之化也關雎之化行則莫不好徳賢人",
+      "s": "兔罝后妃之化也关雎之化行则莫不好徳贤人"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "肅肅兔罝，椓之丁丁，赳赳武夫，公侯干城。",
+          "s": "肃肃兔罝，椓之丁丁，赳赳武夫，公侯干城。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "tù",
+            "jū",
+            "",
+            "zhuó",
+            "zhī",
+            "dīng",
+            "dīng",
+            "",
+            "jiū",
+            "jiū",
+            "wǔ",
+            "fū",
+            "",
+            "gōng",
+            "hóu",
+            "gān",
+            "chéng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "打桩结网，丁丁作响。威武的武士是公侯的屏障。",
+        "t": "打樁結網，丁丁作響。威武的武士是公侯的屏障。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罝",
+            "t": "罝"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jū",
+          "meaning": {
+            "s": "捕兔网",
+            "t": "捕兔網"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "赳赳武貌干扞也",
+          "s": "赳赳武貌干捍也"
+        },
+        "zhengJian": {
+          "t": "干也城也皆以禦難也此罝兔之人賢者也有武力可任為将帥之徳諸侯可任以國守扞城其民折衝禦難於未然",
+          "s": "干也城也皆以御难也此罝兔之人贤者也有武力可任为将帅之徳诸侯可任以国守捍城其民折冲御难于未然"
+        },
+        "zhuXi": {
+          "t": "興也肅肅整飭貌罝罟也丁丁椓杙聲也赳赳武貌干盾也干城皆所以扞外而衛内者○化行俗美賢",
+          "s": "兴也肃肃整饬貌罝罟也丁丁椓杙声也赳赳武貌干盾也干城皆所以捍外而卫内者○化行俗美贤"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "肅肅兔罝，施于中逵，赳赳武夫，公侯好仇。",
+          "s": "肃肃兔罝，施于中逵，赳赳武夫，公侯好仇。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "tù",
+            "jū",
+            "",
+            "shī",
+            "yú",
+            "zhōng",
+            "kuí",
+            "",
+            "jiū",
+            "jiū",
+            "wǔ",
+            "fū",
+            "",
+            "gōng",
+            "hóu",
+            "hǎo",
+            "chóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "兔网布在大路上，威武的武士是公侯的好帮手。",
+        "t": "兔網布在大路上，威武的武士是公侯的好幫手。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "逵",
+            "t": "逵"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "kuí",
+          "meaning": {
+            "s": "大路",
+            "t": "大路"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "逵九達之道",
+          "s": "逵九达之道"
+        },
+        "zhengJian": {
+          "t": "怨耦曰仇此罝兔之人敵國有来侵伐者可使和好之亦言賢也",
+          "s": "怨耦曰仇此罝兔之人敌国有来侵伐者可使和好之亦言贤也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "肅肅兔罝，施于中林，赳赳武夫，公侯腹心。",
+          "s": "肃肃兔罝，施于中林，赳赳武夫，公侯腹心。",
+          "pinyin": [
+            "sù",
+            "sù",
+            "tù",
+            "jū",
+            "",
+            "shī",
+            "yú",
+            "zhōng",
+            "lín",
+            "",
+            "jiū",
+            "jiū",
+            "wǔ",
+            "fū",
+            "",
+            "gōng",
+            "hóu",
+            "fù",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "兔网布在林中，威武的武士是公侯的心腹。",
+        "t": "兔網布在林中，威武的武士是公侯的心腹。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "腹心",
+            "t": "腹心"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "fù xīn",
+          "meaning": {
+            "s": "亲信",
+            "t": "親信"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "中林林中",
+          "s": "中林林中"
+        },
+        "zhengJian": {
+          "t": "此罝兔之人於行攻伐可用為策謀之臣使之慮無亦言賢也",
+          "s": "此罝兔之人于行攻伐可用为策谋之臣使之虑无亦言贤也"
+        },
+        "zhuXi": {
+          "t": "興也中林林中",
+          "s": "兴也中林林中"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "tu",
+    "tuju"
+  ]
+}

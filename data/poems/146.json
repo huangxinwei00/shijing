@@ -1,0 +1,320 @@
+{
+  "id": "146",
+  "num": 146,
+  "category": "国风",
+  "section": "桧风",
+  "title": {
+    "s": "羔裘",
+    "t": "羔裘"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "羔裘_(檜風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%BE%94%E8%A3%98_(%E6%AA%9C%E9%A2%A8)"
+  },
+  "background": {
+    "s": "《桧风》的《羔裘》用羔裘与狐裘交替写服饰，对此人的思忧缘由古来有不同解释。",
+    "t": "《檜風》的《羔裘》用羔裘與狐裘交替寫服飾，對此人的思憂緣由古來有不同解釋。"
+  },
+  "appreciation": {
+    "s": "外袍越来越光润，章末的忧思却未消散。可将服饰与叹词反复换读，体会两者的张力。",
+    "t": "外袍越來越光潤，章末的憂思卻未消散。可將服飾與嘆詞反覆換讀，體會兩者的張力。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "羔裘大夫以道去其君也國小而迫君不用道好",
+      "s": "羔裘大夫以道去其君也国小而迫君不用道好"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "羔裘逍遙，狐裘以朝。",
+          "s": "羔裘逍遥，狐裘以朝。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "xiāo",
+            "yáo",
+            "",
+            "hú",
+            "qiú",
+            "yǐ",
+            "cháo",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾思，勞心忉忉。",
+          "s": "岂不尔思，劳心忉忉。",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            "",
+            "láo",
+            "xīn",
+            "dāo",
+            "dāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "穿羔裘自在往来，换狐裘便入朝。我怎能不想你，牵念得忧心忡忡。",
+        "t": "穿羔裘自在往來，換狐裘便入朝。我怎能不想你，牽念得憂心忡忡。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "羔裘",
+            "t": "羔裘"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "gāo qiú",
+          "meaning": {
+            "s": "用小羊皮做成的衣裘。",
+            "t": "用小羊皮做成的衣裘。"
+          }
+        },
+        {
+          "word": {
+            "s": "忉忉",
+            "t": "忉忉"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "dāo dāo",
+          "meaning": {
+            "s": "忧思貌。",
+            "t": "憂思貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "羔裘以遊燕狐裘以適朝",
+          "s": "羔裘以游燕狐裘以适朝"
+        },
+        "zhengJian": {
+          "t": "諸侯之朝服緇衣羔裘大蜡而息民則有黄衣狐裘今以朝服燕祭服朝是其好絜衣服也先言燕後言朝見君之志不能自强於政治",
+          "s": "诸侯之朝服缁衣羔裘大蜡而息民则有黄衣狐裘今以朝服燕祭服朝是其好絜衣服也先言燕后言朝见君之志不能自强于政治"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "羔裘翱翔，狐裘在堂。",
+          "s": "羔裘翱翔，狐裘在堂。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "áo",
+            "xiáng",
+            "",
+            "hú",
+            "qiú",
+            "zài",
+            "táng",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾思，我心憂傷。",
+          "s": "岂不尔思，我心忧伤。",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            "",
+            "wǒ",
+            "xīn",
+            "yōu",
+            "shāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "穿羔裘悠闲游走，穿狐裘出入厅堂。我怎会不想你，心里为此而忧伤。",
+        "t": "穿羔裘悠閒遊走，穿狐裘出入廳堂。我怎會不想你，心裏爲此而憂傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翱翔",
+            "t": "翱翔"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "áo xiáng",
+          "meaning": {
+            "s": "此处形容悠然来往。",
+            "t": "此處形容悠然來往。"
+          }
+        },
+        {
+          "word": {
+            "s": "堂",
+            "t": "堂"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "táng",
+          "meaning": {
+            "s": "厅堂。",
+            "t": "廳堂。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "堂公堂也",
+          "s": "堂公堂也"
+        },
+        "zhengJian": {
+          "t": "翺翔猶逍遥也",
+          "s": "翺翔犹逍遥也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "羔裘如膏，日出有曜。",
+          "s": "羔裘如膏，日出有曜。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "rú",
+            "gāo",
+            "",
+            "rì",
+            "chū",
+            "yǒu",
+            "yào",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾思，中心是悼。",
+          "s": "岂不尔思，中心是悼。",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            "",
+            "zhōng",
+            "xīn",
+            "shì",
+            "dào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔裘油润如脂，日照下有光彩。我怎会不想你，心中感到悲伤。",
+        "t": "羔裘油潤如脂，日照下有光彩。我怎會不想你，心中感到悲傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "膏",
+            "t": "膏"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gāo",
+          "meaning": {
+            "s": "脂膏。",
+            "t": "脂膏。"
+          }
+        },
+        {
+          "word": {
+            "s": "曜",
+            "t": "曜"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yào",
+          "meaning": {
+            "s": "光辉。",
+            "t": "光輝。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "日出照曜然後見其如膏",
+          "s": "日出照曜然后见其如膏"
+        },
+        "zhengJian": {
+          "t": "悼猶哀傷也",
+          "s": "悼犹哀伤也"
+        },
+        "zhuXi": {
+          "t": "賦也膏脂所漬也",
+          "s": "赋也膏脂所渍也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hu"
+  ]
+}

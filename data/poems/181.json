@@ -1,0 +1,334 @@
+{
+  "id": "181",
+  "num": 181,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "鸿雁",
+    "t": "鴻鴈"
+  },
+  "themes": [
+    "思乡",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鴻鴈",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B4%BB%E9%B4%88"
+  },
+  "background": {
+    "s": "写行役者在野外筑墙安居，又发出劳苦而遭误解的感叹。",
+    "t": "寫行役者在野外築牆安居，又發出勞苦而遭誤解的感嘆。"
+  },
+  "appreciation": {
+    "s": "前两章大雁或飞或集，与人们出征和安家相应。末章把雁鸣和难以让人理解的声音相连。",
+    "t": "前兩章大雁或飛或集，與人們出征和安家相應。末章把雁鳴和難以讓人理解的聲音相連。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鴻鴈美宣王也萬民離散不安其居而能勞來還",
+      "s": "鸿鴈美宣王也万民离散不安其居而能劳来还"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鴻鴈于飛，肅肅其羽。",
+          "s": "鸿鴈于飞，肃肃其羽。",
+          "pinyin": [
+            "hóng",
+            "yàn",
+            "yú",
+            "fēi",
+            "",
+            "sù",
+            "sù",
+            "qí",
+            "yǔ",
+            ""
+          ]
+        },
+        {
+          "t": "之子于征，劬勞于野。",
+          "s": "之子于征，劬劳于野。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "yú",
+            "zhēng",
+            "",
+            "qú",
+            "láo",
+            "yú",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "爰及矜人，哀此鰥寡。",
+          "s": "爰及矜人，哀此鳏寡。",
+          "pinyin": [
+            "yuán",
+            "jí",
+            "jīn",
+            "rén",
+            "",
+            "āi",
+            "cǐ",
+            "guān",
+            "guǎ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雁飞过，振翅簌簌。行路的人在野外操劳，也怜惜鳏夫寡妇这些困苦的人。",
+        "t": "大雁飛過，振翅簌簌。行路的人在野外操勞，也憐惜鰥夫寡婦這些困苦的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "劬劳",
+            "t": "劬勞"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "qú láo",
+          "meaning": {
+            "s": "辛劳",
+            "t": "辛勞"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也大曰鴻小曰鴈肅肅羽聲也",
+          "s": "兴也大曰鸿小曰鴈肃肃羽声也"
+        },
+        "zhengJian": {
+          "t": "鴻鴈知辟陰陽寒暑興者喻民知去無道就有道",
+          "s": "鸿鴈知辟阴阳寒暑兴者喻民知去无道就有道"
+        },
+        "zhuXi": {
+          "t": "興也大曰鴻小曰鴈肅肅羽聲也之子流民自相謂也征行也劬勞病",
+          "s": "兴也大曰鸿小曰鴈肃肃羽声也之子流民自相谓也征行也劬劳病"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鴻鴈于飛，集于中澤。",
+          "s": "鸿鴈于飞，集于中泽。",
+          "pinyin": [
+            "hóng",
+            "yàn",
+            "yú",
+            "fēi",
+            "",
+            "jí",
+            "yú",
+            "zhōng",
+            "zé",
+            ""
+          ]
+        },
+        {
+          "t": "之子于垣，百堵皆作。",
+          "s": "之子于垣，百堵皆作。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "yú",
+            "yuán",
+            "",
+            "bǎi",
+            "dǔ",
+            "jiē",
+            "zuò",
+            ""
+          ]
+        },
+        {
+          "t": "雖則劬勞，其究安宅。",
+          "s": "虽则劬劳，其究安宅。",
+          "pinyin": [
+            "suī",
+            "zé",
+            "qú",
+            "láo",
+            "",
+            "qí",
+            "jiū",
+            "ān",
+            "zhái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雁落在泽中。人们到墙边，一齐砌起许多墙。虽辛苦，终能有安身之地。",
+        "t": "大雁落在澤中。人們到牆邊，一齊砌起許多牆。雖辛苦，終能有安身之地。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "堵",
+            "t": "堵"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "dǔ",
+          "meaning": {
+            "s": "墙的量词",
+            "t": "牆的量詞"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "中澤澤中也",
+          "s": "中泽泽中也"
+        },
+        "zhengJian": {
+          "t": "鴻鴈之性安居澤中今飛又集于澤中猶民去其居而離散今見還定安集",
+          "s": "鸿鴈之性安居泽中今飞又集于泽中犹民去其居而离散今见还定安集"
+        },
+        "zhuXi": {
+          "t": "興也中澤澤中也一丈為板五板為堵究終也○流民自言鴻鴈",
+          "s": "兴也中泽泽中也一丈为板五板为堵究终也○流民自言鸿鴈"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鴻鴈于飛，哀鳴嗸嗸。",
+          "s": "鸿鴈于飞，哀鸣嗸嗸。",
+          "pinyin": [
+            "hóng",
+            "yàn",
+            "yú",
+            "fēi",
+            "",
+            "āi",
+            "míng",
+            "áo",
+            "áo",
+            ""
+          ]
+        },
+        {
+          "t": "維此哲人，謂我劬勞。",
+          "s": "维此哲人，谓我劬劳。",
+          "pinyin": [
+            "wéi",
+            "cǐ",
+            "zhé",
+            "rén",
+            "",
+            "wèi",
+            "wǒ",
+            "qú",
+            "láo",
+            ""
+          ]
+        },
+        {
+          "t": "維彼愚人，謂我宣驕。",
+          "s": "维彼愚人，谓我宣骄。",
+          "pinyin": [
+            "wéi",
+            "bǐ",
+            "yú",
+            "rén",
+            "",
+            "wèi",
+            "wǒ",
+            "xuān",
+            "jiāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大雁飞着，声声哀叫。明白的人说我辛劳，无知的人却说我夸耀。",
+        "t": "大雁飛着，聲聲哀叫。明白的人說我辛勞，無知的人卻說我誇耀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "嗸嗸",
+            "t": "嗸嗸"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "áo áo",
+          "meaning": {
+            "s": "哀鸣声",
+            "t": "哀鳴聲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "未得所安集則嗸嗸然",
+          "s": "未得所安集则嗸嗸然"
+        },
+        "zhengJian": {
+          "t": "此之子所未至者",
+          "s": "此之子所未至者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hongyan"
+  ]
+}

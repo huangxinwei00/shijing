@@ -1,0 +1,318 @@
+{
+  "id": "053",
+  "num": 53,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "干旄",
+    "t": "干旄"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "干旄",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B9%B2%E6%97%84"
+  },
+  "background": {
+    "s": "篇中写车马旗旌与相见礼敬。传统多从卫臣好善、礼访贤者理解。",
+    "t": "篇中寫車馬旗旌與相見禮敬。傳統多從衛臣好善、禮訪賢者理解。"
+  },
+  "appreciation": {
+    "s": "旗从郊外移入都邑与城中，马匹四、五、六依次增益，往访之礼显得越来越郑重。",
+    "t": "旗從郊外移入都邑與城中，馬匹四、五、六依次增益，往訪之禮顯得越來越鄭重。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "干旄美好善也衞文公臣子多好善賢者樂告以",
+      "s": "干旄美好善也衞文公臣子多好善贤者乐告以"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "孑孑干旄，在浚之郊，素絲紕之，良馬四之，彼姝者子，何以畀之。",
+          "s": "孑孑干旄，在浚之郊，素丝纰之，良马四之，彼姝者子，何以畀之。",
+          "pinyin": [
+            "jié",
+            "jié",
+            "gān",
+            "máo",
+            "",
+            "zài",
+            "jùn",
+            "zhī",
+            "jiāo",
+            "",
+            "sù",
+            "sī",
+            "pī",
+            "zhī",
+            "",
+            "liáng",
+            "mǎ",
+            "sì",
+            "zhī",
+            "",
+            "bǐ",
+            "shū",
+            "zhě",
+            "zǐ",
+            "",
+            "hé",
+            "yǐ",
+            "bì",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "旗杆上竖着旄，在浚地郊外。用白丝缝边，配四匹好马。那位好美的人，用什么赠给他？",
+        "t": "旗杆上豎着旄，在浚地郊外。用白絲縫邊，配四匹好馬。那位好美的人，用什麼贈給他？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "干旄",
+            "t": "干旄"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "gān máo",
+          "meaning": {
+            "s": "竿头装旄尾的旗。",
+            "t": "竿頭裝旄尾的旗。"
+          }
+        },
+        {
+          "word": {
+            "s": "畀",
+            "t": "畀"
+          },
+          "lineIndex": 0,
+          "start": 27,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "赠给。",
+            "t": "贈給。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "孑孑干旄之貌注旄於干首大夫之旃也浚衞邑古者臣有大功世其官邑郊外曰野",
+          "s": "孑孑干旄之貌注旄于干首大夫之旃也浚衞邑古者臣有大功世其官邑郊外曰野"
+        },
+        "zhengJian": {
+          "t": "周禮孤卿建旃大夫建物首皆注旄焉時有建此旄來至浚之郊卿大夫好善也",
+          "s": "周礼孤卿建旃大夫建物首皆注旄焉时有建此旄来至浚之郊卿大夫好善也"
+        },
+        "zhuXi": {
+          "t": "賦也孑孑特出之貌干旄以旄牛尾注於旗干之首而建",
+          "s": "赋也孑孑特出之貌干旄以旄牛尾注于旗干之首而建"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "孑孑干旟，在浚之都，素絲組之，良馬五之，彼姝者子，何以予之。",
+          "s": "孑孑干旟，在浚之都，素丝组之，良马五之，彼姝者子，何以予之。",
+          "pinyin": [
+            "jié",
+            "jié",
+            "gān",
+            "yú",
+            "",
+            "zài",
+            "jùn",
+            "zhī",
+            "dōu",
+            "",
+            "sù",
+            "sī",
+            "zǔ",
+            "zhī",
+            "",
+            "liáng",
+            "mǎ",
+            "wǔ",
+            "zhī",
+            "",
+            "bǐ",
+            "shū",
+            "zhě",
+            "zǐ",
+            "",
+            "hé",
+            "yǐ",
+            "yǔ",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "旗杆上竖着旟，在浚地都邑。用白丝编结，有五匹良马。那位好美的人，用什么赠给他？",
+        "t": "旗杆上豎着旟，在浚地都邑。用白絲編結，有五匹良馬。那位好美的人，用什麼贈給他？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "旟",
+            "t": "旟"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yú",
+          "meaning": {
+            "s": "画鸟等纹饰的旗。",
+            "t": "畫鳥等紋飾的旗。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鳥隼曰旟下邑曰都",
+          "s": "鸟隼曰旟下邑曰都"
+        },
+        "zhengJian": {
+          "t": "周禮州里建旟謂州長之屬",
+          "s": "周礼州里建旟谓州长之属"
+        },
+        "zhuXi": {
+          "t": "賦也旟州里所建烏隼之旗也上設旌旄其下繫斿斿下屬縿",
+          "s": "赋也旟州里所建乌隼之旗也上设旌旄其下系斿斿下属縿"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "孑孑干旌，在浚之城，素絲祝之，良馬六之，彼姝者子，何以告之。",
+          "s": "孑孑干旌，在浚之城，素丝祝之，良马六之，彼姝者子，何以告之。",
+          "pinyin": [
+            "jié",
+            "jié",
+            "gān",
+            "jīng",
+            "",
+            "zài",
+            "jùn",
+            "zhī",
+            "chéng",
+            "",
+            "sù",
+            "sī",
+            "zhù",
+            "zhī",
+            "",
+            "liáng",
+            "mǎ",
+            "liù",
+            "zhī",
+            "",
+            "bǐ",
+            "shū",
+            "zhě",
+            "zǐ",
+            "",
+            "hé",
+            "yǐ",
+            "gào",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "旗杆上竖着旌，在浚地城中。用白丝缝缀，有六匹良马。那位好美的人，拿什么话告诉他？",
+        "t": "旗杆上豎着旌，在浚地城中。用白絲縫綴，有六匹良馬。那位好美的人，拿什麼話告訴他？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "祝",
+            "t": "祝"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 1,
+          "pinyin": "zhù",
+          "meaning": {
+            "s": "以丝连缀，一说编织。",
+            "t": "以絲連綴，一說編織。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "析羽為旌城都城也",
+          "s": "析羽为旌城都城也"
+        },
+        "zhengJian": {
+          "t": "祝當作屬屬著也六之者亦謂六見之也",
+          "s": "祝当作属属着也六之者亦谓六见之也"
+        },
+        "zhuXi": {
+          "t": "賦也析羽為旌干旌蓋析翟羽設於",
+          "s": "赋也析羽为旌干旌盖析翟羽设于"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

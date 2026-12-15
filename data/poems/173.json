@@ -1,0 +1,439 @@
+{
+  "id": "173",
+  "num": 173,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "蓼萧",
+    "t": "蓼蕭"
+  },
+  "themes": [
+    "祝福",
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蓼蕭",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%93%BC%E8%95%AD"
+  },
+  "background": {
+    "s": "诗中宾客见到君子，宴笑相悦并致祝颂。",
+    "t": "詩中賓客見到君子，宴笑相悅並致祝頌。"
+  },
+  "appreciation": {
+    "s": "四章都写萧上的浓露，宴语、德行、车马从不同侧面显示相见之荣。",
+    "t": "四章都寫蕭上的濃露，宴語、德行、車馬從不同側面顯示相見之榮。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蓼蕭澤及四海也",
+      "s": "蓼萧泽及四海也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蓼彼蕭斯，零露湑兮。",
+          "s": "蓼彼萧斯，零露湑兮。",
+          "pinyin": [
+            "liǎo",
+            "bǐ",
+            "xiāo",
+            "sī",
+            "",
+            "líng",
+            "lù",
+            "xǔ",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，我心寫兮。",
+          "s": "既见君子，我心写兮。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "wǒ",
+            "xīn",
+            "xiě",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "燕笑語兮，是以有譽處兮。",
+          "s": "燕笑语兮，是以有誉处兮。",
+          "pinyin": [
+            "yàn",
+            "xiào",
+            "yǔ",
+            "xī",
+            "",
+            "shì",
+            "yǐ",
+            "yǒu",
+            "yù",
+            "chù",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "高高的萧草沾满露。见到君子我心舒畅，一同宴饮笑谈，感觉安乐而有声誉。",
+        "t": "高高的蕭草沾滿露。見到君子我心舒暢，一同宴飲笑談，感覺安樂而有聲譽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "湑",
+            "t": "湑"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xǔ",
+          "meaning": {
+            "s": "露水盛貌",
+            "t": "露水盛貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也蓼長大貌蕭蒿也湑湑然蕭上露貌",
+          "s": "兴也蓼长大貌萧蒿也湑湑然萧上露貌"
+        },
+        "zhengJian": {
+          "t": "天子與之燕而笑語則遠國之君各得其所是以稱楊德美使聲譽常處天子",
+          "s": "天子与之燕而笑语则远国之君各得其所是以称杨德美使声誉常处天子"
+        },
+        "zhuXi": {
+          "t": "興也蓼長大貌蕭蒿也湑湑然蕭上露貌君子指諸侯也寫輸",
+          "s": "兴也蓼长大貌萧蒿也湑湑然萧上露貌君子指诸侯也写输"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蓼彼蕭斯，零露瀼瀼。",
+          "s": "蓼彼萧斯，零露瀼瀼。",
+          "pinyin": [
+            "liǎo",
+            "bǐ",
+            "xiāo",
+            "sī",
+            "",
+            "líng",
+            "lù",
+            "ráng",
+            "ráng",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，為龍為光。",
+          "s": "既见君子，为龙为光。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "wèi",
+            "lóng",
+            "wèi",
+            "guāng",
+            ""
+          ]
+        },
+        {
+          "t": "其德不爽，壽考不忘。",
+          "s": "其德不爽，寿考不忘。",
+          "pinyin": [
+            "qí",
+            "dé",
+            "bù",
+            "shuǎng",
+            "",
+            "shòu",
+            "kǎo",
+            "bú",
+            "wàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "高高的萧草露珠浓密。见到君子受了荣光。他德行没有差失，愿长寿不被忘记。",
+        "t": "高高的蕭草露珠濃密。見到君子受了榮光。他德行沒有差失，願長壽不被忘記。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "爽",
+            "t": "爽"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "shuǎng",
+          "meaning": {
+            "s": "差失",
+            "t": "差失"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "瀼瀼露蕃貌",
+          "s": "瀼瀼露蕃貌"
+        },
+        "zhengJian": {
+          "t": "爲寵爲光言天子恩澤光耀被及己也",
+          "s": "为宠为光言天子恩泽光耀被及己也"
+        },
+        "zhuXi": {
+          "t": "興也瀼瀼露蕃貌龍寵也",
+          "s": "兴也瀼瀼露蕃貌龙宠也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "蓼彼蕭斯，零露泥泥。",
+          "s": "蓼彼萧斯，零露泥泥。",
+          "pinyin": [
+            "liǎo",
+            "bǐ",
+            "xiāo",
+            "sī",
+            "",
+            "líng",
+            "lù",
+            "ní",
+            "ní",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，孔燕豈弟。",
+          "s": "既见君子，孔燕岂弟。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "kǒng",
+            "yàn",
+            "qǐ",
+            "dì",
+            ""
+          ]
+        },
+        {
+          "t": "宜兄宜弟，令德壽豈。",
+          "s": "宜兄宜弟，令德寿岂。",
+          "pinyin": [
+            "yí",
+            "xiōng",
+            "yí",
+            "dì",
+            "",
+            "lìng",
+            "dé",
+            "shòu",
+            "qǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "高高的萧草挂满露。见到君子，宴饮十分和乐。愿兄弟相亲，美德与福寿长在。",
+        "t": "高高的蕭草掛滿露。見到君子，宴飲十分和樂。願兄弟相親，美德與福壽長在。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "岂弟",
+            "t": "豈弟"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qǐ dì",
+          "meaning": {
+            "s": "和乐平易",
+            "t": "和樂平易"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "泥泥霑濡也",
+          "s": "泥泥沾濡也"
+        },
+        "zhengJian": {
+          "t": "孔甚燕安也",
+          "s": "孔甚燕安也"
+        },
+        "zhuXi": {
+          "t": "興也泥泥露濡貌孔甚豈樂弟易也",
+          "s": "兴也泥泥露濡貌孔甚岂乐弟易也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "蓼彼蕭斯，零露濃濃。",
+          "s": "蓼彼萧斯，零露浓浓。",
+          "pinyin": [
+            "liǎo",
+            "bǐ",
+            "xiāo",
+            "sī",
+            "",
+            "líng",
+            "lù",
+            "nóng",
+            "nóng",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，鞗革忡忡。",
+          "s": "既见君子，鞗革忡忡。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "tiáo",
+            "gé",
+            "chōng",
+            "chōng",
+            ""
+          ]
+        },
+        {
+          "t": "和鸞雝雝，萬福攸同。",
+          "s": "和鸾雝雝，万福攸同。",
+          "pinyin": [
+            "hé",
+            "luán",
+            "yōng",
+            "yōng",
+            "",
+            "wàn",
+            "fú",
+            "yōu",
+            "tóng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "高高的萧草露水浓。见到君子，车上缰饰长长，铃声和谐，诸福齐集。",
+        "t": "高高的蕭草露水濃。見到君子，車上繮飾長長，鈴聲和諧，諸福齊集。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鞗革",
+            "t": "鞗革"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "tiáo gé",
+          "meaning": {
+            "s": "革制的辔饰",
+            "t": "革制的轡飾"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "濃濃厚貌",
+          "s": "浓浓厚貌"
+        },
+        "zhengJian": {
+          "t": "此說天子之車飾者諸侯燕見天子天子必乘車迎于門是以云然攸所也",
+          "s": "此说天子之车饰者诸侯燕见天子天子必乘车迎于门是以云然攸所也"
+        },
+        "zhuXi": {
+          "t": "興也濃濃厚貌鞗轡也革轡首也馬轡所把之外冇餘而垂者也沖沖垂貌和鸞皆",
+          "s": "兴也浓浓厚貌鞗辔也革辔首也马辔所把之外冇余而垂者也冲冲垂貌和鸾皆"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

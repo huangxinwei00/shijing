@@ -1,0 +1,229 @@
+{
+  "id": "067",
+  "num": 67,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "君子阳阳",
+    "t": "君子陽陽"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "君子陽陽",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%90%9B%E5%AD%90%E9%99%BD%E9%99%BD"
+  },
+  "background": {
+    "s": "两章呈现拿乐器和舞具者招伴同行的场景。传统也把二人视为以乐工谋生、在乱世保全自身的朋友。",
+    "t": "兩章呈現拿樂器和舞具者招伴同行的場景。傳統也把二人視爲以樂工謀生、在亂世保全自身的朋友。"
+  },
+  "appreciation": {
+    "s": "同样的句式，左手持物右手相招，动作对称明朗。末尾直接说快乐，没有附加解释。",
+    "t": "同樣的句式，左手持物右手相招，動作對稱明朗。末尾直接說快樂，沒有附加解釋。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "君子陽陽閔周也君子遭亂相招為祿仕全身遠",
+      "s": "君子阳阳闵周也君子遭乱相招为禄仕全身远"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "君子陽陽，左執簧，右招我由房。",
+          "s": "君子阳阳，左执簧，右招我由房。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yáng",
+            "yáng",
+            "",
+            "zuǒ",
+            "zhí",
+            "huáng",
+            "",
+            "yòu",
+            "zhāo",
+            "wǒ",
+            "yóu",
+            "fáng",
+            ""
+          ]
+        },
+        {
+          "t": "其樂只且。",
+          "s": "其乐只且。",
+          "pinyin": [
+            "qí",
+            "lè",
+            "zhī",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君子神气扬扬，左手拿着笙簧，右手招我进乐室去。多么快乐呀！",
+        "t": "君子神氣揚揚，左手拿着笙簧，右手招我進樂室去。多麼快樂呀！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "簧",
+            "t": "簧"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "huáng",
+          "meaning": {
+            "s": "可指笙的簧片，亦代指乐器。",
+            "t": "可指笙的簧片，亦代指樂器。"
+          }
+        },
+        {
+          "word": {
+            "s": "由房",
+            "t": "由房"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 2,
+          "pinyin": "yóu fáng",
+          "meaning": {
+            "s": "从事房中之乐，一说进房。",
+            "t": "從事房中之樂，一說進房。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "陽陽無所用其心也簧笙也由用也國君有房中之樂",
+          "s": "阳阳无所用其心也簧笙也由用也国君有房中之乐"
+        },
+        "zhengJian": {
+          "t": "由從也君子祿仕在樂官左手持笙右手招我欲使我從之於房中俱在樂官也我者君子之友自謂也時在位有官職也",
+          "s": "由从也君子禄仕在乐官左手持笙右手招我欲使我从之于房中俱在乐官也我者君子之友自谓也时在位有官职也"
+        },
+        "zhuXi": {
+          "t": "賦也陶陶和樂之貌翿舞者所持羽旄之屬敖舞位也",
+          "s": "赋也陶陶和乐之貌翿舞者所持羽旄之属敖舞位也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "君子陶陶，左執翿，右招我由敖。",
+          "s": "君子陶陶，左执翿，右招我由敖。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "táo",
+            "táo",
+            "",
+            "zuǒ",
+            "zhí",
+            "dào",
+            "",
+            "yòu",
+            "zhāo",
+            "wǒ",
+            "yóu",
+            "áo",
+            ""
+          ]
+        },
+        {
+          "t": "其樂只且。",
+          "s": "其乐只且。",
+          "pinyin": [
+            "qí",
+            "lè",
+            "zhī",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君子喜气陶陶，左手拿羽舞道具，右手邀我到舞位。多么快乐呀！",
+        "t": "君子喜氣陶陶，左手拿羽舞道具，右手邀我到舞位。多麼快樂呀！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翿",
+            "t": "翿"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "dào",
+          "meaning": {
+            "s": "羽毛舞具。",
+            "t": "羽毛舞具。"
+          }
+        },
+        {
+          "word": {
+            "s": "敖",
+            "t": "敖"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "áo",
+          "meaning": {
+            "s": "舞动或舞位，有异说。",
+            "t": "舞動或舞位，有異說。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "陶陶和樂貎翿纛也翳也",
+          "s": "陶陶和乐貎翿纛也翳也"
+        },
+        "zhengJian": {
+          "t": "陶陶猶陽陽也翳舞者所持謂羽舞也君子左手持羽右手招我欲使我從之於燕舞之位亦俱在樂官也",
+          "s": "陶陶犹阳阳也翳舞者所持谓羽舞也君子左手持羽右手招我欲使我从之于燕舞之位亦俱在乐官也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

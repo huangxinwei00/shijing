@@ -1,0 +1,450 @@
+{
+  "id": "057",
+  "num": 57,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "硕人",
+    "t": "碩人"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "碩人",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%A2%A9%E4%BA%BA"
+  },
+  "background": {
+    "s": "《硕人》写齐女嫁入卫国后的身份、仪容和随行景象。诗中亲属称谓支持传统所指的庄姜。",
+    "t": "《碩人》寫齊女嫁入衛國後的身份、儀容和隨行景象。詩中親屬稱謂支持傳統所指的莊姜。"
+  },
+  "appreciation": {
+    "s": "首章铺陈门第，次章以六种物象刻画容貌，三四章放宽镜头到车马与河上的人群，人物置于宏阔环境中。",
+    "t": "首章鋪陳門第，次章以六種物象刻畫容貌，三四章放寬鏡頭到車馬與河上的人羣，人物置於宏闊環境中。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "碩人閔莊姜也荘公惑於嬖妾使驕上僭荘姜賢",
+      "s": "硕人闵庄姜也荘公惑于嬖妾使骄上僭荘姜贤"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "碩人其頎，衣錦褧衣，齊侯之子，衛侯之妻，東宮之妹，邢侯之姨，譚公維私。",
+          "s": "硕人其颀，衣锦褧衣，齐侯之子，卫侯之妻，东宫之妹，邢侯之姨，谭公维私。",
+          "pinyin": [
+            "shuò",
+            "rén",
+            "qí",
+            "qí",
+            "",
+            "yī",
+            "jǐn",
+            "jiǒng",
+            "yī",
+            "",
+            "qí",
+            "hóu",
+            "zhī",
+            "zǐ",
+            "",
+            "wèi",
+            "hóu",
+            "zhī",
+            "qī",
+            "",
+            "dōng",
+            "gōng",
+            "zhī",
+            "mèi",
+            "",
+            "xíng",
+            "hóu",
+            "zhī",
+            "yí",
+            "",
+            "tán",
+            "gōng",
+            "wéi",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "美人身材高挑，锦衣外罩薄衣。她是齐侯的女儿、卫侯的妻子，也是太子的妹妹、邢侯妻子的姊妹、谭公夫人的姊妹。",
+        "t": "美人身材高挑，錦衣外罩薄衣。她是齊侯的女兒、衛侯的妻子，也是太子的妹妹、邢侯妻子的姊妹、譚公夫人的姊妹。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "褧衣",
+            "t": "褧衣"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiǒng yī",
+          "meaning": {
+            "s": "罩在礼服外的薄衣。",
+            "t": "罩在禮服外的薄衣。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "頎長貌錦文衣也夫人徳盛而尊嫁則錦衣加褧䄡",
+          "s": "颀长貌锦文衣也夫人徳盛而尊嫁则锦衣加褧䄡"
+        },
+        "zhengJian": {
+          "t": "碩大也言荘姜儀表長麗佼好頎頎然褧禪也國君夫人翟衣而嫁今衣錦者在塗之所服也尚之以禪衣為其文之大著",
+          "s": "硕大也言荘姜仪表长丽佼好颀颀然褧禅也国君夫人翟衣而嫁今衣锦者在涂之所服也尚之以禅衣为其文之大着"
+        },
+        "zhuXi": {
+          "t": "賦也碩人指莊姜也頎長貌錦文衣也褧禪也錦衣而加",
+          "s": "赋也硕人指庄姜也颀长貌锦文衣也褧禅也锦衣而加"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "手如柔荑，膚如凝脂，領如蝤蠐，齒如瓠犀，螓首蛾眉，巧笑倩兮，美目盼兮。",
+          "s": "手如柔荑，肤如凝脂，领如蝤蛴，齿如瓠犀，螓首蛾眉，巧笑倩兮，美目盼兮。",
+          "pinyin": [
+            "shǒu",
+            "rú",
+            "róu",
+            "yí",
+            "",
+            "fū",
+            "rú",
+            "níng",
+            "zhī",
+            "",
+            "lǐng",
+            "rú",
+            "qiú",
+            "qí",
+            "",
+            "chǐ",
+            "rú",
+            "hù",
+            "xī",
+            "",
+            "qín",
+            "shǒu",
+            "é",
+            "méi",
+            "",
+            "qiǎo",
+            "xiào",
+            "qiàn",
+            "xī",
+            "",
+            "měi",
+            "mù",
+            "pàn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "手如柔嫩茅芽，肌肤如凝脂，脖颈如白色幼虫，牙齿齐白如瓠瓜子。额宽眉细，笑时面颊动人，美目黑白分明。",
+        "t": "手如柔嫩茅芽，肌膚如凝脂，脖頸如白色幼蟲，牙齒齊白如瓠瓜子。額寬眉細，笑時面頰動人，美目黑白分明。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蝤蛴",
+            "t": "蝤蠐"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 2,
+          "pinyin": "qiú qí",
+          "meaning": {
+            "s": "白色的蛀木幼虫。",
+            "t": "白色的蛀木幼蟲。"
+          }
+        },
+        {
+          "word": {
+            "s": "瓠犀",
+            "t": "瓠犀"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "hù xī",
+          "meaning": {
+            "s": "瓠瓜的籽。",
+            "t": "瓠瓜的籽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "如荑之新生",
+          "s": "如荑之新生"
+        },
+        "zhengJian": {
+          "t": "螓謂蜻蜻也",
+          "s": "螓谓蜻蜻也"
+        },
+        "zhuXi": {
+          "t": "賦也茅之始生曰荑言柔而白也凝脂脂寒而凝者亦言白也領頸也蝤",
+          "s": "赋也茅之始生曰荑言柔而白也凝脂脂寒而凝者亦言白也领颈也蝤"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "碩人敖敖，說于農郊，四牡有驕，朱幩鑣鑣，翟茀以朝，大夫夙退，無使君勞。",
+          "s": "硕人敖敖，说于农郊，四牡有骄，朱𪩸镳镳，翟茀以朝，大夫夙退，无使君劳。",
+          "pinyin": [
+            "shuò",
+            "rén",
+            "áo",
+            "áo",
+            "",
+            "shuì",
+            "yú",
+            "nóng",
+            "jiāo",
+            "",
+            "sì",
+            "mǔ",
+            "yǒu",
+            "jiāo",
+            "",
+            "zhū",
+            "fén",
+            "biāo",
+            "biāo",
+            "",
+            "dí",
+            "fú",
+            "yǐ",
+            "cháo",
+            "",
+            "dài",
+            "fu",
+            "sù",
+            "tuì",
+            "",
+            "wú",
+            "shǐ",
+            "jūn",
+            "láo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "高挑美人驻驾郊外，四匹雄马矫健，红饰车马鲜明，乘着有雉羽屏障的车入朝。诸大夫早些退下，不要劳烦君主。",
+        "t": "高挑美人駐駕郊外，四匹雄馬矯健，紅飾車馬鮮明，乘着有雉羽屏障的車入朝。諸大夫早些退下，不要勞煩君主。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "说",
+            "t": "說"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "shuì",
+          "meaning": {
+            "s": "通“税”，停车休息。",
+            "t": "通“稅”，停車休息。"
+          }
+        },
+        {
+          "word": {
+            "s": "翟茀",
+            "t": "翟茀"
+          },
+          "lineIndex": 0,
+          "start": 20,
+          "length": 2,
+          "pinyin": "dí fú",
+          "meaning": {
+            "s": "妇人所乘车的雉羽屏障。",
+            "t": "婦人所乘車的雉羽屏障。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "敖敖長貌農郊近郊",
+          "s": "敖敖长貌农郊近郊"
+        },
+        "zhengJian": {
+          "t": "敖敖猶頎頎也説當作遂禮春秋之遂讀皆宜同衣服曰遂今俗語然此言莊姜始来更正衣服于衛近郊",
+          "s": "敖敖犹颀颀也说当作遂礼春秋之遂读皆宜同衣服曰遂今俗语然此言庄姜始来更正衣服于卫近郊"
+        },
+        "zhuXi": {
+          "t": "賦也敖敖長貌説舍也農郊近郊也",
+          "s": "赋也敖敖长貌说舍也农郊近郊也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "河水洋洋，北流活活，施罛濊濊，鱣鮪發發，葭菼揭揭，庶姜孽孽，庶士有朅。",
+          "s": "河水洋洋，北流活活，施罛濊濊，鳣鲔发发，葭菼揭揭，庶姜孽孽，庶士有朅。",
+          "pinyin": [
+            "hé",
+            "shuǐ",
+            "yáng",
+            "yáng",
+            "",
+            "běi",
+            "liú",
+            "huó",
+            "huó",
+            "",
+            "shī",
+            "gū",
+            "huì",
+            "huì",
+            "",
+            "zhān",
+            "wěi",
+            "fā",
+            "fā",
+            "",
+            "jiā",
+            "tǎn",
+            "jiē",
+            "jiē",
+            "",
+            "shù",
+            "jiāng",
+            "niè",
+            "niè",
+            "",
+            "shù",
+            "shì",
+            "yǒu",
+            "qiè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "河水浩浩向北，撒下大网泼水作响，大鱼跃跃，芦荻高长。随行的姜姓女子衣饰盛美，陪护的男子强壮勇健。",
+        "t": "河水浩浩向北，撒下大網潑水作響，大魚躍躍，蘆荻高長。隨行的姜姓女子衣飾盛美，陪護的男子強壯勇健。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罛",
+            "t": "罛"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 1,
+          "pinyin": "gū",
+          "meaning": {
+            "s": "大鱼网。",
+            "t": "大魚網。"
+          }
+        },
+        {
+          "word": {
+            "s": "朅",
+            "t": "朅"
+          },
+          "lineIndex": 0,
+          "start": 33,
+          "length": 1,
+          "pinyin": "qiè",
+          "meaning": {
+            "s": "勇武。",
+            "t": "勇武。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "洋洋盛大也活活流也罛魚罟濊濊施之水中鱣鯉也鮪鮥也發發盛貌葭蘆菼薍也掲掲長也孽孽盛飾庶士齊大夫送女者朅武壮貌",
+          "s": "洋洋盛大也活活流也罛鱼罟濊濊施之水中鳣鲤也鲔鮥也发发盛貌葭芦菼薍也掲掲长也孽孽盛饰庶士齐大夫送女者朅武壮貌"
+        },
+        "zhengJian": {
+          "t": "庶姜謂姪娣此章言齊地廣饒士女佼好禮儀之備而君何為不答夫人",
+          "s": "庶姜谓姪娣此章言齐地广饶士女佼好礼仪之备而君何为不答夫人"
+        },
+        "zhuXi": {
+          "t": "賦也河在齊",
+          "s": "赋也河在齐"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

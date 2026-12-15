@@ -1,0 +1,273 @@
+{
+  "id": "141",
+  "num": 141,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "墓门",
+    "t": "墓門"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "墓門",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%A2%93%E9%96%80"
+  },
+  "background": {
+    "s": "《陈风》以棘与枭起兴，批评名声不良而不听告戒的人。",
+    "t": "《陳風》以棘與梟起興，批評名聲不良而不聽告戒的人。"
+  },
+  "appreciation": {
+    "s": "两章都说“夫也不良”，由众人知情转到当面告诫，再预想到境况倒转。",
+    "t": "兩章都說“夫也不良”，由衆人知情轉到當面告誡，再預想到境況倒轉。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "墓門刺陳佗也陳佗無良師傅以至於不義惡加",
+      "s": "墓门刺陈佗也陈佗无良师傅以至于不义恶加"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "墓門有棘，斧以斯之。",
+          "s": "墓门有棘，斧以斯之。",
+          "pinyin": [
+            "mù",
+            "mén",
+            "yǒu",
+            "jí",
+            "",
+            "fǔ",
+            "yǐ",
+            "sī",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "夫也不良，國人知之。",
+          "s": "夫也不良，国人知之。",
+          "pinyin": [
+            "fū",
+            "yě",
+            "bù",
+            "liáng",
+            "",
+            "guó",
+            "rén",
+            "zhī",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "知而不已，誰昔然矣。",
+          "s": "知而不已，谁昔然矣。",
+          "pinyin": [
+            "zhī",
+            "ér",
+            "bù",
+            "yǐ",
+            "",
+            "shuí",
+            "xī",
+            "rán",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "墓门长荆棘，要用斧砍去。那个人行事不好，国人都知道。知道却仍不能止住，已是从前就有的情形。",
+        "t": "墓門長荊棘，要用斧砍去。那個人行事不好，國人都知道。知道卻仍不能止住，已是從前就有的情形。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "斯",
+            "t": "斯"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "sī",
+          "meaning": {
+            "s": "劈开、砍伐。",
+            "t": "劈開、砍伐。"
+          }
+        },
+        {
+          "word": {
+            "s": "夫",
+            "t": "夫"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "fū",
+          "meaning": {
+            "s": "那个人。",
+            "t": "那個人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也墓門墓道之門斯析也幽間希行用生此棘薪維斧可以開析之",
+          "s": "兴也墓门墓道之门斯析也幽间希行用生此棘薪维斧可以开析之"
+        },
+        "zhengJian": {
+          "t": "興者喻陳佗由不覩賢師良傅之訓道至䧟於誅絶之罪",
+          "s": "兴者喻陈佗由不覩贤师良傅之训道至䧟于诛绝之罪"
+        },
+        "zhuXi": {
+          "t": "興也墓門凶僻之地多生荆棘斯析也夫指所刺之人也誰昔昔也猶言疇昔也○言墓門有",
+          "s": "兴也墓门凶僻之地多生荆棘斯析也夫指所刺之人也谁昔昔也犹言畴昔也○言墓门有"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "墓門有梅，有鴞萃止。",
+          "s": "墓门有梅，有鸮萃止。",
+          "pinyin": [
+            "mù",
+            "mén",
+            "yǒu",
+            "méi",
+            "",
+            "yǒu",
+            "xiāo",
+            "cuì",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "夫也不良，歌以誶之。",
+          "s": "夫也不良，歌以谇之。",
+          "pinyin": [
+            "fū",
+            "yě",
+            "bù",
+            "liáng",
+            "",
+            "gē",
+            "yǐ",
+            "suì",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "訊予不顧，顛倒思予。",
+          "s": "讯予不顾，颠倒思予。",
+          "pinyin": [
+            "xùn",
+            "yǔ",
+            "bú",
+            "gù",
+            "",
+            "diān",
+            "dǎo",
+            "sī",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "墓门有梅树，猫头鹰聚在上面。那个人行事不好，我作歌告诫他。他未顾我的警告，等到颠倒失措才会想到我。",
+        "t": "墓門有梅樹，貓頭鷹聚在上面。那個人行事不好，我作歌告誡他。他未顧我的警告，等到顛倒失措纔會想到我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "萃",
+            "t": "萃"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "cuì",
+          "meaning": {
+            "s": "聚集。",
+            "t": "聚集。"
+          }
+        },
+        {
+          "word": {
+            "s": "谇",
+            "t": "誶"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "suì",
+          "meaning": {
+            "s": "责备告戒。",
+            "t": "責備告戒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "梅枏也鴞惡聲之鳥也萃集也",
+          "s": "梅枏也鸮恶声之鸟也萃集也"
+        },
+        "zhengJian": {
+          "t": "梅之樹善惡自有徒以鴞集其上而鳴人則惡之樹因惡矣以喻陳佗之性本未必惡師傅惡而陳佗從之而惡",
+          "s": "梅之树善恶自有徒以鸮集其上而鸣人则恶之树因恶矣以喻陈佗之性本未必恶师傅恶而陈佗从之而恶"
+        },
+        "zhuXi": {
+          "t": "興也鴟鴞惡聲之烏也萃集",
+          "s": "兴也鸱鸮恶声之乌也萃集"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jimu",
+    "fu",
+    "mei"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "018",
+  "num": 18,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "羔羊",
+    "t": "羔羊"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "羔羊",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%BE%94%E7%BE%8A"
+  },
+  "background": {
+    "s": "写羔皮衣和从公门退下的人。",
+    "t": "寫羔皮衣和從公門退下的人。"
+  },
+  "appreciation": {
+    "s": "拼缝与白丝呈现服饰细节，反复的步态描写给全诗定下缓慢节奏。",
+    "t": "拼縫與白絲呈現服飾細節，反覆的步態描寫給全詩定下緩慢節奏。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "羔羊鵲巢之功致也召南之國化文王之政在位",
+      "s": "羔羊鹊巢之功致也召南之国化文王之政在位"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "羔羊之皮，素絲五紽，退食自公，委蛇委蛇。",
+          "s": "羔羊之皮，素丝五紽，退食自公，委蛇委蛇。",
+          "pinyin": [
+            "gāo",
+            "yáng",
+            "zhī",
+            "pí",
+            "",
+            "sù",
+            "sī",
+            "wǔ",
+            "tuó",
+            "",
+            "tuì",
+            "shí",
+            "zì",
+            "gōng",
+            "",
+            "wēi",
+            "yí",
+            "wēi",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔皮裘上缝有白丝。那人退出公门就食，走得自在从容。",
+        "t": "羔皮裘上縫有白絲。那人退出公門就食，走得自在從容。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "委蛇",
+            "t": "委蛇"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 2,
+          "pinyin": "wēi yí",
+          "meaning": {
+            "s": "从容行走貌",
+            "t": "從容行走貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "小曰羔大曰羊素白也紽數也古者素絲以英裘不失其制大夫羔裘以居",
+          "s": "小曰羔大曰羊素白也紽数也古者素丝以英裘不失其制大夫羔裘以居"
+        },
+        "zhengJian": {
+          "t": "退食謂減膳也自從也從於公謂正直順於事也委蛇委曲自得之貌節儉而順心志定故可自得也",
+          "s": "退食谓减膳也自从也从于公谓正直顺于事也委蛇委曲自得之貌节俭而顺心志定故可自得也"
+        },
+        "zhuXi": {
+          "t": "賦也小曰羔大曰羊皮所以為裘大夫燕居之服素白也紽未詳蓋以絲飾裘之名也退",
+          "s": "赋也小曰羔大曰羊皮所以为裘大夫燕居之服素白也紽未详盖以丝饰裘之名也退"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "羔羊之革，素絲五緎，委蛇委蛇，自公退食。",
+          "s": "羔羊之革，素丝五緎，委蛇委蛇，自公退食。",
+          "pinyin": [
+            "gāo",
+            "yáng",
+            "zhī",
+            "gé",
+            "",
+            "sù",
+            "sī",
+            "wǔ",
+            "yù",
+            "",
+            "wēi",
+            "yí",
+            "wēi",
+            "yí",
+            "",
+            "zì",
+            "gōng",
+            "tuì",
+            "shí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔皮上缝着白丝，那人从容地从公门退下就食。",
+        "t": "羔皮上縫着白絲，那人從容地從公門退下就食。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "緎",
+            "t": "緎"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "羔裘的缝际",
+            "t": "羔裘的縫際"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "革猶皮也緎縫也",
+          "s": "革犹皮也緎缝也"
+        },
+        "zhengJian": {
+          "t": "自公退食猶退食自公",
+          "s": "自公退食犹退食自公"
+        },
+        "zhuXi": {
+          "t": "賦也革猶皮也緎裘之縫界也",
+          "s": "赋也革犹皮也緎裘之缝界也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "羔羊之縫，素絲五緫，委蛇委蛇，退食自公。",
+          "s": "羔羊之缝，素丝五緫，委蛇委蛇，退食自公。",
+          "pinyin": [
+            "gāo",
+            "yáng",
+            "zhī",
+            "fèng",
+            "",
+            "sù",
+            "sī",
+            "wǔ",
+            "zǒng",
+            "",
+            "wēi",
+            "yí",
+            "wēi",
+            "yí",
+            "",
+            "tuì",
+            "shí",
+            "zì",
+            "gōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔裘用白丝缝缀，那人走得从容，从公门退下就食。",
+        "t": "羔裘用白絲縫綴，那人走得從容，從公門退下就食。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "緫",
+            "t": "緫"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zǒng",
+          "meaning": {
+            "s": "丝缕聚束",
+            "t": "絲縷聚束"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    }
+  ],
+  "glossaryIds": [
+    "yang"
+  ]
+}

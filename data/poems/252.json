@@ -1,0 +1,1055 @@
+{
+  "id": "252",
+  "num": 252,
+  "category": "大雅",
+  "section": "生民之什",
+  "title": {
+    "s": "卷阿",
+    "t": "卷阿"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "卷阿",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8D%B7%E9%98%BF"
+  },
+  "background": {
+    "s": "《卷阿》从君子山间游歌写起，逐步转入贤士群集与凤鸣梧桐。",
+    "t": "《卷阿》從君子山間遊歌寫起，逐步轉入賢士羣集與鳳鳴梧桐。"
+  },
+  "appreciation": {
+    "s": "由南风起兴，到凤凰群聚，再以车马和作诗收尾，人物赞美始终在可游可听的场景中展开。",
+    "t": "由南風起興，到鳳凰羣聚，再以車馬和作詩收尾，人物讚美始終在可遊可聽的場景中展開。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "卷阿召康公戒成王也言求賢用吉士也",
+      "s": "卷阿召康公戒成王也言求贤用吉士也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有卷者阿，飄風自南。",
+          "s": "有卷者阿，飘风自南。",
+          "pinyin": [
+            "yǒu",
+            "juàn",
+            "zhě",
+            "ā",
+            "",
+            "piāo",
+            "fēng",
+            "zì",
+            "nán",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，來游來歌，以矢其音。",
+          "s": "岂弟君子，来游来歌，以矢其音。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "lái",
+            "yóu",
+            "lái",
+            "gē",
+            "",
+            "yǐ",
+            "shǐ",
+            "qí",
+            "yīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山坡弯曲，旋风从南吹来。和乐的君子来游赏、歌唱，抒发自己的心声。",
+        "t": "山坡彎曲，旋風從南吹來。和樂的君子來遊賞、歌唱，抒發自己的心聲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阿",
+            "t": "阿"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "ā",
+          "meaning": {
+            "s": "弯曲山坡。",
+            "t": "彎曲山坡。"
+          }
+        },
+        {
+          "word": {
+            "s": "矢",
+            "t": "矢"
+          },
+          "lineIndex": 1,
+          "start": 11,
+          "length": 1,
+          "pinyin": "shǐ",
+          "meaning": {
+            "s": "陈述。",
+            "t": "陳述。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也卷曲也飄風㢠風也惡人被徳化而消猶飄風之入曲阿也",
+          "s": "兴也卷曲也飘风㢠风也恶人被徳化而消犹飘风之入曲阿也"
+        },
+        "zhengJian": {
+          "t": "大陵曰阿有大陵卷然而曲㢠風從長養之方來入之興者喻王當屈體以待賢者賢者則猥來就之如飄風之入曲阿然其來也為長養民",
+          "s": "大陵曰阿有大陵卷然而曲㢠风从长养之方来入之兴者喻王当屈体以待贤者贤者则猥来就之如飘风之入曲阿然其来也为长养民"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "伴奐爾游矣，優游爾休矣。",
+          "s": "伴奂尔游矣，优游尔休矣。",
+          "pinyin": [
+            "bàn",
+            "huàn",
+            "ěr",
+            "yóu",
+            "yǐ",
+            "",
+            "yōu",
+            "yóu",
+            "ěr",
+            "xiū",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，俾爾彌爾性，似先公酋矣。",
+          "s": "岂弟君子，俾尔弥尔性，似先公酋矣。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "bǐ",
+            "ěr",
+            "mí",
+            "ěr",
+            "xìng",
+            "",
+            "sì",
+            "xiān",
+            "gōng",
+            "qiú",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从容游赏、安闲休息。和乐的君子，愿你尽享天年，继承先公长久的福泽。",
+        "t": "從容遊賞、安閒休息。和樂的君子，願你盡享天年，繼承先公長久的福澤。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "伴奂",
+            "t": "伴奐"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "bàn huàn",
+          "meaning": {
+            "s": "优游自得貌。",
+            "t": "優遊自得貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "弥尔性",
+            "t": "彌爾性"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 3,
+          "pinyin": "mí ěr xìng",
+          "meaning": {
+            "s": "尽享天年。",
+            "t": "盡享天年。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "伴奂廣大有文章也",
+          "s": "伴奂广大有文章也"
+        },
+        "zhengJian": {
+          "t": "伴奂自縱弛之意也賢者既來王以才官秩之各任其職女則得伴奂而優㳺自休息也孔子曰無為而治者其舜也與恭已正南面而立言任賢故逸也",
+          "s": "伴奂自纵弛之意也贤者既来王以才官秩之各任其职女则得伴奂而优㳺自休息也孔子曰无为而治者其舜也与恭已正南面而立言任贤故逸也"
+        },
+        "zhuXi": {
+          "t": "賦也伴奐優游",
+          "s": "赋也伴奂优游"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "爾土宇昄章，亦孔之厚矣。",
+          "s": "尔土宇昄章，亦孔之厚矣。",
+          "pinyin": [
+            "ěr",
+            "tǔ",
+            "yǔ",
+            "bǎn",
+            "zhāng",
+            "",
+            "yì",
+            "kǒng",
+            "zhī",
+            "hòu",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，俾爾彌爾性，百神爾主矣。",
+          "s": "岂弟君子，俾尔弥尔性，百神尔主矣。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "bǐ",
+            "ěr",
+            "mí",
+            "ěr",
+            "xìng",
+            "",
+            "bǎi",
+            "shén",
+            "ěr",
+            "zhǔ",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你的疆土开阔广大，福厚非常。愿君子寿享天年，百神都来护佑你。",
+        "t": "你的疆土開闊廣大，福厚非常。願君子壽享天年，百神都來護佑你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "昄章",
+            "t": "昄章"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 2,
+          "pinyin": "bǎn zhāng",
+          "meaning": {
+            "s": "广大。",
+            "t": "廣大。"
+          }
+        },
+        {
+          "word": {
+            "s": "孔",
+            "t": "孔"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "kǒng",
+          "meaning": {
+            "s": "很。",
+            "t": "很。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "使女為百神主謂羣神受饗而佐之",
+          "s": "使女为百神主谓群神受飨而佐之"
+        },
+        "zhuXi": {
+          "t": "賦也昄章大明也或曰昄",
+          "s": "赋也昄章大明也或曰昄"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "爾受命長矣，茀祿爾康矣。",
+          "s": "尔受命长矣，茀禄尔康矣。",
+          "pinyin": [
+            "ěr",
+            "shòu",
+            "mìng",
+            "cháng",
+            "yǐ",
+            "",
+            "fú",
+            "lù",
+            "ěr",
+            "kāng",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，俾爾彌爾性，純嘏爾常矣。",
+          "s": "岂弟君子，俾尔弥尔性，纯嘏尔常矣。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "bǐ",
+            "ěr",
+            "mí",
+            "ěr",
+            "xìng",
+            "",
+            "chún",
+            "gǔ",
+            "ěr",
+            "cháng",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你所受天命长久，福禄丰盛安康。和乐的君子，愿你享尽寿命，常有纯厚福祉。",
+        "t": "你所受天命長久，福祿豐盛安康。和樂的君子，願你享盡壽命，常有純厚福祉。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "茀禄",
+            "t": "茀祿"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "fú lù",
+          "meaning": {
+            "s": "福禄。",
+            "t": "福祿。"
+          }
+        },
+        {
+          "word": {
+            "s": "纯嘏",
+            "t": "純嘏"
+          },
+          "lineIndex": 1,
+          "start": 11,
+          "length": 2,
+          "pinyin": "chún gǔ",
+          "meaning": {
+            "s": "大福。",
+            "t": "大福。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "茀福康安也女得賢者與之承順天地則受久長之命福禄又安女",
+          "s": "茀福康安也女得贤者与之承顺天地则受久长之命福禄又安女"
+        },
+        "zhuXi": {
+          "t": "賦也茀嘏皆福也常常享之也",
+          "s": "赋也茀嘏皆福也常常享之也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "有馮有翼，有孝有德，以引以翼。",
+          "s": "有冯有翼，有孝有德，以引以翼。",
+          "pinyin": [
+            "yǒu",
+            "féng",
+            "yǒu",
+            "yì",
+            "",
+            "yǒu",
+            "xiào",
+            "yǒu",
+            "dé",
+            "",
+            "yǐ",
+            "yǐn",
+            "yǐ",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，四方為則。",
+          "s": "岂弟君子，四方为则。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "sì",
+            "fāng",
+            "wèi",
+            "zé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有辅佐之臣，有孝行与德行，他们前引旁助。君子成为四方效法的准则。",
+        "t": "有輔佐之臣，有孝行與德行，他們前引旁助。君子成爲四方效法的準則。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "冯",
+            "t": "馮"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "féng",
+          "meaning": {
+            "s": "凭依，辅佐。",
+            "t": "憑依，輔佐。"
+          }
+        },
+        {
+          "word": {
+            "s": "则",
+            "t": "則"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zé",
+          "meaning": {
+            "s": "模范。",
+            "t": "模範。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "有馮有翼道可馮依以為輔翼也引長翼敬也",
+          "s": "有冯有翼道可冯依以为辅翼也引长翼敬也"
+        },
+        "zhengJian": {
+          "t": "則法也王之臣有是樂易之君子則天下莫不放傚以為法",
+          "s": "则法也王之臣有是乐易之君子则天下莫不放傚以为法"
+        },
+        "zhuXi": {
+          "t": "賦也馮謂可為依者翼謂可為輔者孝謂能事親者德謂",
+          "s": "赋也冯谓可为依者翼谓可为辅者孝谓能事亲者德谓"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "顒顒卬卬，如圭如璋，令聞令望。",
+          "s": "颙颙卬卬，如圭如璋，令闻令望。",
+          "pinyin": [
+            "yóng",
+            "yóng",
+            "áng",
+            "áng",
+            "",
+            "rú",
+            "guī",
+            "rú",
+            "zhāng",
+            "",
+            "lìng",
+            "wén",
+            "lìng",
+            "wàng",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，四方為綱。",
+          "s": "岂弟君子，四方为纲。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "sì",
+            "fāng",
+            "wèi",
+            "gāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "庄重昂扬，像圭璋一样洁美，享有好名声与好威望。君子是四方的纲纪。",
+        "t": "莊重昂揚，像圭璋一樣潔美，享有好名聲與好威望。君子是四方的綱紀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "颙颙卬卬",
+            "t": "顒顒卬卬"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 4,
+          "pinyin": "yóng yóng áng áng",
+          "meaning": {
+            "s": "仪貌庄敬昂扬。",
+            "t": "儀貌莊敬昂揚。"
+          }
+        },
+        {
+          "word": {
+            "s": "圭",
+            "t": "圭"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "guī",
+          "meaning": {
+            "s": "古礼玉。",
+            "t": "古禮玉。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "顒顒溫貌卬卬盛貌",
+          "s": "颙颙温貌卬卬盛貌"
+        },
+        "zhengJian": {
+          "t": "令善也王有賢臣與之以禮義相切磋體貌則顒顒然敬順志氣則卬卬然髙朗如玉之圭璋也人聞之則有善聲譽人望之則有善威儀徳行相副",
+          "s": "令善也王有贤臣与之以礼义相切磋体貌则颙颙然敬顺志气则卬卬然髙朗如玉之圭璋也人闻之则有善声誉人望之则有善威仪徳行相副"
+        },
+        "zhuXi": {
+          "t": "賦也顒顒卬卬尊嚴也",
+          "s": "赋也颙颙卬卬尊严也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "鳳皇于飛，翽翽其羽，亦集爰止。",
+          "s": "凤皇于飞，翙翙其羽，亦集爰止。",
+          "pinyin": [
+            "fèng",
+            "huáng",
+            "yú",
+            "fēi",
+            "",
+            "huì",
+            "huì",
+            "qí",
+            "yǔ",
+            "",
+            "yì",
+            "jí",
+            "yuán",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "藹藹王多吉士，維君子使，媚于天子。",
+          "s": "蔼蔼王多吉士，维君子使，媚于天子。",
+          "pinyin": [
+            "ǎi",
+            "ǎi",
+            "wáng",
+            "duō",
+            "jí",
+            "shì",
+            "",
+            "wéi",
+            "jūn",
+            "zǐ",
+            "shǐ",
+            "",
+            "mèi",
+            "yú",
+            "tiān",
+            "zǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "凤凰振翅飞翔，又聚集停栖。王身边众贤汇聚，被君子任用，亲爱天子。",
+        "t": "鳳凰振翅飛翔，又聚集停棲。王身邊衆賢匯聚，被君子任用，親愛天子。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翙翙",
+            "t": "翽翽"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "huì huì",
+          "meaning": {
+            "s": "鸟振翅有声。",
+            "t": "鳥振翅有聲。"
+          }
+        },
+        {
+          "word": {
+            "s": "吉士",
+            "t": "吉士"
+          },
+          "lineIndex": 1,
+          "start": 4,
+          "length": 2,
+          "pinyin": "jí shì",
+          "meaning": {
+            "s": "贤士。",
+            "t": "賢士。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鳳凰靈鳥仁瑞也雄曰鳳雌曰凰翽翽衆多也",
+          "s": "凤凰灵鸟仁瑞也雄曰凤雌曰凰翙翙众多也"
+        },
+        "zhengJian": {
+          "t": "翽翽羽聲也亦與衆鳥也爰于也鳳凰往飛翽翽然亦與衆鳥集於所止衆鳥慕鳳凰而來喻賢者所在羣士皆慕而往仕也因時鳳凰至因以喻焉",
+          "s": "翙翙羽声也亦与众鸟也爰于也凤凰往飞翙翙然亦与众鸟集于所止众鸟慕凤凰而来喻贤者所在群士皆慕而往仕也因时凤凰至因以喻焉"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "鳳皇于飛，翽翽其羽，亦傅于天。",
+          "s": "凤皇于飞，翙翙其羽，亦傅于天。",
+          "pinyin": [
+            "fèng",
+            "huáng",
+            "yú",
+            "fēi",
+            "",
+            "huì",
+            "huì",
+            "qí",
+            "yǔ",
+            "",
+            "yì",
+            "fù",
+            "yú",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "藹藹王多吉人，維君子命，媚于庶人。",
+          "s": "蔼蔼王多吉人，维君子命，媚于庶人。",
+          "pinyin": [
+            "ǎi",
+            "ǎi",
+            "wáng",
+            "duō",
+            "jí",
+            "rén",
+            "",
+            "wéi",
+            "jūn",
+            "zǐ",
+            "mìng",
+            "",
+            "mèi",
+            "yú",
+            "shù",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "凤凰振翼高翔，近于天空。王的众贤接受君子的命令，也受到庶人亲爱。",
+        "t": "鳳凰振翼高翔，近於天空。王的衆賢接受君子的命令，也受到庶人親愛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "傅",
+            "t": "傅"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 1,
+          "pinyin": "fù",
+          "meaning": {
+            "s": "附着，近。",
+            "t": "附着，近。"
+          }
+        },
+        {
+          "word": {
+            "s": "蔼蔼",
+            "t": "藹藹"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "ǎi ǎi",
+          "meaning": {
+            "s": "众多和聚貌。",
+            "t": "衆多和聚貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "傅猶戾也",
+          "s": "傅犹戾也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 8,
+      "lines": [
+        {
+          "t": "鳳皇鳴矣，于彼高岡。",
+          "s": "凤皇鸣矣，于彼高冈。",
+          "pinyin": [
+            "fèng",
+            "huáng",
+            "míng",
+            "yǐ",
+            "",
+            "yú",
+            "bǐ",
+            "gāo",
+            "gāng",
+            ""
+          ]
+        },
+        {
+          "t": "梧桐生矣，于彼朝陽。",
+          "s": "梧桐生矣，于彼朝阳。",
+          "pinyin": [
+            "wú",
+            "tóng",
+            "shēng",
+            "yǐ",
+            "",
+            "yú",
+            "bǐ",
+            "cháo",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "菶菶萋萋，雝雝喈喈。",
+          "s": "菶菶萋萋，雝雝喈喈。",
+          "pinyin": [
+            "běng",
+            "běng",
+            "qī",
+            "qī",
+            "",
+            "yōng",
+            "yōng",
+            "jiē",
+            "jiē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "凤凰在高冈啼鸣，梧桐长在向阳山坡。桐叶繁盛，凤凰声和而悦耳。",
+        "t": "鳳凰在高岡啼鳴，梧桐長在向陽山坡。桐葉繁盛，鳳凰聲和而悅耳。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朝阳",
+            "t": "朝陽"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "cháo yáng",
+          "meaning": {
+            "s": "朝日照到的斜坡。",
+            "t": "朝日照到的斜坡。"
+          }
+        },
+        {
+          "word": {
+            "s": "喈喈",
+            "t": "喈喈"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiē jiē",
+          "meaning": {
+            "s": "和谐的鸣声。",
+            "t": "和諧的鳴聲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "梧桐柔木也山東曰朝陽梧桐不生山岡太平而後生朝陽",
+          "s": "梧桐柔木也山东曰朝阳梧桐不生山冈太平而后生朝阳"
+        },
+        "zhengJian": {
+          "t": "鳳凰鳴于山脊之上者居髙視下觀可集止喻賢者待禮乃行翔而後集梧桐生者猶明君出也生於朝陽者被溫仁之氣亦君徳也鳳凰之性非梧桐不棲非竹實不食",
+          "s": "凤凰鸣于山脊之上者居髙视下观可集止喻贤者待礼乃行翔而后集梧桐生者犹明君出也生于朝阳者被温仁之气亦君徳也凤凰之性非梧桐不栖非竹实不食"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 9,
+      "lines": [
+        {
+          "t": "君子之車，既庶且多。",
+          "s": "君子之车，既庶且多。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhī",
+            "chē",
+            "",
+            "jì",
+            "shù",
+            "qiě",
+            "duō",
+            ""
+          ]
+        },
+        {
+          "t": "君子之馬，既閑且馳。",
+          "s": "君子之马，既闲且驰。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "zhī",
+            "mǎ",
+            "",
+            "jì",
+            "xián",
+            "qiě",
+            "chí",
+            ""
+          ]
+        },
+        {
+          "t": "矢詩不多，維以遂歌。",
+          "s": "矢诗不多，维以遂歌。",
+          "pinyin": [
+            "shǐ",
+            "shī",
+            "bù",
+            "duō",
+            "",
+            "wéi",
+            "yǐ",
+            "suì",
+            "gē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君子的车很多，马匹驯练而能疾驰。陈述的诗意虽不多，可接续前歌唱下去。",
+        "t": "君子的車很多，馬匹馴練而能疾馳。陳述的詩意雖不多，可接續前歌唱下去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "闲",
+            "t": "閑"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "xián",
+          "meaning": {
+            "s": "训练有素。",
+            "t": "訓練有素。"
+          }
+        },
+        {
+          "word": {
+            "s": "遂歌",
+            "t": "遂歌"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "suì gē",
+          "meaning": {
+            "s": "继续唱歌。",
+            "t": "繼續唱歌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "上能錫以車馬行中節馳中法也",
+          "s": "上能锡以车马行中节驰中法也"
+        },
+        "zhengJian": {
+          "t": "庶衆閑習也今賢者在位王錫其車衆多矣其馬又閑習於威儀能馳矣大夫有乘馬有貳車",
+          "s": "庶众闲习也今贤者在位王锡其车众多矣其马又闲习于威仪能驰矣大夫有乘马有贰车"
+        },
+        "zhuXi": {
+          "t": "賦也承上章之興也菶菶",
+          "s": "赋也承上章之兴也菶菶"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

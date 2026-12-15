@@ -1,0 +1,283 @@
+{
+  "id": "233",
+  "num": 233,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "苕之华",
+    "t": "苕之華"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "苕之華",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%8B%95%E4%B9%8B%E8%8F%AF"
+  },
+  "background": {
+    "s": "以草花和饥瘦的生活景象表现深忧。",
+    "t": "以草花和飢瘦的生活景象表現深憂。"
+  },
+  "appreciation": {
+    "s": "花黄、叶青仍是自然常景，第三章却只见瘦羊和笱中倒映的星，写出无食可饱。",
+    "t": "花黃、葉青仍是自然常景，第三章卻只見瘦羊和笱中倒映的星，寫出無食可飽。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "苕之華大夫閔時也幽王之時西戎東夷交侵中",
+      "s": "苕之华大夫闵时也幽王之时西戎东夷交侵中"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "苕之華，芸其黃矣。",
+          "s": "苕之华，芸其黄矣。",
+          "pinyin": [
+            "tiáo",
+            "zhī",
+            "huá",
+            "",
+            "yún",
+            "qí",
+            "huáng",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "心之憂矣，維其傷矣。",
+          "s": "心之忧矣，维其伤矣。",
+          "pinyin": [
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "wéi",
+            "qí",
+            "shāng",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "凌霄花开得黄黄一片，我心忧伤。",
+        "t": "凌霄花開得黃黃一片，我心憂傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苕",
+            "t": "苕"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "tiáo",
+          "meaning": {
+            "s": "古注所说的凌霄一类植物",
+            "t": "古注所說的凌霄一類植物"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也苕陵苕也将落則黄",
+          "s": "兴也苕陵苕也将落则黄"
+        },
+        "zhengJian": {
+          "t": "傷者謂國日見侵削",
+          "s": "伤者谓国日见侵削"
+        },
+        "zhuXi": {
+          "t": "比也苕陵苕也",
+          "s": "比也苕陵苕也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "苕之華，其葉青青。",
+          "s": "苕之华，其叶青青。",
+          "pinyin": [
+            "tiáo",
+            "zhī",
+            "huá",
+            "",
+            "qí",
+            "yè",
+            "qīng",
+            "qīng",
+            ""
+          ]
+        },
+        {
+          "t": "知我如此，不如無生。",
+          "s": "知我如此，不如无生。",
+          "pinyin": [
+            "zhī",
+            "wǒ",
+            "rú",
+            "cǐ",
+            "",
+            "bù",
+            "rú",
+            "wú",
+            "shēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "花在开，叶子青青。若早知会到这种地步，宁愿未生。",
+        "t": "花在開，葉子青青。若早知會到這種地步，寧願未生。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "青青",
+            "t": "青青"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "qīng qīng",
+          "meaning": {
+            "s": "青绿茂盛",
+            "t": "青綠茂盛"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "我我王也知王之為政如此則已之生不如不生也自傷逢今世之難憂悶之甚",
+          "s": "我我王也知王之为政如此则已之生不如不生也自伤逢今世之难忧闷之甚"
+        },
+        "zhuXi": {
+          "t": "比也青青盛貌然亦何能乆哉",
+          "s": "比也青青盛貌然亦何能乆哉"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "牂羊墳首，三星在罶。",
+          "s": "牂羊坟首，三星在罶。",
+          "pinyin": [
+            "zāng",
+            "yáng",
+            "fén",
+            "shǒu",
+            "",
+            "sān",
+            "xīng",
+            "zài",
+            "liǔ",
+            ""
+          ]
+        },
+        {
+          "t": "人可以食，鮮可以飽。",
+          "s": "人可以食，鲜可以饱。",
+          "pinyin": [
+            "rén",
+            "kě",
+            "yǐ",
+            "shí",
+            "",
+            "xiān",
+            "kě",
+            "yǐ",
+            "bǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "母羊瘦得头显得大，鱼笱里仿佛只有星光。人还能吃点东西，却少有能吃饱的。",
+        "t": "母羊瘦得頭顯得大，魚笱裏彷彿只有星光。人還能喫點東西，卻少有能喫飽的。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "牂羊",
+            "t": "牂羊"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "zāng yáng",
+          "meaning": {
+            "s": "母羊",
+            "t": "母羊"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "牂羊牝羊也墳大也罶曲梁也寡婦之笱也",
+          "s": "牂羊牝羊也坟大也罶曲梁也寡妇之笱也"
+        },
+        "zhengJian": {
+          "t": "無是道者喻周已衰求其復興不可得也不可乆者喻周將亡如心星之光耀見於魚笱之中其去湏臾也",
+          "s": "无是道者喻周已衰求其复兴不可得也不可乆者喻周将亡如心星之光耀见于鱼笱之中其去湏臾也"
+        },
+        "zhuXi": {
+          "t": "賦也牂羊牝羊也墳大",
+          "s": "赋也牂羊牝羊也坟大"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "yang"
+  ]
+}

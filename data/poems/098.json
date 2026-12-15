@@ -1,0 +1,292 @@
+{
+  "id": "098",
+  "num": 98,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "著",
+    "t": "著"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "著",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%91%97"
+  },
+  "background": {
+    "s": "诗中人在门屏之间、庭院、堂上见等候者。耳旁垂饰的丝与玉，在传统上多联系亲迎礼服。",
+    "t": "詩中人在門屏之間、庭院、堂上見等候者。耳旁垂飾的絲與玉，在傳統上多聯繫親迎禮服。"
+  },
+  "appreciation": {
+    "s": "三个地点由外入内。白青黄丝与美玉并排替换，叹词反复，像慢慢走近而看得越发清楚。",
+    "t": "三個地點由外入內。白青黃絲與美玉並排替換，嘆詞反覆，像慢慢走近而看得越發清楚。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "著刺時也時不親迎也",
+      "s": "着刺时也时不亲迎也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "俟我於著乎而，充耳以素乎而，尚之以瓊華乎而。",
+          "s": "俟我于著乎而，充耳以素乎而，尚之以琼华乎而。",
+          "pinyin": [
+            "sì",
+            "wǒ",
+            "yú",
+            "zhù",
+            "hū",
+            "ér",
+            "",
+            "chōng",
+            "ěr",
+            "yǐ",
+            "sù",
+            "hū",
+            "ér",
+            "",
+            "shàng",
+            "zhī",
+            "yǐ",
+            "qióng",
+            "huá",
+            "hū",
+            "ér",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你在门与屏之间等我呀，冠边垂白丝饰着耳旁，又缀以光洁的美玉呀。",
+        "t": "你在門與屏之間等我呀，冠邊垂白絲飾着耳旁，又綴以光潔的美玉呀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "著",
+            "t": "著"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "zhù",
+          "meaning": {
+            "s": "门与屏之间。",
+            "t": "門與屏之間。"
+          }
+        },
+        {
+          "word": {
+            "s": "充耳",
+            "t": "充耳"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "chōng ěr",
+          "meaning": {
+            "s": "冠冕上垂到耳旁的饰件。",
+            "t": "冠冕上垂到耳旁的飾件。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "俟待也門屏之間曰著素象瑱",
+          "s": "俟待也门屏之间曰着素象瑱"
+        },
+        "zhengJian": {
+          "t": "我嫁者自謂也待我於著謂從君子而出至於著君子揖之時也我視君子則以素爲充耳謂所以懸瑱者或名爲紞織之人君五色臣則三色而已此言素者目所先見而云尚",
+          "s": "我嫁者自谓也待我于着谓从君子而出至于着君子揖之时也我视君子则以素为充耳谓所以悬瑱者或名为𬘘织之人君五色臣则三色而已此言素者目所先见而云尚"
+        },
+        "zhuXi": {
+          "t": "賦也俟待也我嫁者自謂也著門屏之閒也充耳以纊懸瑱所謂紞也尚加也瓊華",
+          "s": "赋也俟待也我嫁者自谓也着门屏之闲也充耳以纩悬瑱所谓𬘘也尚加也琼华"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "俟我於庭乎而，充耳以青乎而，尚之以瓊瑩乎而。",
+          "s": "俟我于庭乎而，充耳以青乎而，尚之以琼莹乎而。",
+          "pinyin": [
+            "sì",
+            "wǒ",
+            "yú",
+            "tíng",
+            "hū",
+            "ér",
+            "",
+            "chōng",
+            "ěr",
+            "yǐ",
+            "qīng",
+            "hū",
+            "ér",
+            "",
+            "shàng",
+            "zhī",
+            "yǐ",
+            "qióng",
+            "yíng",
+            "hū",
+            "ér",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你在庭中等我呀，冠上垂青丝到耳边，上面系着晶莹的玉呀。",
+        "t": "你在庭中等我呀，冠上垂青絲到耳邊，上面繫着晶瑩的玉呀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "琼莹",
+            "t": "瓊瑩"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "qióng yíng",
+          "meaning": {
+            "s": "莹洁的美玉。",
+            "t": "瑩潔的美玉。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "待我於庭謂揖我於庭時青紞之靑尚",
+          "s": "待我于庭谓揖我于庭时青𬘘之靑尚"
+        },
+        "maoZhuan": {
+          "t": "瓊瑩石似玉卿大夫之服也",
+          "s": "琼莹石似玉卿大夫之服也"
+        },
+        "zhuXi": {
+          "t": "賦也庭在大門之内寢門之外瓊瑩亦美石似玉者○吕氏曰",
+          "s": "赋也庭在大门之内寝门之外琼莹亦美石似玉者○吕氏曰"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "俟我於堂乎而，充耳以黃乎而，尚之以瓊英乎而。",
+          "s": "俟我于堂乎而，充耳以黄乎而，尚之以琼英乎而。",
+          "pinyin": [
+            "sì",
+            "wǒ",
+            "yú",
+            "táng",
+            "hū",
+            "ér",
+            "",
+            "chōng",
+            "ěr",
+            "yǐ",
+            "huáng",
+            "hū",
+            "ér",
+            "",
+            "shàng",
+            "zhī",
+            "yǐ",
+            "qióng",
+            "yīng",
+            "hū",
+            "ér",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你在堂上等我呀，耳旁垂下黄丝饰物，缀着光华鲜美的玉呀。",
+        "t": "你在堂上等我呀，耳旁垂下黃絲飾物，綴着光華鮮美的玉呀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "琼英",
+            "t": "瓊英"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "qióng yīng",
+          "meaning": {
+            "s": "美玉光彩。",
+            "t": "美玉光彩。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "黄紞之黄尚",
+          "s": "黄𬘘之黄尚"
+        },
+        "maoZhuan": {
+          "t": "瓊英美石似玉者人君之服也",
+          "s": "琼英美石似玉者人君之服也"
+        },
+        "zhuXi": {
+          "t": "賦也瓊英亦美石似玉者○吕氏曰升階而後至堂此昏禮所",
+          "s": "赋也琼英亦美石似玉者○吕氏曰升阶而后至堂此昏礼所"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,462 @@
+{
+  "id": "208",
+  "num": 208,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "鼓钟",
+    "t": "鼓鍾"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鼓鍾",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%BC%93%E9%8D%BE"
+  },
+  "background": {
+    "s": "诗写淮水边钟鼓、琴瑟、笙磬的声音。前三章听乐而忧及德人，末章则具体叙述演奏。",
+    "t": "詩寫淮水邊鐘鼓、琴瑟、笙磬的聲音。前三章聽樂而憂及德人，末章則具體敘述演奏。"
+  },
+  "appreciation": {
+    "s": "淮水流声与乐声并列，热闹的听觉场面却衬出人的悲怀。末章突然不再提忧心，留下整齐合度的雅乐给读者自己体会。",
+    "t": "淮水流聲與樂聲並列，熱鬧的聽覺場面卻襯出人的悲懷。末章突然不再提憂心，留下整齊合度的雅樂給讀者自己體會。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鼓鍾刺幽王也",
+      "s": "鼓钟刺幽王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鼓鍾將將，淮水湯湯。",
+          "s": "鼓钟将将，淮水汤汤。",
+          "pinyin": [
+            "gǔ",
+            "zhōng",
+            "qiāng",
+            "qiāng",
+            "",
+            "huái",
+            "shuǐ",
+            "shāng",
+            "shāng",
+            ""
+          ]
+        },
+        {
+          "t": "憂心且傷。",
+          "s": "忧心且伤。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "qiě",
+            "shāng",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，懷允不忘。",
+          "s": "淑人君子，怀允不忘。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "huái",
+            "yǔn",
+            "bú",
+            "wàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "敲钟铿锵，淮水浩荡。我心忧伤。对那善德的君子，心中怀念，实在不能忘。",
+        "t": "敲鐘鏗鏘，淮水浩蕩。我心憂傷。對那善德的君子，心中懷念，實在不能忘。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将将",
+            "t": "將將"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "qiāng qiāng",
+          "meaning": {
+            "s": "钟声铿锵。",
+            "t": "鐘聲鏗鏘。"
+          }
+        },
+        {
+          "word": {
+            "s": "汤汤",
+            "t": "湯湯"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "shāng shāng",
+          "meaning": {
+            "s": "水势很大。",
+            "t": "水勢很大。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "幽王用樂不與徳比㑹諸侯于淮上鼔其淫樂以示諸侯賢者為之憂傷",
+          "s": "幽王用乐不与徳比㑹诸侯于淮上鼔其淫乐以示诸侯贤者为之忧伤"
+        },
+        "zhengJian": {
+          "t": "為之憂傷者嘉樂不野合犧象不出門今乃于淮水之上作先王之樂失禮尤甚",
+          "s": "为之忧伤者嘉乐不野合牺象不出门今乃于淮水之上作先王之乐失礼尤甚"
+        },
+        "zhuXi": {
+          "t": "賦也將將聲也淮水出信陽軍桐栢山至楚州漣水軍入海湯湯沸騰之貌淑善懷思允信也○此詩之義未",
+          "s": "赋也将将声也淮水出信阳军桐栢山至楚州涟水军入海汤汤沸腾之貌淑善怀思允信也○此诗之义未"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鼓鍾喈喈，淮水湝湝。",
+          "s": "鼓钟喈喈，淮水湝湝。",
+          "pinyin": [
+            "gǔ",
+            "zhōng",
+            "jiē",
+            "jiē",
+            "",
+            "huái",
+            "shuǐ",
+            "jiē",
+            "jiē",
+            ""
+          ]
+        },
+        {
+          "t": "憂心且悲。",
+          "s": "忧心且悲。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "qiě",
+            "bēi",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，其德不回。",
+          "s": "淑人君子，其德不回。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "qí",
+            "dé",
+            "bù",
+            "huí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "敲钟和谐，淮水长流。我忧心悲痛。那德行好的君子，他的心德不会邪曲。",
+        "t": "敲鐘和諧，淮水長流。我憂心悲痛。那德行好的君子，他的心德不會邪曲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "喈喈",
+            "t": "喈喈"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jiē jiē",
+          "meaning": {
+            "s": "声音相和。",
+            "t": "聲音相和。"
+          }
+        },
+        {
+          "word": {
+            "s": "湝湝",
+            "t": "湝湝"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiē jiē",
+          "meaning": {
+            "s": "水流的样子。",
+            "t": "水流的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "喈喈猶將將湝湝猶湯湯悲猶傷也",
+          "s": "喈喈犹将将湝湝犹汤汤悲犹伤也"
+        },
+        "zhuXi": {
+          "t": "賦也喈喈猶將將湝湝猶湯湯悲猶傷也回邪也",
+          "s": "赋也喈喈犹将将湝湝犹汤汤悲犹伤也回邪也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鼓鍾伐鼛，淮有三洲。",
+          "s": "鼓钟伐鼛，淮有三洲。",
+          "pinyin": [
+            "gǔ",
+            "zhōng",
+            "fá",
+            "gāo",
+            "",
+            "huái",
+            "yǒu",
+            "sān",
+            "zhōu",
+            ""
+          ]
+        },
+        {
+          "t": "憂心且妯。",
+          "s": "忧心且妯。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "qiě",
+            "chōu",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，其德不猶。",
+          "s": "淑人君子，其德不犹。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "qí",
+            "dé",
+            "bù",
+            "yóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "敲钟又打大鼓，淮水里有三个洲。心中忧虑不安。那贤善君子，德行从不失其常。",
+        "t": "敲鐘又打大鼓，淮水裏有三個洲。心中憂慮不安。那賢善君子，德行從不失其常。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鼛",
+            "t": "鼛"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gāo",
+          "meaning": {
+            "s": "古代的大鼓。",
+            "t": "古代的大鼓。"
+          }
+        },
+        {
+          "word": {
+            "s": "妯",
+            "t": "妯"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chōu",
+          "meaning": {
+            "s": "内心扰动。",
+            "t": "內心擾動。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鼛大鼔也三洲淮上地妯動也",
+          "s": "鼛大鼔也三洲淮上地妯动也"
+        },
+        "zhengJian": {
+          "t": "妯之言悼也",
+          "s": "妯之言悼也"
+        },
+        "zhuXi": {
+          "t": "賦也鼛大",
+          "s": "赋也鼛大"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "鼓鍾欽欽，鼓瑟鼓琴。",
+          "s": "鼓钟钦钦，鼓瑟鼓琴。",
+          "pinyin": [
+            "gǔ",
+            "zhōng",
+            "qīn",
+            "qīn",
+            "",
+            "gǔ",
+            "sè",
+            "gǔ",
+            "qín",
+            ""
+          ]
+        },
+        {
+          "t": "笙磬同音。",
+          "s": "笙磬同音。",
+          "pinyin": [
+            "shēng",
+            "qìng",
+            "tóng",
+            "yīn",
+            ""
+          ]
+        },
+        {
+          "t": "以雅以南，以籥不僭。",
+          "s": "以雅以南，以籥不僭。",
+          "pinyin": [
+            "yǐ",
+            "yǎ",
+            "yǐ",
+            "nán",
+            "",
+            "yǐ",
+            "yuè",
+            "bú",
+            "jiàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "钟声钦钦，琴与瑟并奏，笙和磬和声相合。奏雅、奏南，随着籥舞，声音舞步毫不逾差。",
+        "t": "鐘聲欽欽，琴與瑟並奏，笙和磬和聲相合。奏雅、奏南，隨着籥舞，聲音舞步毫不逾差。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "籥",
+            "t": "籥"
+          },
+          "lineIndex": 2,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yuè",
+          "meaning": {
+            "s": "古代笛管类乐器，也可为舞具。",
+            "t": "古代笛管類樂器，也可爲舞具。"
+          }
+        },
+        {
+          "word": {
+            "s": "不僭",
+            "t": "不僭"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "bú jiàn",
+          "meaning": {
+            "s": "不差乱。",
+            "t": "不差亂。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "為雅為南也舞四夷之樂大徳廣所及也東夷之樂曰韎南夷之樂曰任西夷之樂曰株離北夷之樂曰禁以為籥舞若是為和而不僣矣",
+          "s": "为雅为南也舞四夷之乐大徳广所及也东夷之乐曰韎南夷之乐曰任西夷之乐曰株离北夷之乐曰禁以为籥舞若是为和而不僣矣"
+        },
+        "zhengJian": {
+          "t": "雅萬舞也萬也南也籥也三舞不僣言進退之旅也周樂尚武故謂萬舞為雅雅正也籥舞文樂也",
+          "s": "雅万舞也万也南也籥也三舞不僣言进退之旅也周乐尚武故谓万舞为雅雅正也籥舞文乐也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "qin2",
+    "se",
+    "sheng"
+  ]
+}

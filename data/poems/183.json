@@ -1,0 +1,363 @@
+{
+  "id": "183",
+  "num": 183,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "沔水",
+    "t": "沔水"
+  },
+  "themes": [
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "沔水",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B2%94%E6%B0%B4"
+  },
+  "background": {
+    "s": "忧虑国中乱象和谣言扩散。",
+    "t": "憂慮國中亂象和謠言擴散。"
+  },
+  "appreciation": {
+    "s": "流水总向海，飞隼时止时飞，说话人却无法放下忧愁。末章从比兴转为直接告诫朋友。",
+    "t": "流水總向海，飛隼時止時飛，說話人卻無法放下憂愁。末章從比興轉爲直接告誡朋友。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "沔水規宣王也",
+      "s": "沔水规宣王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "沔彼流水，朝宗于海。",
+          "s": "沔彼流水，朝宗于海。",
+          "pinyin": [
+            "miǎn",
+            "bǐ",
+            "liú",
+            "shuǐ",
+            "",
+            "cháo",
+            "zōng",
+            "yú",
+            "hǎi",
+            ""
+          ]
+        },
+        {
+          "t": "鴥彼飛隼，載飛載止。",
+          "s": "𫛣彼飞隼，载飞载止。",
+          "pinyin": [
+            "yù",
+            "bǐ",
+            "fēi",
+            "sǔn",
+            "",
+            "zǎi",
+            "fēi",
+            "zǎi",
+            "zhǐ",
+            ""
+          ]
+        },
+        {
+          "t": "嗟我兄弟，邦人諸友。",
+          "s": "嗟我兄弟，邦人诸友。",
+          "pinyin": [
+            "jiē",
+            "wǒ",
+            "xiōng",
+            "dì",
+            "",
+            "bāng",
+            "rén",
+            "zhū",
+            "yǒu",
+            ""
+          ]
+        },
+        {
+          "t": "莫肯念亂，誰無父母？",
+          "s": "莫肯念乱，谁无父母？",
+          "pinyin": [
+            "mò",
+            "kěn",
+            "niàn",
+            "luàn",
+            "",
+            "shuí",
+            "wú",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "流水奔向大海，飞隼飞而复停。兄弟和乡邦诸友，没有人肯顾虑祸乱吗？谁没有父母呢？",
+        "t": "流水奔向大海，飛隼飛而復停。兄弟和鄉邦諸友，沒有人肯顧慮禍亂嗎？誰沒有父母呢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "朝宗",
+            "t": "朝宗"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "cháo zōng",
+          "meaning": {
+            "s": "百川归向大海",
+            "t": "百川歸向大海"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也沔水流滿也水猶有所朝宗",
+          "s": "兴也沔水流满也水犹有所朝宗"
+        },
+        "zhengJian": {
+          "t": "興者水流而入海小就大也喻諸侯朝天子亦猶是也諸侯春見天子曰朝夏見曰宗",
+          "s": "兴者水流而入海小就大也喻诸侯朝天子亦犹是也诸侯春见天子曰朝夏见曰宗"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "沔彼流水，其流湯湯。",
+          "s": "沔彼流水，其流汤汤。",
+          "pinyin": [
+            "miǎn",
+            "bǐ",
+            "liú",
+            "shuǐ",
+            "",
+            "qí",
+            "liú",
+            "shāng",
+            "shāng",
+            ""
+          ]
+        },
+        {
+          "t": "鴥彼飛隼，載飛載揚。",
+          "s": "𫛣彼飞隼，载飞载扬。",
+          "pinyin": [
+            "yù",
+            "bǐ",
+            "fēi",
+            "sǔn",
+            "",
+            "zǎi",
+            "fēi",
+            "zǎi",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "念彼不蹟，載起載行。",
+          "s": "念彼不迹，载起载行。",
+          "pinyin": [
+            "niàn",
+            "bǐ",
+            "bú",
+            "jì",
+            "",
+            "zǎi",
+            "qǐ",
+            "zǎi",
+            "xíng",
+            ""
+          ]
+        },
+        {
+          "t": "心之憂矣，不可弭忘。",
+          "s": "心之忧矣，不可弭忘。",
+          "pinyin": [
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "mǐ",
+            "wàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "流水浩荡，飞隼高飞。想着那些行为不循常法的人，我坐立不宁，忧心无法消解。",
+        "t": "流水浩蕩，飛隼高飛。想着那些行爲不循常法的人，我坐立不寧，憂心無法消解。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "汤汤",
+            "t": "湯湯"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "shāng shāng",
+          "meaning": {
+            "s": "水势浩大",
+            "t": "水勢浩大"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言放縱無所入也",
+          "s": "言放纵无所入也"
+        },
+        "zhengJian": {
+          "t": "湯湯波流盛貌喻諸侯奢僭既不朝天子復不事侯伯",
+          "s": "汤汤波流盛貌喻诸侯奢僭既不朝天子复不事侯伯"
+        },
+        "zhuXi": {
+          "t": "興也湯湯波流盛貌不蹟不循道也",
+          "s": "兴也汤汤波流盛貌不迹不循道也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鴥彼飛隼，率彼中陵。",
+          "s": "𫛣彼飞隼，率彼中陵。",
+          "pinyin": [
+            "yù",
+            "bǐ",
+            "fēi",
+            "sǔn",
+            "",
+            "lǜ",
+            "bǐ",
+            "zhōng",
+            "líng",
+            ""
+          ]
+        },
+        {
+          "t": "民之訛言，寧莫之懲？",
+          "s": "民之讹言，宁莫之惩？",
+          "pinyin": [
+            "mín",
+            "zhī",
+            "é",
+            "yán",
+            "",
+            "níng",
+            "mò",
+            "zhī",
+            "chéng",
+            ""
+          ]
+        },
+        {
+          "t": "我友敬矣，讒言其興。",
+          "s": "我友敬矣，谗言其兴。",
+          "pinyin": [
+            "wǒ",
+            "yǒu",
+            "jìng",
+            "yǐ",
+            "",
+            "chán",
+            "yán",
+            "qí",
+            "xīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "飞隼沿山陵而行。众人的谣言难道无人阻止？朋友们要戒慎，谗言正在兴起。",
+        "t": "飛隼沿山陵而行。衆人的謠言難道無人阻止？朋友們要戒慎，讒言正在興起。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "讹言",
+            "t": "訛言"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "é yán",
+          "meaning": {
+            "s": "谣言",
+            "t": "謠言"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "率循也隼之性待鳥雀而食飛循陵阜者是其常也喻諸侯之守職順法度者亦是其常也",
+          "s": "率循也隼之性待鸟雀而食飞循陵阜者是其常也喻诸侯之守职顺法度者亦是其常也"
+        },
+        "maoZhuan": {
+          "t": "疾王不能察讒也",
+          "s": "疾王不能察谗也"
+        },
+        "zhuXi": {
+          "t": "興也率循訛偽懲止也○",
+          "s": "兴也率循讹伪惩止也○"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

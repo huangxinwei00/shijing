@@ -1,0 +1,361 @@
+{
+  "id": "228",
+  "num": 228,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "隰桑",
+    "t": "隰桑"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "隰桑",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9A%B0%E6%A1%91"
+  },
+  "background": {
+    "s": "借低湿地桑树的茂叶写与所爱相见和不能明说的心情。",
+    "t": "借低溼地桑樹的茂葉寫與所愛相見和不能明說的心情。"
+  },
+  "appreciation": {
+    "s": "三章先写相见之乐，末章跳过桑树，把爱意放回说话者心中。",
+    "t": "三章先寫相見之樂，末章跳過桑樹，把愛意放回說話者心中。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "隰桑刺幽王也小人在位君子在野思見君子盡",
+      "s": "隰桑刺幽王也小人在位君子在野思见君子尽"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "隰桑有阿，其葉有難。",
+          "s": "隰桑有阿，其叶有难。",
+          "pinyin": [
+            "xí",
+            "sāng",
+            "yǒu",
+            "ā",
+            "",
+            "qí",
+            "yè",
+            "yǒu",
+            "nán",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，其樂如何？",
+          "s": "既见君子，其乐如何？",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "qí",
+            "lè",
+            "rú",
+            "hé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "低地桑树曲枝繁叶。刚见到君子，这欢喜难以形容。",
+        "t": "低地桑樹曲枝繁葉。剛見到君子，這歡喜難以形容。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "隰桑",
+            "t": "隰桑"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "xí sāng",
+          "meaning": {
+            "s": "低湿处的桑树",
+            "t": "低溼處的桑樹"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也阿然美貎難然盛貎有以利人也",
+          "s": "兴也阿然美貎难然盛貎有以利人也"
+        },
+        "zhengJian": {
+          "t": "思在野之君子而得見其在位喜樂無度",
+          "s": "思在野之君子而得见其在位喜乐无度"
+        },
+        "zhuXi": {
+          "t": "興也隰下濕之",
+          "s": "兴也隰下湿之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "隰桑有阿，其葉有沃。",
+          "s": "隰桑有阿，其叶有沃。",
+          "pinyin": [
+            "xí",
+            "sāng",
+            "yǒu",
+            "ā",
+            "",
+            "qí",
+            "yè",
+            "yǒu",
+            "wò",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，云何不樂？",
+          "s": "既见君子，云何不乐？",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yún",
+            "hé",
+            "bú",
+            "lè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "低地桑叶润泽。见到君子，哪能不快乐？",
+        "t": "低地桑葉潤澤。見到君子，哪能不快樂？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沃",
+            "t": "沃"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "wò",
+          "meaning": {
+            "s": "润泽",
+            "t": "潤澤"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "沃柔也旣見君子",
+          "s": "沃柔也既见君子"
+        },
+        "zhuXi": {
+          "t": "興也沃光澤貌",
+          "s": "兴也沃光泽貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "隰桑有阿，其葉有幽。",
+          "s": "隰桑有阿，其叶有幽。",
+          "pinyin": [
+            "xí",
+            "sāng",
+            "yǒu",
+            "ā",
+            "",
+            "qí",
+            "yè",
+            "yǒu",
+            "yōu",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，德音孔膠。",
+          "s": "既见君子，德音孔胶。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "dé",
+            "yīn",
+            "kǒng",
+            "jiāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "低地桑叶深绿。见到君子，美好言语十分契合。",
+        "t": "低地桑葉深綠。見到君子，美好言語十分契合。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "胶",
+            "t": "膠"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiāo",
+          "meaning": {
+            "s": "牢固、亲密",
+            "t": "牢固、親密"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "幽黑色也",
+          "s": "幽黑色也"
+        },
+        "zhengJian": {
+          "t": "君子在位民附仰之其敎令之行甚堅固也",
+          "s": "君子在位民附仰之其教令之行甚坚固也"
+        },
+        "zhuXi": {
+          "t": "興也幽黒色",
+          "s": "兴也幽黒色"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "心乎愛矣，遐不謂矣？",
+          "s": "心乎爱矣，遐不谓矣？",
+          "pinyin": [
+            "xīn",
+            "hū",
+            "ài",
+            "yǐ",
+            "",
+            "xiá",
+            "bú",
+            "wèi",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "中心藏之，何日忘之？",
+          "s": "中心藏之，何日忘之？",
+          "pinyin": [
+            "zhōng",
+            "xīn",
+            "cáng",
+            "zhī",
+            "",
+            "hé",
+            "rì",
+            "wàng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "心里爱他，怎么不说呢？藏在内心，哪天能忘？",
+        "t": "心裏愛他，怎麼不說呢？藏在內心，哪天能忘？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "遐",
+            "t": "遐"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "xiá",
+          "meaning": {
+            "s": "何",
+            "t": "何"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "遐逺謂勤藏善也我心愛此君子君子雖逺在野豈能不勤思之乎宜思之也我心善此君子又誠不能忘也孔子曰愛之能勿勞乎忠焉能勿誨乎",
+          "s": "遐逺谓勤藏善也我心爱此君子君子虽逺在野岂能不勤思之乎宜思之也我心善此君子又诚不能忘也孔子曰爱之能勿劳乎忠焉能勿诲乎"
+        },
+        "zhuXi": {
+          "t": "賦也遐與何同表記作瑕鄭氏註曰瑕之言胡也謂猶告也○言我中心誠愛君子而既見之則何不遂以告",
+          "s": "赋也遐与何同表记作瑕郑氏注曰瑕之言胡也谓犹告也○言我中心诚爱君子而既见之则何不遂以告"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

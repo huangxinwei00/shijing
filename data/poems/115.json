@@ -1,0 +1,379 @@
+{
+  "id": "115",
+  "num": 115,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "山有枢",
+    "t": "山有樞"
+  },
+  "themes": [
+    "讽刺",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "山有樞",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B1%B1%E6%9C%89%E6%A8%9E"
+  },
+  "background": {
+    "s": "劝有衣车、钟鼓和酒食的人及时享用。",
+    "t": "勸有衣車、鐘鼓和酒食的人及時享用。"
+  },
+  "appreciation": {
+    "s": "每章先举山中与低地的树，再列闲置的物件，结尾反复提醒终会落到他人手中。",
+    "t": "每章先舉山中與低地的樹，再列閒置的物件，結尾反覆提醒終會落到他人手中。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "山有樞刺晉昭公也不能脩道以正其國有財不",
+      "s": "山有枢刺晋昭公也不能修道以正其国有财不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "山有樞，隰有榆。",
+          "s": "山有枢，隰有榆。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "shū",
+            "",
+            "xí",
+            "yǒu",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "子有衣裳，弗曳弗婁。",
+          "s": "子有衣裳，弗曳弗娄。",
+          "pinyin": [
+            "zǐ",
+            "yǒu",
+            "yī",
+            "shang",
+            "",
+            "fú",
+            "yè",
+            "fú",
+            "lóu",
+            ""
+          ]
+        },
+        {
+          "t": "子有車馬，弗馳弗驅。",
+          "s": "子有车马，弗驰弗驱。",
+          "pinyin": [
+            "zǐ",
+            "yǒu",
+            "chē",
+            "mǎ",
+            "",
+            "fú",
+            "chí",
+            "fú",
+            "qū",
+            ""
+          ]
+        },
+        {
+          "t": "宛其死矣，他人是愉。",
+          "s": "宛其死矣，他人是愉。",
+          "pinyin": [
+            "wǎn",
+            "qí",
+            "sǐ",
+            "yǐ",
+            "",
+            "tā",
+            "rén",
+            "shì",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山有刺榆，低地有榆。你有好衣不穿，有车马不驰。一旦死去，快乐都归别人。",
+        "t": "山有刺榆，低地有榆。你有好衣不穿，有車馬不馳。一旦死去，快樂都歸別人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "宛",
+            "t": "宛"
+          },
+          "lineIndex": 3,
+          "start": 0,
+          "length": 1,
+          "pinyin": "wǎn",
+          "meaning": {
+            "s": "一下子",
+            "t": "一下子"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "婁亦曳也",
+          "s": "娄亦曳也"
+        },
+        "zhengJian": {
+          "t": "愉讀曰偷偷取也",
+          "s": "愉读曰偷偷取也"
+        },
+        "zhuXi": {
+          "t": "興也樞荎也今刺榆也楡白枌也婁亦曵也馳走驅䇿也宛坐",
+          "s": "兴也枢荎也今刺榆也楡白枌也娄亦曵也驰走驱䇿也宛坐"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "山有栲，隰有杻。",
+          "s": "山有栲，隰有杻。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "kǎo",
+            "",
+            "xí",
+            "yǒu",
+            "niǔ",
+            ""
+          ]
+        },
+        {
+          "t": "子有廷內，弗洒弗埽。",
+          "s": "子有廷内，弗洒弗埽。",
+          "pinyin": [
+            "zǐ",
+            "yǒu",
+            "tíng",
+            "nèi",
+            "",
+            "fú",
+            "sǎ",
+            "fú",
+            "sào",
+            ""
+          ]
+        },
+        {
+          "t": "子有鐘鼓，弗鼓弗考。",
+          "s": "子有钟鼓，弗鼓弗考。",
+          "pinyin": [
+            "zǐ",
+            "yǒu",
+            "zhōng",
+            "gǔ",
+            "",
+            "fú",
+            "gǔ",
+            "fú",
+            "kǎo",
+            ""
+          ]
+        },
+        {
+          "t": "宛其死矣，他人是保。",
+          "s": "宛其死矣，他人是保。",
+          "pinyin": [
+            "wǎn",
+            "qí",
+            "sǐ",
+            "yǐ",
+            "",
+            "tā",
+            "rén",
+            "shì",
+            "bǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山有栲树，低地有杻。你有庭室不洒扫，有钟鼓不击打。等你死去，旁人便占有它们。",
+        "t": "山有栲樹，低地有杻。你有庭室不灑掃，有鐘鼓不擊打。等你死去，旁人便佔有它們。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "考",
+            "t": "考"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "kǎo",
+          "meaning": {
+            "s": "击打",
+            "t": "擊打"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "栲山樗杻檍也",
+          "s": "栲山樗杻檍也"
+        },
+        "zhengJian": {
+          "t": "保居也音義",
+          "s": "保居也音义"
+        },
+        "zhuXi": {
+          "t": "興也栲山樗也似",
+          "s": "兴也栲山樗也似"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "山有漆，隰有栗。",
+          "s": "山有漆，隰有栗。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "qī",
+            "",
+            "xí",
+            "yǒu",
+            "lì",
+            ""
+          ]
+        },
+        {
+          "t": "子有酒食，何不日鼓瑟？",
+          "s": "子有酒食，何不日鼓瑟？",
+          "pinyin": [
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "shí",
+            "",
+            "hé",
+            "bú",
+            "rì",
+            "gǔ",
+            "sè",
+            ""
+          ]
+        },
+        {
+          "t": "且以喜樂，且以永日。",
+          "s": "且以喜乐，且以永日。",
+          "pinyin": [
+            "qiě",
+            "yǐ",
+            "xǐ",
+            "lè",
+            "",
+            "qiě",
+            "yǐ",
+            "yǒng",
+            "rì",
+            ""
+          ]
+        },
+        {
+          "t": "宛其死矣，他人入室。",
+          "s": "宛其死矣，他人入室。",
+          "pinyin": [
+            "wǎn",
+            "qí",
+            "sǐ",
+            "yǐ",
+            "",
+            "tā",
+            "rén",
+            "rù",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山有漆树，低地有栗。既有酒食，何不每日弹瑟？借此欢愉度日。一旦身亡，他人住进你的屋里。",
+        "t": "山有漆樹，低地有栗。既有酒食，何不每日彈瑟？藉此歡愉度日。一旦身亡，他人住進你的屋裏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "永日",
+            "t": "永日"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yǒng rì",
+          "meaning": {
+            "s": "度过长日",
+            "t": "度過長日"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "君子無故琴瑟不離於側",
+          "s": "君子无故琴瑟不离于侧"
+        },
+        "zhuXi": {
+          "t": "興也君子無故琴瑟不離於側永長也人",
+          "s": "兴也君子无故琴瑟不离于侧永长也人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou",
+    "zhonggu",
+    "se"
+  ]
+}

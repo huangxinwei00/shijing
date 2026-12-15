@@ -1,0 +1,338 @@
+{
+  "id": "251",
+  "num": 251,
+  "category": "大雅",
+  "section": "生民之什",
+  "title": {
+    "s": "泂酌",
+    "t": "泂酌"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "泂酌",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B3%82%E9%85%8C"
+  },
+  "background": {
+    "s": "《泂酌》三章重复从远处取水，用于做饭和洁治器物。",
+    "t": "《泂酌》三章重複從遠處取水，用於做飯和潔治器物。"
+  },
+  "appreciation": {
+    "s": "小水可资实际用途，三组用途最后都回到人民对君子的归依与休息。",
+    "t": "小水可資實際用途，三組用途最後都回到人民對君子的歸依與休息。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "泂酌召康公戒成王也言皇天親有徳饗有道也",
+      "s": "泂酌召康公戒成王也言皇天亲有徳飨有道也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "泂酌彼行潦，挹彼注茲，可以餴饎。",
+          "s": "泂酌彼行潦，挹彼注兹，可以餴饎。",
+          "pinyin": [
+            "jiǒng",
+            "zhuó",
+            "bǐ",
+            "xíng",
+            "liáo",
+            "",
+            "yì",
+            "bǐ",
+            "zhù",
+            "zī",
+            "",
+            "kě",
+            "yǐ",
+            "fēn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，民之父母。",
+          "s": "岂弟君子，民之父母。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "mín",
+            "zhī",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从远处舀取路上的积水，把那里的水倒到这里，可以蒸煮食物。平易和乐的君子，是人民的父母。",
+        "t": "從遠處舀取路上的積水，把那裏的水倒到這裏，可以蒸煮食物。平易和樂的君子，是人民的父母。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "泂",
+            "t": "泂"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "jiǒng",
+          "meaning": {
+            "s": "远。",
+            "t": "遠。"
+          }
+        },
+        {
+          "word": {
+            "s": "餴饎",
+            "t": "餴饎"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 2,
+          "pinyin": "fēn xī",
+          "meaning": {
+            "s": "蒸煮食物。",
+            "t": "蒸煮食物。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "泂逺也行潦流潦也餴餾也饎酒食也",
+          "s": "泂逺也行潦流潦也餴馏也饎酒食也"
+        },
+        "zhengJian": {
+          "t": "流潦水之薄者也逺酌取之投大器之中又挹之注之於此小器而可以沃酒食之餴者以有忠信之徳齊潔之誠以薦之故也春秋",
+          "s": "流潦水之薄者也逺酌取之投大器之中又挹之注之于此小器而可以沃酒食之餴者以有忠信之徳齐洁之诚以荐之故也春秋"
+        },
+        "zhuXi": {
+          "t": "興也泂逺也行潦流潦也餴烝米一熟而以水沃之乃再烝",
+          "s": "兴也泂逺也行潦流潦也餴烝米一熟而以水沃之乃再烝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "泂酌彼行潦，挹彼注茲，可以濯罍。",
+          "s": "泂酌彼行潦，挹彼注兹，可以濯罍。",
+          "pinyin": [
+            "jiǒng",
+            "zhuó",
+            "bǐ",
+            "xíng",
+            "liáo",
+            "",
+            "yì",
+            "bǐ",
+            "zhù",
+            "zī",
+            "",
+            "kě",
+            "yǐ",
+            "zhuó",
+            "léi",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，民之攸歸。",
+          "s": "岂弟君子，民之攸归。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "mín",
+            "zhī",
+            "yōu",
+            "guī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从远处舀路上的积水，倒在这里，可以清洗酒罍。平易和乐的君子，是人民归附的对象。",
+        "t": "從遠處舀路上的積水，倒在這裏，可以清洗酒罍。平易和樂的君子，是人民歸附的對象。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "挹",
+            "t": "挹"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "舀取。",
+            "t": "舀取。"
+          }
+        },
+        {
+          "word": {
+            "s": "罍",
+            "t": "罍"
+          },
+          "lineIndex": 0,
+          "start": 14,
+          "length": 1,
+          "pinyin": "léi",
+          "meaning": {
+            "s": "古酒器。",
+            "t": "古酒器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "濯滌也罍祭器",
+          "s": "濯涤也罍祭器"
+        },
+        "zhuXi": {
+          "t": "興也濯滌也",
+          "s": "兴也濯涤也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "泂酌彼行潦，挹彼注茲，可以濯溉。",
+          "s": "泂酌彼行潦，挹彼注兹，可以濯溉。",
+          "pinyin": [
+            "jiǒng",
+            "zhuó",
+            "bǐ",
+            "xíng",
+            "liáo",
+            "",
+            "yì",
+            "bǐ",
+            "zhù",
+            "zī",
+            "",
+            "kě",
+            "yǐ",
+            "zhuó",
+            "gài",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，民之攸塈。",
+          "s": "岂弟君子，民之攸塈。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "mín",
+            "zhī",
+            "yōu",
+            "jì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从远处取来积水，倒到这里，可以清洗用具。平易和乐的君子，是人民安息的凭靠。",
+        "t": "從遠處取來積水，倒到這裏，可以清洗用具。平易和樂的君子，是人民安息的憑靠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "濯溉",
+            "t": "濯溉"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 2,
+          "pinyin": "zhuó gài",
+          "meaning": {
+            "s": "清洗。",
+            "t": "清洗。"
+          }
+        },
+        {
+          "word": {
+            "s": "塈",
+            "t": "塈"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jì",
+          "meaning": {
+            "s": "休息。",
+            "t": "休息。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "溉清也豈弟君子",
+          "s": "溉清也岂弟君子"
+        },
+        "zhuXi": {
+          "t": "賦也卷曲也阿大陵也",
+          "s": "赋也卷曲也阿大陵也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "lei"
+  ]
+}

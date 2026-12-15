@@ -1,0 +1,190 @@
+{
+  "id": "289",
+  "num": 289,
+  "category": "颂",
+  "section": "周颂·闵予小子之什",
+  "title": {
+    "s": "小毖",
+    "t": "小毖"
+  },
+  "themes": [
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "小毖",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B0%8F%E6%AF%96"
+  },
+  "background": {
+    "s": "嗣王因受挫而总结教训，以蜂刺、小鸟等形象写祸患由微而大。",
+    "t": "嗣王因受挫而總結教訓，以蜂刺、小鳥等形象寫禍患由微而大。"
+  },
+  "appreciation": {
+    "s": "对比刺人的蜂和看似轻小的鸟，篇中警语不靠抽象说理。末句忽然落到“蓼”的辛苦，把痛感从比喻带回本人。",
+    "t": "對比刺人的蜂和看似輕小的鳥，篇中警語不靠抽象說理。末句忽然落到“蓼”的辛苦，把痛感從比喻帶回本人。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "小毖嗣王求助也",
+      "s": "小毖嗣王求助也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_028.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "予其懲，而毖後患。",
+          "s": "予其惩，而毖后患。",
+          "pinyin": [
+            "yǔ",
+            "qí",
+            "chéng",
+            "",
+            "ér",
+            "bì",
+            "hòu",
+            "huàn",
+            ""
+          ]
+        },
+        {
+          "t": "莫予荓蜂，自求辛螫。",
+          "s": "莫予荓蜂，自求辛螫。",
+          "pinyin": [
+            "mò",
+            "yǔ",
+            "píng",
+            "fēng",
+            "",
+            "zì",
+            "qiú",
+            "xīn",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "肇允彼桃蟲，拚飛維鳥。",
+          "s": "肇允彼桃虫，拚飞维鸟。",
+          "pinyin": [
+            "zhào",
+            "yǔn",
+            "bǐ",
+            "táo",
+            "chóng",
+            "",
+            "pīn",
+            "fēi",
+            "wéi",
+            "niǎo",
+            ""
+          ]
+        },
+        {
+          "t": "未堪家多難，予又集于蓼。",
+          "s": "未堪家多难，予又集于蓼。",
+          "pinyin": [
+            "wèi",
+            "kān",
+            "jiā",
+            "duō",
+            "nán",
+            "",
+            "yǔ",
+            "yòu",
+            "jí",
+            "yú",
+            "liǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我要记取这次教训，谨防将来的忧患。莫把那蜂看得轻小，不然是自己求来毒刺。起初我信那只是小小桃虫，振翅飞起竟是一只大鸟。我尚担不起王家的多难，现在又落到苦辛之中了。",
+        "t": "我要記取這次教訓，謹防將來的憂患。莫把那蜂看得輕小，不然是自己求來毒刺。起初我信那只是小小桃蟲，振翅飛起竟是一隻大鳥。我尚擔不起王家的多難，現在又落到苦辛之中了。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "毖",
+            "t": "毖"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "谨慎防备。",
+            "t": "謹慎防備。"
+          }
+        },
+        {
+          "word": {
+            "s": "荓蜂",
+            "t": "荓蜂"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "píng fēng",
+          "meaning": {
+            "s": "古注说法有别，今译暂从轻忽蜂而遭螫的读法。",
+            "t": "古注說法有別，今譯暫從輕忽蜂而遭螫的讀法。"
+          }
+        },
+        {
+          "word": {
+            "s": "桃虫",
+            "t": "桃蟲"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 2,
+          "pinyin": "táo chóng",
+          "meaning": {
+            "s": "传统多释为鹪鹩一类小鸟。",
+            "t": "傳統多釋爲鷦鷯一類小鳥。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "堪任予我也我又集于蓼言辛苦也",
+          "s": "堪任予我也我又集于蓼言辛苦也"
+        },
+        "zhengJian": {
+          "t": "集㑹也未任統理我國家衆難成之事謂使周公居攝時也我又㑹於辛苦遇三監及淮夷之難也",
+          "s": "集㑹也未任统理我国家众难成之事谓使周公居摄时也我又㑹于辛苦遇三监及淮夷之难也"
+        },
+        "zhuXi": {
+          "t": "賦也慇有所",
+          "s": "赋也慇有所"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_028.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_028.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "tao"
+  ]
+}

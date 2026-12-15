@@ -1,0 +1,375 @@
+{
+  "id": "059",
+  "num": 59,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "竹竿",
+    "t": "竹竿"
+  },
+  "themes": [
+    "思念",
+    "思乡",
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "竹竿",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%AB%B9%E7%AB%BF"
+  },
+  "background": {
+    "s": "卫地河流触发外嫁女子对父母兄弟的怀念。诗以淇水贯穿，从钓鱼写到出游。",
+    "t": "衛地河流觸發外嫁女子對父母兄弟的懷念。詩以淇水貫穿，從釣魚寫到出遊。"
+  },
+  "appreciation": {
+    "s": "左右地名互换，像回想时把熟悉的地形反复描摹。末章的松舟又照应首章竹竿，两个水上动作隔出今昔。",
+    "t": "左右地名互換，像回想時把熟悉的地形反覆描摹。末章的松舟又照應首章竹竿，兩個水上動作隔出今昔。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "竹竿衛女思歸也適異國而不見答思而能以禮",
+      "s": "竹竿卫女思归也适异国而不见答思而能以礼"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "籊籊竹竿，以釣于淇，豈不爾思，遠莫致之。",
+          "s": "籊籊竹竿，以钓于淇，岂不尔思，远莫致之。",
+          "pinyin": [
+            "tì",
+            "tì",
+            "zhú",
+            "gān",
+            "",
+            "yǐ",
+            "diào",
+            "yú",
+            "qí",
+            "",
+            "qǐ",
+            "bù",
+            "ěr",
+            "sī",
+            "",
+            "yuǎn",
+            "mò",
+            "zhì",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "长长的竹竿，曾在淇水钓鱼。怎会不思念你？只是远得无法回去。",
+        "t": "長長的竹竿，曾在淇水釣魚。怎會不思念你？只是遠得無法回去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "籊籊",
+            "t": "籊籊"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "tì tì",
+          "meaning": {
+            "s": "细长的样子。",
+            "t": "細長的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也籊籊長而殺也釣以得魚如婦人待禮以成為室家",
+          "s": "兴也籊籊长而杀也钓以得鱼如妇人待礼以成为室家"
+        },
+        "zhengJian": {
+          "t": "我豈不思與君子為室家乎君子",
+          "s": "我岂不思与君子为室家乎君子"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "泉源在左，淇水在右，女子有行，遠兄弟父母。",
+          "s": "泉源在左，淇水在右，女子有行，远兄弟父母。",
+          "pinyin": [
+            "quán",
+            "yuán",
+            "zài",
+            "zuǒ",
+            "",
+            "qí",
+            "shuǐ",
+            "zài",
+            "yòu",
+            "",
+            "nǚ",
+            "zǐ",
+            "yǒu",
+            "xíng",
+            "",
+            "yuǎn",
+            "xiōng",
+            "dì",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "泉源在左，淇水在右。女子一出嫁，就远离父母兄弟。",
+        "t": "泉源在左，淇水在右。女子一齣嫁，就遠離父母兄弟。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "有行",
+            "t": "有行"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 2,
+          "pinyin": "yǒu xíng",
+          "meaning": {
+            "s": "指出嫁。",
+            "t": "指出嫁。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "泉源小水之源淇水大水也",
+          "s": "泉源小水之源淇水大水也"
+        },
+        "zhengJian": {
+          "t": "小水有流入大水之道猶婦人有嫁於君子之禮今水相與為左右而已亦以喻已不見答",
+          "s": "小水有流入大水之道犹妇人有嫁于君子之礼今水相与为左右而已亦以喻已不见答"
+        },
+        "zhuXi": {
+          "t": "賦也泉源即百泉也在衞之西北而東南流入淇故曰在左淇在衞之西南而東流與泉源合故曰在",
+          "s": "赋也泉源即百泉也在衞之西北而东南流入淇故曰在左淇在衞之西南而东流与泉源合故曰在"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "淇水在右，泉源在左，巧笑之瑳，佩玉之儺。",
+          "s": "淇水在右，泉源在左，巧笑之瑳，佩玉之傩。",
+          "pinyin": [
+            "qí",
+            "shuǐ",
+            "zài",
+            "yòu",
+            "",
+            "quán",
+            "yuán",
+            "zài",
+            "zuǒ",
+            "",
+            "qiǎo",
+            "xiào",
+            "zhī",
+            "cuō",
+            "",
+            "pèi",
+            "yù",
+            "zhī",
+            "nuó",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "淇水在右，泉源在左。想起从前明快的笑容，佩玉随步摇动的仪态。",
+        "t": "淇水在右，泉源在左。想起從前明快的笑容，佩玉隨步搖動的儀態。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "瑳",
+            "t": "瑳"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "cuō",
+          "meaning": {
+            "s": "白而鲜明，形容笑容。",
+            "t": "白而鮮明，形容笑容。"
+          }
+        },
+        {
+          "word": {
+            "s": "傩",
+            "t": "儺"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "nuó",
+          "meaning": {
+            "s": "行步有节的样子。",
+            "t": "行步有節的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "瑳巧笑貌儺行有節度",
+          "s": "瑳巧笑貌傩行有节度"
+        },
+        "zhengJian": {
+          "t": "已雖不見答猶不惡君子美其容貌與禮儀也",
+          "s": "已虽不见答犹不恶君子美其容貌与礼仪也"
+        },
+        "zhuXi": {
+          "t": "賦也瑳鮮白色笑而見齒其色瑳然猶所謂粲然皆笑也儺行有度也",
+          "s": "赋也瑳鲜白色笑而见齿其色瑳然犹所谓粲然皆笑也傩行有度也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "淇水滺滺，檜楫松舟，駕言出遊，以寫我憂。",
+          "s": "淇水滺滺，桧楫松舟，驾言出游，以写我忧。",
+          "pinyin": [
+            "qí",
+            "shuǐ",
+            "yōu",
+            "yōu",
+            "",
+            "guì",
+            "jí",
+            "sōng",
+            "zhōu",
+            "",
+            "jià",
+            "yán",
+            "chū",
+            "yóu",
+            "",
+            "yǐ",
+            "xiě",
+            "wǒ",
+            "yōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "淇水悠悠，桧木桨配着松木船。我且驾船出游，让心中的忧郁得以排遣。",
+        "t": "淇水悠悠，檜木槳配着松木船。我且駕船出遊，讓心中的憂鬱得以排遣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "滺滺",
+            "t": "滺滺"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yōu yōu",
+          "meaning": {
+            "s": "水流貌。",
+            "t": "水流貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "楫",
+            "t": "楫"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "船桨。",
+            "t": "船槳。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "滺滺流貌檜柏葉松身楫所以櫂舟也舟楫相配得水而行男女相配得禮而備",
+          "s": "滺滺流貌桧柏叶松身楫所以櫂舟也舟楫相配得水而行男女相配得礼而备"
+        },
+        "zhengJian": {
+          "t": "此傷已今不得夫婦之禮",
+          "s": "此伤已今不得夫妇之礼"
+        },
+        "zhuXi": {
+          "t": "賦也滺滺流貌檜木名似柏楫所以行舟也○與泉水之卒章同意",
+          "s": "赋也滺滺流貌桧木名似柏楫所以行舟也○与泉水之卒章同意"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "song",
+    "zhou"
+  ]
+}

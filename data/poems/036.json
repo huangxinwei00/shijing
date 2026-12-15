@@ -1,0 +1,195 @@
+{
+  "id": "036",
+  "num": 36,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "式微",
+    "t": "式微"
+  },
+  "themes": [
+    "讽刺",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "式微",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%BC%8F%E5%BE%AE"
+  },
+  "background": {
+    "s": "全诗以反问与应答写滞留在外。是随从为君而留，还是役夫因当权者不得归，解释并不一致。",
+    "t": "全詩以反問與應答寫滯留在外。是隨從爲君而留，還是役夫因當權者不得歸，解釋並不一致。"
+  },
+  "appreciation": {
+    "s": "短章只换了中露、泥中几字，反复的“不归”形成急促问答。具体处境藏在两处地点里。",
+    "t": "短章只換了中露、泥中幾字，反覆的“不歸”形成急促問答。具體處境藏在兩處地點裏。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "式微黎侯寓于衛其臣勸以歸也",
+      "s": "式微黎侯寓于卫其臣劝以归也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "式微式微，胡不歸？",
+          "s": "式微式微，胡不归？",
+          "pinyin": [
+            "shì",
+            "wēi",
+            "shì",
+            "wēi",
+            "",
+            "hú",
+            "bù",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "微君之故，胡為乎中露？",
+          "s": "微君之故，胡为乎中露？",
+          "pinyin": [
+            "wēi",
+            "jūn",
+            "zhī",
+            "gù",
+            "",
+            "hú",
+            "wèi",
+            "hū",
+            "zhōng",
+            "lù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天暗了，天暗了，为什么还不回去？若不是为你的缘故，怎会待在露水里？",
+        "t": "天暗了，天暗了，爲什麼還不回去？若不是爲你的緣故，怎會待在露水裏？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "式微",
+            "t": "式微"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "shì wēi",
+          "meaning": {
+            "s": "衰微，一说天色昏暗。",
+            "t": "衰微，一說天色昏暗。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "微無也中露衛邑也",
+          "s": "微无也中露卫邑也"
+        },
+        "zhengJian": {
+          "t": "我若無君何為處此乎臣又極諫之辭",
+          "s": "我若无君何为处此乎臣又极谏之辞"
+        },
+        "zhuXi": {
+          "t": "賦也式發語辭微猶衰也",
+          "s": "赋也式发语辞微犹衰也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "式微式微，胡不歸？",
+          "s": "式微式微，胡不归？",
+          "pinyin": [
+            "shì",
+            "wēi",
+            "shì",
+            "wēi",
+            "",
+            "hú",
+            "bù",
+            "guī",
+            ""
+          ]
+        },
+        {
+          "t": "微君之躬，胡為乎泥中？",
+          "s": "微君之躬，胡为乎泥中？",
+          "pinyin": [
+            "wēi",
+            "jūn",
+            "zhī",
+            "gōng",
+            "",
+            "hú",
+            "wèi",
+            "hū",
+            "ní",
+            "zhōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天暗了，天暗了，为什么还不回去？若不是为了你本人，怎么会陷在泥水中？",
+        "t": "天暗了，天暗了，爲什麼還不回去？若不是爲了你本人，怎麼會陷在泥水中？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "躬",
+            "t": "躬"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "gōng",
+          "meaning": {
+            "s": "亲身、自身。",
+            "t": "親身、自身。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也泥中言有陷溺之難而不見拯救也",
+          "s": "赋也泥中言有陷溺之难而不见拯救也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,285 @@
+{
+  "id": "127",
+  "num": 127,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "驷驖",
+    "t": "駟驖"
+  },
+  "themes": [
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "駟驖",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%A7%9F%E9%A9%96"
+  },
+  "background": {
+    "s": "描画秦君出猎及随从侍狩。",
+    "t": "描畫秦君出獵及隨從侍狩。"
+  },
+  "appreciation": {
+    "s": "六辔在手、命向左方、放箭得兽，都以短句写出行动节奏，末章转为游苑。",
+    "t": "六轡在手、命向左方、放箭得獸，都以短句寫出行動節奏，末章轉爲遊苑。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "駟驖羙襄公也始命有田狩之事園囿之樂焉",
+      "s": "驷驖羙襄公也始命有田狩之事园囿之乐焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "駟驖孔阜，六轡在手。",
+          "s": "驷驖孔阜，六辔在手。",
+          "pinyin": [
+            "sì",
+            "tiě",
+            "kǒng",
+            "fù",
+            "",
+            "liù",
+            "pèi",
+            "zài",
+            "shǒu",
+            ""
+          ]
+        },
+        {
+          "t": "公之媚子，從公于狩。",
+          "s": "公之媚子，从公于狩。",
+          "pinyin": [
+            "gōng",
+            "zhī",
+            "mèi",
+            "zǐ",
+            "",
+            "cóng",
+            "gōng",
+            "yú",
+            "shòu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "四匹赤黑马肥壮，六条缰绳握在手。公所亲爱的人随公出猎。",
+        "t": "四匹赤黑馬肥壯，六條繮繩握在手。公所親愛的人隨公出獵。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "驖",
+            "t": "驖"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "tiě",
+          "meaning": {
+            "s": "赤黑色马",
+            "t": "赤黑色馬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "驖驪阜大也",
+          "s": "驖骊阜大也"
+        },
+        "zhengJian": {
+          "t": "四馬六轡",
+          "s": "四马六辔"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "奉時辰牡，辰牡孔碩。",
+          "s": "奉时辰牡，辰牡孔硕。",
+          "pinyin": [
+            "fèng",
+            "shí",
+            "chén",
+            "mǔ",
+            "",
+            "chén",
+            "mǔ",
+            "kǒng",
+            "shuò",
+            ""
+          ]
+        },
+        {
+          "t": "公曰左之，舍拔則獲。",
+          "s": "公曰左之，舍拔则获。",
+          "pinyin": [
+            "gōng",
+            "yuē",
+            "zuǒ",
+            "zhī",
+            "",
+            "shè",
+            "bá",
+            "zé",
+            "huò",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "献上应时的公兽，个头硕大。公命从左追射，一放箭就猎到。",
+        "t": "獻上應時的公獸，個頭碩大。公命從左追射，一放箭就獵到。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "辰牡",
+            "t": "辰牡"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "chén mǔ",
+          "meaning": {
+            "s": "合时可猎的雄兽",
+            "t": "合時可獵的雄獸"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "時是辰時也冬獻狼夏獻麋春秋獻鹿豕羣獸",
+          "s": "时是辰时也冬献狼夏献麋春秋献鹿豕群兽"
+        },
+        "zhengJian": {
+          "t": "奉是時牡者謂虞人也時牡甚肥大言禽獸得其所",
+          "s": "奉是时牡者谓虞人也时牡甚肥大言禽兽得其所"
+        },
+        "zhuXi": {
+          "t": "賦也時是辰時也牡獸之牡者也辰牡者冬獻狼夏獻",
+          "s": "赋也时是辰时也牡兽之牡者也辰牡者冬献狼夏献"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "遊于北園，四馬既閑。",
+          "s": "游于北园，四马既闲。",
+          "pinyin": [
+            "yóu",
+            "yú",
+            "běi",
+            "yuán",
+            "",
+            "sì",
+            "mǎ",
+            "jì",
+            "xián",
+            ""
+          ]
+        },
+        {
+          "t": "輶車鸞鑣，載獫歇驕。",
+          "s": "𬨎车鸾镳，载猃歇骄。",
+          "pinyin": [
+            "yóu",
+            "chē",
+            "luán",
+            "biāo",
+            "",
+            "zǎi",
+            "xiǎn",
+            "xiē",
+            "jiāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在北苑驰游，四马已经驯熟。轻车配车铃，载着善猎的长嘴、短嘴犬。",
+        "t": "在北苑馳遊，四馬已經馴熟。輕車配車鈴，載着善獵的長嘴、短嘴犬。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "镳",
+            "t": "鑣"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "biāo",
+          "meaning": {
+            "s": "马衔两端饰件",
+            "t": "馬銜兩端飾件"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "輕車驅逆之車也置鸞於鑣異於乘車也載始也始田犬者謂逹其搏噬始成之也此皆",
+          "s": "轻车驱逆之车也置鸾于镳异于乘车也载始也始田犬者谓逹其搏噬始成之也此皆"
+        },
+        "maoZhuan": {
+          "t": "輶輕也獫歇驕田犬也長喙曰獫短喙曰歇驕",
+          "s": "𬨎轻也猃歇骄田犬也长喙曰猃短喙曰歇骄"
+        },
+        "zhuXi": {
+          "t": "賦也田事已畢故",
+          "s": "赋也田事已毕故"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

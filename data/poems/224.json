@@ -1,0 +1,347 @@
+{
+  "id": "224",
+  "num": 224,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "菀柳",
+    "t": "菀柳"
+  },
+  "themes": [
+    "讽刺",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "菀柳",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%8F%80%E6%9F%B3"
+  },
+  "background": {
+    "s": "埋怨上位者反复，使承担政事者反受咎。",
+    "t": "埋怨上位者反覆，使承擔政事者反受咎。"
+  },
+  "appreciation": {
+    "s": "以茂柳可憩起笔，旋即告诫勿亲近，末章以飞鸟可知其限对比人心不可测。",
+    "t": "以茂柳可憩起筆，旋即告誡勿親近，末章以飛鳥可知其限對比人心不可測。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "菀柳刺幽王也暴虐無親而刑罰不中諸侯皆不",
+      "s": "菀柳刺幽王也暴虐无亲而刑罚不中诸侯皆不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有菀者柳，不尚息焉？",
+          "s": "有菀者柳，不尚息焉？",
+          "pinyin": [
+            "yǒu",
+            "wǎn",
+            "zhě",
+            "liǔ",
+            "",
+            "bú",
+            "shàng",
+            "xī",
+            "yān",
+            ""
+          ]
+        },
+        {
+          "t": "上帝甚蹈，無自暱焉。",
+          "s": "上帝甚蹈，无自暱焉。",
+          "pinyin": [
+            "shàng",
+            "dì",
+            "shèn",
+            "dǎo",
+            "",
+            "wú",
+            "zì",
+            "nì",
+            "yān",
+            ""
+          ]
+        },
+        {
+          "t": "俾予靖之，後予極焉。",
+          "s": "俾予靖之，后予极焉。",
+          "pinyin": [
+            "bǐ",
+            "yǔ",
+            "jìng",
+            "zhī",
+            "",
+            "hòu",
+            "yǔ",
+            "jí",
+            "yān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "茂盛的柳树本可歇脚。上位者举止无常，莫自去亲近。他让我治理，后来又将我困住。",
+        "t": "茂盛的柳樹本可歇腳。上位者舉止無常，莫自去親近。他讓我治理，後來又將我困住。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "暱",
+            "t": "暱"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "nì",
+          "meaning": {
+            "s": "亲近",
+            "t": "親近"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也菀茂木也",
+          "s": "兴也菀茂木也"
+        },
+        "zhengJian": {
+          "t": "尚庻幾也有菀然枝葉茂盛之桞行路之人豈有不庶幾欲就之止息乎興者喻王有盛徳則天下皆庶幾願往朝焉憂今不然",
+          "s": "尚庻几也有菀然枝叶茂盛之桞行路之人岂有不庶几欲就之止息乎兴者喻王有盛徳则天下皆庶几愿往朝焉忧今不然"
+        },
+        "zhuXi": {
+          "t": "比也柳茂木也尚庶幾也上帝指王也蹈當作神言威靈可畏也暱近靖定也極求之盡",
+          "s": "比也柳茂木也尚庶几也上帝指王也蹈当作神言威灵可畏也暱近靖定也极求之尽"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有菀者柳，不尚愒焉？",
+          "s": "有菀者柳，不尚愒焉？",
+          "pinyin": [
+            "yǒu",
+            "wǎn",
+            "zhě",
+            "liǔ",
+            "",
+            "bú",
+            "shàng",
+            "kài",
+            "yān",
+            ""
+          ]
+        },
+        {
+          "t": "上帝甚蹈，無自瘵焉。",
+          "s": "上帝甚蹈，无自瘵焉。",
+          "pinyin": [
+            "shàng",
+            "dì",
+            "shèn",
+            "dǎo",
+            "",
+            "wú",
+            "zì",
+            "zhài",
+            "yān",
+            ""
+          ]
+        },
+        {
+          "t": "俾予靖之，後予邁焉。",
+          "s": "俾予靖之，后予迈焉。",
+          "pinyin": [
+            "bǐ",
+            "yǔ",
+            "jìng",
+            "zhī",
+            "",
+            "hòu",
+            "yǔ",
+            "mài",
+            "yān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "柳树茂盛，本可休息。上位者举止无常，不要自取劳病。他要我治事，又把我驱逐。",
+        "t": "柳樹茂盛，本可休息。上位者舉止無常，不要自取勞病。他要我治事，又把我驅逐。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "愒",
+            "t": "愒"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "kài",
+          "meaning": {
+            "s": "休憩",
+            "t": "休憩"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "愒息也上帝甚蹈",
+          "s": "愒息也上帝甚蹈"
+        },
+        "zhengJian": {
+          "t": "瘵接也俾予静之",
+          "s": "瘵接也俾予静之"
+        },
+        "zhuXi": {
+          "t": "比也愒息瘵病也邁過也求之過其分也",
+          "s": "比也愒息瘵病也迈过也求之过其分也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "有鳥高飛，亦傅於天。",
+          "s": "有鸟高飞，亦傅于天。",
+          "pinyin": [
+            "yǒu",
+            "niǎo",
+            "gāo",
+            "fēi",
+            "",
+            "yì",
+            "fù",
+            "yú",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "彼人之心，於何其臻？",
+          "s": "彼人之心，于何其臻？",
+          "pinyin": [
+            "bǐ",
+            "rén",
+            "zhī",
+            "xīn",
+            "",
+            "yú",
+            "hé",
+            "qí",
+            "zhēn",
+            ""
+          ]
+        },
+        {
+          "t": "曷予靖之？",
+          "s": "曷予靖之？",
+          "pinyin": [
+            "hé",
+            "yǔ",
+            "jìng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "居以凶矜。",
+          "s": "居以凶矜。",
+          "pinyin": [
+            "jū",
+            "yǐ",
+            "xiōng",
+            "jīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸟飞再高也有天际，那人的心意却不知到哪里。为什么要我去治事，却让我处于危险骄横之下？",
+        "t": "鳥飛再高也有天際，那人的心意卻不知到哪裏。爲什麼要我去治事，卻讓我處於危險驕橫之下？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "臻",
+            "t": "臻"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhēn",
+          "meaning": {
+            "s": "到达",
+            "t": "到達"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "傅臻皆至也彼人斥幽王也鳥之高飛極至於天耳幽王之心於何所至乎言其轉側無常人不知其所屆",
+          "s": "傅臻皆至也彼人斥幽王也鸟之高飞极至于天耳幽王之心于何所至乎言其转侧无常人不知其所届"
+        },
+        "maoZhuan": {
+          "t": "曷害矜危也",
+          "s": "曷害矜危也"
+        },
+        "zhuXi": {
+          "t": "興也傅臻皆至也彼人斥王也居猶徒然也凶矜遭凶禍而可憐也○鳥之髙飛極至于天耳彼王之心",
+          "s": "兴也傅臻皆至也彼人斥王也居犹徒然也凶矜遭凶祸而可怜也○鸟之髙飞极至于天耳彼王之心"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "liu"
+  ]
+}

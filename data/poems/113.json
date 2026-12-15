@@ -1,0 +1,477 @@
+{
+  "id": "113",
+  "num": 113,
+  "category": "国风",
+  "section": "魏风",
+  "title": {
+    "s": "硕鼠",
+    "t": "碩鼠"
+  },
+  "themes": [
+    "农事",
+    "讽刺",
+    "比喻"
+  ],
+  "reviewed": true,
+  "contentStatus": "reviewed",
+  "source": {
+    "wiki": true,
+    "wikisource": "碩鼠",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%A2%A9%E9%BC%A0"
+  },
+  "background": {
+    "s": "《魏风》中的讽刺歌。说话人用耕作者的口吻，直接向不断吞吃粮食的大鼠喊话。",
+    "t": "《魏風》中的諷刺歌。說話人用耕作者的口吻，直接向不斷吞喫糧食的大鼠喊話。"
+  },
+  "appreciation": {
+    "s": "黍、麦、苗从粮食写到尚未长成的庄稼。每次责问之后都接着一次出走的宣告，结尾又从肯定句转到反问，把乐土是否存在留给听者。",
+    "t": "黍、麥、苗從糧食寫到尚未長成的莊稼。每次責問之後都接着一次出走的宣告，結尾又從肯定句轉到反問，把樂土是否存在留給聽者。"
+  },
+  "variantNotes": {
+    "s": "《毛诗序》明确把硕鼠联系到重敛。诗中并未点名具体君主。第二章的“直”有按正当待遇或按应得报偿理解的空间。",
+    "t": "《毛詩序》明確把碩鼠聯繫到重斂。詩中並未點名具體君主。第二章的“直”有按正當待遇或按應得報償理解的空間。"
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "碩鼠刺重斂也國人刺其君重斂蠶食於民不修",
+      "s": "硕鼠刺重敛也国人刺其君重敛蚕食于民不修"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "碩鼠碩鼠，無食我黍！",
+          "s": "硕鼠硕鼠，无食我黍！",
+          "pinyin": [
+            "shuò",
+            "shǔ",
+            "shuò",
+            "shǔ",
+            "",
+            "wú",
+            "shí",
+            "wǒ",
+            "shǔ",
+            ""
+          ]
+        },
+        {
+          "t": "三歲貫女，莫我肯顧。",
+          "s": "三岁贯女，莫我肯顾。",
+          "pinyin": [
+            "sān",
+            "suì",
+            "guàn",
+            "rǔ",
+            "",
+            "mò",
+            "wǒ",
+            "kěn",
+            "gù",
+            ""
+          ]
+        },
+        {
+          "t": "逝將去女，適彼樂土。",
+          "s": "逝将去女，适彼乐土。",
+          "pinyin": [
+            "shì",
+            "jiāng",
+            "qù",
+            "rǔ",
+            "",
+            "shì",
+            "bǐ",
+            "lè",
+            "tǔ",
+            ""
+          ]
+        },
+        {
+          "t": "樂土樂土，爰得我所。",
+          "s": "乐土乐土，爰得我所。",
+          "pinyin": [
+            "lè",
+            "tǔ",
+            "lè",
+            "tǔ",
+            "",
+            "yuán",
+            "dé",
+            "wǒ",
+            "suǒ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大老鼠啊，别吃我的黍！多年供养你，你却不顾我。我要离开你去那乐土，在那里找到容身处。",
+        "t": "大老鼠啊，別喫我的黍！多年供養你，你卻不顧我。我要離開你去那樂土，在那裏找到容身處。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "硕",
+            "t": "碩"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "shuò",
+          "meaning": {
+            "s": "大",
+            "t": "大"
+          }
+        },
+        {
+          "word": {
+            "s": "女",
+            "t": "女"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "rǔ",
+          "meaning": {
+            "s": "你",
+            "t": "你"
+          }
+        },
+        {
+          "word": {
+            "s": "爰",
+            "t": "爰"
+          },
+          "lineIndex": 3,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yuán",
+          "meaning": {
+            "s": "在那里",
+            "t": "在那裏"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "借大鼠贪食来讽刺沉重的征敛。",
+          "t": "借大鼠貪食來諷刺沉重的征斂。"
+        },
+        "zhengJian": {
+          "t": "逝徃也徃矣将去女與之訣别之辭樂土有德之國",
+          "s": "逝徃也徃矣将去女与之诀别之辞乐土有德之国"
+        },
+        "zhuXi": {
+          "t": "比也碩大也三歲言",
+          "s": "比也硕大也三岁言"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛诗序·本篇",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "硕（shuò），大。女（rǔ），你。爰（yuán），在那里。",
+        "t": "碩（shuò），大。女（rǔ），你。爰（yuán），在那裏。"
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "碩鼠碩鼠，無食我麥！",
+          "s": "硕鼠硕鼠，无食我麦！",
+          "pinyin": [
+            "shuò",
+            "shǔ",
+            "shuò",
+            "shǔ",
+            "",
+            "wú",
+            "shí",
+            "wǒ",
+            "mài",
+            ""
+          ]
+        },
+        {
+          "t": "三歲貫女，莫我肯德。",
+          "s": "三岁贯女，莫我肯德。",
+          "pinyin": [
+            "sān",
+            "suì",
+            "guàn",
+            "rǔ",
+            "",
+            "mò",
+            "wǒ",
+            "kěn",
+            "dé",
+            ""
+          ]
+        },
+        {
+          "t": "逝將去女，適彼樂國。",
+          "s": "逝将去女，适彼乐国。",
+          "pinyin": [
+            "shì",
+            "jiāng",
+            "qù",
+            "rǔ",
+            "",
+            "shì",
+            "bǐ",
+            "lè",
+            "guó",
+            ""
+          ]
+        },
+        {
+          "t": "樂國樂國，爰得我直。",
+          "s": "乐国乐国，爰得我直。",
+          "pinyin": [
+            "lè",
+            "guó",
+            "lè",
+            "guó",
+            "",
+            "yuán",
+            "dé",
+            "wǒ",
+            "zhí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大老鼠啊，别吃我的麦！多年侍奉你，你却不肯施恩。我要去那快乐的国度，求得公道。",
+        "t": "大老鼠啊，別喫我的麥！多年侍奉你，你卻不肯施恩。我要去那快樂的國度，求得公道。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "德",
+            "t": "德"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "dé",
+          "meaning": {
+            "s": "施恩",
+            "t": "施恩"
+          }
+        },
+        {
+          "word": {
+            "s": "适",
+            "t": "適"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "往",
+            "t": "往"
+          }
+        },
+        {
+          "word": {
+            "s": "直",
+            "t": "直"
+          },
+          "lineIndex": 3,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhí",
+          "meaning": {
+            "s": "正",
+            "t": "正"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "直按正来解，乐国是人能获得公正之地。",
+          "t": "直按正來解，樂國是人能獲得公正之地。"
+        },
+        "zhengJian": {
+          "t": "不肯施德於我",
+          "s": "不肯施德于我"
+        },
+        "maoZhuan": {
+          "t": "直得其直道",
+          "s": "直得其直道"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·二章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "德，施恩。适，往。直，正。",
+        "t": "德，施恩。適，往。直，正。"
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "碩鼠碩鼠，無食我苗！",
+          "s": "硕鼠硕鼠，无食我苗！",
+          "pinyin": [
+            "shuò",
+            "shǔ",
+            "shuò",
+            "shǔ",
+            "",
+            "wú",
+            "shí",
+            "wǒ",
+            "miáo",
+            ""
+          ]
+        },
+        {
+          "t": "三歲貫女，莫我肯勞。",
+          "s": "三岁贯女，莫我肯劳。",
+          "pinyin": [
+            "sān",
+            "suì",
+            "guàn",
+            "rǔ",
+            "",
+            "mò",
+            "wǒ",
+            "kěn",
+            "lào",
+            ""
+          ]
+        },
+        {
+          "t": "逝將去女，適彼樂郊。",
+          "s": "逝将去女，适彼乐郊。",
+          "pinyin": [
+            "shì",
+            "jiāng",
+            "qù",
+            "rǔ",
+            "",
+            "shì",
+            "bǐ",
+            "lè",
+            "jiāo",
+            ""
+          ]
+        },
+        {
+          "t": "樂郊樂郊，誰之永號。",
+          "s": "乐郊乐郊，谁之永号。",
+          "pinyin": [
+            "lè",
+            "jiāo",
+            "lè",
+            "jiāo",
+            "",
+            "shuí",
+            "zhī",
+            "yǒng",
+            "háo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "大老鼠啊，别吃我的禾苗！多年供养，你也不慰劳我。我要去那快乐的郊野，到了那里谁还会长声哀号？",
+        "t": "大老鼠啊，別喫我的禾苗！多年供養，你也不慰勞我。我要去那快樂的郊野，到了那裏誰還會長聲哀號？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "劳",
+            "t": "勞"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lào",
+          "meaning": {
+            "s": "慰劳",
+            "t": "慰勞"
+          }
+        },
+        {
+          "word": {
+            "s": "号",
+            "t": "號"
+          },
+          "lineIndex": 3,
+          "start": 8,
+          "length": 1,
+          "pinyin": "háo",
+          "meaning": {
+            "s": "呼哭",
+            "t": "呼哭"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "v1Summary": {
+          "s": "号解作呼，末句以呼号的消失写希望中的生活。",
+          "t": "號解作呼，末句以呼號的消失寫希望中的生活。"
+        },
+        "maoZhuan": {
+          "t": "苗嘉榖也",
+          "s": "苗嘉榖也"
+        },
+        "zhengJian": {
+          "t": "不肯勞來我",
+          "s": "不肯劳来我"
+        }
+      },
+      "classicalSources": {
+        "v1Summary": {
+          "label": "毛传·末章",
+          "url": "https://zh.wikisource.org/wiki/毛詩正義"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        }
+      },
+      "legacyNotes": {
+        "s": "劳（lào），慰劳。号（háo），呼哭。",
+        "t": "勞（lào），慰勞。號（háo），呼哭。"
+      }
+    }
+  ],
+  "glossaryIds": [
+    "shu",
+    "shuoshu",
+    "mai"
+  ]
+}

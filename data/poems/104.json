@@ -1,0 +1,298 @@
+{
+  "id": "104",
+  "num": 104,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "敝笱",
+    "t": "敝笱"
+  },
+  "themes": [
+    "婚姻",
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "敝笱",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%95%9D%E7%AC%B1"
+  },
+  "background": {
+    "s": "齐风以破鱼笼和鱼梁起兴，写齐女出行、随从众多。传统与齐鲁婚姻政治相联。",
+    "t": "齊風以破魚籠和魚樑起興，寫齊女出行、隨從衆多。傳統與齊魯婚姻政治相聯。"
+  },
+  "appreciation": {
+    "s": "前三句动作几乎停住，末句却用云、雨、水让队伍越来越有流势。破网留不住鱼，可与礼制拘束不住人相照。",
+    "t": "前三句動作幾乎停住，末句卻用雲、雨、水讓隊伍越來越有流勢。破網留不住魚，可與禮制拘束不住人相照。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "敝笱刺文姜也齊人惡魯桓公微弱不能防閑文",
+      "s": "敝笱刺文姜也齐人恶鲁桓公微弱不能防闲文"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "敝笱在梁，其魚魴鰥。",
+          "s": "敝笱在梁，其鱼鲂鳏。",
+          "pinyin": [
+            "bì",
+            "gǒu",
+            "zài",
+            "liáng",
+            "",
+            "qí",
+            "yú",
+            "fáng",
+            "guān",
+            ""
+          ]
+        },
+        {
+          "t": "齊子歸止，其從如雲。",
+          "s": "齐子归止，其从如云。",
+          "pinyin": [
+            "qí",
+            "zǐ",
+            "guī",
+            "zhǐ",
+            "",
+            "qí",
+            "cóng",
+            "rú",
+            "yún",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "破鱼笼放在梁上，鲂鱼和大鱼来去。齐女出嫁或归行，随从多得像云。",
+        "t": "破魚籠放在樑上，魴魚和大魚來去。齊女出嫁或歸行，隨從多得像雲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "笱",
+            "t": "笱"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "gǒu",
+          "meaning": {
+            "s": "捕鱼的竹笼。",
+            "t": "捕魚的竹籠。"
+          }
+        },
+        {
+          "word": {
+            "s": "鳏",
+            "t": "鰥"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "guān",
+          "meaning": {
+            "s": "这里指大鱼。",
+            "t": "這裏指大魚。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也鰥大魚",
+          "s": "兴也鳏大鱼"
+        },
+        "zhengJian": {
+          "t": "鰥魚子也魴也鰥也魚之易制者然而敝敗之笱不能制興者喩魯桓微弱不能防閑文姜終其初時之婉順",
+          "s": "鳏鱼子也鲂也鳏也鱼之易制者然而敝败之笱不能制兴者喩鲁桓微弱不能防闲文姜终其初时之婉顺"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "敝笱在梁，其魚魴鱮。",
+          "s": "敝笱在梁，其鱼鲂𫚈。",
+          "pinyin": [
+            "bì",
+            "gǒu",
+            "zài",
+            "liáng",
+            "",
+            "qí",
+            "yú",
+            "fáng",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "齊子歸止，其從如雨。",
+          "s": "齐子归止，其从如雨。",
+          "pinyin": [
+            "qí",
+            "zǐ",
+            "guī",
+            "zhǐ",
+            "",
+            "qí",
+            "cóng",
+            "rú",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "破鱼笼放在堰上，鲂鱼和鱮鱼往来。齐女归去，随从众多如雨。",
+        "t": "破魚籠放在堰上，魴魚和鱮魚往來。齊女歸去，隨從衆多如雨。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鲂",
+            "t": "魴"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "fáng",
+          "meaning": {
+            "s": "团头鲂一类。",
+            "t": "團頭魴一類。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "魴鱮大魚",
+          "s": "鲂鱮大鱼"
+        },
+        "zhengJian": {
+          "t": "鱮似魴而弱鱗",
+          "s": "鱮似鲂而弱鳞"
+        },
+        "zhuXi": {
+          "t": "比也鱮似魴厚而頭大或謂之鰱如雨亦多也",
+          "s": "比也鱮似鲂厚而头大或谓之鲢如雨亦多也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "敝笱在梁，其魚唯唯。",
+          "s": "敝笱在梁，其鱼唯唯。",
+          "pinyin": [
+            "bì",
+            "gǒu",
+            "zài",
+            "liáng",
+            "",
+            "qí",
+            "yú",
+            "wéi",
+            "wéi",
+            ""
+          ]
+        },
+        {
+          "t": "齊子歸止，其從如水。",
+          "s": "齐子归止，其从如水。",
+          "pinyin": [
+            "qí",
+            "zǐ",
+            "guī",
+            "zhǐ",
+            "",
+            "qí",
+            "cóng",
+            "rú",
+            "shuǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "破鱼笼放在鱼梁，群鱼自由游动。齐女归去，随从多得像流水。",
+        "t": "破魚籠放在魚樑，羣魚自由遊動。齊女歸去，隨從多得像流水。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "唯唯",
+            "t": "唯唯"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wéi wéi",
+          "meaning": {
+            "s": "鱼来去自如貌。",
+            "t": "魚來去自如貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "唯唯出入不制",
+          "s": "唯唯出入不制"
+        },
+        "zhengJian": {
+          "t": "唯唯行相隨順之貌",
+          "s": "唯唯行相随顺之貌"
+        },
+        "zhuXi": {
+          "t": "比也唯唯行出入之貌如水亦多也",
+          "s": "比也唯唯行出入之貌如水亦多也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

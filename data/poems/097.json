@@ -1,0 +1,339 @@
+{
+  "id": "097",
+  "num": 97,
+  "category": "国风",
+  "section": "齐风",
+  "title": {
+    "s": "还",
+    "t": "還"
+  },
+  "themes": [
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "還",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%82%84"
+  },
+  "background": {
+    "s": "齐风田猎诗。两名猎者在峱山相逢，合力追兽并互相称赞。",
+    "t": "齊風田獵詩。兩名獵者在峱山相逢，合力追獸並互相稱讚。"
+  },
+  "appreciation": {
+    "s": "偶遇、并驱、揖赞在每章完整重复，猎物逐个换成野猪、雄兽和狼，歌的欢快来自配合默契。",
+    "t": "偶遇、並驅、揖贊在每章完整重複，獵物逐個換成野豬、雄獸和狼，歌的歡快來自配合默契。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "還刺荒也哀公好田獵從禽獸而無厭國人化之",
+      "s": "还刺荒也哀公好田猎从禽兽而无厌国人化之"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "子之還兮，遭我乎峱之閒兮。",
+          "s": "子之还兮，遭我乎峱之闲兮。",
+          "pinyin": [
+            "zǐ",
+            "zhī",
+            "hái",
+            "xī",
+            "",
+            "zāo",
+            "wǒ",
+            "hū",
+            "náo",
+            "zhī",
+            "xián",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "並驅從兩肩兮，揖我謂我儇兮。",
+          "s": "并驱从两肩兮，揖我谓我儇兮。",
+          "pinyin": [
+            "bìng",
+            "qū",
+            "cóng",
+            "liǎng",
+            "jiān",
+            "xī",
+            "",
+            "yī",
+            "wǒ",
+            "wèi",
+            "wǒ",
+            "xuān",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你果真敏捷呀，在峱山之间碰见我。咱们并马逐两头大野猪，你向我行礼，夸我身手好。",
+        "t": "你果真敏捷呀，在峱山之間碰見我。咱們並馬逐兩頭大野豬，你向我行禮，誇我身手好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "峱",
+            "t": "峱"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "náo",
+          "meaning": {
+            "s": "山名。",
+            "t": "山名。"
+          }
+        },
+        {
+          "word": {
+            "s": "儇",
+            "t": "儇"
+          },
+          "lineIndex": 1,
+          "start": 11,
+          "length": 1,
+          "pinyin": "xuān",
+          "meaning": {
+            "s": "敏捷。",
+            "t": "敏捷。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "從逐也獸三嵗曰肩儇利也",
+          "s": "从逐也兽三岁曰肩儇利也"
+        },
+        "zhengJian": {
+          "t": "竝倂也子也我也倂驅而逐禽獸子則揖耦我謂我儇譽之也譽之者以報前言還也",
+          "s": "竝倂也子也我也倂驱而逐禽兽子则揖耦我谓我儇誉之也誉之者以报前言还也"
+        },
+        "zhuXi": {
+          "t": "賦也還便捷之貌峱山名也從逐也獸三歲曰肩儇利也○獵者交",
+          "s": "赋也还便捷之貌峱山名也从逐也兽三岁曰肩儇利也○猎者交"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "子之茂兮，遭我乎峱之道兮。",
+          "s": "子之茂兮，遭我乎峱之道兮。",
+          "pinyin": [
+            "zǐ",
+            "zhī",
+            "mào",
+            "xī",
+            "",
+            "zāo",
+            "wǒ",
+            "hū",
+            "náo",
+            "zhī",
+            "dào",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "並驅從兩牡兮，揖我謂我好兮。",
+          "s": "并驱从两牡兮，揖我谓我好兮。",
+          "pinyin": [
+            "bìng",
+            "qū",
+            "cóng",
+            "liǎng",
+            "mǔ",
+            "xī",
+            "",
+            "yī",
+            "wǒ",
+            "wèi",
+            "wǒ",
+            "hǎo",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你果然出色，在峱山路上遇见我。我们并马追两头雄兽，你拱手称我好。",
+        "t": "你果然出色，在峱山路上遇見我。我們並馬追兩頭雄獸，你拱手稱我好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "牡",
+            "t": "牡"
+          },
+          "lineIndex": 1,
+          "start": 4,
+          "length": 1,
+          "pinyin": "mǔ",
+          "meaning": {
+            "s": "雄性动物。",
+            "t": "雄性動物。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "茂美也竝驅從兩牡兮",
+          "s": "茂美也竝驱从两牡兮"
+        },
+        "zhengJian": {
+          "t": "譽之言好者以報前言茂也",
+          "s": "誉之言好者以报前言茂也"
+        },
+        "zhuXi": {
+          "t": "賦也茂美也",
+          "s": "赋也茂美也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "子之昌兮，遭我乎峱之陽兮。",
+          "s": "子之昌兮，遭我乎峱之阳兮。",
+          "pinyin": [
+            "zǐ",
+            "zhī",
+            "chāng",
+            "xī",
+            "",
+            "zāo",
+            "wǒ",
+            "hū",
+            "náo",
+            "zhī",
+            "yáng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "並驅從兩狼兮，揖我謂我臧兮。",
+          "s": "并驱从两狼兮，揖我谓我臧兮。",
+          "pinyin": [
+            "bìng",
+            "qū",
+            "cóng",
+            "liǎng",
+            "láng",
+            "xī",
+            "",
+            "yī",
+            "wǒ",
+            "wèi",
+            "wǒ",
+            "zāng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你果真英武，在峱山南面遇见我。我们并马追两只狼，你拱手夸我不错。",
+        "t": "你果真英武，在峱山南面遇見我。我們並馬追兩隻狼，你拱手誇我不錯。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阳",
+            "t": "陽"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "yáng",
+          "meaning": {
+            "s": "山的南面。",
+            "t": "山的南面。"
+          }
+        },
+        {
+          "word": {
+            "s": "臧",
+            "t": "臧"
+          },
+          "lineIndex": 1,
+          "start": 11,
+          "length": 1,
+          "pinyin": "zāng",
+          "meaning": {
+            "s": "好。",
+            "t": "好。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "昌佼好貌竝驅從兩狼兮",
+          "s": "昌佼好貌竝驱从两狼兮"
+        },
+        "maoZhuan": {
+          "t": "狼獸名臧善也",
+          "s": "狼兽名臧善也"
+        },
+        "zhuXi": {
+          "t": "賦也昌盛也山南曰陽狼似犬銳頭",
+          "s": "赋也昌盛也山南曰阳狼似犬锐头"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_008.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

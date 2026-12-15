@@ -1,0 +1,327 @@
+{
+  "id": "150",
+  "num": 150,
+  "category": "国风",
+  "section": "曹风",
+  "title": {
+    "s": "蜉蝣",
+    "t": "蜉蝣"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蜉蝣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%9C%89%E8%9D%A3"
+  },
+  "background": {
+    "s": "《桧风》三章都写蜉蝣的鲜明羽翼和难以安顿的愁思。",
+    "t": "《檜風》三章都寫蜉蝣的鮮明羽翼和難以安頓的愁思。"
+  },
+  "appreciation": {
+    "s": "羽翼华美，人的心却无所定止，章末的归处问语让这对反差不断重现。",
+    "t": "羽翼華美，人的心卻無所定止，章末的歸處問語讓這對反差不斷重現。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蜉蝣刺奢也昭公國小而廹無法以自守好奢而",
+      "s": "蜉蝣刺奢也昭公国小而廹无法以自守好奢而"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蜉蝣之羽，衣裳楚楚。",
+          "s": "蜉蝣之羽，衣裳楚楚。",
+          "pinyin": [
+            "fú",
+            "yóu",
+            "zhī",
+            "yǔ",
+            "",
+            "yī",
+            "shang",
+            "chǔ",
+            "chǔ",
+            ""
+          ]
+        },
+        {
+          "t": "心之憂矣，於我歸處。",
+          "s": "心之忧矣，于我归处。",
+          "pinyin": [
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "yú",
+            "wǒ",
+            "guī",
+            "chù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蜉蝣的翅膀，像鲜明齐整的衣裳。我心忧愁，到何处可以安住？",
+        "t": "蜉蝣的翅膀，像鮮明齊整的衣裳。我心憂愁，到何處可以安住？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蜉蝣",
+            "t": "蜉蝣"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "fú yóu",
+          "meaning": {
+            "s": "水边常见的短命有翅昆虫。",
+            "t": "水邊常見的短命有翅昆蟲。"
+          }
+        },
+        {
+          "word": {
+            "s": "楚楚",
+            "t": "楚楚"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "chǔ chǔ",
+          "meaning": {
+            "s": "整齐鲜明貌。",
+            "t": "整齊鮮明貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也蜉蝣渠略也朝生夕死猶有羽翼以自脩飾楚椘鮮明貌",
+          "s": "兴也蜉蝣渠略也朝生夕死犹有羽翼以自修饰楚椘鲜明貌"
+        },
+        "zhengJian": {
+          "t": "興者喻昭公之朝其羣臣皆小人也徒整飾其衣裳不知國之將廹脅君臣死亡無日如渠略然",
+          "s": "兴者喻昭公之朝其群臣皆小人也徒整饰其衣裳不知国之将廹胁君臣死亡无日如渠略然"
+        },
+        "zhuXi": {
+          "t": "比也蜉蝣渠略",
+          "s": "比也蜉蝣渠略"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蜉蝣之翼，采采衣服。",
+          "s": "蜉蝣之翼，采采衣服。",
+          "pinyin": [
+            "fú",
+            "yóu",
+            "zhī",
+            "yì",
+            "",
+            "cǎi",
+            "cǎi",
+            "yī",
+            "fu",
+            ""
+          ]
+        },
+        {
+          "t": "心之憂矣，於我歸息。",
+          "s": "心之忧矣，于我归息。",
+          "pinyin": [
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "yú",
+            "wǒ",
+            "guī",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蜉蝣的翼如有光彩的衣服。我心忧愁，到哪里能得休息？",
+        "t": "蜉蝣的翼如有光彩的衣服。我心憂愁，到哪裏能得休息？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "采采",
+            "t": "采采"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "cǎi cǎi",
+          "meaning": {
+            "s": "光彩鲜盛。",
+            "t": "光彩鮮盛。"
+          }
+        },
+        {
+          "word": {
+            "s": "息",
+            "t": "息"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "休息。",
+            "t": "休息。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "采采衆多也",
+          "s": "采采众多也"
+        },
+        "zhuXi": {
+          "t": "比也采采華飾也息止也",
+          "s": "比也采采华饰也息止也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "蜉蝣掘閱，麻衣如雪。",
+          "s": "蜉蝣掘阅，麻衣如雪。",
+          "pinyin": [
+            "fú",
+            "yóu",
+            "jué",
+            "yuè",
+            "",
+            "má",
+            "yī",
+            "rú",
+            "xuě",
+            ""
+          ]
+        },
+        {
+          "t": "心之憂矣，於我歸說。",
+          "s": "心之忧矣，于我归说。",
+          "pinyin": [
+            "xīn",
+            "zhī",
+            "yōu",
+            "yǐ",
+            "",
+            "yú",
+            "wǒ",
+            "guī",
+            "shuō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "蜉蝣破土而出，洁白如雪麻衣。我心忧愁，哪里能让我停下来？",
+        "t": "蜉蝣破土而出，潔白如雪麻衣。我心憂愁，哪裏能讓我停下來？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "掘阅",
+            "t": "掘閱"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jué yuè",
+          "meaning": {
+            "s": "破土而出，一解为新出之貌。",
+            "t": "破土而出，一解爲新出之貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "说",
+            "t": "說"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shuō",
+          "meaning": {
+            "s": "通“税”，休止。",
+            "t": "通“稅”，休止。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "掘閲容閲也如雪言鮮絜",
+          "s": "掘阅容阅也如雪言鲜絜"
+        },
+        "zhengJian": {
+          "t": "掘閲掘地解閱謂其始生時也以解閲喻君臣朝夕變昜衣服也麻衣深衣諸侯之朝朝服朝夕則深衣也",
+          "s": "掘阅掘地解阅谓其始生时也以解阅喻君臣朝夕变昜衣服也麻衣深衣诸侯之朝朝服朝夕则深衣也"
+        },
+        "zhuXi": {
+          "t": "比也掘閲未詳説舍息也",
+          "s": "比也掘阅未详说舍息也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "fuyou"
+  ]
+}

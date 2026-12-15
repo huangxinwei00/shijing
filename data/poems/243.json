@@ -1,0 +1,607 @@
+{
+  "id": "243",
+  "num": 243,
+  "category": "大雅",
+  "section": "文王之什",
+  "title": {
+    "s": "下武",
+    "t": "下武"
+  },
+  "themes": [
+    "历史",
+    "天命"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "下武",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%B8%8B%E6%AD%A6"
+  },
+  "background": {
+    "s": "《大雅》的王室赞歌，以继承祖业、配合天命为中心。",
+    "t": "《大雅》的王室讚歌，以繼承祖業、配合天命爲中心。"
+  },
+  "appreciation": {
+    "s": "上一章末尾的语句常成为下一章开头，接续形式本身呼应传承的主题。",
+    "t": "上一章末尾的語句常成爲下一章開頭，接續形式本身呼應傳承的主題。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "下武繼文也武王有聖徳復受天命能昭先人之",
+      "s": "下武继文也武王有圣徳复受天命能昭先人之"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "下武維周，世有哲王。",
+          "s": "下武维周，世有哲王。",
+          "pinyin": [
+            "xià",
+            "wǔ",
+            "wéi",
+            "zhōu",
+            "",
+            "shì",
+            "yǒu",
+            "zhé",
+            "wáng",
+            ""
+          ]
+        },
+        {
+          "t": "三后在天，王配于京。",
+          "s": "三后在天，王配于京。",
+          "pinyin": [
+            "sān",
+            "hòu",
+            "zài",
+            "tiān",
+            "",
+            "wáng",
+            "pèi",
+            "yú",
+            "jīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "周家后世继承前业，世代有明哲之王。三位先王在天，当今王在京城与他们相配。",
+        "t": "周家後世繼承前業，世代有明哲之王。三位先王在天，當今王在京城與他們相配。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "哲王",
+            "t": "哲王"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zhé wáng",
+          "meaning": {
+            "s": "明哲的君王。",
+            "t": "明哲的君王。"
+          }
+        },
+        {
+          "word": {
+            "s": "三后",
+            "t": "三后"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "sān hòu",
+          "meaning": {
+            "s": "周的三位先王。",
+            "t": "周的三位先王。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "下猶後也哲知也後人能繼先祖者維有周家最大世世益有明知之王謂太王王季文王稍就盛也",
+          "s": "下犹后也哲知也后人能继先祖者维有周家最大世世益有明知之王谓太王王季文王稍就盛也"
+        },
+        "maoZhuan": {
+          "t": "三后太王王季文王也王武王也",
+          "s": "三后太王王季文王也王武王也"
+        },
+        "zhuXi": {
+          "t": "賦也下義未",
+          "s": "赋也下义未"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "王配于京，世德作求。",
+          "s": "王配于京，世德作求。",
+          "pinyin": [
+            "wáng",
+            "pèi",
+            "yú",
+            "jīng",
+            "",
+            "shì",
+            "dé",
+            "zuò",
+            "qiú",
+            ""
+          ]
+        },
+        {
+          "t": "永言配命，成王之孚。",
+          "s": "永言配命，成王之孚。",
+          "pinyin": [
+            "yǒng",
+            "yán",
+            "pèi",
+            "mìng",
+            "",
+            "chéng",
+            "wáng",
+            "zhī",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "君王在京配享先祖，追求世代相传的德行。常思与天命相合，成就王者的信誉。",
+        "t": "君王在京配享先祖，追求世代相傳的德行。常思與天命相合，成就王者的信譽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "作求",
+            "t": "作求"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zuò qiú",
+          "meaning": {
+            "s": "有所追求。",
+            "t": "有所追求。"
+          }
+        },
+        {
+          "word": {
+            "s": "孚",
+            "t": "孚"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "fú",
+          "meaning": {
+            "s": "信。",
+            "t": "信。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "作為求終也武王配行三后之道於鎬京者以其世世積德庶為終成其大功",
+          "s": "作为求终也武王配行三后之道于镐京者以其世世积德庶为终成其大功"
+        },
+        "zhuXi": {
+          "t": "賦也言武王能繼先王之德而長言合於天理故能成王者之信於天下也若暫合而遽離暫得而遽失則",
+          "s": "赋也言武王能继先王之德而长言合于天理故能成王者之信于天下也若暂合而遽离暂得而遽失则"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "成王之孚，下土之式。",
+          "s": "成王之孚，下土之式。",
+          "pinyin": [
+            "chéng",
+            "wáng",
+            "zhī",
+            "fú",
+            "",
+            "xià",
+            "tǔ",
+            "zhī",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "永言孝思，孝思維則。",
+          "s": "永言孝思，孝思维则。",
+          "pinyin": [
+            "yǒng",
+            "yán",
+            "xiào",
+            "sī",
+            "",
+            "xiào",
+            "sī",
+            "wéi",
+            "zé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "王者的诚信成为天下的准则。常念孝道，以此作为行事法则。",
+        "t": "王者的誠信成爲天下的準則。常念孝道，以此作爲行事法則。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "下土",
+            "t": "下土"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "xià tǔ",
+          "meaning": {
+            "s": "天下。",
+            "t": "天下。"
+          }
+        },
+        {
+          "word": {
+            "s": "式",
+            "t": "式"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "法式。",
+            "t": "法式。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "王道尚信則天下以為法勤行之",
+          "s": "王道尚信则天下以为法勤行之"
+        },
+        "maoZhuan": {
+          "t": "則其先人也",
+          "s": "则其先人也"
+        },
+        "zhuXi": {
+          "t": "賦也式則皆法也○言武王所以能成王者之信而為四方之法者以其長言孝思而不忘是以其孝可為法",
+          "s": "赋也式则皆法也○言武王所以能成王者之信而为四方之法者以其长言孝思而不忘是以其孝可为法"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "媚茲一人，應侯順德。",
+          "s": "媚兹一人，应侯顺德。",
+          "pinyin": [
+            "mèi",
+            "zī",
+            "yì",
+            "rén",
+            "",
+            "yìng",
+            "hóu",
+            "shùn",
+            "dé",
+            ""
+          ]
+        },
+        {
+          "t": "永言孝思，昭哉嗣服。",
+          "s": "永言孝思，昭哉嗣服。",
+          "pinyin": [
+            "yǒng",
+            "yán",
+            "xiào",
+            "sī",
+            "",
+            "zhāo",
+            "zāi",
+            "sì",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "众人爱戴这位王，因为他以顺德应合众心。常怀孝思，继承的王业光明。",
+        "t": "衆人愛戴這位王，因爲他以順德應合衆心。常懷孝思，繼承的王業光明。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "一人",
+            "t": "一人"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yì rén",
+          "meaning": {
+            "s": "指天子。",
+            "t": "指天子。"
+          }
+        },
+        {
+          "word": {
+            "s": "嗣服",
+            "t": "嗣服"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "sì fú",
+          "meaning": {
+            "s": "继续王业。",
+            "t": "繼續王業。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "一人天子也應當侯維也",
+          "s": "一人天子也应当侯维也"
+        },
+        "zhengJian": {
+          "t": "媚愛兹此也可愛乎武王能當此順德謂能成其祖考之功也易曰君子以順德積小以髙大",
+          "s": "媚爱兹此也可爱乎武王能当此顺德谓能成其祖考之功也易曰君子以顺德积小以髙大"
+        },
+        "zhuXi": {
+          "t": "賦也媚愛也一人謂武王應如丕應徯志之應侯維服事也○言天下",
+          "s": "赋也媚爱也一人谓武王应如丕应徯志之应侯维服事也○言天下"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "昭茲來許，繩其祖武。",
+          "s": "昭兹来许，绳其祖武。",
+          "pinyin": [
+            "zhāo",
+            "zī",
+            "lái",
+            "xǔ",
+            "",
+            "shéng",
+            "qí",
+            "zǔ",
+            "wǔ",
+            ""
+          ]
+        },
+        {
+          "t": "於萬斯年，受天之祜。",
+          "s": "于万斯年，受天之祜。",
+          "pinyin": [
+            "yú",
+            "wàn",
+            "sī",
+            "nián",
+            "",
+            "shòu",
+            "tiān",
+            "zhī",
+            "hù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "后来者光明，继续沿着祖先的步迹。愿千秋万年承受上天的福泽。",
+        "t": "後來者光明，繼續沿着祖先的步跡。願千秋萬年承受上天的福澤。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绳",
+            "t": "繩"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "shéng",
+          "meaning": {
+            "s": "继承。",
+            "t": "繼承。"
+          }
+        },
+        {
+          "word": {
+            "s": "祖武",
+            "t": "祖武"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zǔ wǔ",
+          "meaning": {
+            "s": "祖先的足迹。",
+            "t": "祖先的足跡。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "許進繩戒武迹也",
+          "s": "许进绳戒武迹也"
+        },
+        "zhengJian": {
+          "t": "兹此來勤也武王能明此勤行進於善道戒慎其祖考所履踐之迹美其終成之",
+          "s": "兹此来勤也武王能明此勤行进于善道戒慎其祖考所履践之迹美其终成之"
+        },
+        "zhuXi": {
+          "t": "賦也昭茲承上句而言",
+          "s": "赋也昭兹承上句而言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "受天之祜，四方來賀。",
+          "s": "受天之祜，四方来贺。",
+          "pinyin": [
+            "shòu",
+            "tiān",
+            "zhī",
+            "hù",
+            "",
+            "sì",
+            "fāng",
+            "lái",
+            "hè",
+            ""
+          ]
+        },
+        {
+          "t": "於萬斯年，不遐有佐。",
+          "s": "于万斯年，不遐有佐。",
+          "pinyin": [
+            "yú",
+            "wàn",
+            "sī",
+            "nián",
+            "",
+            "bù",
+            "xiá",
+            "yǒu",
+            "zuǒ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "承受天福，四方前来庆贺。往后千秋万年，岂会没有辅佐之人？",
+        "t": "承受天福，四方前來慶賀。往後千秋萬年，豈會沒有輔佐之人？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "祜",
+            "t": "祜"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "hù",
+          "meaning": {
+            "s": "福。",
+            "t": "福。"
+          }
+        },
+        {
+          "word": {
+            "s": "遐",
+            "t": "遐"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "xiá",
+          "meaning": {
+            "s": "此处作反问的语气词。",
+            "t": "此處作反問的語氣詞。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "逺夷來佐也",
+          "s": "逺夷来佐也"
+        },
+        "zhengJian": {
+          "t": "武王受此萬年之壽不逺有佐言其輔佐之臣亦宜蒙其餘福也書曰公其以予萬億年亦君臣同福禄也",
+          "s": "武王受此万年之寿不逺有佐言其辅佐之臣亦宜蒙其余福也书曰公其以予万亿年亦君臣同福禄也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

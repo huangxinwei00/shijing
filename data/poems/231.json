@@ -1,0 +1,367 @@
+{
+  "id": "231",
+  "num": 231,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "瓠叶",
+    "t": "瓠葉"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "瓠葉",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%93%A0%E8%91%89"
+  },
+  "background": {
+    "s": "通过简朴菜肴和往来敬酒写宴礼。",
+    "t": "通過簡樸菜餚和往來敬酒寫宴禮。"
+  },
+  "appreciation": {
+    "s": "从尝到献、从宾答主人到主人劝酬，换字标记主客之间不同的动作。",
+    "t": "從嚐到獻、從賓答主人到主人勸酬，換字標記主客之間不同的動作。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "瓠葉大夫刺幽王也上棄禮而不能行雖有牲牢",
+      "s": "瓠叶大夫刺幽王也上弃礼而不能行虽有牲牢"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "幡幡瓠葉，采之亨之。",
+          "s": "幡幡瓠叶，采之亨之。",
+          "pinyin": [
+            "fān",
+            "fān",
+            "hù",
+            "yè",
+            "",
+            "cǎi",
+            "zhī",
+            "hēng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，酌言嘗之。",
+          "s": "君子有酒，酌言尝之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "zhuó",
+            "yán",
+            "cháng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "葫芦叶舒展，采来煮食。主人有酒，斟上一杯先尝。",
+        "t": "葫蘆葉舒展，採來煮食。主人有酒，斟上一杯先嚐。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "亨",
+            "t": "亨"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "hēng",
+          "meaning": {
+            "s": "烹煮",
+            "t": "烹煮"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "幡幡瓠葉貎庶人之菜也",
+          "s": "幡幡瓠叶貎庶人之菜也"
+        },
+        "zhuXi": {
+          "t": "賦也幡幡",
+          "s": "赋也幡幡"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有兔斯首，炮之燔之。",
+          "s": "有兔斯首，炮之燔之。",
+          "pinyin": [
+            "yǒu",
+            "tù",
+            "sī",
+            "shǒu",
+            "",
+            "pào",
+            "zhī",
+            "fán",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，酌言獻之。",
+          "s": "君子有酒，酌言献之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "zhuó",
+            "yán",
+            "xiàn",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "有一头兔，裹烧并烤熟。主人有酒，斟了献给宾客。",
+        "t": "有一頭兔，裹燒並烤熟。主人有酒，斟了獻給賓客。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "炮",
+            "t": "炮"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "pào",
+          "meaning": {
+            "s": "裹物而烧",
+            "t": "裹物而燒"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "毛曰炮加火曰燔獻奏也",
+          "s": "毛曰炮加火曰燔献奏也"
+        },
+        "zhengJian": {
+          "t": "斯白也今俗語斯白之字作鮮齊魯之間聲近斯有兔白首者兔之小者也",
+          "s": "斯白也今俗语斯白之字作鲜齐鲁之间声近斯有兔白首者兔之小者也"
+        },
+        "zhuXi": {
+          "t": "賦也有兔斯首一兔也猶數魚以尾也毛曰炮加火曰燔亦薄物也",
+          "s": "赋也有兔斯首一兔也犹数鱼以尾也毛曰炮加火曰燔亦薄物也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "有兔斯首，燔之炙之。",
+          "s": "有兔斯首，燔之炙之。",
+          "pinyin": [
+            "yǒu",
+            "tù",
+            "sī",
+            "shǒu",
+            "",
+            "fán",
+            "zhī",
+            "zhì",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，酌言酢之。",
+          "s": "君子有酒，酌言酢之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "zhuó",
+            "yán",
+            "cù",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "把兔肉烧熟炙好。斟酒请宾客回敬主人。",
+        "t": "把兔肉燒熟炙好。斟酒請賓客回敬主人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "酢",
+            "t": "酢"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "cù",
+          "meaning": {
+            "s": "回敬",
+            "t": "回敬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "炕火曰炙酢報也",
+          "s": "炕火曰炙酢报也"
+        },
+        "zhengJian": {
+          "t": "報者賓既卒爵洗而酌主人也凡治兔之宜鮮者毛炮之柔者炙之乾者燔之",
+          "s": "报者宾既卒爵洗而酌主人也凡治兔之宜鲜者毛炮之柔者炙之干者燔之"
+        },
+        "zhuXi": {
+          "t": "賦也炕火曰炙謂以物貫之而舉於火也上以炙之酢報也賔既卒爵而酌主人",
+          "s": "赋也炕火曰炙谓以物贯之而举于火也上以炙之酢报也賔既卒爵而酌主人"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "有兔斯首，燔之炮之。",
+          "s": "有兔斯首，燔之炮之。",
+          "pinyin": [
+            "yǒu",
+            "tù",
+            "sī",
+            "shǒu",
+            "",
+            "fán",
+            "zhī",
+            "pào",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，酌言醻之。",
+          "s": "君子有酒，酌言醻之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "zhuó",
+            "yán",
+            "chóu",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "烤好兔肉。主人斟酒，再向宾客酬饮。",
+        "t": "烤好兔肉。主人斟酒，再向賓客酬飲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "醻",
+            "t": "醻"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "chóu",
+          "meaning": {
+            "s": "酬酒",
+            "t": "酬酒"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "醻道飲也",
+          "s": "醻道饮也"
+        },
+        "zhengJian": {
+          "t": "主人既卒酢爵又酌自飲卒爵復酌進賔猶今俗之勸酒",
+          "s": "主人既卒酢爵又酌自饮卒爵复酌进賔犹今俗之劝酒"
+        },
+        "zhuXi": {
+          "t": "賦也醻導飲也",
+          "s": "赋也醻导饮也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "tu"
+  ]
+}

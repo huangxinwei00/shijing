@@ -1,0 +1,498 @@
+{
+  "id": "054",
+  "num": 54,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "载驰",
+    "t": "載馳"
+  },
+  "themes": [
+    "思念",
+    "思乡",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "載馳",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%BC%89%E9%A6%B3"
+  },
+  "background": {
+    "s": "诗中许国的女子疾驰赴卫吊唁，受到许大夫阻拦。传统系为许穆夫人卫亡时之作。",
+    "t": "詩中許國的女子疾馳赴衛弔唁，受到許大夫阻攔。傳統係爲許穆夫人衛亡時之作。"
+  },
+  "appreciation": {
+    "s": "行车、停阻、登丘到野麦，动作始终向前。末句将众大夫的盘算与自己求援的方向相较，显出抉择。",
+    "t": "行車、停阻、登丘到野麥，動作始終向前。末句將衆大夫的盤算與自己求援的方向相較，顯出抉擇。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "載馳許穆夫人作也閔其宗國顚覆自傷不能救",
+      "s": "载驰许穆夫人作也闵其宗国顚覆自伤不能救"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "載馳載驅，歸唁衞侯，驅馬悠悠，言至于漕，大夫跋涉，我心則憂。",
+          "s": "载驰载驱，归唁衞侯，驱马悠悠，言至于漕，大夫跋涉，我心则忧。",
+          "pinyin": [
+            "zǎi",
+            "chí",
+            "zǎi",
+            "qū",
+            "",
+            "guī",
+            "yàn",
+            "wèi",
+            "hóu",
+            "",
+            "qū",
+            "mǎ",
+            "yōu",
+            "yōu",
+            "",
+            "yán",
+            "zhì",
+            "yú",
+            "cáo",
+            "",
+            "dài",
+            "fu",
+            "bá",
+            "shè",
+            "",
+            "wǒ",
+            "xīn",
+            "zé",
+            "yōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "扬鞭赶车，回去吊唁卫侯。驱马走远，想赶到漕邑。大夫们跋涉追来，叫我心中担忧。",
+        "t": "揚鞭趕車，回去弔唁衛侯。驅馬走遠，想趕到漕邑。大夫們跋涉追來，叫我心中擔憂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "唁",
+            "t": "唁"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "yàn",
+          "meaning": {
+            "s": "慰问死者家属或失国者。",
+            "t": "慰問死者家屬或失國者。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "悠悠逺貌漕衞東邑",
+          "s": "悠悠逺貌漕衞东邑"
+        },
+        "zhengJian": {
+          "t": "夫人願御者",
+          "s": "夫人愿御者"
+        },
+        "zhuXi": {
+          "t": "賦也載則也弔失國曰唁悠悠遠而未至之貌草行曰跋水行曰涉○宣",
+          "s": "赋也载则也吊失国曰唁悠悠远而未至之貌草行曰跋水行曰涉○宣"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "既不我嘉，不能旋反，視爾不臧，我思不遠。",
+          "s": "既不我嘉，不能旋反，视尔不臧，我思不远。",
+          "pinyin": [
+            "jì",
+            "bù",
+            "wǒ",
+            "jiā",
+            "",
+            "bù",
+            "néng",
+            "xuán",
+            "fǎn",
+            "",
+            "shì",
+            "ěr",
+            "bù",
+            "zāng",
+            "",
+            "wǒ",
+            "sī",
+            "bù",
+            "yuǎn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你们既然不赞同我，我却不能转身而还。看你们的做法未必妥当，我的思虑自有原由。",
+        "t": "你們既然不贊同我，我卻不能轉身而還。看你們的做法未必妥當，我的思慮自有原由。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "嘉",
+            "t": "嘉"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jiā",
+          "meaning": {
+            "s": "认为好、赞同。",
+            "t": "認爲好、贊同。"
+          }
+        },
+        {
+          "word": {
+            "s": "旋反",
+            "t": "旋反"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xuán fǎn",
+          "meaning": {
+            "s": "转身返回。",
+            "t": "轉身返回。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不能旋反我思也",
+          "s": "不能旋反我思也"
+        },
+        "zhengJian": {
+          "t": "既盡嘉善也言許人不善我欲歸唁凡",
+          "s": "既尽嘉善也言许人不善我欲归唁凡"
+        },
+        "zhuXi": {
+          "t": "賦也嘉臧皆善也遠猶忘也濟渡也自許歸衞必有所渡之水也閟",
+          "s": "赋也嘉臧皆善也远犹忘也济渡也自许归衞必有所渡之水也閟"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "既不我嘉，不能旋濟，視爾不臧，我思不閟。",
+          "s": "既不我嘉，不能旋济，视尔不臧，我思不閟。",
+          "pinyin": [
+            "jì",
+            "bù",
+            "wǒ",
+            "jiā",
+            "",
+            "bù",
+            "néng",
+            "xuán",
+            "jì",
+            "",
+            "shì",
+            "ěr",
+            "bù",
+            "zāng",
+            "",
+            "wǒ",
+            "sī",
+            "bú",
+            "bì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你们既然不赞同我，我却不能转回渡河。看你们的做法并不好，我的思虑不会因此停止。",
+        "t": "你們既然不贊同我，我卻不能轉回渡河。看你們的做法並不好，我的思慮不會因此停止。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "閟",
+            "t": "閟"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "闭止。",
+            "t": "閉止。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "濟止也視爾不臧",
+          "s": "济止也视尔不臧"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "陟彼阿丘，言采其蝱，女子善懷，亦各有行，許人尤之，衆穉且狂。",
+          "s": "陟彼阿丘，言采其蝱，女子善怀，亦各有行，许人尤之，众穉且狂。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "ā",
+            "qiū",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "méng",
+            "",
+            "nǚ",
+            "zǐ",
+            "shàn",
+            "huái",
+            "",
+            "yì",
+            "gè",
+            "yǒu",
+            "xíng",
+            "",
+            "xǔ",
+            "rén",
+            "yóu",
+            "zhī",
+            "",
+            "zhòng",
+            "zhì",
+            "qiě",
+            "kuáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登上斜坡小丘，采那贝母。女子容易怀念故土，却也各有行止。许人责我，众人何其幼稚狂妄。",
+        "t": "登上斜坡小丘，採那貝母。女子容易懷念故土，卻也各有行止。許人責我，衆人何其幼稚狂妄。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蝱",
+            "t": "蝱"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "méng",
+          "meaning": {
+            "s": "草名贝母。",
+            "t": "草名貝母。"
+          }
+        },
+        {
+          "word": {
+            "s": "尤之",
+            "t": "尤之"
+          },
+          "lineIndex": 0,
+          "start": 22,
+          "length": 2,
+          "pinyin": "yóu zhī",
+          "meaning": {
+            "s": "责备她。",
+            "t": "責備她。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "偏髙曰阿丘蝱貝母也升至偏髙之丘采其蝱者将以療疾",
+          "s": "偏髙曰阿丘蝱贝母也升至偏髙之丘采其蝱者将以疗疾"
+        },
+        "zhengJian": {
+          "t": "升丘采貝母猶婦人之適異國欲得力助安宗國也女子善懐",
+          "s": "升丘采贝母犹妇人之适异国欲得力助安宗国也女子善懐"
+        },
+        "zhuXi": {
+          "t": "賦也偏高曰阿",
+          "s": "赋也偏高曰阿"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "我行其野，芃芃其麥，控于大邦，誰因誰極，大夫君子，無我有尤，百爾所思，不如我所之。",
+          "s": "我行其野，芃芃其麦，控于大邦，谁因谁极，大夫君子，无我有尤，百尔所思，不如我所之。",
+          "pinyin": [
+            "wǒ",
+            "xíng",
+            "qí",
+            "yě",
+            "",
+            "péng",
+            "péng",
+            "qí",
+            "mài",
+            "",
+            "kòng",
+            "yú",
+            "dà",
+            "bāng",
+            "",
+            "shuí",
+            "yīn",
+            "shuí",
+            "jí",
+            "",
+            "dài",
+            "fu",
+            "jūn",
+            "zǐ",
+            "",
+            "wú",
+            "wǒ",
+            "yǒu",
+            "yóu",
+            "",
+            "bǎi",
+            "ěr",
+            "suǒ",
+            "sī",
+            "",
+            "bù",
+            "rú",
+            "wǒ",
+            "suǒ",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "走在田野，麦苗茂盛。我要向大国求援，可依靠谁、谁肯伸手？各位大夫君子，不要责我。你们的百般算计，不如我所要走的道路。",
+        "t": "走在田野，麥苗茂盛。我要向大國求援，可依靠誰、誰肯伸手？各位大夫君子，不要責我。你們的百般算計，不如我所要走的道路。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "芃芃",
+            "t": "芃芃"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "péng péng",
+          "meaning": {
+            "s": "草木茂盛。",
+            "t": "草木茂盛。"
+          }
+        },
+        {
+          "word": {
+            "s": "控",
+            "t": "控"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "kòng",
+          "meaning": {
+            "s": "告求、申诉。",
+            "t": "告求、申訴。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不如我所思之篤厚也",
+          "s": "不如我所思之笃厚也"
+        },
+        "zhengJian": {
+          "t": "爾女女衆",
+          "s": "尔女女众"
+        },
+        "zhuXi": {
+          "t": "賦也芃芃麥盛長貌控持而告之也因如因魏莊子之因極至也大夫即",
+          "s": "赋也芃芃麦盛长貌控持而告之也因如因魏庄子之因极至也大夫即"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou",
+    "mai"
+  ]
+}

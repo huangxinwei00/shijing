@@ -1,0 +1,391 @@
+{
+  "id": "028",
+  "num": 28,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "燕燕",
+    "t": "燕燕"
+  },
+  "themes": [
+    "思念",
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "燕燕",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%87%95%E7%87%95"
+  },
+  "background": {
+    "s": "诗中反复写远送归去的女子，末章称她为仲氏。远送对象与说话人身份的具体历史指认有不同解释。",
+    "t": "詩中反覆寫遠送歸去的女子，末章稱她爲仲氏。遠送對象與說話人身份的具體歷史指認有不同解釋。"
+  },
+  "appreciation": {
+    "s": "前三章的燕子从羽翼、飞行转到鸣声，与送者远望、久立相互映照。末章转写德行和嘱咐，让离别的情意有了具体归宿。",
+    "t": "前三章的燕子從羽翼、飛行轉到鳴聲，與送者遠望、久立相互映照。末章轉寫德行和囑咐，讓離別的情意有了具體歸宿。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "燕燕衞莊姜送歸妾也",
+      "s": "燕燕衞庄姜送归妾也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "燕燕于飛，差池其羽，之子于歸，遠送于野，瞻望弗及，泣涕如雨。",
+          "s": "燕燕于飞，差池其羽，之子于归，远送于野，瞻望弗及，泣涕如雨。",
+          "pinyin": [
+            "yàn",
+            "yàn",
+            "yú",
+            "fēi",
+            "",
+            "cī",
+            "chí",
+            "qí",
+            "yǔ",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yuǎn",
+            "sòng",
+            "yú",
+            "yě",
+            "",
+            "zhān",
+            "wàng",
+            "fú",
+            "jí",
+            "",
+            "qì",
+            "tì",
+            "rú",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "燕子飞着，羽翼张合参差。这位女子要走了，我送到郊野之外。望也望不见了，泪水如雨而落。",
+        "t": "燕子飛着，羽翼張合參差。這位女子要走了，我送到郊野之外。望也望不見了，淚水如雨而落。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "差池",
+            "t": "差池"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "cī chí",
+          "meaning": {
+            "s": "参差错落。",
+            "t": "參差錯落。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "燕燕鳦也燕之于飛必",
+          "s": "燕燕鳦也燕之于飞必"
+        },
+        "zhengJian": {
+          "t": "差池其羽謂張舒其尾翼興戴媯將歸顧視其衣服",
+          "s": "差池其羽谓张舒其尾翼兴戴妫将归顾视其衣服"
+        },
+        "zhuXi": {
+          "t": "興也燕鳦也謂之燕燕者重言之也差池不齊之貌之子指戴媯也歸大歸也○莊",
+          "s": "兴也燕鳦也谓之燕燕者重言之也差池不齐之貌之子指戴妫也归大归也○庄"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "燕燕于飛，頡之頏之，之子于歸，遠于將之，瞻望弗及，佇立以泣。",
+          "s": "燕燕于飞，颉之颃之，之子于归，远于将之，瞻望弗及，伫立以泣。",
+          "pinyin": [
+            "yàn",
+            "yàn",
+            "yú",
+            "fēi",
+            "",
+            "xié",
+            "zhī",
+            "háng",
+            "zhī",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yuǎn",
+            "yú",
+            "jiāng",
+            "zhī",
+            "",
+            "zhān",
+            "wàng",
+            "fú",
+            "jí",
+            "",
+            "zhù",
+            "lì",
+            "yǐ",
+            "qì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "燕子飞着，时上时下。这位女子要走了，我走很远送她。望也望不见了，我立在原地久久哭泣。",
+        "t": "燕子飛着，時上時下。這位女子要走了，我走很遠送她。望也望不見了，我立在原地久久哭泣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "颉之颃之",
+            "t": "頡之頏之"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 4,
+          "pinyin": "xié zhī háng zhī",
+          "meaning": {
+            "s": "飞上又飞下。",
+            "t": "飛上又飛下。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "飛而上曰頡飛而下曰頏",
+          "s": "飞而上曰颉飞而下曰颃"
+        },
+        "zhengJian": {
+          "t": "頡頏興戴媯將歸出入前却",
+          "s": "颉颃兴戴妫将归出入前却"
+        },
+        "zhuXi": {
+          "t": "興也飛而上曰頡飛而下曰頏將送也佇立久立也",
+          "s": "兴也飞而上曰颉飞而下曰颃将送也伫立久立也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "燕燕于飛，下上其音，之子于歸，遠送于南，瞻望弗及，實勞我心。",
+          "s": "燕燕于飞，下上其音，之子于归，远送于南，瞻望弗及，实劳我心。",
+          "pinyin": [
+            "yàn",
+            "yàn",
+            "yú",
+            "fēi",
+            "",
+            "xià",
+            "shàng",
+            "qí",
+            "yīn",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yuǎn",
+            "sòng",
+            "yú",
+            "nán",
+            "",
+            "zhān",
+            "wàng",
+            "fú",
+            "jí",
+            "",
+            "shí",
+            "láo",
+            "wǒ",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "燕子飞着，鸣声随着飞势时低时高。这位女子要走了，我远送她到南边。远望不见，实在叫我劳心。",
+        "t": "燕子飛着，鳴聲隨着飛勢時低時高。這位女子要走了，我遠送她到南邊。遠望不見，實在叫我勞心。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "劳",
+            "t": "勞"
+          },
+          "lineIndex": 0,
+          "start": 26,
+          "length": 1,
+          "pinyin": "láo",
+          "meaning": {
+            "s": "使心忧伤。",
+            "t": "使心憂傷。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "飛而上曰上音飛而下曰下音",
+          "s": "飞而上曰上音飞而下曰下音"
+        },
+        "zhengJian": {
+          "t": "下上其音興戴媯將歸言語感激聲有大小",
+          "s": "下上其音兴戴妫将归言语感激声有大小"
+        },
+        "zhuXi": {
+          "t": "興也鳴而上曰上音鳴而下曰下音送于南者陳在衞南",
+          "s": "兴也鸣而上曰上音鸣而下曰下音送于南者陈在衞南"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "仲氏任只，其心塞淵，終溫且惠，淑慎其身，先君之思，以勗寡人。",
+          "s": "仲氏任只，其心塞渊，终温且惠，淑慎其身，先君之思，以勗寡人。",
+          "pinyin": [
+            "zhòng",
+            "shì",
+            "rèn",
+            "zhī",
+            "",
+            "qí",
+            "xīn",
+            "sāi",
+            "yuān",
+            "",
+            "zhōng",
+            "wēn",
+            "qiě",
+            "huì",
+            "",
+            "shū",
+            "shèn",
+            "qí",
+            "shēn",
+            "",
+            "xiān",
+            "jūn",
+            "zhī",
+            "sī",
+            "",
+            "yǐ",
+            "xù",
+            "guǎ",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "仲氏诚实可信，心地笃实深厚。始终温柔和顺，谨慎地约束自己。她念着先君，并以此勉励我。",
+        "t": "仲氏誠實可信，心地篤實深厚。始終溫柔和順，謹慎地約束自己。她念着先君，並以此勉勵我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "勗",
+            "t": "勗"
+          },
+          "lineIndex": 0,
+          "start": 26,
+          "length": 1,
+          "pinyin": "xù",
+          "meaning": {
+            "s": "勉励。",
+            "t": "勉勵。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "仲戴媯字也任大塞瘞淵深也",
+          "s": "仲戴妫字也任大塞瘗渊深也"
+        },
+        "zhengJian": {
+          "t": "任者以恩相親信也周禮六行孝友睦姻任恤",
+          "s": "任者以恩相亲信也周礼六行孝友睦姻任恤"
+        },
+        "zhuXi": {
+          "t": "賦也仲氏戴媯字也以恩相信曰任只語辭塞實淵深終竟温和惠順淑善也先君謂莊公也勗勉也寡",
+          "s": "赋也仲氏戴妫字也以恩相信曰任只语辞塞实渊深终竟温和惠顺淑善也先君谓庄公也勗勉也寡"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "yan"
+  ]
+}

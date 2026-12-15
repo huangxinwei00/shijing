@@ -1,0 +1,722 @@
+{
+  "id": "202",
+  "num": 202,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "蓼莪",
+    "t": "蓼莪"
+  },
+  "themes": [
+    "思念",
+    "亲情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蓼莪",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%93%BC%E8%8E%AA"
+  },
+  "background": {
+    "s": "《小雅》悼念无以奉养的父母。先写草木不称所望，再述子女本应回报的养育之恩。",
+    "t": "《小雅》悼念無以奉養的父母。先寫草木不稱所望，再述子女本應回報的養育之恩。"
+  },
+  "appreciation": {
+    "s": "“生我”“鞠我”以下反复用“我”，细数家中每天的抚育，直至“昊天罔极”才转向不可以量度的恩。末两章重新回到山风，使这份心痛持续下去。",
+    "t": "“生我”“鞠我”以下反覆用“我”，細數家中每天的撫育，直至“昊天罔極”才轉向不可以量度的恩。末兩章重新回到山風，使這份心痛持續下去。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蓼莪刺幽王也民人勞苦孝子不得終養爾",
+      "s": "蓼莪刺幽王也民人劳苦孝子不得终养尔"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蓼蓼者莪，匪莪伊蒿。",
+          "s": "蓼蓼者莪，匪莪伊蒿。",
+          "pinyin": [
+            "lù",
+            "lù",
+            "zhě",
+            "é",
+            "",
+            "fěi",
+            "é",
+            "yī",
+            "hāo",
+            ""
+          ]
+        },
+        {
+          "t": "哀哀父母，生我劬勞。",
+          "s": "哀哀父母，生我劬劳。",
+          "pinyin": [
+            "āi",
+            "āi",
+            "fù",
+            "mǔ",
+            "",
+            "shēng",
+            "wǒ",
+            "qú",
+            "láo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "长长的是莪蒿吗？不是莪，原只是寻常蒿草。可怜父亲母亲，生我养我那般劳苦。",
+        "t": "長長的是莪蒿嗎？不是莪，原只是尋常蒿草。可憐父親母親，生我養我那般勞苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蓼蓼",
+            "t": "蓼蓼"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "lù lù",
+          "meaning": {
+            "s": "（高）长盛的样子。",
+            "t": "（高）長盛的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "莪",
+            "t": "莪"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "é",
+          "meaning": {
+            "s": "莪蒿。",
+            "t": "莪蒿。"
+          }
+        },
+        {
+          "word": {
+            "s": "劬劳",
+            "t": "劬勞"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qú láo",
+          "meaning": {
+            "s": "辛苦。",
+            "t": "辛苦。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也蓼蓼長大貌",
+          "s": "兴也蓼蓼长大貌"
+        },
+        "zhengJian": {
+          "t": "莪已蓼蓼長大我視之以為非莪反謂之蒿興者喻憂思雖在役中心不精識其事",
+          "s": "莪已蓼蓼长大我视之以为非莪反谓之蒿兴者喻忧思虽在役中心不精识其事"
+        },
+        "zhuXi": {
+          "t": "比也蓼蓼長大貌莪",
+          "s": "比也蓼蓼长大貌莪"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蓼蓼者莪，匪莪伊蔚。",
+          "s": "蓼蓼者莪，匪莪伊蔚。",
+          "pinyin": [
+            "liǎo",
+            "liǎo",
+            "zhě",
+            "é",
+            "",
+            "fěi",
+            "é",
+            "yī",
+            "wèi",
+            ""
+          ]
+        },
+        {
+          "t": "哀哀父母，生我勞瘁。",
+          "s": "哀哀父母，生我劳瘁。",
+          "pinyin": [
+            "āi",
+            "āi",
+            "fù",
+            "mǔ",
+            "",
+            "shēng",
+            "wǒ",
+            "láo",
+            "cuì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "长长的是莪蒿吗？不是莪，却是牡蒿。可怜父亲母亲，因为生养我而劳累困苦。",
+        "t": "長長的是莪蒿嗎？不是莪，卻是牡蒿。可憐父親母親，因爲生養我而勞累困苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蔚",
+            "t": "蔚"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "wèi",
+          "meaning": {
+            "s": "草名，常释为牡蒿。",
+            "t": "草名，常釋爲牡蒿。"
+          }
+        },
+        {
+          "word": {
+            "s": "劳瘁",
+            "t": "勞瘁"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "láo cuì",
+          "meaning": {
+            "s": "劳累疲瘁。",
+            "t": "勞累疲瘁。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蔚牡菣也",
+          "s": "蔚牡菣也"
+        },
+        "zhengJian": {
+          "t": "瘁病也音義",
+          "s": "瘁病也音义"
+        },
+        "zhuXi": {
+          "t": "比也蔚牡菣也三月始生七月",
+          "s": "比也蔚牡菣也三月始生七月"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "缾之罄矣，維罍之恥。",
+          "s": "缾之罄矣，维罍之耻。",
+          "pinyin": [
+            "píng",
+            "zhī",
+            "qìng",
+            "yǐ",
+            "",
+            "wéi",
+            "léi",
+            "zhī",
+            "chǐ",
+            ""
+          ]
+        },
+        {
+          "t": "鮮民之生，不如死之久矣。",
+          "s": "鲜民之生，不如死之久矣。",
+          "pinyin": [
+            "xiān",
+            "mín",
+            "zhī",
+            "shēng",
+            "",
+            "bù",
+            "rú",
+            "sǐ",
+            "zhī",
+            "jiǔ",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "無父何怙？",
+          "s": "无父何怙？",
+          "pinyin": [
+            "wú",
+            "fù",
+            "hé",
+            "hù",
+            ""
+          ]
+        },
+        {
+          "t": "無母何恃？",
+          "s": "无母何恃？",
+          "pinyin": [
+            "wú",
+            "mǔ",
+            "hé",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "出則銜恤，入則靡至。",
+          "s": "出则衔恤，入则靡至。",
+          "pinyin": [
+            "chū",
+            "zé",
+            "xián",
+            "xù",
+            "",
+            "rù",
+            "zé",
+            "mí",
+            "zhì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小瓶干涸，原是大罍不能补给的羞耻。无所依靠的人苟活，竟觉得不如死去很久了。没有父亲依靠谁？没有母亲凭恃什么？出门含着忧伤，回家也没有了亲人归处。",
+        "t": "小瓶乾涸，原是大罍不能補給的羞恥。無所依靠的人苟活，竟覺得不如死去很久了。沒有父親依靠誰？沒有母親憑恃什麼？出門含着憂傷，回家也沒有了親人歸處。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缾",
+            "t": "缾"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "píng",
+          "meaning": {
+            "s": "器量小的瓶。",
+            "t": "器量小的瓶。"
+          }
+        },
+        {
+          "word": {
+            "s": "罍",
+            "t": "罍"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "léi",
+          "meaning": {
+            "s": "较大的盛器。",
+            "t": "較大的盛器。"
+          }
+        },
+        {
+          "word": {
+            "s": "怙",
+            "t": "怙"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "hù",
+          "meaning": {
+            "s": "依凭。",
+            "t": "依憑。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "缾小而罍大罄盡也",
+          "s": "缾小而罍大罄尽也"
+        },
+        "zhengJian": {
+          "t": "此言供飬日寡矣而我尚不得終飬恨之言也",
+          "s": "此言供飬日寡矣而我尚不得终飬恨之言也"
+        },
+        "zhuXi": {
+          "t": "比也缾小罍大皆酒器也罄盡鮮寡恤憂靡無也○言缾資於罍而",
+          "s": "比也缾小罍大皆酒器也罄尽鲜寡恤忧靡无也○言缾资于罍而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "父兮生我，母兮鞠我，拊我、畜我、長我、育我、顧我、復我、出入腹我。",
+          "s": "父兮生我，母兮鞠我，拊我、畜我、长我、育我、顾我、复我、出入腹我。",
+          "pinyin": [
+            "fù",
+            "xī",
+            "shēng",
+            "wǒ",
+            "",
+            "mǔ",
+            "xī",
+            "jū",
+            "wǒ",
+            "",
+            "fǔ",
+            "wǒ",
+            "",
+            "chù",
+            "wǒ",
+            "",
+            "cháng",
+            "wǒ",
+            "",
+            "yù",
+            "wǒ",
+            "",
+            "gù",
+            "wǒ",
+            "",
+            "fù",
+            "wǒ",
+            "",
+            "chū",
+            "rù",
+            "fù",
+            "wǒ",
+            ""
+          ]
+        },
+        {
+          "t": "欲報之德，昊天罔極。",
+          "s": "欲报之德，昊天罔极。",
+          "pinyin": [
+            "yù",
+            "bào",
+            "zhī",
+            "dé",
+            "",
+            "hào",
+            "tiān",
+            "wǎng",
+            "jí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "父亲生我，母亲抚育我。抚抱我、养护我、使我长大、给我教育，关顾我、反复照看我，出入都怀抱我。想报这分恩德，却像广大高天没有边际。",
+        "t": "父親生我，母親撫育我。撫抱我、養護我、使我長大、給我教育，關顧我、反覆照看我，出入都懷抱我。想報這分恩德，卻像廣大高天沒有邊際。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鞠",
+            "t": "鞠"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "jū",
+          "meaning": {
+            "s": "养育。",
+            "t": "養育。"
+          }
+        },
+        {
+          "word": {
+            "s": "拊",
+            "t": "拊"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "fǔ",
+          "meaning": {
+            "s": "抚爱。",
+            "t": "撫愛。"
+          }
+        },
+        {
+          "word": {
+            "s": "罔极",
+            "t": "罔極"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wǎng jí",
+          "meaning": {
+            "s": "无边际。",
+            "t": "無邊際。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鞠飬腹厚也",
+          "s": "鞠飬腹厚也"
+        },
+        "zhengJian": {
+          "t": "之猶是也我欲報父母是德昊天乎我心無極",
+          "s": "之犹是也我欲报父母是德昊天乎我心无极"
+        },
+        "zhuXi": {
+          "t": "賦也生者本其氣也鞠畜皆養也拊拊循也育覆育也顧旋視",
+          "s": "赋也生者本其气也鞠畜皆养也拊拊循也育覆育也顾旋视"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "南山烈烈，飄風發發。",
+          "s": "南山烈烈，飘风发发。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "liè",
+            "liè",
+            "",
+            "piāo",
+            "fēng",
+            "bō",
+            "bō",
+            ""
+          ]
+        },
+        {
+          "t": "民莫不穀，我獨何害？",
+          "s": "民莫不谷，我独何害？",
+          "pinyin": [
+            "mín",
+            "mò",
+            "bù",
+            "gǔ",
+            "",
+            "wǒ",
+            "dú",
+            "hé",
+            "hài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山峻拔，旋风疾烈。其他人多能安享亲情，为何唯独我遭到这般祸患？",
+        "t": "南山峻拔，旋風疾烈。其他人多能安享親情，爲何唯獨我遭到這般禍患？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "烈烈",
+            "t": "烈烈"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "liè liè",
+          "meaning": {
+            "s": "高峻。",
+            "t": "高峻。"
+          }
+        },
+        {
+          "word": {
+            "s": "发发",
+            "t": "發發"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "bō bō",
+          "meaning": {
+            "s": "风声猛烈。",
+            "t": "風聲猛烈。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "烈烈然至難也發發疾貌",
+          "s": "烈烈然至难也发发疾貌"
+        },
+        "zhengJian": {
+          "t": "民人自苦見役視南山則烈烈然",
+          "s": "民人自苦见役视南山则烈烈然"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "南山律律，飄風弗弗。",
+          "s": "南山律律，飘风弗弗。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "lǜ",
+            "lǜ",
+            "",
+            "piāo",
+            "fēng",
+            "fú",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "民莫不穀，我獨不卒！",
+          "s": "民莫不谷，我独不卒！",
+          "pinyin": [
+            "mín",
+            "mò",
+            "bù",
+            "gǔ",
+            "",
+            "wǒ",
+            "dú",
+            "bù",
+            "zú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山高峻，狂风疾呼。别人的生活尚可，我为何不能终养亲人！",
+        "t": "南山高峻，狂風疾呼。別人的生活尚可，我爲何不能終養親人！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "律律",
+            "t": "律律"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "lǜ lǜ",
+          "meaning": {
+            "s": "山势险峻。",
+            "t": "山勢險峻。"
+          }
+        },
+        {
+          "word": {
+            "s": "不卒",
+            "t": "不卒"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "bù zú",
+          "meaning": {
+            "s": "不得终遂，有不得终养之意。",
+            "t": "不得終遂，有不得終養之意。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "律律猶烈烈也弗弗猶發發也民莫不榖",
+          "s": "律律犹烈烈也弗弗犹发发也民莫不榖"
+        },
+        "zhengJian": {
+          "t": "卒終也我獨不得終飬父母重自哀傷也",
+          "s": "卒终也我独不得终飬父母重自哀伤也"
+        },
+        "zhuXi": {
+          "t": "興也律律猶烈烈也",
+          "s": "兴也律律犹烈烈也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hao",
+    "lei"
+  ]
+}

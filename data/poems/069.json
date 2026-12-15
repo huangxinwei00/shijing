@@ -1,0 +1,374 @@
+{
+  "id": "069",
+  "num": 69,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "中谷有蓷",
+    "t": "中谷有蓷"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "中谷有蓷",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E4%B8%AD%E8%B0%B7%E6%9C%89%E8%93%B7"
+  },
+  "background": {
+    "s": "诗以谷中草木枯萎对照女子与夫分离。她的处境由叹、长啸与哭声写出。",
+    "t": "詩以谷中草木枯萎對照女子與夫分離。她的處境由嘆、長嘯與哭聲寫出。"
+  },
+  "appreciation": {
+    "s": "草有干、修、湿几种写法，情感越来越迫近。从评判所遇者，结到叹息也无可挽回。",
+    "t": "草有幹、修、溼幾種寫法，情感越來越迫近。從評判所遇者，結到嘆息也無可挽回。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "中谷有蓷閔周也夫婦日以衰薄凶年饑饉室家",
+      "s": "中谷有蓷闵周也夫妇日以衰薄凶年饥馑室家"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "中谷有蓷，暵其乾矣。",
+          "s": "中谷有蓷，暵其干矣。",
+          "pinyin": [
+            "zhōng",
+            "gǔ",
+            "yǒu",
+            "tuī",
+            "",
+            "hàn",
+            "qí",
+            "gān",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "有女仳離，嘅其嘆矣。",
+          "s": "有女仳离，嘅其叹矣。",
+          "pinyin": [
+            "yǒu",
+            "nǚ",
+            "pǐ",
+            "lí",
+            "",
+            "kǎi",
+            "qí",
+            "tàn",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "嘅其嘆矣！",
+          "s": "嘅其叹矣！",
+          "pinyin": [
+            "kǎi",
+            "qí",
+            "tàn",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "遇人之艱難矣！",
+          "s": "遇人之艰难矣！",
+          "pinyin": [
+            "yù",
+            "rén",
+            "zhī",
+            "jiān",
+            "nán",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谷里长着益母草，如今晒得干枯。女子被离弃，长声叹息。叹息呀，遇上的人使日子这样艰难。",
+        "t": "谷里長着益母草，如今曬得乾枯。女子被離棄，長聲嘆息。嘆息呀，遇上的人使日子這樣艱難。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蓷",
+            "t": "蓷"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "tuī",
+          "meaning": {
+            "s": "益母草一类。",
+            "t": "益母草一類。"
+          }
+        },
+        {
+          "word": {
+            "s": "仳离",
+            "t": "仳離"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "pǐ lí",
+          "meaning": {
+            "s": "分别，此指被离弃。",
+            "t": "分別，此指被離棄。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "艱亦難也",
+          "s": "艰亦难也"
+        },
+        "zhengJian": {
+          "t": "所以嘅然而嘆者自傷遇君子之窮厄",
+          "s": "所以嘅然而叹者自伤遇君子之穷厄"
+        },
+        "zhuXi": {
+          "t": "興也蓷鵻也葉似萑方莖白華華生節閒即今益母草也",
+          "s": "兴也蓷鵻也叶似萑方茎白华华生节闲即今益母草也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "中谷有蓷，暵其脩矣。",
+          "s": "中谷有蓷，暵其修矣。",
+          "pinyin": [
+            "zhōng",
+            "gǔ",
+            "yǒu",
+            "tuī",
+            "",
+            "hàn",
+            "qí",
+            "xiū",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "有女仳離，條其歗矣。",
+          "s": "有女仳离，条其歗矣。",
+          "pinyin": [
+            "yǒu",
+            "nǚ",
+            "pǐ",
+            "lí",
+            "",
+            "tiáo",
+            "qí",
+            "xiào",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "條其歗矣！",
+          "s": "条其歗矣！",
+          "pinyin": [
+            "tiáo",
+            "qí",
+            "xiào",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "遇人之不淑矣！",
+          "s": "遇人之不淑矣！",
+          "pinyin": [
+            "yù",
+            "rén",
+            "zhī",
+            "bù",
+            "shū",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谷里长着益母草，晒得枯槁。女子被离弃，发出长长啸声。长声哀啸呀，偏偏遇到不善良的人。",
+        "t": "谷里長着益母草，曬得枯槁。女子被離棄，發出長長嘯聲。長聲哀嘯呀，偏偏遇到不善良的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "歗",
+            "t": "歗"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xiào",
+          "meaning": {
+            "s": "同“啸”。",
+            "t": "同“嘯”。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "脩且乾也",
+          "s": "修且干也"
+        },
+        "zhengJian": {
+          "t": "淑善也君子於己不善也",
+          "s": "淑善也君子于己不善也"
+        },
+        "zhuXi": {
+          "t": "興也脩長也或曰乾也如脯之謂脩也條條然歗貌歗蹙口出聲也",
+          "s": "兴也修长也或曰干也如脯之谓修也条条然歗貌歗蹙口出声也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "中谷有蓷，暵其濕矣。",
+          "s": "中谷有蓷，暵其湿矣。",
+          "pinyin": [
+            "zhōng",
+            "gǔ",
+            "yǒu",
+            "tuī",
+            "",
+            "hàn",
+            "qí",
+            "shī",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "有女仳離，啜其泣矣。",
+          "s": "有女仳离，啜其泣矣。",
+          "pinyin": [
+            "yǒu",
+            "nǚ",
+            "pǐ",
+            "lí",
+            "",
+            "chuò",
+            "qí",
+            "qì",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "啜其泣矣！",
+          "s": "啜其泣矣！",
+          "pinyin": [
+            "chuò",
+            "qí",
+            "qì",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "何嗟及矣！",
+          "s": "何嗟及矣！",
+          "pinyin": [
+            "hé",
+            "jiē",
+            "jí",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谷里长着益母草，水湿之处也枯了。女子被离弃，只能抽泣。抽泣呀，如今再叹又哪里来得及！",
+        "t": "谷里長着益母草，水溼之處也枯了。女子被離棄，只能抽泣。抽泣呀，如今再嘆又哪裏來得及！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "啜",
+            "t": "啜"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 1,
+          "pinyin": "chuò",
+          "meaning": {
+            "s": "哭泣抽噎。",
+            "t": "哭泣抽噎。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鵻遇水則溼",
+          "s": "鵻遇水则湿"
+        },
+        "zhengJian": {
+          "t": "鵻之傷於水始則濕中而脩久而乾有似君子於己之恩徒用凶年深淺為厚薄",
+          "s": "鵻之伤于水始则湿中而修久而干有似君子于己之恩徒用凶年深浅为厚薄"
+        },
+        "zhuXi": {
+          "t": "興也暵濕者旱甚則草之生於濕者亦不免也啜泣貌何嗟及",
+          "s": "兴也暵湿者旱甚则草之生于湿者亦不免也啜泣貌何嗟及"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

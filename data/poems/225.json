@@ -1,0 +1,508 @@
+{
+  "id": "225",
+  "num": 225,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "都人士",
+    "t": "都人士"
+  },
+  "themes": [
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "都人士",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%83%BD%E4%BA%BA%E5%A3%AB"
+  },
+  "background": {
+    "s": "追怀都城旧日人物的衣饰与仪态。",
+    "t": "追懷都城舊日人物的衣飾與儀態。"
+  },
+  "appreciation": {
+    "s": "狐裘、帽、耳玉、佩带和卷发为记忆提供具体细节，反复的未能相见显出失落。",
+    "t": "狐裘、帽、耳玉、佩帶和捲髮爲記憶提供具體細節，反覆的未能相見顯出失落。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "都人士周人刺衣服無常也古者長民衣服不貳",
+      "s": "都人士周人刺衣服无常也古者长民衣服不贰"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼都人士，狐裘黃黃。",
+          "s": "彼都人士，狐裘黄黄。",
+          "pinyin": [
+            "bǐ",
+            "dōu",
+            "rén",
+            "shì",
+            "",
+            "hú",
+            "qiú",
+            "huáng",
+            "huáng",
+            ""
+          ]
+        },
+        {
+          "t": "其容不改，出言有章。",
+          "s": "其容不改，出言有章。",
+          "pinyin": [
+            "qí",
+            "róng",
+            "bù",
+            "gǎi",
+            "",
+            "chū",
+            "yán",
+            "yǒu",
+            "zhāng",
+            ""
+          ]
+        },
+        {
+          "t": "行歸於周，萬民所望。",
+          "s": "行归于周，万民所望。",
+          "pinyin": [
+            "xíng",
+            "guī",
+            "yú",
+            "zhōu",
+            "",
+            "wàn",
+            "mín",
+            "suǒ",
+            "wàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "都城人物穿黄狐裘，仪容不乱，言语有条理。返回周都时，百姓都仰望他们。",
+        "t": "都城人物穿黃狐裘，儀容不亂，言語有條理。返回周都時，百姓都仰望他們。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "有章",
+            "t": "有章"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yǒu zhāng",
+          "meaning": {
+            "s": "有条理",
+            "t": "有條理"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "彼彼明王也",
+          "s": "彼彼明王也"
+        },
+        "zhengJian": {
+          "t": "城郭之域曰都古明王時都人之有士行者冬則衣",
+          "s": "城郭之域曰都古明王时都人之有士行者冬则衣"
+        },
+        "zhuXi": {
+          "t": "賦也都王都也黄黄狐裘色也不改有常也章文章也周鎬京也○亂離之後人不",
+          "s": "赋也都王都也黄黄狐裘色也不改有常也章文章也周镐京也○乱离之后人不"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彼都人士，臺笠緇撮。",
+          "s": "彼都人士，台笠缁撮。",
+          "pinyin": [
+            "bǐ",
+            "dōu",
+            "rén",
+            "shì",
+            "",
+            "tái",
+            "lì",
+            "zī",
+            "cuō",
+            ""
+          ]
+        },
+        {
+          "t": "彼君子女，綢直如髮。",
+          "s": "彼君子女，绸直如发。",
+          "pinyin": [
+            "bǐ",
+            "jūn",
+            "zǐ",
+            "nǚ",
+            "",
+            "chóu",
+            "zhí",
+            "rú",
+            "fā",
+            ""
+          ]
+        },
+        {
+          "t": "我不見兮，我心不說。",
+          "s": "我不见兮，我心不说。",
+          "pinyin": [
+            "wǒ",
+            "bú",
+            "jiàn",
+            "xī",
+            "",
+            "wǒ",
+            "xīn",
+            "bù",
+            "shuō",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "都城人物戴草笠或黑布小帽，士女的发辫顺直。我见不到他们，心里不悦。",
+        "t": "都城人物戴草笠或黑布小帽，士女的髮辮順直。我見不到他們，心裏不悅。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缁撮",
+            "t": "緇撮"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "zī cuō",
+          "meaning": {
+            "s": "黑布小冠",
+            "t": "黑布小冠"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "臺所以禦暑笠所以禦雨也緇撮緇布冠也",
+          "s": "台所以御暑笠所以御雨也缁撮缁布冠也"
+        },
+        "zhengJian": {
+          "t": "臺夫須也都人之士以臺皮為笠緇布為冠古明王之時儉且節也",
+          "s": "台夫须也都人之士以台皮为笠缁布为冠古明王之时俭且节也"
+        },
+        "zhuXi": {
+          "t": "賦也臺夫須也緇撮緇布冠也其制小僅可撮其髻也君子女都人貴家之女也綢直如髪未詳其義然以",
+          "s": "赋也台夫须也缁撮缁布冠也其制小仅可撮其髻也君子女都人贵家之女也绸直如髪未详其义然以"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "彼都人士，充耳琇實。",
+          "s": "彼都人士，充耳琇实。",
+          "pinyin": [
+            "bǐ",
+            "dōu",
+            "rén",
+            "shì",
+            "",
+            "chōng",
+            "ěr",
+            "xiù",
+            "shí",
+            ""
+          ]
+        },
+        {
+          "t": "彼君子女，謂之尹吉。",
+          "s": "彼君子女，谓之尹吉。",
+          "pinyin": [
+            "bǐ",
+            "jūn",
+            "zǐ",
+            "nǚ",
+            "",
+            "wèi",
+            "zhī",
+            "yǐn",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "我不見兮，我心苑結。",
+          "s": "我不见兮，我心苑结。",
+          "pinyin": [
+            "wǒ",
+            "bú",
+            "jiàn",
+            "xī",
+            "",
+            "wǒ",
+            "xīn",
+            "yuàn",
+            "jié",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "都城人物以美石作耳饰，士女被称作尹吉两族的姑娘。我见不到她们，忧心纠结。",
+        "t": "都城人物以美石作耳飾，士女被稱作尹吉兩族的姑娘。我見不到她們，憂心糾結。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "充耳",
+            "t": "充耳"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "chōng ěr",
+          "meaning": {
+            "s": "垂在耳前的冠饰",
+            "t": "垂在耳前的冠飾"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "琇美石也",
+          "s": "琇美石也"
+        },
+        "zhengJian": {
+          "t": "言以美石為瑱瑱塞耳",
+          "s": "言以美石为瑱瑱塞耳"
+        },
+        "zhuXi": {
+          "t": "賦也琇美石也以美石為瑱",
+          "s": "赋也琇美石也以美石为瑱"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "彼都人士，垂帶而厲。",
+          "s": "彼都人士，垂带而厉。",
+          "pinyin": [
+            "bǐ",
+            "dōu",
+            "rén",
+            "shì",
+            "",
+            "chuí",
+            "dài",
+            "ér",
+            "lì",
+            ""
+          ]
+        },
+        {
+          "t": "彼君子女，卷髮如蠆。",
+          "s": "彼君子女，卷发如虿。",
+          "pinyin": [
+            "bǐ",
+            "jūn",
+            "zǐ",
+            "nǚ",
+            "",
+            "juǎn",
+            "fà",
+            "rú",
+            "chài",
+            ""
+          ]
+        },
+        {
+          "t": "我不見兮，言從之邁。",
+          "s": "我不见兮，言从之迈。",
+          "pinyin": [
+            "wǒ",
+            "bú",
+            "jiàn",
+            "xī",
+            "",
+            "yán",
+            "cóng",
+            "zhī",
+            "mài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "都城人物垂长带，士女卷发若蝎尾。我见不到，便想沿路去追随。",
+        "t": "都城人物垂長帶，士女捲髮若蠍尾。我見不到，便想沿路去追隨。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "虿",
+            "t": "蠆"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chài",
+          "meaning": {
+            "s": "蝎",
+            "t": "蠍"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "言亦我也邁行也我今不見士女此飾心思之欲從之行言已憂悶欲自殺求從古人",
+          "s": "言亦我也迈行也我今不见士女此饰心思之欲从之行言已忧闷欲自杀求从古人"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "匪伊垂之，帶則有餘。",
+          "s": "匪伊垂之，带则有余。",
+          "pinyin": [
+            "fěi",
+            "yī",
+            "chuí",
+            "zhī",
+            "",
+            "dài",
+            "zé",
+            "yǒu",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "匪伊卷之，髮則有旟。",
+          "s": "匪伊卷之，发则有旟。",
+          "pinyin": [
+            "fěi",
+            "yī",
+            "juàn",
+            "zhī",
+            "",
+            "fā",
+            "zé",
+            "yǒu",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "我不見兮，云何盱矣。",
+          "s": "我不见兮，云何盱矣。",
+          "pinyin": [
+            "wǒ",
+            "bú",
+            "jiàn",
+            "xī",
+            "",
+            "yún",
+            "hé",
+            "xū",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "并非故意垂带，本来带子就有余。也非故意卷发，本来发梢上扬。见不到，我只好张目远望。",
+        "t": "並非故意垂帶，本來帶子就有餘。也非故意捲髮，本來發梢上揚。見不到，我只好張目遠望。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "盱",
+            "t": "盱"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 1,
+          "pinyin": "xū",
+          "meaning": {
+            "s": "张目仰望",
+            "t": "張目仰望"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也旟揚也盱望也説見何人斯篇",
+          "s": "赋也旟扬也盱望也说见何人斯篇"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "hu"
+  ]
+}

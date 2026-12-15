@@ -1,0 +1,266 @@
+{
+  "id": "010",
+  "num": 10,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "汝坟",
+    "t": "汝墳"
+  },
+  "themes": [
+    "思念",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "汝墳",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B1%9D%E5%A2%B3"
+  },
+  "background": {
+    "s": "说话者在汝水堤边樵采，牵挂出役的家人。",
+    "t": "說話者在汝水堤邊樵採，牽掛出役的家人。"
+  },
+  "appreciation": {
+    "s": "头两章对比未见与相见，末章写到差役之苦及父母。",
+    "t": "頭兩章對比未見與相見，末章寫到差役之苦及父母。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "汝墳道化行也文王之化行乎汝墳之國婦人能",
+      "s": "汝坟道化行也文王之化行乎汝坟之国妇人能"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "遵彼汝墳，伐其條枚，未見君子，惄如調飢。",
+          "s": "遵彼汝坟，伐其条枚，未见君子，惄如调饥。",
+          "pinyin": [
+            "zūn",
+            "bǐ",
+            "rǔ",
+            "fén",
+            "",
+            "fá",
+            "qí",
+            "tiáo",
+            "méi",
+            "",
+            "wèi",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "nì",
+            "rú",
+            "tiáo",
+            "jī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "沿着汝水堤砍树枝。看不到君子，忧得如同清晨挨饿。",
+        "t": "沿着汝水堤砍樹枝。看不到君子，憂得如同清晨捱餓。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "坟",
+            "t": "墳"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "fén",
+          "meaning": {
+            "s": "水岸高处",
+            "t": "水岸高處"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "遵循也汝水名也墳大防也枝曰條幹曰枚",
+          "s": "遵循也汝水名也坟大防也枝曰条干曰枚"
+        },
+        "zhengJian": {
+          "t": "伐薪於汝水之側非婦人之事以言已之君子賢者而處勤勞之職亦非其事",
+          "s": "伐薪于汝水之侧非妇人之事以言已之君子贤者而处勤劳之职亦非其事"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "遵彼汝墳，伐其條肄，既見君子，不我遐棄。",
+          "s": "遵彼汝坟，伐其条肄，既见君子，不我遐弃。",
+          "pinyin": [
+            "zūn",
+            "bǐ",
+            "rǔ",
+            "fén",
+            "",
+            "fá",
+            "qí",
+            "tiáo",
+            "yì",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "bù",
+            "wǒ",
+            "xiá",
+            "qì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在汝水边砍新长的枝条。终于看到了君子，知道他没有舍弃我。",
+        "t": "在汝水邊砍新長的枝條。終於看到了君子，知道他沒有捨棄我。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "肄",
+            "t": "肄"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "砍后再生的枝条",
+            "t": "砍後再生的枝條"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "肄餘也斬而復生曰肄",
+          "s": "肄余也斩而复生曰肄"
+        },
+        "zhengJian": {
+          "t": "已見君子君子反也于已反得見之知其不遠棄我而死亡於思則愈故下章勉之",
+          "s": "已见君子君子反也于已反得见之知其不远弃我而死亡于思则愈故下章勉之"
+        },
+        "zhuXi": {
+          "t": "賦也斬而復生曰肄遐遠也○",
+          "s": "赋也斩而复生曰肄遐远也○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "魴魚赬尾，王室如燬，雖則如燬，父母孔邇。",
+          "s": "鲂鱼赪尾，王室如毁，虽则如毁，父母孔迩。",
+          "pinyin": [
+            "fáng",
+            "yú",
+            "chēng",
+            "wěi",
+            "",
+            "wáng",
+            "shì",
+            "rú",
+            "huǐ",
+            "",
+            "suī",
+            "zé",
+            "rú",
+            "huǐ",
+            "",
+            "fù",
+            "mǔ",
+            "kǒng",
+            "ěr",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鲂鱼累得尾巴通红，王室差役像火一样灼人。纵然如此，父母仍在近旁。",
+        "t": "魴魚累得尾巴通紅，王室差役像火一樣灼人。縱然如此，父母仍在近旁。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "赪",
+            "t": "赬"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "chēng",
+          "meaning": {
+            "s": "赤色",
+            "t": "赤色"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "赬赤也魚勞則尾赤燬火也",
+          "s": "赪赤也鱼劳则尾赤毁火也"
+        },
+        "zhengJian": {
+          "t": "君子仕於亂世其顔色瘦病如魚勞則尾赤所以然者畏王室之酷烈是時紂存",
+          "s": "君子仕于乱世其颜色瘦病如鱼劳则尾赤所以然者畏王室之酷烈是时纣存"
+        },
+        "zhuXi": {
+          "t": "比也魴魚名身廣而薄少力細",
+          "s": "比也鲂鱼名身广而薄少力细"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

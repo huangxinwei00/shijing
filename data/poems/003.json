@@ -1,0 +1,346 @@
+{
+  "id": "003",
+  "num": 3,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "卷耳",
+    "t": "卷耳"
+  },
+  "themes": [
+    "思念",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "卷耳",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8D%B7%E8%80%B3"
+  },
+  "background": {
+    "s": "由采卷耳写到怀人和行旅。",
+    "t": "由採卷耳寫到懷人和行旅。"
+  },
+  "appreciation": {
+    "s": "首章的空筐与下文登高时的疲马都写出心神耗损，途中人也可读作采者想象中的远人。",
+    "t": "首章的空筐與下文登高時的疲馬都寫出心神耗損，途中人也可讀作採者想像中的遠人。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "卷耳后妃之志也又當輔佐君子求賢審官知臣",
+      "s": "卷耳后妃之志也又当辅佐君子求贤审官知臣"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "采采卷耳，不盈頃筐，嗟我懷人，寘彼周行。",
+          "s": "采采卷耳，不盈顷筐，嗟我怀人，寘彼周行。",
+          "pinyin": [
+            "cǎi",
+            "cǎi",
+            "juàn",
+            "ěr",
+            "",
+            "bù",
+            "yíng",
+            "qǐng",
+            "kuāng",
+            "",
+            "jiē",
+            "wǒ",
+            "huái",
+            "rén",
+            "",
+            "zhì",
+            "bǐ",
+            "zhōu",
+            "háng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "采卷耳采不满斜口筐。我思念远人，把筐搁在路旁。",
+        "t": "採卷耳採不滿斜口筐。我思念遠人，把筐擱在路旁。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "寘",
+            "t": "寘"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "zhì",
+          "meaning": {
+            "s": "放下",
+            "t": "放下"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "憂者之興也采采事采之也卷耳苓耳也頃筐畚屬易盈之器也",
+          "s": "忧者之兴也采采事采之也卷耳苓耳也顷筐畚属易盈之器也"
+        },
+        "zhengJian": {
+          "t": "器之易盈而不盈者志在輔佐君子憂思深也",
+          "s": "器之易盈而不盈者志在辅佐君子忧思深也"
+        },
+        "zhuXi": {
+          "t": "賦也陟升也崔嵬土山之戴石者虺隤馬罷不能升高之病姑且也罍",
+          "s": "赋也陟升也崔嵬土山之戴石者虺𬯎马罢不能升高之病姑且也罍"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "陟彼崔嵬，我馬虺隤，我姑酌彼金罍，維以不永懷。",
+          "s": "陟彼崔嵬，我马虺𬯎，我姑酌彼金罍，维以不永怀。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "cuī",
+            "wéi",
+            "",
+            "wǒ",
+            "mǎ",
+            "huī",
+            "tuí",
+            "",
+            "wǒ",
+            "gū",
+            "zhuó",
+            "bǐ",
+            "jīn",
+            "léi",
+            "",
+            "wéi",
+            "yǐ",
+            "bù",
+            "yǒng",
+            "huái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登上高石山，马疲乏。且斟一杯酒，试着放下长久的牵挂。",
+        "t": "登上高石山，馬疲乏。且斟一杯酒，試着放下長久的牽掛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "金罍",
+            "t": "金罍"
+          },
+          "lineIndex": 0,
+          "start": 14,
+          "length": 2,
+          "pinyin": "jīn léi",
+          "meaning": {
+            "s": "金属酒器",
+            "t": "金屬酒器"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "姑且也人君黄金罍永長也",
+          "s": "姑且也人君黄金罍永长也"
+        },
+        "zhengJian": {
+          "t": "我我君也臣出使功成而反君且當設饗燕之禮與之飲酒以勞之我則以是不復長憂思也言且者君賞功臣或多於此",
+          "s": "我我君也臣出使功成而反君且当设飨燕之礼与之饮酒以劳之我则以是不复长忧思也言且者君赏功臣或多于此"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "陟彼高岡，我馬玄黃，我姑酌彼兕觥，維以不永傷。",
+          "s": "陟彼高冈，我马玄黄，我姑酌彼兕觥，维以不永伤。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "gāo",
+            "gāng",
+            "",
+            "wǒ",
+            "mǎ",
+            "xuán",
+            "huáng",
+            "",
+            "wǒ",
+            "gū",
+            "zhuó",
+            "bǐ",
+            "sì",
+            "gōng",
+            "",
+            "wéi",
+            "yǐ",
+            "bù",
+            "yǒng",
+            "shāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登上高冈，马累得毛色变杂。且用犀角杯饮酒，免得久久悲伤。",
+        "t": "登上高岡，馬累得毛色變雜。且用犀角杯飲酒，免得久久悲傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "兕觥",
+            "t": "兕觥"
+          },
+          "lineIndex": 0,
+          "start": 14,
+          "length": 2,
+          "pinyin": "sì gōng",
+          "meaning": {
+            "s": "角制酒器",
+            "t": "角制酒器"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "山脊曰岡𤣥馬病則黄兕觥角爵也傷思也",
+          "s": "山脊曰冈𤣥马病则黄兕觥角爵也伤思也"
+        },
+        "zhengJian": {
+          "t": "此章為意不盡申殷勤也觥罰爵也饗燕所以有之者飲酒禮自立司正之後旅醻必有醉而失禮者罰之亦所以為樂",
+          "s": "此章为意不尽申殷勤也觥罚爵也飨燕所以有之者饮酒礼自立司正之后旅醻必有醉而失礼者罚之亦所以为乐"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "陟彼砠矣，我馬瘏矣，我僕痡矣，云何吁矣。",
+          "s": "陟彼砠矣，我马瘏矣，我仆痡矣，云何吁矣。",
+          "pinyin": [
+            "zhì",
+            "bǐ",
+            "jū",
+            "yǐ",
+            "",
+            "wǒ",
+            "mǎ",
+            "tú",
+            "yǐ",
+            "",
+            "wǒ",
+            "pú",
+            "pū",
+            "yǐ",
+            "",
+            "yún",
+            "hé",
+            "xū",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登上石山，马和仆人都累病了，我只能长叹。",
+        "t": "登上石山，馬和僕人都累病了，我只能長嘆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "痡",
+            "t": "痡"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 1,
+          "pinyin": "pū",
+          "meaning": {
+            "s": "疲病",
+            "t": "疲病"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "石山戴土曰砠瘏病也痡亦病也吁憂也",
+          "s": "石山戴土曰砠瘏病也痡亦病也吁忧也"
+        },
+        "zhengJian": {
+          "t": "此章言臣既勤勞於外僕馬皆病而今云何乎其亦憂矣深閔之辭",
+          "s": "此章言臣既勤劳于外仆马皆病而今云何乎其亦忧矣深闵之辞"
+        },
+        "zhuXi": {
+          "t": "賦也石山戴土曰砠瘏馬病不能進也痡人病",
+          "s": "赋也石山戴土曰砠瘏马病不能进也痡人病"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "juaner",
+    "kuang",
+    "mashou",
+    "lei"
+  ]
+}

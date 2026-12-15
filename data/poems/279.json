@@ -1,0 +1,174 @@
+{
+  "id": "279",
+  "num": 279,
+  "category": "颂",
+  "section": "周颂·臣工之什",
+  "title": {
+    "s": "丰年",
+    "t": "豐年"
+  },
+  "themes": [
+    "农事",
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "豐年",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%B1%90%E5%B9%B4"
+  },
+  "background": {
+    "s": "丰收之后，谷物被做成酒和甜酒，供祭祖先。",
+    "t": "豐收之後，穀物被做成酒和甜酒，供祭祖先。"
+  },
+  "appreciation": {
+    "s": "库存以高仓和巨大的数目写足，随即转到礼酒及祖妣。这种安排把仓廪之丰与百礼得行接成一条线。",
+    "t": "庫存以高倉和巨大的數目寫足，隨即轉到禮酒及祖妣。這種安排把倉廩之豐與百禮得行接成一條線。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "豐年秋冬報也",
+      "s": "丰年秋冬报也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "豐年多黍多稌，亦有高廩，萬億及秭。",
+          "s": "丰年多黍多稌，亦有高廪，万亿及秭。",
+          "pinyin": [
+            "fēng",
+            "nián",
+            "duō",
+            "shǔ",
+            "duō",
+            "tú",
+            "",
+            "yì",
+            "yǒu",
+            "gāo",
+            "lǐn",
+            "",
+            "wàn",
+            "yì",
+            "jí",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "為酒為醴，烝畀祖妣，以洽百禮，降福孔皆。",
+          "s": "为酒为醴，烝畀祖妣，以洽百礼，降福孔皆。",
+          "pinyin": [
+            "wèi",
+            "jiǔ",
+            "wèi",
+            "lǐ",
+            "",
+            "zhēng",
+            "bì",
+            "zǔ",
+            "bǐ",
+            "",
+            "yǐ",
+            "qià",
+            "bǎi",
+            "lǐ",
+            "",
+            "jiàng",
+            "fú",
+            "kǒng",
+            "jiē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "丰年有许多黍和稻，仓廪也高高堆满，谷物多得难以计数。酿成酒和甜醴，进献给祖先，使各种礼节完备，普遍降下丰厚福泽。",
+        "t": "豐年有許多黍和稻，倉廩也高高堆滿，穀物多得難以計數。釀成酒和甜醴，進獻給祖先，使各種禮節完備，普遍降下豐厚福澤。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "稌",
+            "t": "稌"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "tú",
+          "meaning": {
+            "s": "稻。",
+            "t": "稻。"
+          }
+        },
+        {
+          "word": {
+            "s": "秭",
+            "t": "秭"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "zǐ",
+          "meaning": {
+            "s": "古代用来表示极大数量的单位。",
+            "t": "古代用來表示極大數量的單位。"
+          }
+        },
+        {
+          "word": {
+            "s": "醴",
+            "t": "醴"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "lǐ",
+          "meaning": {
+            "s": "较甜的酒。",
+            "t": "較甜的酒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "豐大稌稻也廩所以藏齍盛之穗也數萬至萬曰億數億至億曰秭",
+          "s": "丰大稌稻也廪所以藏齍盛之穗也数万至万曰亿数亿至亿曰秭"
+        },
+        "zhengJian": {
+          "t": "豐年大有年也亦大也",
+          "s": "丰年大有年也亦大也"
+        },
+        "zhuXi": {
+          "t": "賦也稌稻也黍宜髙燥",
+          "s": "赋也稌稻也黍宜髙燥"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "shu"
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "id": "050",
+  "num": 50,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "定之方中",
+    "t": "定之方中"
+  },
+  "themes": [
+    "农事",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "定之方中",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%AE%9A%E4%B9%8B%E6%96%B9%E4%B8%AD"
+  },
+  "background": {
+    "s": "诗写择地营宫、植树、勘察与养马。毛序将其系于卫文公迁楚丘。",
+    "t": "詩寫擇地營宮、植樹、勘察與養馬。毛序將其繫於衛文公遷楚丘。"
+  },
+  "appreciation": {
+    "s": "前两章从天象与日影写到山川田土，末章由早驾观察农事转到牲畜繁盛，国事得落实为可见的营作。",
+    "t": "前兩章從天象與日影寫到山川田土，末章由早駕觀察農事轉到牲畜繁盛，國事得落實爲可見的營作。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "定之方中美衞文公也衞為狄所滅東徙渡河野",
+      "s": "定之方中美衞文公也衞为狄所灭东徙渡河野"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "定之方中，作於楚宮，揆之以日，作於楚室，樹之榛栗，椅桐梓漆，爰伐琴瑟。",
+          "s": "定之方中，作于楚宫，揆之以日，作于楚室，树之榛栗，椅桐梓漆，爰伐琴瑟。",
+          "pinyin": [
+            "dìng",
+            "zhī",
+            "fāng",
+            "zhōng",
+            "",
+            "zuò",
+            "yú",
+            "chǔ",
+            "gōng",
+            "",
+            "kuí",
+            "zhī",
+            "yǐ",
+            "rì",
+            "",
+            "zuò",
+            "yú",
+            "chǔ",
+            "shì",
+            "",
+            "shù",
+            "zhī",
+            "zhēn",
+            "lì",
+            "",
+            "yǐ",
+            "tóng",
+            "zǐ",
+            "qī",
+            "",
+            "yuán",
+            "fá",
+            "qín",
+            "sè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "定星当中，便在楚丘建宫。按日影量方位，又造居室。种下榛、栗、椅、桐、梓、漆，待成材可伐为琴瑟。",
+        "t": "定星當中，便在楚丘建宮。按日影量方位，又造居室。種下榛、栗、椅、桐、梓、漆，待成材可伐爲琴瑟。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "定",
+            "t": "定"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "dìng",
+          "meaning": {
+            "s": "定星，又称营室。",
+            "t": "定星，又稱營室。"
+          }
+        },
+        {
+          "word": {
+            "s": "揆",
+            "t": "揆"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "kuí",
+          "meaning": {
+            "s": "测量。",
+            "t": "測量。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "定營室也方中昏正四方楚宮楚丘之宮也仲梁子曰初立楚宮也",
+          "s": "定营室也方中昏正四方楚宫楚丘之宫也仲梁子曰初立楚宫也"
+        },
+        "zhengJian": {
+          "t": "楚宮謂宗廟也定星昏中而正於是可以營制宮室故謂之營室定昏中而正謂小雪時其體與東壁連正四方",
+          "s": "楚宫谓宗庙也定星昏中而正于是可以营制宫室故谓之营室定昏中而正谓小雪时其体与东壁连正四方"
+        },
+        "zhuXi": {
+          "t": "賦也定北方之宿營室星也此星昏而正中夏正十月也㫃是",
+          "s": "赋也定北方之宿营室星也此星昏而正中夏正十月也㫃是"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "升彼虛矣，以望楚矣，望楚與堂，景山與京，降觀於桑，卜雲其吉，終然允臧。",
+          "s": "升彼虚矣，以望楚矣，望楚与堂，景山与京，降观于桑，卜云其吉，终然允臧。",
+          "pinyin": [
+            "shēng",
+            "bǐ",
+            "xū",
+            "yǐ",
+            "",
+            "yǐ",
+            "wàng",
+            "chǔ",
+            "yǐ",
+            "",
+            "wàng",
+            "chǔ",
+            "yǔ",
+            "táng",
+            "",
+            "jǐng",
+            "shān",
+            "yǔ",
+            "jīng",
+            "",
+            "jiàng",
+            "guān",
+            "yú",
+            "sāng",
+            "",
+            "bǔ",
+            "yún",
+            "qí",
+            "jí",
+            "",
+            "zhōng",
+            "rán",
+            "yǔn",
+            "zāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "登上故墟遥望楚丘，兼望堂邑，量度山陵。下来查看桑地，占卜得吉，后来的结果果然好。",
+        "t": "登上故墟遙望楚丘，兼望堂邑，量度山陵。下來查看桑地，占卜得吉，後來的結果果然好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "景",
+            "t": "景"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "jǐng",
+          "meaning": {
+            "s": "度量，一说大。",
+            "t": "度量，一說大。"
+          }
+        },
+        {
+          "word": {
+            "s": "允臧",
+            "t": "允臧"
+          },
+          "lineIndex": 0,
+          "start": 32,
+          "length": 2,
+          "pinyin": "yǔn zāng",
+          "meaning": {
+            "s": "确实良好。",
+            "t": "確實良好。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "虛漕虛也楚丘有堂邑者景山大山京髙丘也",
+          "s": "虚漕虚也楚丘有堂邑者景山大山京髙丘也"
+        },
+        "zhengJian": {
+          "t": "自河以東夾於濟水文公將徙登漕之虛以望楚丘觀其旁邑及其丘山審其髙下所依倚乃彼建國焉慎之至也",
+          "s": "自河以东夹于济水文公将徙登漕之虚以望楚丘观其旁邑及其丘山审其髙下所依倚乃彼建国焉慎之至也"
+        },
+        "zhuXi": {
+          "t": "賦也虚故城也楚楚丘也堂楚丘之旁邑",
+          "s": "赋也虚故城也楚楚丘也堂楚丘之旁邑"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "靈雨既零，命彼倌人，星言夙駕，說於桑田，匪直也人，秉心塞淵，騋牝三千。",
+          "s": "灵雨既零，命彼倌人，星言夙驾，说于桑田，匪直也人，秉心塞渊，騋牝三千。",
+          "pinyin": [
+            "líng",
+            "yǔ",
+            "jì",
+            "líng",
+            "",
+            "mìng",
+            "bǐ",
+            "guān",
+            "rén",
+            "",
+            "xīng",
+            "yán",
+            "sù",
+            "jià",
+            "",
+            "shuō",
+            "yú",
+            "sāng",
+            "tián",
+            "",
+            "fěi",
+            "zhí",
+            "yě",
+            "rén",
+            "",
+            "bǐng",
+            "xīn",
+            "sāi",
+            "yuān",
+            "",
+            "lái",
+            "pìn",
+            "sān",
+            "qiān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "甘雨落后，叫驾车人趁星未落早早套车，停在桑田。此人有远见，所思充实深沉，马群兴盛，牝马与高马有三千。",
+        "t": "甘雨落後，叫駕車人趁星未落早早套車，停在桑田。此人有遠見，所思充實深沉，馬羣興盛，牝馬與高馬有三千。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "倌人",
+            "t": "倌人"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "guān rén",
+          "meaning": {
+            "s": "为主人驾车的人。",
+            "t": "爲主人駕車的人。"
+          }
+        },
+        {
+          "word": {
+            "s": "騋",
+            "t": "騋"
+          },
+          "lineIndex": 0,
+          "start": 30,
+          "length": 1,
+          "pinyin": "lái",
+          "meaning": {
+            "s": "高大的马。",
+            "t": "高大的馬。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "零落也倌人主駕者",
+          "s": "零落也倌人主驾者"
+        },
+        "zhengJian": {
+          "t": "靈善也星雨止星見夙早也文公於雨下命主駕者雨止為我晨早駕欲往為辭",
+          "s": "灵善也星雨止星见夙早也文公于雨下命主驾者雨止为我晨早驾欲往为辞"
+        },
+        "zhuXi": {
+          "t": "賦也靈善零落也倌人主駕者也星見星也",
+          "s": "赋也灵善零落也倌人主驾者也星见星也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "qin2",
+    "se",
+    "sang"
+  ]
+}

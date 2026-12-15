@@ -1,0 +1,315 @@
+{
+  "id": "148",
+  "num": 148,
+  "category": "国风",
+  "section": "桧风",
+  "title": {
+    "s": "隰有苌楚",
+    "t": "隰有萇楚"
+  },
+  "themes": [
+    "婚姻",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "隰有萇楚",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9A%B0%E6%9C%89%E8%90%87%E6%A5%9A"
+  },
+  "background": {
+    "s": "《桧风》对低湿地的苌楚寄慨，三章依次看枝、花、果。",
+    "t": "《檜風》對低溼地的萇楚寄慨，三章依次看枝、花、果。"
+  },
+  "appreciation": {
+    "s": "对植物说“乐子”，由无知推进到无家无室，人的忧愁留在这些省略后面。",
+    "t": "對植物說“樂子”，由無知推進到無家無室，人的憂愁留在這些省略後面。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "隰有萇楚疾恣也國人疾其君之淫恣而思無情",
+      "s": "隰有苌楚疾恣也国人疾其君之淫恣而思无情"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "隰有萇楚，猗儺其枝。",
+          "s": "隰有苌楚，猗傩其枝。",
+          "pinyin": [
+            "xí",
+            "yǒu",
+            "cháng",
+            "chǔ",
+            "",
+            "yī",
+            "nuó",
+            "qí",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "夭之沃沃，樂子之無知。",
+          "s": "夭之沃沃，乐子之无知。",
+          "pinyin": [
+            "yāo",
+            "zhī",
+            "wò",
+            "wò",
+            "",
+            "lè",
+            "zi",
+            "zhī",
+            "wú",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "低地的苌楚，柔软枝条摆动，嫩而湿润。我羡你不必有人的知觉和烦恼。",
+        "t": "低地的萇楚，柔軟枝條擺動，嫩而溼潤。我羨你不必有人的知覺和煩惱。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苌楚",
+            "t": "萇楚"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "cháng chǔ",
+          "meaning": {
+            "s": "猕猴桃一类藤本。",
+            "t": "獼猴桃一類藤本。"
+          }
+        },
+        {
+          "word": {
+            "s": "猗傩",
+            "t": "猗儺"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yī nuó",
+          "meaning": {
+            "s": "柔美随风貌。",
+            "t": "柔美隨風貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "天少也沃沃壯佼也",
+          "s": "天少也沃沃壮佼也"
+        },
+        "zhengJian": {
+          "t": "知匹也疾君之恣故於人年少沃沃之時樂其無妃匹之意",
+          "s": "知匹也疾君之恣故于人年少沃沃之时乐其无妃匹之意"
+        },
+        "zhuXi": {
+          "t": "賦也萇楚銚弋今羊桃也子如小麥亦似桃猗儺柔順也夭少好貌沃沃光澤貌子指萇楚也○政煩賦",
+          "s": "赋也苌楚铫弋今羊桃也子如小麦亦似桃猗傩柔顺也夭少好貌沃沃光泽貌子指苌楚也○政烦赋"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "隰有萇楚，猗儺其華。",
+          "s": "隰有苌楚，猗傩其华。",
+          "pinyin": [
+            "xí",
+            "yǒu",
+            "cháng",
+            "chǔ",
+            "",
+            "yī",
+            "nuó",
+            "qí",
+            "huá",
+            ""
+          ]
+        },
+        {
+          "t": "夭之沃沃，樂子之無家。",
+          "s": "夭之沃沃，乐子之无家。",
+          "pinyin": [
+            "yāo",
+            "zhī",
+            "wò",
+            "wò",
+            "",
+            "lè",
+            "zi",
+            "zhī",
+            "wú",
+            "jiā",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "低地的苌楚，花朵摇曳，鲜嫩润泽。我羡你没有家室的牵累。",
+        "t": "低地的萇楚，花朵搖曳，鮮嫩潤澤。我羨你沒有家室的牽累。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沃沃",
+            "t": "沃沃"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "wò wò",
+          "meaning": {
+            "s": "柔嫩润泽貌。",
+            "t": "柔嫩潤澤貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "华",
+            "t": "華"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "huá",
+          "meaning": {
+            "s": "花。",
+            "t": "花。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "無家謂無夫婦室家之道",
+          "s": "无家谓无夫妇室家之道"
+        },
+        "zhuXi": {
+          "t": "賦也無家言無累也",
+          "s": "赋也无家言无累也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "隰有萇楚，猗儺其實。",
+          "s": "隰有苌楚，猗傩其实。",
+          "pinyin": [
+            "xí",
+            "yǒu",
+            "cháng",
+            "chǔ",
+            "",
+            "yī",
+            "nuó",
+            "qí",
+            "shí",
+            ""
+          ]
+        },
+        {
+          "t": "夭之沃沃，樂子之無室。",
+          "s": "夭之沃沃，乐子之无室。",
+          "pinyin": [
+            "yāo",
+            "zhī",
+            "wò",
+            "wò",
+            "",
+            "lè",
+            "zi",
+            "zhī",
+            "wú",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "低地的苌楚，果实柔美耀鲜。它生得嫩盛，我羡你无家室之忧。",
+        "t": "低地的萇楚，果實柔美耀鮮。它生得嫩盛，我羨你無家室之憂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "实",
+            "t": "實"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shí",
+          "meaning": {
+            "s": "果实。",
+            "t": "果實。"
+          }
+        },
+        {
+          "word": {
+            "s": "夭",
+            "t": "夭"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "yāo",
+          "meaning": {
+            "s": "草木幼嫩貌。",
+            "t": "草木幼嫩貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也無室猶無家也",
+          "s": "赋也无室犹无家也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

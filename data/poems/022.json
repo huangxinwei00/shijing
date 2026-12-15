@@ -1,0 +1,254 @@
+{
+  "id": "022",
+  "num": 22,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "江有汜",
+    "t": "江有汜"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "江有汜",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B1%9F%E6%9C%89%E6%B1%9C"
+  },
+  "background": {
+    "s": "说话人因出嫁者没有带自己同行而怨诉。",
+    "t": "說話人因出嫁者沒有帶自己同行而怨訴。"
+  },
+  "appreciation": {
+    "s": "支流、洲渚在章首轮换，三次重复被排除的动作，后半句转向对未来的揣想。",
+    "t": "支流、洲渚在章首輪換，三次重複被排除的動作，後半句轉向對未來的揣想。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "江有汜美媵也勤而無怨嫡能悔過也文王之時",
+      "s": "江有汜美媵也勤而无怨嫡能悔过也文王之时"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "江有汜，之子歸，不我以，不我以，其後也悔。",
+          "s": "江有汜，之子归，不我以，不我以，其后也悔。",
+          "pinyin": [
+            "jiāng",
+            "yǒu",
+            "sì",
+            "",
+            "zhī",
+            "zǐ",
+            "guī",
+            "",
+            "bù",
+            "wǒ",
+            "yǐ",
+            "",
+            "bù",
+            "wǒ",
+            "yǐ",
+            "",
+            "qí",
+            "hòu",
+            "yě",
+            "huǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "江有回流。那人出嫁不带我，她以后会后悔。",
+        "t": "江有迴流。那人出嫁不帶我，她以後會後悔。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "汜",
+            "t": "汜"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "sì",
+          "meaning": {
+            "s": "分出又回流的水",
+            "t": "分出又迴流的水"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "嫡能自悔也",
+          "s": "嫡能自悔也"
+        },
+        "zhengJian": {
+          "t": "之子是子也是子謂嫡也婦人謂嫁曰歸以猶與也",
+          "s": "之子是子也是子谓嫡也妇人谓嫁曰归以犹与也"
+        },
+        "zhuXi": {
+          "t": "興也水決復入為汜今江陵漢陽安復之間蓋多有之之子媵妾指嫡妻而言也婦人謂嫁曰歸我媵自我",
+          "s": "兴也水决复入为汜今江陵汉阳安复之间盖多有之之子媵妾指嫡妻而言也妇人谓嫁曰归我媵自我"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "江有渚，之子歸，不我與，不我與，其後也處。",
+          "s": "江有渚，之子归，不我与，不我与，其后也处。",
+          "pinyin": [
+            "jiāng",
+            "yǒu",
+            "zhǔ",
+            "",
+            "zhī",
+            "zǐ",
+            "guī",
+            "",
+            "bù",
+            "wǒ",
+            "yǔ",
+            "",
+            "bù",
+            "wǒ",
+            "yǔ",
+            "",
+            "qí",
+            "hòu",
+            "yě",
+            "chù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "江中有沙洲。那人出嫁不与我同行，后来她终将另有处置。",
+        "t": "江中有沙洲。那人出嫁不與我同行，後來她終將另有處置。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "渚",
+            "t": "渚"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "zhǔ",
+          "meaning": {
+            "s": "水中小洲",
+            "t": "水中小洲"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "嫡悔過自止",
+          "s": "嫡悔过自止"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "江有沱，之子歸，不我過，不我過，其嘯也歌。",
+          "s": "江有沱，之子归，不我过，不我过，其啸也歌。",
+          "pinyin": [
+            "jiāng",
+            "yǒu",
+            "tuó",
+            "",
+            "zhī",
+            "zǐ",
+            "guī",
+            "",
+            "bù",
+            "wǒ",
+            "guò",
+            "",
+            "bù",
+            "wǒ",
+            "guò",
+            "",
+            "qí",
+            "xiào",
+            "yě",
+            "gē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "江有分流。那人出嫁不来我这里，后来她的长叹会转成歌。",
+        "t": "江有分流。那人出嫁不來我這裏，後來她的長嘆會轉成歌。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沱",
+            "t": "沱"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "tuó",
+          "meaning": {
+            "s": "江水支流",
+            "t": "江水支流"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "嘯蹙口而出聲嫡有所思而為之既覺自悔而歌歌者言其悔過以自觧說也",
+          "s": "啸蹙口而出声嫡有所思而为之既觉自悔而歌歌者言其悔过以自觧说也"
+        },
+        "zhuXi": {
+          "t": "興也沱江之别者過謂過我而與俱也嘯蹙口出聲以舒憤懣之氣",
+          "s": "兴也沱江之别者过谓过我而与俱也啸蹙口出声以舒愤懑之气"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

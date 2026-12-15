@@ -1,0 +1,706 @@
+{
+  "id": "196",
+  "num": 196,
+  "category": "小雅",
+  "section": "节南山之什",
+  "title": {
+    "s": "小宛",
+    "t": "小宛"
+  },
+  "themes": [
+    "劝诫",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "小宛",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B0%8F%E5%AE%9B"
+  },
+  "background": {
+    "s": "诗从怀念父母起，谈饮酒须克制以及教子和处世。说话者自叹家势孤单，言语多带忧惧。",
+    "t": "詩從懷念父母起，談飲酒須剋制以及教子和處世。說話者自嘆家勢孤單，言語多帶憂懼。"
+  },
+  "appreciation": {
+    "s": "鸣鸠能直上青天，人却为不能安稳处身而警惕。天上鸟、田中虫、屋内教诲相继出现，把伦理话语附在生活景象上。",
+    "t": "鳴鳩能直上青天，人卻爲不能安穩處身而警惕。天上鳥、田中蟲、屋內教誨相繼出現，把倫理話語附在生活景象上。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "小宛大夫刺幽王也",
+      "s": "小宛大夫刺幽王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "宛彼鳴鳩，翰飛戾天。",
+          "s": "宛彼鸣鸠，翰飞戾天。",
+          "pinyin": [
+            "wǎn",
+            "bǐ",
+            "míng",
+            "jiū",
+            "",
+            "hàn",
+            "fēi",
+            "lì",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "我心憂傷，念昔先人。",
+          "s": "我心忧伤，念昔先人。",
+          "pinyin": [
+            "wǒ",
+            "xīn",
+            "yōu",
+            "shāng",
+            "",
+            "niàn",
+            "xī",
+            "xiān",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "明發不寐，有懷二人。",
+          "s": "明发不寐，有怀二人。",
+          "pinyin": [
+            "míng",
+            "fā",
+            "bú",
+            "mèi",
+            "",
+            "yǒu",
+            "huái",
+            "èr",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "小小的鸣鸠舒翼飞到天空。我心里悲伤，想念从前的先人；到天亮还不能入睡，一直想着父母二人。",
+        "t": "小小的鳴鳩舒翼飛到天空。我心裏悲傷，想念從前的先人；到天亮還不能入睡，一直想着父母二人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翰飞",
+            "t": "翰飛"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "hàn fēi",
+          "meaning": {
+            "s": "高飞。",
+            "t": "高飛。"
+          }
+        },
+        {
+          "word": {
+            "s": "戾天",
+            "t": "戾天"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "lì tiān",
+          "meaning": {
+            "s": "到达高天。",
+            "t": "到達高天。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也宛小貌鳴鳩鶻鵰翰髙戾至也行小人之道責髙眀之功終不可得",
+          "s": "兴也宛小貌鸣鸠鹘雕翰髙戾至也行小人之道责髙眀之功终不可得"
+        },
+        "zhuXi": {
+          "t": "興也宛小貌鳴鳩斑鳩也翰羽戾至也明發謂將旦而光明開發也二人父母",
+          "s": "兴也宛小貌鸣鸠斑鸠也翰羽戾至也明发谓将旦而光明开发也二人父母"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "人之齊聖，飲酒溫克。",
+          "s": "人之齐圣，饮酒温克。",
+          "pinyin": [
+            "rén",
+            "zhī",
+            "zhāi",
+            "shèng",
+            "",
+            "yǐn",
+            "jiǔ",
+            "wēn",
+            "kè",
+            ""
+          ]
+        },
+        {
+          "t": "彼昏不知，壹醉日富。",
+          "s": "彼昏不知，壹醉日富。",
+          "pinyin": [
+            "bǐ",
+            "hūn",
+            "bù",
+            "zhī",
+            "",
+            "yī",
+            "zuì",
+            "rì",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "各敬爾儀，天命不又。",
+          "s": "各敬尔仪，天命不又。",
+          "pinyin": [
+            "gè",
+            "jìng",
+            "ěr",
+            "yí",
+            "",
+            "tiān",
+            "mìng",
+            "bú",
+            "yòu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "端正聪敏的人，喝酒仍能温厚节制。那昏昧无知的，总醉且日益加重。各自谨慎仪态，天命未必再来一次。",
+        "t": "端正聰敏的人，喝酒仍能溫厚節制。那昏昧無知的，總醉且日益加重。各自謹慎儀態，天命未必再來一次。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "齐圣",
+            "t": "齊聖"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "zhāi shèng",
+          "meaning": {
+            "s": "恭肃而聪明。",
+            "t": "恭肅而聰明。"
+          }
+        },
+        {
+          "word": {
+            "s": "温克",
+            "t": "溫克"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wēn kè",
+          "meaning": {
+            "s": "温厚自持。",
+            "t": "溫厚自持。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "齊正克勝也",
+          "s": "齐正克胜也"
+        },
+        "zhengJian": {
+          "t": "中正通知之人飲酒雖醉猶能温藉自持以勝",
+          "s": "中正通知之人饮酒虽醉犹能温藉自持以胜"
+        },
+        "zhuXi": {
+          "t": "賦也齊肅也聖通明也克勝也富猶甚也又復也○言齊聖之人雖醉猶溫恭自持以勝所謂不",
+          "s": "赋也齐肃也圣通明也克胜也富犹甚也又复也○言齐圣之人虽醉犹温恭自持以胜所谓不"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "中原有菽，庶民采之。",
+          "s": "中原有菽，庶民采之。",
+          "pinyin": [
+            "zhōng",
+            "yuán",
+            "yǒu",
+            "shū",
+            "",
+            "shù",
+            "mín",
+            "cǎi",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "螟蛉有子，蜾蠃負之。",
+          "s": "螟蛉有子，蜾蠃负之。",
+          "pinyin": [
+            "míng",
+            "líng",
+            "yǒu",
+            "zǐ",
+            "",
+            "guǒ",
+            "luǒ",
+            "fù",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "教誨爾子，式穀似之。",
+          "s": "教诲尔子，式谷似之。",
+          "pinyin": [
+            "jiào",
+            "huì",
+            "ěr",
+            "zǐ",
+            "",
+            "shì",
+            "gǔ",
+            "sì",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "田野有豆，百姓采来。螟蛉有幼子，蜾蠃背走它。你也当教诲自己的孩子，让他们善良，能够接续前人。",
+        "t": "田野有豆，百姓採來。螟蛉有幼子，蜾蠃揹走它。你也當教誨自己的孩子，讓他們善良，能夠接續前人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "螟蛉",
+            "t": "螟蛉"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "míng líng",
+          "meaning": {
+            "s": "一种蛾的幼虫。",
+            "t": "一種蛾的幼蟲。"
+          }
+        },
+        {
+          "word": {
+            "s": "蜾蠃",
+            "t": "蜾蠃"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "guǒ luǒ",
+          "meaning": {
+            "s": "寄生蜂，古人以负虫喻养育。",
+            "t": "寄生蜂，古人以負蟲喻養育。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "中原原中也菲藿也力采者則得之",
+          "s": "中原原中也菲藿也力采者则得之"
+        },
+        "zhengJian": {
+          "t": "藿生原中非有主也以喻王位無常家也勤扵徳者則得之",
+          "s": "藿生原中非有主也以喻王位无常家也勤扵徳者则得之"
+        },
+        "zhuXi": {
+          "t": "興也中原原中也菽大豆也螟蛉桑上小青蟲也似步屈蜾蠃土蜂也似蜂而小腰",
+          "s": "兴也中原原中也菽大豆也螟蛉桑上小青虫也似步屈蜾蠃土蜂也似蜂而小腰"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "題彼脊令，載飛載鳴。",
+          "s": "题彼脊令，载飞载鸣。",
+          "pinyin": [
+            "tí",
+            "bǐ",
+            "jí",
+            "líng",
+            "",
+            "zǎi",
+            "fēi",
+            "zǎi",
+            "míng",
+            ""
+          ]
+        },
+        {
+          "t": "我日斯邁，而月斯征。",
+          "s": "我日斯迈，而月斯征。",
+          "pinyin": [
+            "wǒ",
+            "rì",
+            "sī",
+            "mài",
+            "",
+            "ér",
+            "yuè",
+            "sī",
+            "zhēng",
+            ""
+          ]
+        },
+        {
+          "t": "夙興夜寐，毋忝爾所生。",
+          "s": "夙兴夜寐，毋忝尔所生。",
+          "pinyin": [
+            "sù",
+            "xīng",
+            "yè",
+            "mèi",
+            "",
+            "wú",
+            "tiǎn",
+            "ěr",
+            "suǒ",
+            "shēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "且看那鹡鸰边飞边鸣。我每天外出，每月劳行。起早睡晚，不要使生养你的人蒙羞。",
+        "t": "且看那鶺鴒邊飛邊鳴。我每天外出，每月勞行。起早睡晚，不要使生養你的人蒙羞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "脊令",
+            "t": "脊令"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jí líng",
+          "meaning": {
+            "s": "鹡鸰。",
+            "t": "鶺鴒。"
+          }
+        },
+        {
+          "word": {
+            "s": "忝",
+            "t": "忝"
+          },
+          "lineIndex": 2,
+          "start": 6,
+          "length": 1,
+          "pinyin": "tiǎn",
+          "meaning": {
+            "s": "辱没。",
+            "t": "辱沒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "題視也脊令不能自舍君子有取節爾",
+          "s": "题视也脊令不能自舍君子有取节尔"
+        },
+        "zhengJian": {
+          "t": "我我王也邁征皆行也王日此行謂日視朝也而月此行謂月視朝也先王制此禮使君與羣臣議政事日有所決月有所行亦無時止息",
+          "s": "我我王也迈征皆行也王日此行谓日视朝也而月此行谓月视朝也先王制此礼使君与群臣议政事日有所决月有所行亦无时止息"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "交交桑扈，率場啄粟。",
+          "s": "交交桑扈，率场啄粟。",
+          "pinyin": [
+            "jiāo",
+            "jiāo",
+            "sāng",
+            "hù",
+            "",
+            "lǜ",
+            "chǎng",
+            "zhuó",
+            "sù",
+            ""
+          ]
+        },
+        {
+          "t": "哀我填寡，宜岸宜獄。",
+          "s": "哀我填寡，宜岸宜狱。",
+          "pinyin": [
+            "āi",
+            "wǒ",
+            "tián",
+            "guǎ",
+            "",
+            "yí",
+            "àn",
+            "yí",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "握粟出卜，自何能穀？",
+          "s": "握粟出卜，自何能谷？",
+          "pinyin": [
+            "wò",
+            "sù",
+            "chū",
+            "bǔ",
+            "",
+            "zì",
+            "hé",
+            "néng",
+            "gǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桑扈叫着结伴飞下，沿谷场啄食小米。可怜我穷悴孤单，处处像要进刑狱。抓一把米出去占卜，自己如何才有好日子？",
+        "t": "桑扈叫着結伴飛下，沿穀場啄食小米。可憐我窮悴孤單，處處像要進刑獄。抓一把米出去占卜，自己如何纔有好日子？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "桑扈",
+            "t": "桑扈"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "sāng hù",
+          "meaning": {
+            "s": "鸟名。",
+            "t": "鳥名。"
+          }
+        },
+        {
+          "word": {
+            "s": "岸",
+            "t": "岸"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "àn",
+          "meaning": {
+            "s": "与狱并举，可釋讼狱、诉讼。",
+            "t": "與獄並舉，可釋訟獄、訴訟。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "交交小貌桑扈竊脂也言上為亂政而求下之治終不可得也",
+          "s": "交交小貌桑扈窃脂也言上为乱政而求下之治终不可得也"
+        },
+        "zhengJian": {
+          "t": "竊脂肉食今無肉而循場啄粟失其天性不能以自活",
+          "s": "窃脂肉食今无肉而循场啄粟失其天性不能以自活"
+        },
+        "zhuXi": {
+          "t": "興也交交徃來之貌桑扈竊脂也俗呼青觜肉食不食粟填與瘨同病也岸亦獄也韓詩作犴鄉亭之繫",
+          "s": "兴也交交徃来之貌桑扈窃脂也俗呼青觜肉食不食粟填与瘨同病也岸亦狱也韩诗作犴乡亭之系"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "溫溫恭人，如集于木。",
+          "s": "温温恭人，如集于木。",
+          "pinyin": [
+            "wēn",
+            "wēn",
+            "gōng",
+            "rén",
+            "",
+            "rú",
+            "jí",
+            "yú",
+            "mù",
+            ""
+          ]
+        },
+        {
+          "t": "惴惴小心，如臨于谷。",
+          "s": "惴惴小心，如临于谷。",
+          "pinyin": [
+            "zhuì",
+            "zhuì",
+            "xiǎo",
+            "xīn",
+            "",
+            "rú",
+            "lín",
+            "yú",
+            "gǔ",
+            ""
+          ]
+        },
+        {
+          "t": "戰戰兢兢，如履薄冰。",
+          "s": "战战兢兢，如履薄冰。",
+          "pinyin": [
+            "zhàn",
+            "zhàn",
+            "jīng",
+            "jīng",
+            "",
+            "rú",
+            "lǚ",
+            "bó",
+            "bīng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "温恭的人像鸟立在树上，惴惴不安如面对深谷，惊恐谨慎像踏在薄冰上。",
+        "t": "溫恭的人像鳥立在樹上，惴惴不安如面對深谷，驚恐謹慎像踏在薄冰上。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "集于木",
+            "t": "集于木"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 3,
+          "pinyin": "jí yú mù",
+          "meaning": {
+            "s": "鸟落在枝上。",
+            "t": "鳥落在枝上。"
+          }
+        },
+        {
+          "word": {
+            "s": "惴惴",
+            "t": "惴惴"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "zhuì zhuì",
+          "meaning": {
+            "s": "忧惧不安。",
+            "t": "憂懼不安。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "恐隕也戰戰兢兢",
+          "s": "恐陨也战战兢兢"
+        },
+        "zhengJian": {
+          "t": "衰亂之世賢人君子雖無罪猶恐懼",
+          "s": "衰乱之世贤人君子虽无罪犹恐惧"
+        },
+        "zhuXi": {
+          "t": "賦也溫溫和柔貌",
+          "s": "赋也温温和柔貌"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

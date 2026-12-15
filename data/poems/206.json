@@ -1,0 +1,289 @@
+{
+  "id": "206",
+  "num": 206,
+  "category": "小雅",
+  "section": "谷风之什",
+  "title": {
+    "s": "无将大车",
+    "t": "無將大車"
+  },
+  "themes": [
+    "劝诫",
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "無將大車",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%84%A1%E5%B0%87%E5%A4%A7%E8%BB%8A"
+  },
+  "background": {
+    "s": "诗用推车扬尘比喻反复想百般忧事，旧解也有人从不当援引小人立论。",
+    "t": "詩用推車揚塵比喻反覆想百般憂事，舊解也有人從不當援引小人立論。"
+  },
+  "appreciation": {
+    "s": "每章双列“无将”“无思”，尘从沾身到蔽目、积聚，苦闷也由病身到不能明朗，再到忧重难解。",
+    "t": "每章雙列“無將”“無思”，塵從沾身到蔽目、積聚，苦悶也由病身到不能明朗，再到憂重難解。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "無將大車大夫悔將小人也",
+      "s": "无将大车大夫悔将小人也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "無將大車，祇自塵兮。",
+          "s": "无将大车，祇自尘兮。",
+          "pinyin": [
+            "wú",
+            "jiāng",
+            "dà",
+            "chē",
+            "",
+            "qí",
+            "zì",
+            "chén",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "無思百憂，祇自疷兮。",
+          "s": "无思百忧，祇自疷兮。",
+          "pinyin": [
+            "wú",
+            "sī",
+            "bǎi",
+            "yōu",
+            "",
+            "qí",
+            "zì",
+            "zhī",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "莫扶进那辆大车，只会给自己招来尘土。别把百般忧虑一遍遍想，只会让自己忧病。",
+        "t": "莫扶進那輛大車，只會給自己招來塵土。別把百般憂慮一遍遍想，只會讓自己憂病。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "将",
+            "t": "將"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "jiāng",
+          "meaning": {
+            "s": "扶进、推送。",
+            "t": "扶進、推送。"
+          }
+        },
+        {
+          "word": {
+            "s": "疷",
+            "t": "疷"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "zhī",
+          "meaning": {
+            "s": "病。",
+            "t": "病。"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "無將大車，維塵冥冥。",
+          "s": "无将大车，维尘冥冥。",
+          "pinyin": [
+            "wú",
+            "jiāng",
+            "dà",
+            "chē",
+            "",
+            "wéi",
+            "chén",
+            "míng",
+            "míng",
+            ""
+          ]
+        },
+        {
+          "t": "無思百憂，不出于熲。",
+          "s": "无思百忧，不出于颎。",
+          "pinyin": [
+            "wú",
+            "sī",
+            "bǎi",
+            "yōu",
+            "",
+            "bù",
+            "chū",
+            "yú",
+            "jiǒng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "莫扶进那辆大车，尘土昏暗遮蔽四周。别把百般忧事想来想去，难以走到明亮的地方。",
+        "t": "莫扶進那輛大車，塵土昏暗遮蔽四周。別把百般憂事想來想去，難以走到明亮的地方。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "冥冥",
+            "t": "冥冥"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "míng míng",
+          "meaning": {
+            "s": "昏暗。",
+            "t": "昏暗。"
+          }
+        },
+        {
+          "word": {
+            "s": "颎",
+            "t": "熲"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiǒng",
+          "meaning": {
+            "s": "光明。",
+            "t": "光明。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "冥冥者蔽人目明令無所見也猶進舉小人蔽傷已之功徳也",
+          "s": "冥冥者蔽人目明令无所见也犹进举小人蔽伤已之功徳也"
+        },
+        "zhuXi": {
+          "t": "興也冥冥昏晦也熲與耿同小明也在憂中耿耿然不能出也",
+          "s": "兴也冥冥昏晦也颎与耿同小明也在忧中耿耿然不能出也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "無將大車，維塵雍兮。",
+          "s": "无将大车，维尘雍兮。",
+          "pinyin": [
+            "wú",
+            "jiāng",
+            "dà",
+            "chē",
+            "",
+            "wéi",
+            "chén",
+            "yōng",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "無思百憂，祇自重兮。",
+          "s": "无思百忧，祇自重兮。",
+          "pinyin": [
+            "wú",
+            "sī",
+            "bǎi",
+            "yōu",
+            "",
+            "qí",
+            "zì",
+            "zhòng",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "莫扶进那辆大车，尘土堵塞四周。别想那百般忧事，那只会把心上的沉重再加一层。",
+        "t": "莫扶進那輛大車，塵土堵塞四周。別想那百般憂事，那隻會把心上的沉重再加一層。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "雍",
+            "t": "雍"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yōng",
+          "meaning": {
+            "s": "遮蔽、壅塞。",
+            "t": "遮蔽、壅塞。"
+          }
+        },
+        {
+          "word": {
+            "s": "重",
+            "t": "重"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "zhòng",
+          "meaning": {
+            "s": "加重。",
+            "t": "加重。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "雍猶蔽也",
+          "s": "雍犹蔽也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_020.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

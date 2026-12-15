@@ -1,0 +1,715 @@
+{
+  "id": "246",
+  "num": 246,
+  "category": "大雅",
+  "section": "生民之什",
+  "title": {
+    "s": "行苇",
+    "t": "行葦"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "行葦",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%A1%8C%E8%91%A6"
+  },
+  "background": {
+    "s": "《行苇》写宗族宴饮、射礼与敬老，席间礼仪细节密集。",
+    "t": "《行葦》寫宗族宴飲、射禮與敬老，席間禮儀細節密集。"
+  },
+  "appreciation": {
+    "s": "以勿践新苇开场，以扶持长者作结，中间宴射之乐都落在礼让上。",
+    "t": "以勿踐新葦開場，以扶持長者作結，中間宴射之樂都落在禮讓上。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "行葦忠厚也周家忠厚仁及草木故能内睦九族",
+      "s": "行苇忠厚也周家忠厚仁及草木故能内睦九族"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "敦彼行葦，牛羊勿踐履。",
+          "s": "敦彼行苇，牛羊勿践履。",
+          "pinyin": [
+            "dūn",
+            "bǐ",
+            "xíng",
+            "wěi",
+            "",
+            "niú",
+            "yáng",
+            "wù",
+            "jiàn",
+            "lǚ",
+            ""
+          ]
+        },
+        {
+          "t": "方苞方體，維葉泥泥。",
+          "s": "方苞方体，维叶泥泥。",
+          "pinyin": [
+            "fāng",
+            "bāo",
+            "fāng",
+            "tǐ",
+            "",
+            "wéi",
+            "yè",
+            "ní",
+            "ní",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "路边的芦苇丛刚长成形，枝叶滋润，不要让牛羊踩踏。",
+        "t": "路邊的蘆葦叢剛長成形，枝葉滋潤，不要讓牛羊踩踏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "行苇",
+            "t": "行葦"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "xíng wěi",
+          "meaning": {
+            "s": "路边的芦苇。",
+            "t": "路邊的蘆葦。"
+          }
+        },
+        {
+          "word": {
+            "s": "泥泥",
+            "t": "泥泥"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "ní ní",
+          "meaning": {
+            "s": "柔润貌。",
+            "t": "柔潤貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "敦聚貌行道也葉初生泥泥",
+          "s": "敦聚貌行道也叶初生泥泥"
+        },
+        "zhengJian": {
+          "t": "苞茂也體成形也敦敦然道傍之葦牧牛羊者母使躐履折傷之草物方茂盛以其將終為人用故周之先王為此愛之况於人乎",
+          "s": "苞茂也体成形也敦敦然道傍之苇牧牛羊者母使躐履折伤之草物方茂盛以其将终为人用故周之先王为此爱之况于人乎"
+        },
+        "zhuXi": {
+          "t": "興也敦聚貌勾萌之時也行道也勿",
+          "s": "兴也敦聚貌勾萌之时也行道也勿"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "戚戚兄弟，莫遠具爾。",
+          "s": "戚戚兄弟，莫远具尔。",
+          "pinyin": [
+            "qī",
+            "qī",
+            "xiōng",
+            "dì",
+            "",
+            "mò",
+            "yuǎn",
+            "jù",
+            "ěr",
+            ""
+          ]
+        },
+        {
+          "t": "或肆之筵，或授之幾。",
+          "s": "或肆之筵，或授之几。",
+          "pinyin": [
+            "huò",
+            "sì",
+            "zhī",
+            "yán",
+            "",
+            "huò",
+            "shòu",
+            "zhī",
+            "jǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "亲亲的兄弟都来相近，不使谁远离，安排席子，也给人奉上凭几。",
+        "t": "親親的兄弟都來相近，不使誰遠離，安排席子，也給人奉上憑几。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "筵",
+            "t": "筵"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "yán",
+          "meaning": {
+            "s": "铺地的长席。",
+            "t": "鋪地的長席。"
+          }
+        },
+        {
+          "word": {
+            "s": "几",
+            "t": "幾"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jǐ",
+          "meaning": {
+            "s": "凭倚的矮具。",
+            "t": "憑倚的矮具。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "戚戚内相親也肆陳也或陳筵者或授几者",
+          "s": "戚戚内相亲也肆陈也或陈筵者或授几者"
+        },
+        "zhengJian": {
+          "t": "莫無也具猶俱也爾謂進之也王與族人燕兄弟之親無逺無近俱揖而進之年稚者為設筵而已老者加之以几",
+          "s": "莫无也具犹俱也尔谓进之也王与族人燕兄弟之亲无逺无近俱揖而进之年稚者为设筵而已老者加之以几"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "肆筵設席，授幾有緝御。",
+          "s": "肆筵设席，授几有缉御。",
+          "pinyin": [
+            "sì",
+            "yán",
+            "shè",
+            "xí",
+            "",
+            "shòu",
+            "jǐ",
+            "yǒu",
+            "jī",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "或獻或酢，洗爵奠斝。",
+          "s": "或献或酢，洗爵奠斝。",
+          "pinyin": [
+            "huò",
+            "xiàn",
+            "huò",
+            "cù",
+            "",
+            "xǐ",
+            "jué",
+            "diàn",
+            "jiǎ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "铺好筵与坐席，供几又有人侍奉。主人献酒，宾客回敬，洗过酒器再摆在席上。",
+        "t": "鋪好筵與坐席，供幾又有人侍奉。主人獻酒，賓客回敬，洗過酒器再擺在席上。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "酢",
+            "t": "酢"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "cù",
+          "meaning": {
+            "s": "宾客回敬酒。",
+            "t": "賓客回敬酒。"
+          }
+        },
+        {
+          "word": {
+            "s": "斝",
+            "t": "斝"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiǎ",
+          "meaning": {
+            "s": "古代酒器。",
+            "t": "古代酒器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "設席重席也緝御踧踖之容也",
+          "s": "设席重席也缉御踧踖之容也"
+        },
+        "zhengJian": {
+          "t": "緝猶續也御侍也兄弟之老者既為設重席授几又有相續代而侍者謂敦史也",
+          "s": "缉犹续也御侍也兄弟之老者既为设重席授几又有相续代而侍者谓敦史也"
+        },
+        "zhuXi": {
+          "t": "賦也設席重席也緝續御侍也有相續代而侍者言不乏使也進酒於客曰",
+          "s": "赋也设席重席也缉续御侍也有相续代而侍者言不乏使也进酒于客曰"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "醓醢以薦，或燔或炙。",
+          "s": "醓醢以荐，或燔或炙。",
+          "pinyin": [
+            "tǎn",
+            "hǎi",
+            "yǐ",
+            "jiàn",
+            "",
+            "huò",
+            "fán",
+            "huò",
+            "zhì",
+            ""
+          ]
+        },
+        {
+          "t": "嘉殽脾臄，或歌或咢。",
+          "s": "嘉殽脾臄，或歌或咢。",
+          "pinyin": [
+            "jiā",
+            "yáo",
+            "pí",
+            "jué",
+            "",
+            "huò",
+            "gē",
+            "huò",
+            "è",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "奉上肉汁和肉酱，又烧肉又炙烤。好菜中有牛脾和牛舌，有人歌唱有人击鼓。",
+        "t": "奉上肉汁和肉醬，又燒肉又炙烤。好菜中有牛脾和牛舌，有人歌唱有人擊鼓。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "醓醢",
+            "t": "醓醢"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "tǎn hǎi",
+          "meaning": {
+            "s": "带肉汁的肉酱。",
+            "t": "帶肉汁的肉醬。"
+          }
+        },
+        {
+          "word": {
+            "s": "脾臄",
+            "t": "脾臄"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 2,
+          "pinyin": "pí jué",
+          "meaning": {
+            "s": "以脾、舌等做的菜。",
+            "t": "以脾、舌等做的菜。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "以肉曰醓醢臄函也歌者比於琴瑟也徒擊鼔曰咢",
+          "s": "以肉曰醓醢臄函也歌者比于琴瑟也徒击鼔曰咢"
+        },
+        "zhengJian": {
+          "t": "薦之禮韭菹則醓醢也燔用肉炙用肝以脾函為加故謂之嘉",
+          "s": "荐之礼韭菹则醓醢也燔用肉炙用肝以脾函为加故谓之嘉"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_024.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "敦弓既堅，四鍭既鈞。",
+          "s": "敦弓既坚，四𬭤既钧。",
+          "pinyin": [
+            "dūn",
+            "gōng",
+            "jì",
+            "jiān",
+            "",
+            "sì",
+            "hóu",
+            "jì",
+            "jūn",
+            ""
+          ]
+        },
+        {
+          "t": "舍矢既鈞，序賓以賢。",
+          "s": "舍矢既钧，序宾以贤。",
+          "pinyin": [
+            "shè",
+            "shǐ",
+            "jì",
+            "jūn",
+            "",
+            "xù",
+            "bīn",
+            "yǐ",
+            "xián",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雕弓刚劲，四枝箭调得均齐。放箭也一样安稳，按射礼表现排定宾客次序。",
+        "t": "雕弓剛勁，四枝箭調得均齊。放箭也一樣安穩，按射禮表現排定賓客次序。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "敦弓",
+            "t": "敦弓"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "dūn gōng",
+          "meaning": {
+            "s": "雕饰之弓。",
+            "t": "雕飾之弓。"
+          }
+        },
+        {
+          "word": {
+            "s": "钧",
+            "t": "鈞"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jūn",
+          "meaning": {
+            "s": "均匀。",
+            "t": "均勻。"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "敦弓既句，既挾四鍭。",
+          "s": "敦弓既句，既挟四𬭤。",
+          "pinyin": [
+            "dūn",
+            "gōng",
+            "jì",
+            "jù",
+            "",
+            "jì",
+            "xié",
+            "sì",
+            "hóu",
+            ""
+          ]
+        },
+        {
+          "t": "四鍭如樹，序賓以不侮。",
+          "s": "四𬭤如树，序宾以不侮。",
+          "pinyin": [
+            "sì",
+            "hóu",
+            "rú",
+            "shù",
+            "",
+            "xù",
+            "bīn",
+            "yǐ",
+            "bù",
+            "wǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "弓已经拉弯，手挟四箭。四箭射中，像竖立在那里，为宾客排次也存敬意。",
+        "t": "弓已經拉彎，手挾四箭。四箭射中，像豎立在那裏，爲賓客排次也存敬意。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "句",
+            "t": "句"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jù",
+          "meaning": {
+            "s": "通“勾”，弯曲。",
+            "t": "通“勾”，彎曲。"
+          }
+        },
+        {
+          "word": {
+            "s": "侮",
+            "t": "侮"
+          },
+          "lineIndex": 1,
+          "start": 9,
+          "length": 1,
+          "pinyin": "wǔ",
+          "meaning": {
+            "s": "轻慢。",
+            "t": "輕慢。"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "曾孫維主，酒醴維醹。",
+          "s": "曾孙维主，酒醴维醹。",
+          "pinyin": [
+            "zēng",
+            "sūn",
+            "wéi",
+            "zhǔ",
+            "",
+            "jiǔ",
+            "lǐ",
+            "wéi",
+            "rú",
+            ""
+          ]
+        },
+        {
+          "t": "酌以大斗，以祈黃耇。",
+          "s": "酌以大斗，以祈黄耇。",
+          "pinyin": [
+            "zhuó",
+            "yǐ",
+            "dà",
+            "dòu",
+            "",
+            "yǐ",
+            "qí",
+            "huáng",
+            "gǒu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "主持宴礼的是后代子孙，甜酒酿得醇厚。用大斗斟酒，祈祝老人长寿。",
+        "t": "主持宴禮的是後代子孫，甜酒釀得醇厚。用大斗斟酒，祈祝老人長壽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "醹",
+            "t": "醹"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "rú",
+          "meaning": {
+            "s": "酒味浓厚。",
+            "t": "酒味濃厚。"
+          }
+        },
+        {
+          "word": {
+            "s": "黄耇",
+            "t": "黃耇"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "huáng gǒu",
+          "meaning": {
+            "s": "年高者。",
+            "t": "年高者。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也曽孫主祭者之稱今祭畢而燕故因而稱之也醹厚也大斗柄長",
+          "s": "赋也曽孙主祭者之称今祭毕而燕故因而称之也醹厚也大斗柄长"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "黃耇台背，以引以翼，壽考維祺，以介景福。",
+          "s": "黄耇台背，以引以翼，寿考维祺，以介景福。",
+          "pinyin": [
+            "huáng",
+            "gǒu",
+            "tái",
+            "bèi",
+            "",
+            "yǐ",
+            "yǐn",
+            "yǐ",
+            "yì",
+            "",
+            "shòu",
+            "kǎo",
+            "wéi",
+            "qí",
+            "",
+            "yǐ",
+            "jiè",
+            "jǐng",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "搀扶年老背斑的长者，愿他们长寿安吉，同享深厚的福泽。",
+        "t": "攙扶年老背斑的長者，願他們長壽安吉，同享深厚的福澤。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "台背",
+            "t": "台背"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "tái bèi",
+          "meaning": {
+            "s": "老年背上有斑纹。",
+            "t": "老年背上有斑紋。"
+          }
+        },
+        {
+          "word": {
+            "s": "祺",
+            "t": "祺"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "吉祥。",
+            "t": "吉祥。"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    }
+  ],
+  "glossaryIds": [
+    "yang",
+    "gong"
+  ]
+}

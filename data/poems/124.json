@@ -1,0 +1,439 @@
+{
+  "id": "124",
+  "num": 124,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "葛生",
+    "t": "葛生"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "葛生",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%91%9B%E7%94%9F"
+  },
+  "background": {
+    "s": "说话者面对逝者的居处，表达独处的哀伤和死后相聚的愿望。",
+    "t": "說話者面對逝者的居處，表達獨處的哀傷和死後相聚的願望。"
+  },
+  "appreciation": {
+    "s": "野外藤蔓和室内枕被保持鲜明，人却不在。长夏与冬夜倒换，反复衬出守候漫长。",
+    "t": "野外藤蔓和室內枕被保持鮮明，人卻不在。長夏與冬夜倒換，反覆襯出守候漫長。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "葛生刺晉獻公也好攻戰則國人多喪矣",
+      "s": "葛生刺晋献公也好攻战则国人多丧矣"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "葛生蒙楚，蘞蔓于野。",
+          "s": "葛生蒙楚，蔹蔓于野。",
+          "pinyin": [
+            "gě",
+            "shēng",
+            "méng",
+            "chǔ",
+            "",
+            "liǎn",
+            "màn",
+            "yú",
+            "yě",
+            ""
+          ]
+        },
+        {
+          "t": "予美亡此，誰與獨處。",
+          "s": "予美亡此，谁与独处。",
+          "pinyin": [
+            "yǔ",
+            "měi",
+            "wáng",
+            "cǐ",
+            "",
+            "shuí",
+            "yǔ",
+            "dú",
+            "chǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "葛藤覆上荆条，野地里蔹蔓生。我所爱的人已不在这里，如今和谁作伴，只有独处。",
+        "t": "葛藤覆上荊條，野地裏蘞蔓生。我所愛的人已不在這裏，如今和誰作伴，只有獨處。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蔹",
+            "t": "蘞"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "liǎn",
+          "meaning": {
+            "s": "蔓生草木名",
+            "t": "蔓生草木名"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也葛生延而蒙楚蘞生蔓於野喻婦人外成於他家",
+          "s": "兴也葛生延而蒙楚蔹生蔓于野喻妇人外成于他家"
+        },
+        "zhengJian": {
+          "t": "予我亡無也言我所美之人無於此謂其君子也吾誰與居乎獨處家耳從軍未還未知死生其今無於此",
+          "s": "予我亡无也言我所美之人无于此谓其君子也吾谁与居乎独处家耳从军未还未知死生其今无于此"
+        },
+        "zhuXi": {
+          "t": "興也蘝草",
+          "s": "兴也蘝草"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "葛生蒙棘，蘞蔓于域。",
+          "s": "葛生蒙棘，蔹蔓于域。",
+          "pinyin": [
+            "gě",
+            "shēng",
+            "méng",
+            "jí",
+            "",
+            "liǎn",
+            "màn",
+            "yú",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "予美亡此，誰與獨息。",
+          "s": "予美亡此，谁与独息。",
+          "pinyin": [
+            "yǔ",
+            "měi",
+            "wáng",
+            "cǐ",
+            "",
+            "shuí",
+            "yǔ",
+            "dú",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "葛藤覆住棘丛，蔹在墓地蔓生。所爱的人不在这里，和谁休息，只剩独眠。",
+        "t": "葛藤覆住棘叢，蘞在墓地蔓生。所愛的人不在這裏，和誰休息，只剩獨眠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "域",
+            "t": "域"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yù",
+          "meaning": {
+            "s": "墓域",
+            "t": "墓域"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "域塋域也",
+          "s": "域茔域也"
+        },
+        "zhuXi": {
+          "t": "興也域塋域也息止也",
+          "s": "兴也域茔域也息止也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "角枕粲兮，錦衾爛兮。",
+          "s": "角枕粲兮，锦衾烂兮。",
+          "pinyin": [
+            "jiǎo",
+            "zhěn",
+            "càn",
+            "xī",
+            "",
+            "jǐn",
+            "qīn",
+            "làn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "予美亡此，誰與獨旦。",
+          "s": "予美亡此，谁与独旦。",
+          "pinyin": [
+            "yǔ",
+            "měi",
+            "wáng",
+            "cǐ",
+            "",
+            "shuí",
+            "yǔ",
+            "dú",
+            "dàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "角枕明亮，锦被鲜艳。所爱的人不在这里，谁陪我挨到天亮？",
+        "t": "角枕明亮，錦被鮮豔。所愛的人不在這裏，誰陪我捱到天亮？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "烂",
+            "t": "爛"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "làn",
+          "meaning": {
+            "s": "鲜明",
+            "t": "鮮明"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "齊則角枕錦衾禮夫不在斂枕篋衾席韣而藏之",
+          "s": "齐则角枕锦衾礼夫不在敛枕箧衾席韣而藏之"
+        },
+        "zhengJian": {
+          "t": "夫雖不在不失其祭也攝主主婦猶自齊而行事",
+          "s": "夫虽不在不失其祭也摄主主妇犹自齐而行事"
+        },
+        "zhuXi": {
+          "t": "賦也粲爛華美鮮明之貌獨旦獨處至旦也",
+          "s": "赋也粲烂华美鲜明之貌独旦独处至旦也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "夏之日，冬之夜。",
+          "s": "夏之日，冬之夜。",
+          "pinyin": [
+            "xià",
+            "zhī",
+            "rì",
+            "",
+            "dōng",
+            "zhī",
+            "yè",
+            ""
+          ]
+        },
+        {
+          "t": "百歲之後，歸于其居。",
+          "s": "百岁之后，归于其居。",
+          "pinyin": [
+            "bǎi",
+            "suì",
+            "zhī",
+            "hòu",
+            "",
+            "guī",
+            "yú",
+            "qí",
+            "jū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "夏日漫长，冬夜漫长。我的一生终了，才回到他长眠的处所。",
+        "t": "夏日漫長，冬夜漫長。我的一生終了，纔回到他長眠的處所。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "百岁之后",
+            "t": "百歲之後"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 4,
+          "pinyin": "bǎi suì zhī hòu",
+          "meaning": {
+            "s": "死后",
+            "t": "死後"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "居墳墓也言此者婦人專一義之至情之盡",
+          "s": "居坟墓也言此者妇人专一义之至情之尽"
+        },
+        "zhuXi": {
+          "t": "賦也夏日永",
+          "s": "赋也夏日永"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "冬之夜，夏之日。",
+          "s": "冬之夜，夏之日。",
+          "pinyin": [
+            "dōng",
+            "zhī",
+            "yè",
+            "",
+            "xià",
+            "zhī",
+            "rì",
+            ""
+          ]
+        },
+        {
+          "t": "百歲之後，歸于其室。",
+          "s": "百岁之后，归于其室。",
+          "pinyin": [
+            "bǎi",
+            "suì",
+            "zhī",
+            "hòu",
+            "",
+            "guī",
+            "yú",
+            "qí",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "冬夜长，夏日长。等我死后，便归到他所在的墓室。",
+        "t": "冬夜長，夏日長。等我死後，便歸到他所在的墓室。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "室",
+            "t": "室"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "墓室",
+            "t": "墓室"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "室猶居也",
+          "s": "室犹居也"
+        },
+        "zhengJian": {
+          "t": "室猶塜壙",
+          "s": "室犹塜圹"
+        },
+        "zhuXi": {
+          "t": "賦也室壙也",
+          "s": "赋也室圹也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "ge",
+    "jimu"
+  ]
+}

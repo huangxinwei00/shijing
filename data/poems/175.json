@@ -1,0 +1,342 @@
+{
+  "id": "175",
+  "num": 175,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "彤弓",
+    "t": "彤弓"
+  },
+  "themes": [
+    "宴饮",
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "彤弓",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%BD%A4%E5%BC%93"
+  },
+  "background": {
+    "s": "以彤弓赏赐和钟鼓宴乐表现礼遇。",
+    "t": "以彤弓賞賜和鐘鼓宴樂表現禮遇。"
+  },
+  "appreciation": {
+    "s": "受弓之后依次写珍藏、携带和入袋，每章再以钟鼓话宾主情意。",
+    "t": "受弓之後依次寫珍藏、攜帶和入袋，每章再以鐘鼓話賓主情意。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "彤弓天子錫有功諸侯也",
+      "s": "彤弓天子锡有功诸侯也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彤弓弨兮，受言藏之。",
+          "s": "彤弓弨兮，受言藏之。",
+          "pinyin": [
+            "tóng",
+            "gōng",
+            "chāo",
+            "xī",
+            "",
+            "shòu",
+            "yán",
+            "cáng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "我有嘉賓，中心貺之。",
+          "s": "我有嘉宾，中心贶之。",
+          "pinyin": [
+            "wǒ",
+            "yǒu",
+            "jiā",
+            "bīn",
+            "",
+            "zhōng",
+            "xīn",
+            "kuàng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "鐘鼓既設，一朝饗之。",
+          "s": "钟鼓既设，一朝飨之。",
+          "pinyin": [
+            "zhōng",
+            "gǔ",
+            "jì",
+            "shè",
+            "",
+            "yì",
+            "cháo",
+            "xiǎng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "红弓张弛有形，收下并珍藏。我有嘉宾，心里愿把它赏赐给他。钟鼓摆好，设宴相待。",
+        "t": "紅弓張弛有形，收下並珍藏。我有嘉賓，心裏願把它賞賜給他。鐘鼓擺好，設宴相待。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "贶",
+            "t": "貺"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "kuàng",
+          "meaning": {
+            "s": "赏赐",
+            "t": "賞賜"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "彤弓朱弓也以講徳習射弨弛貌言我也",
+          "s": "彤弓朱弓也以讲徳习射弨弛貌言我也"
+        },
+        "zhengJian": {
+          "t": "言者謂王策命也王賜朱弓必䇿其功以命之受出藏之乃反入也我有嘉賔",
+          "s": "言者谓王策命也王赐朱弓必䇿其功以命之受出藏之乃反入也我有嘉賔"
+        },
+        "zhuXi": {
+          "t": "賦也彤弓朱弓也弨弛貌貺與也大飲賔曰饗○此天子燕有功諸",
+          "s": "赋也彤弓朱弓也弨弛貌贶与也大饮賔曰飨○此天子燕有功诸"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彤弓弨兮，受言載之。",
+          "s": "彤弓弨兮，受言载之。",
+          "pinyin": [
+            "tóng",
+            "gōng",
+            "chāo",
+            "xī",
+            "",
+            "shòu",
+            "yán",
+            "zǎi",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "我有嘉賓，中心喜之。",
+          "s": "我有嘉宾，中心喜之。",
+          "pinyin": [
+            "wǒ",
+            "yǒu",
+            "jiā",
+            "bīn",
+            "",
+            "zhōng",
+            "xīn",
+            "xǐ",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "鐘鼓既設，一朝右之。",
+          "s": "钟鼓既设，一朝右之。",
+          "pinyin": [
+            "zhōng",
+            "gǔ",
+            "jì",
+            "shè",
+            "",
+            "yì",
+            "cháo",
+            "yòu",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "红弓收下带着。我爱重嘉宾，设好钟鼓，在朝中宴乐并尊礼他。",
+        "t": "紅弓收下帶着。我愛重嘉賓，設好鐘鼓，在朝中宴樂並尊禮他。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "弨",
+            "t": "弨"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "chāo",
+          "meaning": {
+            "s": "弓弛弦貌",
+            "t": "弓弛弦貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "載以歸也",
+          "s": "载以归也"
+        },
+        "zhengJian": {
+          "t": "出載之車也我有嘉賔",
+          "s": "出载之车也我有嘉賔"
+        },
+        "zhuXi": {
+          "t": "賦也載抗之也喜樂也右勸也",
+          "s": "赋也载抗之也喜乐也右劝也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "彤弓弨兮，受言櫜之。",
+          "s": "彤弓弨兮，受言櫜之。",
+          "pinyin": [
+            "tóng",
+            "gōng",
+            "chāo",
+            "xī",
+            "",
+            "shòu",
+            "yán",
+            "gāo",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "我有嘉賓，中心好之。",
+          "s": "我有嘉宾，中心好之。",
+          "pinyin": [
+            "wǒ",
+            "yǒu",
+            "jiā",
+            "bīn",
+            "",
+            "zhōng",
+            "xīn",
+            "hǎo",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "鐘鼓既設，一朝醻之。",
+          "s": "钟鼓既设，一朝醻之。",
+          "pinyin": [
+            "zhōng",
+            "gǔ",
+            "jì",
+            "shè",
+            "",
+            "yì",
+            "cháo",
+            "chóu",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "红弓收下装入弓囊。爱重嘉宾，钟鼓在列，宴上以酒酬他。",
+        "t": "紅弓收下裝入弓囊。愛重嘉賓，鐘鼓在列，宴上以酒酬他。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "櫜",
+            "t": "櫜"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "gāo",
+          "meaning": {
+            "s": "藏入弓袋",
+            "t": "藏入弓袋"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "櫜韜也我有嘉賔",
+          "s": "櫜韬也我有嘉賔"
+        },
+        "zhengJian": {
+          "t": "飲酒之禮主人獻賔賔酢主人主人又飲而酌賔謂之醻醻猶厚也勸也",
+          "s": "饮酒之礼主人献賔賔酢主人主人又饮而酌賔谓之醻醻犹厚也劝也"
+        },
+        "zhuXi": {
+          "t": "賦也櫜韜好説醻報也飲酒之禮主人獻賔賔",
+          "s": "赋也櫜韬好说醻报也饮酒之礼主人献賔賔"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "gong",
+    "zhonggu"
+  ]
+}

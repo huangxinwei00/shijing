@@ -1,0 +1,234 @@
+{
+  "id": "087",
+  "num": 87,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "褰裳",
+    "t": "褰裳"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "褰裳",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%A4%B0%E8%A3%B3"
+  },
+  "background": {
+    "s": "恋人隔着郑地溱、洧，诗中人请对方提衣涉水相见，也俏皮申明自己可以另择。",
+    "t": "戀人隔着鄭地溱、洧，詩中人請對方提衣涉水相見，也俏皮申明自己可以另擇。"
+  },
+  "appreciation": {
+    "s": "开头设想对方肯来，随即用两个反问夺回主动。骂“狂童”的语气有不平也有亲昵。",
+    "t": "開頭設想對方肯來，隨即用兩個反問奪回主動。罵“狂童”的語氣有不平也有親暱。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "褰裳思見正也狂童恣行國人思大國之正己也",
+      "s": "褰裳思见正也狂童恣行国人思大国之正己也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "子惠思我，褰裳涉溱。",
+          "s": "子惠思我，褰裳涉溱。",
+          "pinyin": [
+            "zǐ",
+            "huì",
+            "sī",
+            "wǒ",
+            "",
+            "qiān",
+            "cháng",
+            "shè",
+            "zhēn",
+            ""
+          ]
+        },
+        {
+          "t": "子不我思，豈無他人？",
+          "s": "子不我思，岂无他人？",
+          "pinyin": [
+            "zǐ",
+            "bù",
+            "wǒ",
+            "sī",
+            "",
+            "qǐ",
+            "wú",
+            "tā",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "狂童之狂也且！",
+          "s": "狂童之狂也且！",
+          "pinyin": [
+            "kuáng",
+            "tóng",
+            "zhī",
+            "kuáng",
+            "yě",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你真想我，就提衣过溱水。你若不想我，难道就没别的人？这个狂小子实在狂呀！",
+        "t": "你真想我，就提衣過溱水。你若不想我，難道就沒別的人？這個狂小子實在狂呀！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "褰裳",
+            "t": "褰裳"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "qiān cháng",
+          "meaning": {
+            "s": "提起下衣。",
+            "t": "提起下衣。"
+          }
+        },
+        {
+          "word": {
+            "s": "溱",
+            "t": "溱"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhēn",
+          "meaning": {
+            "s": "郑地水名。",
+            "t": "鄭地水名。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "言他人者先鄉齊晉宋衛後之荆楚",
+          "s": "言他人者先乡齐晋宋卫后之荆楚"
+        },
+        "zhuXi": {
+          "t": "賦也惠愛也溱鄭水名狂童猶狂且狡童也且語辭也○淫女語其所私者曰子惠然而思",
+          "s": "赋也惠爱也溱郑水名狂童犹狂且狡童也且语辞也○淫女语其所私者曰子惠然而思"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "子惠思我，褰裳涉洧。",
+          "s": "子惠思我，褰裳涉洧。",
+          "pinyin": [
+            "zǐ",
+            "huì",
+            "sī",
+            "wǒ",
+            "",
+            "qiān",
+            "shang",
+            "shè",
+            "wěi",
+            ""
+          ]
+        },
+        {
+          "t": "子不我思，豈無他士？",
+          "s": "子不我思，岂无他士？",
+          "pinyin": [
+            "zǐ",
+            "bù",
+            "wǒ",
+            "sī",
+            "",
+            "qǐ",
+            "wú",
+            "tā",
+            "shì",
+            ""
+          ]
+        },
+        {
+          "t": "狂童之狂也且！",
+          "s": "狂童之狂也且！",
+          "pinyin": [
+            "kuáng",
+            "tóng",
+            "zhī",
+            "kuáng",
+            "yě",
+            "qiě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "你真想我，就提衣过洧水。你若不想我，难道就没有别的青年？这个狂小子真狂呀！",
+        "t": "你真想我，就提衣過洧水。你若不想我，難道就沒有別的青年？這個狂小子真狂呀！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "洧",
+            "t": "洧"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "wěi",
+          "meaning": {
+            "s": "郑地水名。",
+            "t": "鄭地水名。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "他士猶他人也大國之卿當天子之上士",
+          "s": "他士犹他人也大国之卿当天子之上士"
+        },
+        "zhuXi": {
+          "t": "賦也洧亦鄭水名士未娶者之稱",
+          "s": "赋也洧亦郑水名士未娶者之称"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

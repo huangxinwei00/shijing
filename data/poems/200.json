@@ -1,0 +1,732 @@
+{
+  "id": "200",
+  "num": 200,
+  "category": "小雅",
+  "section": "节南山之什",
+  "title": {
+    "s": "巷伯",
+    "t": "巷伯"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "巷伯",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B7%B7%E4%BC%AF"
+  },
+  "background": {
+    "s": "题为宫中职名“巷伯”。末章自称寺人孟子，作诗斥毁陷害自己的谗人。",
+    "t": "題爲宮中職名“巷伯”。末章自稱寺人孟子，作詩斥毀陷害自己的讒人。"
+  },
+  "appreciation": {
+    "s": "谗言先譬为织锦，又譬为箕星所成形状，都强调零散话语能被组织为假象。最后在弃之于虎、北方乃至高天的层层递进里，语气愈加愤怒。",
+    "t": "讒言先譬爲織錦，又譬爲箕星所成形狀，都強調零散話語能被組織爲假象。最後在棄之於虎、北方乃至高天的層層遞進裏，語氣愈加憤怒。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "巷伯刺幽王也寺人傷於讒故作是詩也",
+      "s": "巷伯刺幽王也寺人伤于谗故作是诗也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "萋兮斐兮，成是貝錦。",
+          "s": "萋兮斐兮，成是贝锦。",
+          "pinyin": [
+            "qī",
+            "xī",
+            "fěi",
+            "xī",
+            "",
+            "chéng",
+            "shì",
+            "bèi",
+            "jǐn",
+            ""
+          ]
+        },
+        {
+          "t": "彼譖人者，亦已大甚。",
+          "s": "彼谮人者，亦已大甚。",
+          "pinyin": [
+            "bǐ",
+            "zèn",
+            "rén",
+            "zhě",
+            "",
+            "yì",
+            "yǐ",
+            "dà",
+            "shèn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "纹理错杂而成章，织成一匹彩锦。说谗话害人的人，实在已经太过分。",
+        "t": "紋理錯雜而成章，織成一匹彩錦。說讒話害人的人，實在已經太過分。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "萋兮斐兮",
+            "t": "萋兮斐兮"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 4,
+          "pinyin": "qī xī fěi xī",
+          "meaning": {
+            "s": "形容文彩交错。",
+            "t": "形容文彩交錯。"
+          }
+        },
+        {
+          "word": {
+            "s": "贝锦",
+            "t": "貝錦"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "bèi jǐn",
+          "meaning": {
+            "s": "纹彩如贝的锦，喻谗辞的编织。",
+            "t": "紋彩如貝的錦，喻讒辭的編織。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也萋斐文章相錯也貝錦錦文也",
+          "s": "兴也萋斐文章相错也贝锦锦文也"
+        },
+        "zhengJian": {
+          "t": "錦文者文如餘泉餘蚳之貝文也興者喻讒人集作已過以成扵罪猶女工之集采色以成錦文彼譛人者",
+          "s": "锦文者文如余泉余蚳之贝文也兴者喻谗人集作已过以成扵罪犹女工之集采色以成锦文彼譛人者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "哆兮侈兮，成是南箕。",
+          "s": "哆兮侈兮，成是南箕。",
+          "pinyin": [
+            "chǐ",
+            "xī",
+            "chǐ",
+            "xī",
+            "",
+            "chéng",
+            "shì",
+            "nán",
+            "jī",
+            ""
+          ]
+        },
+        {
+          "t": "彼譖人者，誰適與謀？",
+          "s": "彼谮人者，谁适与谋？",
+          "pinyin": [
+            "bǐ",
+            "zèn",
+            "rén",
+            "zhě",
+            "",
+            "shuí",
+            "shì",
+            "yǔ",
+            "móu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那几个星位张开得宽广，仿佛南方的大箕。说谗话害人的人，到底在同谁商量？",
+        "t": "那幾個星位張開得寬廣，彷彿南方的大箕。說讒話害人的人，到底在同誰商量？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "哆兮侈兮",
+            "t": "哆兮侈兮"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 4,
+          "pinyin": "chǐ xī chǐ xī",
+          "meaning": {
+            "s": "张大扩开的形状。",
+            "t": "張大擴開的形狀。"
+          }
+        },
+        {
+          "word": {
+            "s": "南箕",
+            "t": "南箕"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "nán jī",
+          "meaning": {
+            "s": "南方的箕宿。",
+            "t": "南方的箕宿。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "比也哆侈微張之貌南箕四星二",
+          "s": "比也哆侈微张之貌南箕四星二"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "緝緝翩翩，謀欲譖人。",
+          "s": "缉缉翩翩，谋欲谮人。",
+          "pinyin": [
+            "jī",
+            "jī",
+            "piān",
+            "piān",
+            "",
+            "móu",
+            "yù",
+            "zèn",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "慎爾言也，謂爾不信。",
+          "s": "慎尔言也，谓尔不信。",
+          "pinyin": [
+            "shèn",
+            "ěr",
+            "yán",
+            "yě",
+            "",
+            "wèi",
+            "ěr",
+            "bú",
+            "xìn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "交头接耳，往来轻捷，盘算要进谗害人。小心你的话吧，人们早晚说你不可信。",
+        "t": "交頭接耳，往來輕捷，盤算要進讒害人。小心你的話吧，人們早晚說你不可信。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缉缉翩翩",
+            "t": "緝緝翩翩"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 4,
+          "pinyin": "jī jī piān piān",
+          "meaning": {
+            "s": "往来轻捷、交谈密切的样子。",
+            "t": "往來輕捷、交談密切的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "慎誠也女誠心而後言王将謂女不信而不受欲其誠者惡其不誠也",
+          "s": "慎诚也女诚心而后言王将谓女不信而不受欲其诚者恶其不诚也"
+        },
+        "zhuXi": {
+          "t": "賦也緝緝口舌聲或曰緝緝",
+          "s": "赋也缉缉口舌声或曰缉缉"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "捷捷幡幡，謀欲譖言。",
+          "s": "捷捷幡幡，谋欲谮言。",
+          "pinyin": [
+            "jié",
+            "jié",
+            "fān",
+            "fān",
+            "",
+            "móu",
+            "yù",
+            "zèn",
+            "yán",
+            ""
+          ]
+        },
+        {
+          "t": "豈不爾受？",
+          "s": "岂不尔受？",
+          "pinyin": [
+            "qǐ",
+            "bù",
+            "ěr",
+            "shòu",
+            ""
+          ]
+        },
+        {
+          "t": "既其女遷。",
+          "s": "既其女迁。",
+          "pinyin": [
+            "jì",
+            "qí",
+            "nǚ",
+            "qiān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "轻快翻转、巧于应对，盘算着如何说谗言。岂会没有你也受它的一天？害人的事到头来会落回你身上。",
+        "t": "輕快翻轉、巧於應對，盤算着如何說讒言。豈會沒有你也受它的一天？害人的事到頭來會落回你身上。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "幡幡",
+            "t": "幡幡"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "fān fān",
+          "meaning": {
+            "s": "翻动迅速的样子。",
+            "t": "翻動迅速的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "女迁",
+            "t": "女遷"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "nǚ qiān",
+          "meaning": {
+            "s": "转到你那边。",
+            "t": "轉到你那邊。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "遷之言訕也王倉卒豈将不受女言乎已則亦将復訕誹女",
+          "s": "迁之言讪也王仓卒岂将不受女言乎已则亦将复讪诽女"
+        },
+        "zhuXi": {
+          "t": "賦也捷捷儇利貌幡幡反覆貌王氏曰上好譖則固將受女然好譖不已則遇譖之禍亦既遷而及",
+          "s": "赋也捷捷儇利貌幡幡反复貌王氏曰上好谮则固将受女然好谮不已则遇谮之祸亦既迁而及"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "驕人好好，勞人草草。",
+          "s": "骄人好好，劳人草草。",
+          "pinyin": [
+            "jiāo",
+            "rén",
+            "hǎo",
+            "hǎo",
+            "",
+            "láo",
+            "rén",
+            "cǎo",
+            "cǎo",
+            ""
+          ]
+        },
+        {
+          "t": "蒼天蒼天！",
+          "s": "苍天苍天！",
+          "pinyin": [
+            "cāng",
+            "tiān",
+            "cāng",
+            "tiān",
+            ""
+          ]
+        },
+        {
+          "t": "視彼驕人，矜此勞人！",
+          "s": "视彼骄人，矜此劳人！",
+          "pinyin": [
+            "shì",
+            "bǐ",
+            "jiāo",
+            "rén",
+            "",
+            "jīn",
+            "cǐ",
+            "láo",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "骄横的人神态欢喜，劳苦的人忧思纷乱。苍天啊，苍天！请看看那骄横人，也请怜悯这劳苦者！",
+        "t": "驕橫的人神態歡喜，勞苦的人憂思紛亂。蒼天啊，蒼天！請看看那驕橫人，也請憐憫這勞苦者！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "草草",
+            "t": "草草"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "cǎo cǎo",
+          "meaning": {
+            "s": "忧愁纷乱的样子。",
+            "t": "憂愁紛亂的樣子。"
+          }
+        },
+        {
+          "word": {
+            "s": "矜",
+            "t": "矜"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 1,
+          "pinyin": "jīn",
+          "meaning": {
+            "s": "怜悯。",
+            "t": "憐憫。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "好好喜也草草勞心也",
+          "s": "好好喜也草草劳心也"
+        },
+        "zhengJian": {
+          "t": "好好者喜讒言之人也草草者憂将妄得罪也",
+          "s": "好好者喜谗言之人也草草者忧将妄得罪也"
+        },
+        "zhuXi": {
+          "t": "賦也好好樂也草草憂也驕人譖行而得意勞人遇譖而失度",
+          "s": "赋也好好乐也草草忧也骄人谮行而得意劳人遇谮而失度"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "彼譖人者，誰適與謀？",
+          "s": "彼谮人者，谁适与谋？",
+          "pinyin": [
+            "bǐ",
+            "zèn",
+            "rén",
+            "zhě",
+            "",
+            "shuí",
+            "shì",
+            "yǔ",
+            "móu",
+            ""
+          ]
+        },
+        {
+          "t": "取彼譖人，投畀豺虎。",
+          "s": "取彼谮人，投畀豺虎。",
+          "pinyin": [
+            "qǔ",
+            "bǐ",
+            "zèn",
+            "rén",
+            "",
+            "tóu",
+            "bì",
+            "chái",
+            "hǔ",
+            ""
+          ]
+        },
+        {
+          "t": "豺虎不食，投畀有北。",
+          "s": "豺虎不食，投畀有北。",
+          "pinyin": [
+            "chái",
+            "hǔ",
+            "bù",
+            "shí",
+            "",
+            "tóu",
+            "bì",
+            "yǒu",
+            "běi",
+            ""
+          ]
+        },
+        {
+          "t": "有北不受，投畀有昊。",
+          "s": "有北不受，投畀有昊。",
+          "pinyin": [
+            "yǒu",
+            "běi",
+            "bú",
+            "shòu",
+            "",
+            "tóu",
+            "bì",
+            "yǒu",
+            "hào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "说谗话的人究竟同谁商量？应把谗人投给豺虎。豺虎都不吃，就把他投到北地；北地也不肯留，便交给高天裁处。",
+        "t": "說讒話的人究竟同誰商量？應把讒人投給豺虎。豺虎都不喫，就把他投到北地；北地也不肯留，便交給高天裁處。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "畀",
+            "t": "畀"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "交给。",
+            "t": "交給。"
+          }
+        },
+        {
+          "word": {
+            "s": "有北",
+            "t": "有北"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yǒu běi",
+          "meaning": {
+            "s": "北方的荒远之地。",
+            "t": "北方的荒遠之地。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "北方寒涼而不毛",
+          "s": "北方寒凉而不毛"
+        },
+        "zhengJian": {
+          "t": "付與昊天制其罪也",
+          "s": "付与昊天制其罪也"
+        },
+        "zhuXi": {
+          "t": "賦也再言",
+          "s": "赋也再言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "楊園之道，猗於畝丘。",
+          "s": "杨园之道，猗于亩丘。",
+          "pinyin": [
+            "yáng",
+            "yuán",
+            "zhī",
+            "dào",
+            "",
+            "yǐ",
+            "yú",
+            "mǔ",
+            "qiū",
+            ""
+          ]
+        },
+        {
+          "t": "寺人孟子，作為此詩。",
+          "s": "寺人孟子，作为此诗。",
+          "pinyin": [
+            "sì",
+            "rén",
+            "mèng",
+            "zǐ",
+            "",
+            "zuò",
+            "wéi",
+            "cǐ",
+            "shī",
+            ""
+          ]
+        },
+        {
+          "t": "凡百君子，敬而聽之。",
+          "s": "凡百君子，敬而听之。",
+          "pinyin": [
+            "fán",
+            "bǎi",
+            "jūn",
+            "zǐ",
+            "",
+            "jìng",
+            "ér",
+            "tīng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "往杨园的路延伸到丘上。寺人孟子作了这首诗，各位大人，请敬慎地听。",
+        "t": "往楊園的路延伸到丘上。寺人孟子作了這首詩，各位大人，請敬慎地聽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "猗",
+            "t": "猗"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yǐ",
+          "meaning": {
+            "s": "延伸、加及。",
+            "t": "延伸、加及。"
+          }
+        },
+        {
+          "word": {
+            "s": "寺人",
+            "t": "寺人"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "sì rén",
+          "meaning": {
+            "s": "古代内廷侍奉之职。",
+            "t": "古代內廷侍奉之職。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "楊園園名猗加也畝邱邱名",
+          "s": "杨园园名猗加也亩邱邱名"
+        },
+        "zhengJian": {
+          "t": "欲之楊園之道當先厯畝邱以言此讒人欲譛大臣故従近小者始",
+          "s": "欲之杨园之道当先厯亩邱以言此谗人欲譛大臣故従近小者始"
+        },
+        "zhuXi": {
+          "t": "興也楊園下地也猗加也畝丘髙地也寺人内",
+          "s": "兴也杨园下地也猗加也亩丘髙地也寺人内"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

@@ -1,0 +1,380 @@
+{
+  "id": "171",
+  "num": 171,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "南有嘉鱼",
+    "t": "南有嘉魚"
+  },
+  "themes": [
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "南有嘉魚",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8D%97%E6%9C%89%E5%98%89%E9%AD%9A"
+  },
+  "background": {
+    "s": "这是一首宴客之歌。",
+    "t": "這是一首宴客之歌。"
+  },
+  "appreciation": {
+    "s": "鱼、藤与归鸟次第起兴，末句换词，写出宾主欢聚之乐。",
+    "t": "魚、藤與歸鳥次第起興，末句換詞，寫出賓主歡聚之樂。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "南有嘉魚樂與賢也大平之君子至誠樂與賢者",
+      "s": "南有嘉鱼乐与贤也大平之君子至诚乐与贤者"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "南有嘉魚，烝然罩罩。",
+          "s": "南有嘉鱼，烝然罩罩。",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "jiā",
+            "yú",
+            "",
+            "zhēng",
+            "rán",
+            "zhào",
+            "zhào",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，嘉賓式燕以樂。",
+          "s": "君子有酒，嘉宾式燕以乐。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "jiā",
+            "bīn",
+            "shì",
+            "yàn",
+            "yǐ",
+            "lè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南方有好鱼，众人用罩捕鱼。主人有酒，嘉宾开怀宴饮。",
+        "t": "南方有好魚，衆人用罩捕魚。主人有酒，嘉賓開懷宴飲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "烝然",
+            "t": "烝然"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "zhēng rán",
+          "meaning": {
+            "s": "众多貌",
+            "t": "衆多貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "江漢之間魚所產也罩罩篧也",
+          "s": "江汉之间鱼所产也罩罩篧也"
+        },
+        "zhengJian": {
+          "t": "烝塵也塵然猶言久如也言南方水中有善魚人將久如而俱罩之遲之也喻天下有賢者在位之人將久如而並求致之於朝亦遲之也遲之者謂至誠也",
+          "s": "烝尘也尘然犹言久如也言南方水中有善鱼人将久如而俱罩之迟之也喻天下有贤者在位之人将久如而并求致之于朝亦迟之也迟之者谓至诚也"
+        },
+        "zhuXi": {
+          "t": "興也南謂江漢之間嘉魚鯉質鱒鱗肌肉甚美出於沔南之丙穴烝然發語聲也罩篧也編細竹以罩魚者也",
+          "s": "兴也南谓江汉之间嘉鱼鲤质鳟鳞肌肉甚美出于沔南之丙穴烝然发语声也罩篧也编细竹以罩鱼者也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "南有嘉魚，烝然汕汕。",
+          "s": "南有嘉鱼，烝然汕汕。",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "jiā",
+            "yú",
+            "",
+            "zhēng",
+            "rán",
+            "shàn",
+            "shàn",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，嘉賓式燕以衎。",
+          "s": "君子有酒，嘉宾式燕以衎。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "jiā",
+            "bīn",
+            "shì",
+            "yàn",
+            "yǐ",
+            "kàn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南方有好鱼，许多人用捞网捕鱼。主人有酒，嘉宾欢饮。",
+        "t": "南方有好魚，許多人用撈網捕魚。主人有酒，嘉賓歡飲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "汕汕",
+            "t": "汕汕"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "shàn shàn",
+          "meaning": {
+            "s": "用网捞鱼的样子",
+            "t": "用網撈魚的樣子"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "汕汕樔也",
+          "s": "汕汕樔也"
+        },
+        "zhengJian": {
+          "t": "樔者今之撩罟也",
+          "s": "樔者今之撩罟也"
+        },
+        "zhuXi": {
+          "t": "興也汕樔也以薄汕魚也衎樂也",
+          "s": "兴也汕樔也以薄汕鱼也衎乐也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "南有樛木，甘瓠纍之。",
+          "s": "南有樛木，甘瓠累之。",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "jiū",
+            "mù",
+            "",
+            "gān",
+            "hù",
+            "lèi",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，嘉賓式燕綏之。",
+          "s": "君子有酒，嘉宾式燕绥之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "jiā",
+            "bīn",
+            "shì",
+            "yàn",
+            "suí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南方有垂枝树，甜瓠藤缠着它。主人有酒，以宴使嘉宾安乐。",
+        "t": "南方有垂枝樹，甜瓠藤纏着它。主人有酒，以宴使嘉賓安樂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绥",
+            "t": "綏"
+          },
+          "lineIndex": 1,
+          "start": 9,
+          "length": 1,
+          "pinyin": "suí",
+          "meaning": {
+            "s": "安",
+            "t": "安"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也纍蔓也",
+          "s": "兴也累蔓也"
+        },
+        "zhengJian": {
+          "t": "君子下其臣故賢者歸往也",
+          "s": "君子下其臣故贤者归往也"
+        },
+        "zhuXi": {
+          "t": "興也○東萊吕氏曰瓠有甘有苦甘瓠則可食者也樛木下垂而美實纍之固結而不可解也愚謂此興",
+          "s": "兴也○东莱吕氏曰瓠有甘有苦甘瓠则可食者也樛木下垂而美实累之固结而不可解也愚谓此兴"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "翩翩者鵻，烝然來思。",
+          "s": "翩翩者鵻，烝然来思。",
+          "pinyin": [
+            "piān",
+            "piān",
+            "zhě",
+            "zhuī",
+            "",
+            "zhēng",
+            "rán",
+            "lái",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "君子有酒，嘉賓式燕又思。",
+          "s": "君子有酒，嘉宾式燕又思。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yǒu",
+            "jiǔ",
+            "",
+            "jiā",
+            "bīn",
+            "shì",
+            "yàn",
+            "yòu",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹁鸠轻快地成群飞来。主人有酒，还要再宴请嘉宾。",
+        "t": "鵓鳩輕快地成羣飛來。主人有酒，還要再宴請嘉賓。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鵻",
+            "t": "鵻"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "zhuī",
+          "meaning": {
+            "s": "鹁鸠一类",
+            "t": "鵓鳩一類"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鵻壹宿之鳥",
+          "s": "鵻壹宿之鸟"
+        },
+        "zhengJian": {
+          "t": "壹宿者壹意於其所宿之木也喻賢者有專壹之意於我我將久如而來遲之也",
+          "s": "壹宿者壹意于其所宿之木也喻贤者有专壹之意于我我将久如而来迟之也"
+        },
+        "zhuXi": {
+          "t": "興也此興之全不取義者也思語辭也又既燕而又燕以見其",
+          "s": "兴也此兴之全不取义者也思语辞也又既燕而又燕以见其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

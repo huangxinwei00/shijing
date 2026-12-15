@@ -1,0 +1,618 @@
+{
+  "id": "166",
+  "num": 166,
+  "category": "小雅",
+  "section": "鹿鸣之什",
+  "title": {
+    "s": "天保",
+    "t": "天保"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "天保",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%A4%A9%E4%BF%9D"
+  },
+  "background": {
+    "s": "在礼仪中祝受福者安定、多禄与长寿。",
+    "t": "在禮儀中祝受福者安定、多祿與長壽。"
+  },
+  "appreciation": {
+    "s": "祝词层层递进，末章汇入月、日、山与松柏等长久意象。",
+    "t": "祝詞層層遞進，末章匯入月、日、山與松柏等長久意象。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "天保下報上也君能下下以成其政臣能歸美以",
+      "s": "天保下报上也君能下下以成其政臣能归美以"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "天保定爾，亦孔之固。",
+          "s": "天保定尔，亦孔之固。",
+          "pinyin": [
+            "tiān",
+            "bǎo",
+            "dìng",
+            "ěr",
+            "",
+            "yì",
+            "kǒng",
+            "zhī",
+            "gù",
+            ""
+          ]
+        },
+        {
+          "t": "俾爾單厚，何福不除？",
+          "s": "俾尔单厚，何福不除？",
+          "pinyin": [
+            "bǐ",
+            "ěr",
+            "dān",
+            "hòu",
+            "",
+            "hé",
+            "fú",
+            "bù",
+            "chú",
+            ""
+          ]
+        },
+        {
+          "t": "俾爾多益，以莫不庶。",
+          "s": "俾尔多益，以莫不庶。",
+          "pinyin": [
+            "bǐ",
+            "ěr",
+            "duō",
+            "yì",
+            "",
+            "yǐ",
+            "mò",
+            "bú",
+            "shù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天保佑你安定，基础坚固，使你厚实丰足，种种福祉接连来到。",
+        "t": "天保佑你安定，基礎堅固，使你厚實豐足，種種福祉接連來到。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "孔",
+            "t": "孔"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 1,
+          "pinyin": "kǒng",
+          "meaning": {
+            "s": "很",
+            "t": "很"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "保安爾女也女王也天之安定女亦甚堅固",
+          "s": "保安尔女也女王也天之安定女亦甚坚固"
+        },
+        "zhuXi": {
+          "t": "賦也保安也爾指君也固堅單盡也除除舊而生新也庶衆也○人君以鹿鳴以下",
+          "s": "赋也保安也尔指君也固坚单尽也除除旧而生新也庶众也○人君以鹿鸣以下"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "天保定爾，俾爾戩穀。",
+          "s": "天保定尔，俾尔戬谷。",
+          "pinyin": [
+            "tiān",
+            "bǎo",
+            "dìng",
+            "ěr",
+            "",
+            "bǐ",
+            "ěr",
+            "jiǎn",
+            "gǔ",
+            ""
+          ]
+        },
+        {
+          "t": "罄無不宜，受天百祿。",
+          "s": "罄无不宜，受天百禄。",
+          "pinyin": [
+            "qìng",
+            "wú",
+            "bù",
+            "yí",
+            "",
+            "shòu",
+            "tiān",
+            "bǎi",
+            "lù",
+            ""
+          ]
+        },
+        {
+          "t": "降爾遐福，維日不足。",
+          "s": "降尔遐福，维日不足。",
+          "pinyin": [
+            "jiàng",
+            "ěr",
+            "xiá",
+            "fú",
+            "",
+            "wéi",
+            "rì",
+            "bù",
+            "zú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天保佑你，赐你福善，事事得宜，受百般禄福，长久之福数也数不完。",
+        "t": "天保佑你，賜你福善，事事得宜，受百般祿福，長久之福數也數不完。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "戬谷",
+            "t": "戩穀"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiǎn gǔ",
+          "meaning": {
+            "s": "福善",
+            "t": "福善"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "戩福榖祿罄盡也",
+          "s": "戬福榖禄罄尽也"
+        },
+        "zhengJian": {
+          "t": "天使女所福祿之人謂羣臣也其舉事盡得其宜受天之多祿",
+          "s": "天使女所福禄之人谓群臣也其举事尽得其宜受天之多禄"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "天保定爾，以莫不興！",
+          "s": "天保定尔，以莫不兴！",
+          "pinyin": [
+            "tiān",
+            "bǎo",
+            "dìng",
+            "ěr",
+            "",
+            "yǐ",
+            "mò",
+            "bù",
+            "xīng",
+            ""
+          ]
+        },
+        {
+          "t": "如山如阜，如岡如陵。",
+          "s": "如山如阜，如冈如陵。",
+          "pinyin": [
+            "rú",
+            "shān",
+            "rú",
+            "fù",
+            "",
+            "rú",
+            "gāng",
+            "rú",
+            "líng",
+            ""
+          ]
+        },
+        {
+          "t": "如川之方至，以莫不增。",
+          "s": "如川之方至，以莫不增。",
+          "pinyin": [
+            "rú",
+            "chuān",
+            "zhī",
+            "fāng",
+            "zhì",
+            "",
+            "yǐ",
+            "mò",
+            "bù",
+            "zēng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天保佑你，无不兴盛。好比山丘高冈，又像奔流汇来，不断增长。",
+        "t": "天保佑你，無不興盛。好比山丘高岡，又像奔流匯來，不斷增長。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "阜",
+            "t": "阜"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "fù",
+          "meaning": {
+            "s": "土山",
+            "t": "土山"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "云川之方至謂其水縱長之時也萬物之收皆增多也",
+          "s": "云川之方至谓其水纵长之时也万物之收皆增多也"
+        },
+        "zhengJian": {
+          "t": "此言其福祿委積髙大也",
+          "s": "此言其福禄委积髙大也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "吉蠲為饎，是用孝享。",
+          "s": "吉蠲为饎，是用孝享。",
+          "pinyin": [
+            "jí",
+            "juān",
+            "wèi",
+            "xī",
+            "",
+            "shì",
+            "yòng",
+            "xiào",
+            "xiǎng",
+            ""
+          ]
+        },
+        {
+          "t": "禴祠烝嘗，于公先王。",
+          "s": "禴祠烝尝，于公先王。",
+          "pinyin": [
+            "yuè",
+            "cí",
+            "zhēng",
+            "cháng",
+            "",
+            "yú",
+            "gōng",
+            "xiān",
+            "wáng",
+            ""
+          ]
+        },
+        {
+          "t": "君曰卜爾，萬壽無疆！",
+          "s": "君曰卜尔，万寿无疆！",
+          "pinyin": [
+            "jūn",
+            "yuē",
+            "bǔ",
+            "ěr",
+            "",
+            "wàn",
+            "shòu",
+            "wú",
+            "jiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "洁净地备好祭食，四时祭享先公先王。传来赐福的告语，祝你万寿无疆。",
+        "t": "潔淨地備好祭食，四時祭享先公先王。傳來賜福的告語，祝你萬壽無疆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "饎",
+            "t": "饎"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "祭用酒食",
+            "t": "祭用酒食"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "吉善蠲絜也饎酒食也享獻也",
+          "s": "吉善蠲絜也饎酒食也享献也"
+        },
+        "zhengJian": {
+          "t": "謂將祭祀也",
+          "s": "谓将祭祀也"
+        },
+        "zhuXi": {
+          "t": "賦也吉言諏日擇士之善蠲言齊戒&KR0949;濯之潔饎酒食也享獻也宗廟之祭春曰祠",
+          "s": "赋也吉言诹日择士之善蠲言齐戒&KR0949;濯之洁饎酒食也享献也宗庙之祭春曰祠"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "神之弔矣，詒爾多福。",
+          "s": "神之吊矣，诒尔多福。",
+          "pinyin": [
+            "shén",
+            "zhī",
+            "diào",
+            "yǐ",
+            "",
+            "yí",
+            "ěr",
+            "duō",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "民之質矣，日用飲食。",
+          "s": "民之质矣，日用饮食。",
+          "pinyin": [
+            "mín",
+            "zhī",
+            "zhì",
+            "yǐ",
+            "",
+            "rì",
+            "yòng",
+            "yǐn",
+            "shí",
+            ""
+          ]
+        },
+        {
+          "t": "羣黎百姓，徧為爾德。",
+          "s": "群黎百姓，徧为尔德。",
+          "pinyin": [
+            "qún",
+            "lí",
+            "bǎi",
+            "xìng",
+            "",
+            "biàn",
+            "wèi",
+            "ěr",
+            "dé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "神灵来临，带来福祉。人民朴实生活、日日有食，各族百姓都感念你的德。",
+        "t": "神靈來臨，帶來福祉。人民樸實生活、日日有食，各族百姓都感念你的德。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "诒",
+            "t": "詒"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "遗赠",
+            "t": "遺贈"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "弔至詒遺也",
+          "s": "吊至诒遗也"
+        },
+        "zhengJian": {
+          "t": "神至者宗廟致敬鬼神著矣此之謂也",
+          "s": "神至者宗庙致敬鬼神着矣此之谓也"
+        },
+        "zhuXi": {
+          "t": "賦也弔至也神之至矣猶言祖考來格也詒遺質實也言其質實無偽口用飲食而已羣衆也",
+          "s": "赋也吊至也神之至矣犹言祖考来格也诒遗质实也言其质实无伪口用饮食而已群众也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "如月之恆，如日之升。",
+          "s": "如月之恒，如日之升。",
+          "pinyin": [
+            "rú",
+            "yuè",
+            "zhī",
+            "héng",
+            "",
+            "rú",
+            "rì",
+            "zhī",
+            "shēng",
+            ""
+          ]
+        },
+        {
+          "t": "如南山之壽，不騫不崩。",
+          "s": "如南山之寿，不骞不崩。",
+          "pinyin": [
+            "rú",
+            "nán",
+            "shān",
+            "zhī",
+            "shòu",
+            "",
+            "bù",
+            "qiān",
+            "bù",
+            "bēng",
+            ""
+          ]
+        },
+        {
+          "t": "如松柏之茂，無不爾或承。",
+          "s": "如松柏之茂，无不尔或承。",
+          "pinyin": [
+            "rú",
+            "sōng",
+            "bǎi",
+            "zhī",
+            "mào",
+            "",
+            "wú",
+            "bù",
+            "ěr",
+            "huò",
+            "chéng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "像初弦的月，像升起的太阳，像南山长久不崩，像松柏常青，子孙继承。",
+        "t": "像初弦的月，像升起的太陽，像南山長久不崩，像松柏常青，子孫繼承。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骞",
+            "t": "騫"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "qiān",
+          "meaning": {
+            "s": "亏损",
+            "t": "虧損"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "騫虧也如松栢之茂",
+          "s": "骞亏也如松栢之茂"
+        },
+        "zhengJian": {
+          "t": "或之言有也如松栢之枝葉常茂盛青青相承無衰落也",
+          "s": "或之言有也如松栢之枝叶常茂盛青青相承无衰落也"
+        },
+        "zhuXi": {
+          "t": "賦也恒弦升出也月上弦而就盈日始出而就明騫虧也承繼也言舊葉將落而新葉已生相繼而",
+          "s": "赋也恒弦升出也月上弦而就盈日始出而就明骞亏也承继也言旧叶将落而新叶已生相继而"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_016.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "baimu",
+    "song"
+  ]
+}

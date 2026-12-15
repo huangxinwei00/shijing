@@ -1,0 +1,351 @@
+{
+  "id": "108",
+  "num": 108,
+  "category": "国风",
+  "section": "魏风",
+  "title": {
+    "s": "汾沮洳",
+    "t": "汾沮洳"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "汾沮洳",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B1%BE%E6%B2%AE%E6%B4%B3"
+  },
+  "background": {
+    "s": "汾水岸边有人采各种植物，歌者赞其比显贵更美。公路、公行、公族一般解为贵族职位或所属身份。",
+    "t": "汾水岸邊有人採各種植物，歌者贊其比顯貴更美。公路、公行、公族一般解爲貴族職位或所屬身份。"
+  },
+  "appreciation": {
+    "s": "“美无度”“美如英”“美如玉”逐层加具体，农事场景与三类贵者构成鲜明比较。",
+    "t": "“美無度”“美如英”“美如玉”逐層加具體，農事場景與三類貴者構成鮮明比較。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "汾沮洳刺儉也其君儉以能勤刺不得禮也",
+      "s": "汾沮洳刺俭也其君俭以能勤刺不得礼也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "彼汾沮洳，言采其莫。",
+          "s": "彼汾沮洳，言采其莫。",
+          "pinyin": [
+            "bǐ",
+            "fén",
+            "jù",
+            "rù",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "mò",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，美無度；",
+          "s": "彼其之子，美无度；",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "měi",
+            "wú",
+            "dù",
+            ""
+          ]
+        },
+        {
+          "t": "美無度，殊異乎公路。",
+          "s": "美无度，殊异乎公路。",
+          "pinyin": [
+            "měi",
+            "wú",
+            "dù",
+            "",
+            "shū",
+            "yì",
+            "hū",
+            "gōng",
+            "lù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在汾水低湿处，他采那莫菜。那人美得无可衡量，和管公家路车的人大不一样。",
+        "t": "在汾水低溼處，他採那莫菜。那人美得無可衡量，和管公家路車的人大不一樣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "沮洳",
+            "t": "沮洳"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jù rù",
+          "meaning": {
+            "s": "低湿地。",
+            "t": "低溼地。"
+          }
+        },
+        {
+          "word": {
+            "s": "莫",
+            "t": "莫"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "mò",
+          "meaning": {
+            "s": "一种水边蔬草。",
+            "t": "一種水邊蔬草。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "汾水也沮洳其漸洳者莫菜也",
+          "s": "汾水也沮洳其渐洳者莫菜也"
+        },
+        "zhengJian": {
+          "t": "言我也於彼汾水漸洳之中我采其莫以為采是儉以能勤",
+          "s": "言我也于彼汾水渐洳之中我采其莫以为采是俭以能勤"
+        },
+        "zhuXi": {
+          "t": "興也汾水名出太原晉陽山西南入河沮洳水浸處下濕之地莫菜也似",
+          "s": "兴也汾水名出太原晋阳山西南入河沮洳水浸处下湿之地莫菜也似"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "彼汾一方，言采其桑。",
+          "s": "彼汾一方，言采其桑。",
+          "pinyin": [
+            "bǐ",
+            "fén",
+            "yì",
+            "fāng",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "sāng",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，美如英；",
+          "s": "彼其之子，美如英；",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "měi",
+            "rú",
+            "yīng",
+            ""
+          ]
+        },
+        {
+          "t": "美如英，殊異乎公行。",
+          "s": "美如英，殊异乎公行。",
+          "pinyin": [
+            "měi",
+            "rú",
+            "yīng",
+            "",
+            "shū",
+            "yì",
+            "hū",
+            "gōng",
+            "xíng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在汾水一边，他采桑。那个人美似鲜花，和领公家兵车的人很不同。",
+        "t": "在汾水一邊，他採桑。那個人美似鮮花，和領公家兵車的人很不同。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "英",
+            "t": "英"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yīng",
+          "meaning": {
+            "s": "花。",
+            "t": "花。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "采桑親蠶事也",
+          "s": "采桑亲蚕事也"
+        },
+        "maoZhuan": {
+          "t": "公行從公之行也",
+          "s": "公行从公之行也"
+        },
+        "zhuXi": {
+          "t": "興也一方彼一方也史記扁鵲視見垣一方人英華也公行即公路也以其主兵車之行列故謂之公行也",
+          "s": "兴也一方彼一方也史记扁鹊视见垣一方人英华也公行即公路也以其主兵车之行列故谓之公行也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "彼汾一曲，言采其藚。",
+          "s": "彼汾一曲，言采其藚。",
+          "pinyin": [
+            "bǐ",
+            "fén",
+            "yì",
+            "qǔ",
+            "",
+            "yán",
+            "cǎi",
+            "qí",
+            "xù",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，美如玉；",
+          "s": "彼其之子，美如玉；",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "měi",
+            "rú",
+            "yù",
+            ""
+          ]
+        },
+        {
+          "t": "美如玉，殊異乎公族。",
+          "s": "美如玉，殊异乎公族。",
+          "pinyin": [
+            "měi",
+            "rú",
+            "yù",
+            "",
+            "shū",
+            "yì",
+            "hū",
+            "gōng",
+            "zú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "到汾水一曲湾处，他采泽泻。那人像美玉一般俊美，与公族之人很不相同。",
+        "t": "到汾水一曲灣處，他採澤瀉。那人像美玉一般俊美，與公族之人很不相同。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "藚",
+            "t": "藚"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xù",
+          "meaning": {
+            "s": "古草名，旧释泽泻。",
+            "t": "古草名，舊釋澤瀉。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "藚水舄也",
+          "s": "藚水舄也"
+        },
+        "zhengJian": {
+          "t": "公族主君同姓昭穆也",
+          "s": "公族主君同姓昭穆也"
+        },
+        "zhuXi": {
+          "t": "興也一曲謂水曲流處藚水舄也葉如車前草公族掌公之宗族晉以卿大夫之適子為",
+          "s": "兴也一曲谓水曲流处藚水舄也叶如车前草公族掌公之宗族晋以卿大夫之适子为"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

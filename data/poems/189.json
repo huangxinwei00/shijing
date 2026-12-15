@@ -1,0 +1,886 @@
+{
+  "id": "189",
+  "num": 189,
+  "category": "小雅",
+  "section": "鸿雁之什",
+  "title": {
+    "s": "斯干",
+    "t": "斯干"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "斯干",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%96%AF%E5%B9%B2"
+  },
+  "background": {
+    "s": "新宫室落成的庆祝辞，由营建转入安寝、梦兆和子女之祝。",
+    "t": "新宮室落成的慶祝辭，由營建轉入安寢、夢兆和子女之祝。"
+  },
+  "appreciation": {
+    "s": "前半章层层写房屋的地势、结构和室内空间。后半进入梦与生育，保留了当时对男女分工的礼俗观念。",
+    "t": "前半章層層寫房屋的地勢、結構和室內空間。後半進入夢與生育，保留了當時對男女分工的禮俗觀念。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "斯干宣王考室也",
+      "s": "斯干宣王考室也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "秩秩斯干，幽幽南山。",
+          "s": "秩秩斯干，幽幽南山。",
+          "pinyin": [
+            "zhì",
+            "zhì",
+            "sī",
+            "gān",
+            "",
+            "yōu",
+            "yōu",
+            "nán",
+            "shān",
+            ""
+          ]
+        },
+        {
+          "t": "如竹苞矣，如松茂矣。",
+          "s": "如竹苞矣，如松茂矣。",
+          "pinyin": [
+            "rú",
+            "zhú",
+            "bāo",
+            "yǐ",
+            "",
+            "rú",
+            "sōng",
+            "mào",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "兄及弟矣，式相好矣，無相猶矣。",
+          "s": "兄及弟矣，式相好矣，无相犹矣。",
+          "pinyin": [
+            "xiōng",
+            "jí",
+            "dì",
+            "yǐ",
+            "",
+            "shì",
+            "xiāng",
+            "hǎo",
+            "yǐ",
+            "",
+            "wú",
+            "xiāng",
+            "yóu",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "溪流清整，南山幽深，竹丛紧密，松树茂盛。兄弟愿互相亲好，相处无欺。",
+        "t": "溪流清整，南山幽深，竹叢緊密，松樹茂盛。兄弟願互相親好，相處無欺。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "秩秩",
+            "t": "秩秩"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "zhì zhì",
+          "meaning": {
+            "s": "水流有序貌",
+            "t": "水流有序貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也秩秩流行也干澗也幽幽深逺也",
+          "s": "兴也秩秩流行也干涧也幽幽深逺也"
+        },
+        "zhengJian": {
+          "t": "興者喻宣王之徳如澗水之源秩秩流出無極已也國以饒富民取足焉如於深山",
+          "s": "兴者喻宣王之徳如涧水之源秩秩流出无极已也国以饶富民取足焉如于深山"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "似續妣祖，築室百堵。",
+          "s": "似续妣祖，筑室百堵。",
+          "pinyin": [
+            "sì",
+            "xù",
+            "bǐ",
+            "zǔ",
+            "",
+            "zhù",
+            "shì",
+            "bǎi",
+            "dǔ",
+            ""
+          ]
+        },
+        {
+          "t": "西南其戶，爰居爰處，爰笑爰語。",
+          "s": "西南其户，爰居爰处，爰笑爰语。",
+          "pinyin": [
+            "xī",
+            "nán",
+            "qí",
+            "hù",
+            "",
+            "yuán",
+            "jū",
+            "yuán",
+            "chù",
+            "",
+            "yuán",
+            "xiào",
+            "yuán",
+            "yǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "继承祖辈，筑起许多墙。西面南面开门，住在这里，可以说笑。",
+        "t": "繼承祖輩，築起許多牆。西面南面開門，住在這裏，可以說笑。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "妣祖",
+            "t": "妣祖"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "bǐ zǔ",
+          "meaning": {
+            "s": "祖辈先人",
+            "t": "祖輩先人"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "爰於也於是居於是處於是笑於是語言諸寢之中皆可安樂",
+          "s": "爰于也于是居于是处于是笑于是语言诸寝之中皆可安乐"
+        },
+        "zhuXi": {
+          "t": "賦也似嗣也妣先於祖者協下韻爾或曰謂姜嫄后稷也",
+          "s": "赋也似嗣也妣先于祖者协下韵尔或曰谓姜嫄后稷也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "約之閣閣，椓之橐橐。",
+          "s": "约之阁阁，椓之橐橐。",
+          "pinyin": [
+            "yuē",
+            "zhī",
+            "gé",
+            "gé",
+            "",
+            "zhuó",
+            "zhī",
+            "tuó",
+            "tuó",
+            ""
+          ]
+        },
+        {
+          "t": "風雨攸除，鳥鼠攸去，君子攸芋。",
+          "s": "风雨攸除，鸟鼠攸去，君子攸芋。",
+          "pinyin": [
+            "fēng",
+            "yǔ",
+            "yōu",
+            "chú",
+            "",
+            "niǎo",
+            "shǔ",
+            "yōu",
+            "qù",
+            "",
+            "jūn",
+            "zǐ",
+            "yōu",
+            "yù",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "扎筑墙的板，夯杵击得满响。墙屋挡风雨、避鸟鼠，君子住在这里。",
+        "t": "扎築牆的板，夯杵擊得滿響。牆屋擋風雨、避鳥鼠，君子住在這裏。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "椓",
+            "t": "椓"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "zhuó",
+          "meaning": {
+            "s": "用杵捣筑",
+            "t": "用杵搗築"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "約束也閣閣猶歴歴也橐橐用力也",
+          "s": "约束也阁阁犹歴歴也橐橐用力也"
+        },
+        "zhengJian": {
+          "t": "約謂縮板也椓謂㨨土也",
+          "s": "约谓缩板也椓谓㨨土也"
+        },
+        "zhuXi": {
+          "t": "賦也跂竦立也翼敬也棘急也矢行緩則枉",
+          "s": "赋也跂竦立也翼敬也棘急也矢行缓则枉"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "如跂斯翼，如矢斯棘。",
+          "s": "如跂斯翼，如矢斯棘。",
+          "pinyin": [
+            "rú",
+            "qí",
+            "sī",
+            "yì",
+            "",
+            "rú",
+            "shǐ",
+            "sī",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "如鳥斯革，如翬斯飛。",
+          "s": "如鸟斯革，如翚斯飞。",
+          "pinyin": [
+            "rú",
+            "niǎo",
+            "sī",
+            "gé",
+            "",
+            "rú",
+            "huī",
+            "sī",
+            "fēi",
+            ""
+          ]
+        },
+        {
+          "t": "君子攸躋。",
+          "s": "君子攸跻。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yōu",
+            "jī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "屋角端正，排列密直，檐角像鸟展翅，像锦鸡奋飞。君子登阶进屋。",
+        "t": "屋角端正，排列密直，檐角像鳥展翅，像錦雞奮飛。君子登階進屋。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翚",
+            "t": "翬"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "huī",
+          "meaning": {
+            "s": "有彩羽的雉",
+            "t": "有彩羽的雉"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "棘稜㢘也革翼也",
+          "s": "棘棱㢘也革翼也"
+        },
+        "zhengJian": {
+          "t": "棘㦸也如人挾弓矢㦸其肘如鳥夏暑希革張其翼時",
+          "s": "棘㦸也如人挟弓矢㦸其肘如鸟夏暑希革张其翼时"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "殖殖其庭，有覺其楹。",
+          "s": "殖殖其庭，有觉其楹。",
+          "pinyin": [
+            "zhí",
+            "zhí",
+            "qí",
+            "tíng",
+            "",
+            "yǒu",
+            "jué",
+            "qí",
+            "yíng",
+            ""
+          ]
+        },
+        {
+          "t": "噲噲其正，噦噦其冥。",
+          "s": "哙哙其正，哕哕其冥。",
+          "pinyin": [
+            "kuài",
+            "kuài",
+            "qí",
+            "zhèng",
+            "",
+            "yuě",
+            "yuě",
+            "qí",
+            "míng",
+            ""
+          ]
+        },
+        {
+          "t": "君子攸寧。",
+          "s": "君子攸宁。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "yōu",
+            "níng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "庭院平直，柱子高大，正屋敞亮，内室幽深。君子在此安宁。",
+        "t": "庭院平直，柱子高大，正屋敞亮，內室幽深。君子在此安寧。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "楹",
+            "t": "楹"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yíng",
+          "meaning": {
+            "s": "厅堂的柱子",
+            "t": "廳堂的柱子"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "殖殖言平正也有覺言髙大也",
+          "s": "殖殖言平正也有觉言髙大也"
+        },
+        "zhengJian": {
+          "t": "覺直也噲噲其正",
+          "s": "觉直也哙哙其正"
+        },
+        "zhuXi": {
+          "t": "賦也殖殖平正也庭宮寢之前庭也覺髙大而直也楹柱也噲噲猶快快",
+          "s": "赋也殖殖平正也庭宫寝之前庭也觉髙大而直也楹柱也哙哙犹快快"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "下莞上簟，乃安斯寢。",
+          "s": "下莞上簟，乃安斯寝。",
+          "pinyin": [
+            "xià",
+            "wǎn",
+            "shàng",
+            "diàn",
+            "",
+            "nǎi",
+            "ān",
+            "sī",
+            "qǐn",
+            ""
+          ]
+        },
+        {
+          "t": "乃寢乃興，乃占我夢。",
+          "s": "乃寝乃兴，乃占我梦。",
+          "pinyin": [
+            "nǎi",
+            "qǐn",
+            "nǎi",
+            "xīng",
+            "",
+            "nǎi",
+            "zhàn",
+            "wǒ",
+            "mèng",
+            ""
+          ]
+        },
+        {
+          "t": "吉夢維何？",
+          "s": "吉梦维何？",
+          "pinyin": [
+            "jí",
+            "mèng",
+            "wéi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "維熊維羆，維虺維蛇。",
+          "s": "维熊维罴，维虺维蛇。",
+          "pinyin": [
+            "wéi",
+            "xióng",
+            "wéi",
+            "pí",
+            "",
+            "wéi",
+            "huī",
+            "wéi",
+            "shé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "下铺莞席，上铺细席，安寝起来占梦。梦见的是熊、罴和蛇。",
+        "t": "下鋪莞席，上鋪細席，安寢起來占夢。夢見的是熊、羆和蛇。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "簟",
+            "t": "簟"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "diàn",
+          "meaning": {
+            "s": "竹席",
+            "t": "竹蓆"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "莞小蒲之席也竹葦曰簟寢既成乃鋪席與羣臣安燕為歡以落之",
+          "s": "莞小蒲之席也竹苇曰簟寝既成乃铺席与群臣安燕为欢以落之"
+        },
+        "maoZhuan": {
+          "t": "言善之應人也",
+          "s": "言善之应人也"
+        },
+        "zhuXi": {
+          "t": "賦也莞蒲蓆也竹葦曰簟羆似熊而長頭髙脚猛憨多力能㧞樹虺蛇屬細頸大頭色如",
+          "s": "赋也莞蒲席也竹苇曰簟罴似熊而长头髙脚猛憨多力能㧞树虺蛇属细颈大头色如"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "大人占之，維熊維羆，男子之祥。",
+          "s": "大人占之，维熊维罴，男子之祥。",
+          "pinyin": [
+            "dà",
+            "rén",
+            "zhàn",
+            "zhī",
+            "",
+            "wéi",
+            "xióng",
+            "wéi",
+            "pí",
+            "",
+            "nán",
+            "zǐ",
+            "zhī",
+            "xiáng",
+            ""
+          ]
+        },
+        {
+          "t": "維虺維蛇，女子之祥。",
+          "s": "维虺维蛇，女子之祥。",
+          "pinyin": [
+            "wéi",
+            "huī",
+            "wéi",
+            "shé",
+            "",
+            "nǚ",
+            "zǐ",
+            "zhī",
+            "xiáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "占卜者说，熊罴是生男子的兆，虺蛇是生女子的兆。",
+        "t": "占卜者說，熊羆是生男子的兆，虺蛇是生女子的兆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "祥",
+            "t": "祥"
+          },
+          "lineIndex": 0,
+          "start": 13,
+          "length": 1,
+          "pinyin": "xiáng",
+          "meaning": {
+            "s": "吉兆",
+            "t": "吉兆"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "大人占之謂以聖人占夣之法占之也熊羆在山陽之祥也故為生男虺蛇穴處隂之祥也故為生女",
+          "s": "大人占之谓以圣人占夣之法占之也熊罴在山阳之祥也故为生男虺蛇穴处隂之祥也故为生女"
+        },
+        "zhuXi": {
+          "t": "賦也大人大卜之屬",
+          "s": "赋也大人大卜之属"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "乃生男子，載寢之牀。",
+          "s": "乃生男子，载寝之床。",
+          "pinyin": [
+            "nǎi",
+            "shēng",
+            "nán",
+            "zǐ",
+            "",
+            "zǎi",
+            "qǐn",
+            "zhī",
+            "chuáng",
+            ""
+          ]
+        },
+        {
+          "t": "載衣之裳，載弄之璋。",
+          "s": "载衣之裳，载弄之璋。",
+          "pinyin": [
+            "zǎi",
+            "yī",
+            "zhī",
+            "shang",
+            "",
+            "zǎi",
+            "nòng",
+            "zhī",
+            "zhāng",
+            ""
+          ]
+        },
+        {
+          "t": "其泣喤喤，朱芾斯皇，室家君王。",
+          "s": "其泣喤喤，朱芾斯皇，室家君王。",
+          "pinyin": [
+            "qí",
+            "qì",
+            "huáng",
+            "huáng",
+            "",
+            "zhū",
+            "fèi",
+            "sī",
+            "huáng",
+            "",
+            "shì",
+            "jiā",
+            "jūn",
+            "wáng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "男婴出生，让他睡床、穿衣裳、玩玉璋。哭声洪亮，盼他穿红蔽膝，成为家国之君。",
+        "t": "男嬰出生，讓他睡牀、穿衣裳、玩玉璋。哭聲洪亮，盼他穿紅蔽膝，成爲家國之君。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "璋",
+            "t": "璋"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhāng",
+          "meaning": {
+            "s": "一种玉器",
+            "t": "一種玉器"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "半珪曰璋裳下之飾也璋臣之職也",
+          "s": "半珪曰璋裳下之饰也璋臣之职也"
+        },
+        "zhengJian": {
+          "t": "皇猶煌煌也芾者天子純朱諸侯黄朱室家一家之内宣王所生之子或且為諸侯或且為天子皆将佩朱芾煌煌然",
+          "s": "皇犹煌煌也芾者天子纯朱诸侯黄朱室家一家之内宣王所生之子或且为诸侯或且为天子皆将佩朱芾煌煌然"
+        },
+        "zhuXi": {
+          "t": "賦也半圭曰璋喤大聲也芾天子純朱諸侯黄朱皇猶煌煌也君諸侯也○寢",
+          "s": "赋也半圭曰璋喤大声也芾天子纯朱诸侯黄朱皇犹煌煌也君诸侯也○寝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 8,
+      "lines": [
+        {
+          "t": "乃生女子，載寢之地。",
+          "s": "乃生女子，载寝之地。",
+          "pinyin": [
+            "nǎi",
+            "shēng",
+            "nǚ",
+            "zǐ",
+            "",
+            "zǎi",
+            "qǐn",
+            "zhī",
+            "dì",
+            ""
+          ]
+        },
+        {
+          "t": "載衣之裼，載弄之瓦。",
+          "s": "载衣之裼，载弄之瓦。",
+          "pinyin": [
+            "zǎi",
+            "yī",
+            "zhī",
+            "tì",
+            "",
+            "zǎi",
+            "nòng",
+            "zhī",
+            "wǎ",
+            ""
+          ]
+        },
+        {
+          "t": "無非無儀，唯酒食是議，無父母詒罹。",
+          "s": "无非无仪，唯酒食是议，无父母诒罹。",
+          "pinyin": [
+            "wú",
+            "fēi",
+            "wú",
+            "yí",
+            "",
+            "wéi",
+            "jiǔ",
+            "shí",
+            "shì",
+            "yì",
+            "",
+            "wú",
+            "fù",
+            "mǔ",
+            "yí",
+            "lí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "女婴出生，让她睡在地上、裹襁褓、玩纺砖。盼她少过失、善治饮食，不给父母添忧。",
+        "t": "女嬰出生，讓她睡在地上、裹襁褓、玩紡磚。盼她少過失、善治飲食，不給父母添憂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罹",
+            "t": "罹"
+          },
+          "lineIndex": 2,
+          "start": 15,
+          "length": 1,
+          "pinyin": "lí",
+          "meaning": {
+            "s": "忧患",
+            "t": "憂患"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "婦人質無威儀也罹憂也",
+          "s": "妇人质无威仪也罹忧也"
+        },
+        "zhengJian": {
+          "t": "儀善也婦人無所專於家事有非非婦人也有善亦非婦人也婦人之事惟議酒食爾無遺父母之憂",
+          "s": "仪善也妇人无所专于家事有非非妇人也有善亦非妇人也妇人之事惟议酒食尔无遗父母之忧"
+        },
+        "zhuXi": {
+          "t": "賦也裼褓也瓦紡塼也儀善罹憂也○寢之於地卑之也衣之以褓即其用而無加也弄之以瓦習其所有事",
+          "s": "赋也裼褓也瓦纺塼也仪善罹忧也○寝之于地卑之也衣之以褓即其用而无加也弄之以瓦习其所有事"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_018.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "song",
+    "jimu"
+  ]
+}

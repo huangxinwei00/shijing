@@ -1,0 +1,373 @@
+{
+  "id": "070",
+  "num": 70,
+  "category": "国风",
+  "section": "王风",
+  "title": {
+    "s": "兔爰",
+    "t": "兔爰"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "兔爰",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%85%94%E7%88%B0"
+  },
+  "background": {
+    "s": "安然的野兔和落网的雉构成开篇，诗的主体却是人由平静到忧患的际遇。",
+    "t": "安然的野兔和落網的雉構成開篇，詩的主體卻是人由平靜到憂患的際遇。"
+  },
+  "appreciation": {
+    "s": "三种网名依次更换，人生处处如有网罗。句末由不动、不醒到不闻，把逃离忧患的愿欲逐层推进。",
+    "t": "三種網名依次更換，人生處處如有網羅。句末由不動、不醒到不聞，把逃離憂患的願欲逐層推進。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "兔爰閔周也桓王失信諸侯背叛構怨連禍王師",
+      "s": "兔爰闵周也桓王失信诸侯背叛构怨连祸王师"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有兔爰爰，雉離于羅。",
+          "s": "有兔爰爰，雉离于罗。",
+          "pinyin": [
+            "yǒu",
+            "tù",
+            "yuán",
+            "yuán",
+            "",
+            "zhì",
+            "lí",
+            "yú",
+            "luó",
+            ""
+          ]
+        },
+        {
+          "t": "我生之初，尚無為。",
+          "s": "我生之初，尚无为。",
+          "pinyin": [
+            "wǒ",
+            "shēng",
+            "zhī",
+            "chū",
+            "",
+            "shàng",
+            "wú",
+            "wéi",
+            ""
+          ]
+        },
+        {
+          "t": "我生之後，逢此百罹，尚寐無吪？",
+          "s": "我生之后，逢此百罹，尚寐无吪？",
+          "pinyin": [
+            "wǒ",
+            "shēng",
+            "zhī",
+            "hòu",
+            "",
+            "féng",
+            "cǐ",
+            "bǎi",
+            "lí",
+            "",
+            "shàng",
+            "mèi",
+            "wú",
+            "é",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野兔缓缓自如，野鸡却落进罗网。我刚出生时，还没有繁重事务；我长大后，竟遇百般患难。情愿睡去不再开口。",
+        "t": "野兔緩緩自如，野雞卻落進羅網。我剛出生時，還沒有繁重事務；我長大後，竟遇百般患難。情願睡去不再開口。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罹",
+            "t": "罹"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lí",
+          "meaning": {
+            "s": "忧患。",
+            "t": "憂患。"
+          }
+        },
+        {
+          "word": {
+            "s": "吪",
+            "t": "吪"
+          },
+          "lineIndex": 2,
+          "start": 13,
+          "length": 1,
+          "pinyin": "é",
+          "meaning": {
+            "s": "动，一说言语。",
+            "t": "動，一說言語。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也爰爰緩意鳥綢為羅言為政有緩有急用心之不均",
+          "s": "兴也爰爰缓意鸟绸为罗言为政有缓有急用心之不均"
+        },
+        "zhengJian": {
+          "t": "有緩者有所聽縱也有㥯者有所躁蹙也",
+          "s": "有缓者有所听纵也有㥯者有所躁蹙也"
+        },
+        "zhuXi": {
+          "t": "比也兔性隂狡爰爰緩意雉性耿介離麗羅網尚猶罹憂",
+          "s": "比也兔性隂狡爰爰缓意雉性耿介离丽罗网尚犹罹忧"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有兔爰爰，雉離于罦。",
+          "s": "有兔爰爰，雉离于罦。",
+          "pinyin": [
+            "yǒu",
+            "tù",
+            "yuán",
+            "yuán",
+            "",
+            "zhì",
+            "lí",
+            "yú",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "我生之初，尚無造。",
+          "s": "我生之初，尚无造。",
+          "pinyin": [
+            "wǒ",
+            "shēng",
+            "zhī",
+            "chū",
+            "",
+            "shàng",
+            "wú",
+            "zào",
+            ""
+          ]
+        },
+        {
+          "t": "我生之後，逢此百憂，尚寐無覺？",
+          "s": "我生之后，逢此百忧，尚寐无觉？",
+          "pinyin": [
+            "wǒ",
+            "shēng",
+            "zhī",
+            "hòu",
+            "",
+            "féng",
+            "cǐ",
+            "bǎi",
+            "yōu",
+            "",
+            "shàng",
+            "mèi",
+            "wú",
+            "jué",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "兔子自由来去，野鸡却触到翻网。我刚出生时，没有造作扰攘；如今遇上百般愁忧，只愿睡去不醒。",
+        "t": "兔子自由來去，野雞卻觸到翻網。我剛出生時，沒有造作擾攘；如今遇上百般愁憂，只願睡去不醒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罦",
+            "t": "罦"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "fú",
+          "meaning": {
+            "s": "覆车网，可捕禽。",
+            "t": "覆車網，可捕禽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "罦覆車也",
+          "s": "罦覆车也"
+        },
+        "zhuXi": {
+          "t": "比也罦覆車也可以掩兔造亦為也覺寤也",
+          "s": "比也罦覆车也可以掩兔造亦为也觉寤也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "有兔爰爰，雉離于罿。",
+          "s": "有兔爰爰，雉离于罿。",
+          "pinyin": [
+            "yǒu",
+            "tù",
+            "yuán",
+            "yuán",
+            "",
+            "zhì",
+            "lí",
+            "yú",
+            "chōng",
+            ""
+          ]
+        },
+        {
+          "t": "我生之初，尚無庸。",
+          "s": "我生之初，尚无庸。",
+          "pinyin": [
+            "wǒ",
+            "shēng",
+            "zhī",
+            "chū",
+            "",
+            "shàng",
+            "wú",
+            "yōng",
+            ""
+          ]
+        },
+        {
+          "t": "我生之後，逢此百凶，尚寐無聦！",
+          "s": "我生之后，逢此百凶，尚寐无聦！",
+          "pinyin": [
+            "wǒ",
+            "shēng",
+            "zhī",
+            "hòu",
+            "",
+            "féng",
+            "cǐ",
+            "bǎi",
+            "xiōng",
+            "",
+            "shàng",
+            "mèi",
+            "wú",
+            "cōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "野兔无忧走动，野鸡陷入鸟网。我刚出生时，尚无徭用；后来遇到百般灾凶，真愿长睡什么也不听见。",
+        "t": "野兔無憂走動，野雞陷入鳥網。我剛出生時，尚無徭用；後來遇到百般災兇，真願長睡什麼也不聽見。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "罿",
+            "t": "罿"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chōng",
+          "meaning": {
+            "s": "捕鸟的网。",
+            "t": "捕鳥的網。"
+          }
+        },
+        {
+          "word": {
+            "s": "聦",
+            "t": "聦"
+          },
+          "lineIndex": 2,
+          "start": 13,
+          "length": 1,
+          "pinyin": "cōng",
+          "meaning": {
+            "s": "同“聪”，听见。",
+            "t": "同“聰”，聽見。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "罿罬也我生之初尚無庸",
+          "s": "罿罬也我生之初尚无庸"
+        },
+        "zhengJian": {
+          "t": "庸勞也我生之後",
+          "s": "庸劳也我生之后"
+        },
+        "zhuXi": {
+          "t": "比也罿罬也即罦也或曰施羅於車上也庸用聰聞也無所聞則亦死耳",
+          "s": "比也罿罬也即罦也或曰施罗于车上也庸用聪闻也无所闻则亦死耳"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_006.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "tu"
+  ]
+}

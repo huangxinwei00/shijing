@@ -1,0 +1,238 @@
+{
+  "id": "052",
+  "num": 52,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "相鼠",
+    "t": "相鼠"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "相鼠",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%9B%B8%E9%BC%A0"
+  },
+  "background": {
+    "s": "一首以鼠形斥无礼之人的讽歌。鼠有皮、齿、体，人有仪、止、礼，章间对应清楚。",
+    "t": "一首以鼠形斥無禮之人的諷歌。鼠有皮、齒、體，人有儀、止、禮，章間對應清楚。"
+  },
+  "appreciation": {
+    "s": "反问极短而重叠，每次只换身体部位和礼仪词。说话人以动物有完整形体反衬人行为失节。",
+    "t": "反問極短而重疊，每次只換身體部位和禮儀詞。說話人以動物有完整形體反襯人行爲失節。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {},
+  "sourceNotes": {},
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "相鼠有皮，人而無儀，人而無儀，不死何為。",
+          "s": "相鼠有皮，人而无仪，人而无仪，不死何为。",
+          "pinyin": [
+            "xiàng",
+            "shǔ",
+            "yǒu",
+            "pí",
+            "",
+            "rén",
+            "ér",
+            "wú",
+            "yí",
+            "",
+            "rén",
+            "ér",
+            "wú",
+            "yí",
+            "",
+            "bù",
+            "sǐ",
+            "hé",
+            "wèi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看看老鼠还有皮，一个人却没威仪。既然这样没有威仪，还活着做什么？",
+        "t": "看看老鼠還有皮，一個人卻沒威儀。既然這樣沒有威儀，還活着做什麼？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "相鼠",
+            "t": "相鼠"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "xiàng shǔ",
+          "meaning": {
+            "s": "看那老鼠。",
+            "t": "看那老鼠。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也相視也鼠蟲之可賤惡者○言視彼鼠而猶必有皮可以人而無儀乎",
+          "s": "兴也相视也鼠虫之可贱恶者○言视彼鼠而犹必有皮可以人而无仪乎"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "相鼠有齒，人而無止，人而無止，不死何俟。",
+          "s": "相鼠有齿，人而无止，人而无止，不死何俟。",
+          "pinyin": [
+            "xiāng",
+            "shǔ",
+            "yǒu",
+            "chǐ",
+            "",
+            "rén",
+            "ér",
+            "wú",
+            "zhǐ",
+            "",
+            "rén",
+            "ér",
+            "wú",
+            "zhǐ",
+            "",
+            "bù",
+            "sǐ",
+            "hé",
+            "sì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看看老鼠还有牙，一个人却没有端正举止。既然没有举止，还在等什么才死？",
+        "t": "看看老鼠還有牙，一個人卻沒有端正舉止。既然沒有舉止，還在等什麼才死？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "止",
+            "t": "止"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhǐ",
+          "meaning": {
+            "s": "借指容止。",
+            "t": "借指容止。"
+          }
+        },
+        {
+          "word": {
+            "s": "俟",
+            "t": "俟"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "sì",
+          "meaning": {
+            "s": "等待。",
+            "t": "等待。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也止容止也俟待也",
+          "s": "兴也止容止也俟待也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "相鼠有體，人而無禮，人而無禮，胡不遄死。",
+          "s": "相鼠有体，人而无礼，人而无礼，胡不遄死。",
+          "pinyin": [
+            "xiāng",
+            "shǔ",
+            "yǒu",
+            "tǐ",
+            "",
+            "rén",
+            "ér",
+            "wú",
+            "lǐ",
+            "",
+            "rén",
+            "ér",
+            "wú",
+            "lǐ",
+            "",
+            "hú",
+            "bù",
+            "chuán",
+            "sǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看看老鼠还有身体，一个人却毫无礼节。既然毫无礼节，为什么不赶快死？",
+        "t": "看看老鼠還有身體，一個人卻毫無禮節。既然毫無禮節，爲什麼不趕快死？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "遄",
+            "t": "遄"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "chuán",
+          "meaning": {
+            "s": "迅速。",
+            "t": "迅速。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也體支體也遄速也",
+          "s": "兴也体支体也遄速也"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

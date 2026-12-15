@@ -1,0 +1,501 @@
+{
+  "id": "172",
+  "num": 172,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "南山有台",
+    "t": "南山有臺"
+  },
+  "themes": [
+    "祝福"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "南山有臺",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8D%97%E5%B1%B1%E6%9C%89%E8%87%BA"
+  },
+  "background": {
+    "s": "写宴席上对君子的称颂。",
+    "t": "寫宴席上對君子的稱頌。"
+  },
+  "appreciation": {
+    "s": "山草从台、莱换到诸树，每次都引出不同的祝辞，从邦国之基写到后代。",
+    "t": "山草從臺、萊換到諸樹，每次都引出不同的祝辭，從邦國之基寫到後代。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "南山有臺樂得賢也得賢則能爲邦家立太平之",
+      "s": "南山有台乐得贤也得贤则能为邦家立太平之"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "南山有臺，北山有萊。",
+          "s": "南山有台，北山有莱。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "yǒu",
+            "tái",
+            "",
+            "běi",
+            "shān",
+            "yǒu",
+            "lái",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，邦家之基。",
+          "s": "乐只君子，邦家之基。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "bāng",
+            "jiā",
+            "zhī",
+            "jī",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，萬壽無期。",
+          "s": "乐只君子，万寿无期。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "wàn",
+            "shòu",
+            "wú",
+            "qī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山有台草，北山有莱。君子是邦家的根基，愿他万寿无期。",
+        "t": "南山有臺草，北山有萊。君子是邦家的根基，願他萬壽無期。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "邦家",
+            "t": "邦家"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "bāng jiā",
+          "meaning": {
+            "s": "国家",
+            "t": "國家"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也臺夫須也萊草也",
+          "s": "兴也台夫须也莱草也"
+        },
+        "zhengJian": {
+          "t": "興者山之有草木以自覆蓋成其高大喻人君有賢臣以自尊顯樂只君子",
+          "s": "兴者山之有草木以自覆盖成其高大喻人君有贤臣以自尊显乐只君子"
+        },
+        "zhuXi": {
+          "t": "興也臺夫須即莎草也萊草名葉香可食者也君子指賓客也",
+          "s": "兴也台夫须即莎草也莱草名叶香可食者也君子指宾客也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "南山有桑，北山有楊。",
+          "s": "南山有桑，北山有杨。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "yǒu",
+            "sāng",
+            "",
+            "běi",
+            "shān",
+            "yǒu",
+            "yáng",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，邦家之光。",
+          "s": "乐只君子，邦家之光。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "bāng",
+            "jiā",
+            "zhī",
+            "guāng",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，萬壽無疆。",
+          "s": "乐只君子，万寿无疆。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "wàn",
+            "shòu",
+            "wú",
+            "jiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山有桑，北山有杨。君子是邦国的光荣，愿他长寿无疆。",
+        "t": "南山有桑，北山有楊。君子是邦國的光榮，願他長壽無疆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "疆",
+            "t": "疆"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jiāng",
+          "meaning": {
+            "s": "边界",
+            "t": "邊界"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "光明也政敎明有榮曜",
+          "s": "光明也政教明有荣曜"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "南山有杞，北山有李。",
+          "s": "南山有杞，北山有李。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "yǒu",
+            "qǐ",
+            "",
+            "běi",
+            "shān",
+            "yǒu",
+            "lǐ",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，民之父母。",
+          "s": "乐只君子，民之父母。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "mín",
+            "zhī",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，德音不已。",
+          "s": "乐只君子，德音不已。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "dé",
+            "yīn",
+            "bù",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山有杞，北山有李。君子像百姓父母，德誉长久。",
+        "t": "南山有杞，北山有李。君子像百姓父母，德譽長久。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "德音",
+            "t": "德音"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 2,
+          "pinyin": "dé yīn",
+          "meaning": {
+            "s": "美好的声誉",
+            "t": "美好的聲譽"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "已止也不止者言長見稱頌也",
+          "s": "已止也不止者言长见称颂也"
+        },
+        "zhuXi": {
+          "t": "興也杞樹如樗一名狗骨",
+          "s": "兴也杞树如樗一名狗骨"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "南山有栲，北山有杻。",
+          "s": "南山有栲，北山有杻。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "yǒu",
+            "kǎo",
+            "",
+            "běi",
+            "shān",
+            "yǒu",
+            "niǔ",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，遐不眉壽。",
+          "s": "乐只君子，遐不眉寿。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "xiá",
+            "bù",
+            "méi",
+            "shòu",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，德音是茂。",
+          "s": "乐只君子，德音是茂。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "dé",
+            "yīn",
+            "shì",
+            "mào",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山有栲，北山有杻。君子怎会不长寿？他的德誉愈加兴盛。",
+        "t": "南山有栲，北山有杻。君子怎會不長壽？他的德譽愈加興盛。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "眉寿",
+            "t": "眉壽"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "méi shòu",
+          "meaning": {
+            "s": "长寿",
+            "t": "長壽"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "栲山樗杻檍也樂只君子遐不睂壽",
+          "s": "栲山樗杻檍也乐只君子遐不睂寿"
+        },
+        "zhengJian": {
+          "t": "遐遠也遠不睂壽者言其近睂壽也茂盛也",
+          "s": "遐远也远不睂寿者言其近睂寿也茂盛也"
+        },
+        "zhuXi": {
+          "t": "興也栲山樗",
+          "s": "兴也栲山樗"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "南山有枸，北山有楰。",
+          "s": "南山有枸，北山有楰。",
+          "pinyin": [
+            "nán",
+            "shān",
+            "yǒu",
+            "gǒu",
+            "",
+            "běi",
+            "shān",
+            "yǒu",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，遐不黃耇。",
+          "s": "乐只君子，遐不黄耇。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "xiá",
+            "bù",
+            "huáng",
+            "gǒu",
+            ""
+          ]
+        },
+        {
+          "t": "樂只君子，保艾爾後。",
+          "s": "乐只君子，保艾尔后。",
+          "pinyin": [
+            "lè",
+            "zhī",
+            "jūn",
+            "zǐ",
+            "",
+            "bǎo",
+            "ài",
+            "ěr",
+            "hòu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山有枸，北山有楰。君子必得高寿，护佑后代。",
+        "t": "南山有枸，北山有楰。君子必得高壽，護佑後代。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "黄耇",
+            "t": "黃耇"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "huáng gǒu",
+          "meaning": {
+            "s": "年高长寿",
+            "t": "年高長壽"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "枸枳枸楰䑕梓樂只君子",
+          "s": "枸枳枸楰䑕梓乐只君子"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "090",
+  "num": 90,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "风雨",
+    "t": "風雨"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "風雨",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%A2%A8%E9%9B%A8"
+  },
+  "background": {
+    "s": "风雨昏暗的时刻忽与所盼君子相见，传统曾将其附会于乱世见君子。字面也足以作为相逢的歌。",
+    "t": "風雨昏暗的時刻忽與所盼君子相見，傳統曾將其附會於亂世見君子。字面也足以作爲相逢的歌。"
+  },
+  "appreciation": {
+    "s": "三章鸡鸣愈响，外界并未转晴，人的感觉由安到病愈再到喜。明暗之间的变化发生在情绪里。",
+    "t": "三章雞鳴愈響，外界並未轉晴，人的感覺由安到病癒再到喜。明暗之間的變化發生在情緒裏。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "風雨思君子也亂世則思君子不改其度焉",
+      "s": "风雨思君子也乱世则思君子不改其度焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "風雨淒淒，雞鳴喈喈。",
+          "s": "风雨凄凄，鸡鸣喈喈。",
+          "pinyin": [
+            "fēng",
+            "yǔ",
+            "qī",
+            "qī",
+            "",
+            "jī",
+            "míng",
+            "jiē",
+            "jiē",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，云胡不夷。",
+          "s": "既见君子，云胡不夷。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yún",
+            "hú",
+            "bù",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "风雨冷清，鸡叫声声。既见了君子，心里怎么会不安定？",
+        "t": "風雨冷清，雞叫聲聲。既見了君子，心裏怎麼會不安定？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "喈喈",
+            "t": "喈喈"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiē jiē",
+          "meaning": {
+            "s": "鸡鸣声。",
+            "t": "雞鳴聲。"
+          }
+        },
+        {
+          "word": {
+            "s": "夷",
+            "t": "夷"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "平安、喜悦。",
+            "t": "平安、喜悅。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也風且雨淒淒然雞猶守時而鳴喈喈然",
+          "s": "兴也风且雨凄凄然鸡犹守时而鸣喈喈然"
+        },
+        "zhengJian": {
+          "t": "興者喻君子雖居亂世不變改其節度",
+          "s": "兴者喻君子虽居乱世不变改其节度"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "風雨瀟瀟，雞鳴膠膠。",
+          "s": "风雨潇潇，鸡鸣胶胶。",
+          "pinyin": [
+            "fēng",
+            "yǔ",
+            "xiāo",
+            "xiāo",
+            "",
+            "jī",
+            "míng",
+            "jiāo",
+            "jiāo",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，云胡不瘳。",
+          "s": "既见君子，云胡不瘳。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yún",
+            "hú",
+            "bù",
+            "chōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "风雨急急落下，鸡鸣声声连起。见到了君子，心里的病怎能不消？",
+        "t": "風雨急急落下，雞鳴聲聲連起。見到了君子，心裏的病怎能不消？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "胶胶",
+            "t": "膠膠"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiāo jiāo",
+          "meaning": {
+            "s": "鸡鸣声。",
+            "t": "雞鳴聲。"
+          }
+        },
+        {
+          "word": {
+            "s": "瘳",
+            "t": "瘳"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chōu",
+          "meaning": {
+            "s": "病愈。",
+            "t": "病癒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "瀟瀟暴疾也膠膠猶喈喈也",
+          "s": "潇潇暴疾也胶胶犹喈喈也"
+        },
+        "zhuXi": {
+          "t": "賦也瀟瀟風雨之聲膠膠猶喈喈也瘳病愈也言積思之病至此而愈也",
+          "s": "赋也潇潇风雨之声胶胶犹喈喈也瘳病愈也言积思之病至此而愈也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "風雨如晦，雞鳴不已。",
+          "s": "风雨如晦，鸡鸣不已。",
+          "pinyin": [
+            "fēng",
+            "yǔ",
+            "rú",
+            "huì",
+            "",
+            "jī",
+            "míng",
+            "bù",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "既見君子，云胡不喜。",
+          "s": "既见君子，云胡不喜。",
+          "pinyin": [
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yún",
+            "hú",
+            "bù",
+            "xǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "风雨昏黑如夜，鸡鸣不断。既然已经见到君子，哪能不高兴？",
+        "t": "風雨昏黑如夜，雞鳴不斷。既然已經見到君子，哪能不高興？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "晦",
+            "t": "晦"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "huì",
+          "meaning": {
+            "s": "昏暗。",
+            "t": "昏暗。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "已止也雞不為如晦而止不鳴",
+          "s": "已止也鸡不为如晦而止不鸣"
+        },
+        "zhuXi": {
+          "t": "賦也晦昏",
+          "s": "赋也晦昏"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mingji"
+  ]
+}

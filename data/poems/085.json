@@ -1,0 +1,215 @@
+{
+  "id": "085",
+  "num": 85,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "萚兮",
+    "t": "蘀兮"
+  },
+  "themes": [
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蘀兮",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%98%80%E5%85%AE"
+  },
+  "background": {
+    "s": "风吹落叶时，有人请叔伯先唱，自己随即答和。传统也从君弱臣强解此唱和。",
+    "t": "風吹落葉時，有人請叔伯先唱，自己隨即答和。傳統也從君弱臣強解此唱和。"
+  },
+  "appreciation": {
+    "s": "短句依次重复萚、风、叔伯和唱词，诗的文字近乎重现了领唱与应和。",
+    "t": "短句依次重複蘀、風、叔伯和唱詞，詩的文字近乎重現了領唱與應和。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蘀兮刺忽也君弱臣强不倡而和也",
+      "s": "萚兮刺忽也君弱臣强不倡而和也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蘀兮蘀兮，風其吹女。",
+          "s": "萚兮萚兮，风其吹女。",
+          "pinyin": [
+            "tuò",
+            "xī",
+            "tuò",
+            "xī",
+            "",
+            "fēng",
+            "qí",
+            "chuī",
+            "rǔ",
+            ""
+          ]
+        },
+        {
+          "t": "叔兮伯兮，倡予和女。",
+          "s": "叔兮伯兮，倡予和女。",
+          "pinyin": [
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "chàng",
+            "yǔ",
+            "hé",
+            "nǚ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "落叶啊落叶，风要吹着你。叔啊伯啊，你来领唱，我来应和你。",
+        "t": "落葉啊落葉，風要吹着你。叔啊伯啊，你來領唱，我來應和你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "萚",
+            "t": "蘀"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "tuò",
+          "meaning": {
+            "s": "脱落的草木皮叶。",
+            "t": "脫落的草木皮葉。"
+          }
+        },
+        {
+          "word": {
+            "s": "女",
+            "t": "女"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "rǔ",
+          "meaning": {
+            "s": "通“汝”。",
+            "t": "通“汝”。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也蘀槁也人臣待君倡而後和",
+          "s": "兴也萚槁也人臣待君倡而后和"
+        },
+        "zhengJian": {
+          "t": "槁謂木葉也木葉槁待風乃落興者風喻號令也喻君有政教臣乃行之言此者刺今不然",
+          "s": "槁谓木叶也木叶槁待风乃落兴者风喻号令也喻君有政教臣乃行之言此者刺今不然"
+        },
+        "zhuXi": {
+          "t": "興也蘀木槁而將落者也女指蘀而言也叔伯男子之字也予女子自予也女叔伯也○此淫女之辭言",
+          "s": "兴也萚木槁而将落者也女指萚而言也叔伯男子之字也予女子自予也女叔伯也○此淫女之辞言"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "蘀兮蘀兮，風其漂女。",
+          "s": "萚兮萚兮，风其漂女。",
+          "pinyin": [
+            "tuò",
+            "xī",
+            "tuò",
+            "xī",
+            "",
+            "fēng",
+            "qí",
+            "piāo",
+            "nǚ",
+            ""
+          ]
+        },
+        {
+          "t": "叔兮伯兮，倡予要女。",
+          "s": "叔兮伯兮，倡予要女。",
+          "pinyin": [
+            "shū",
+            "xī",
+            "bó",
+            "xī",
+            "",
+            "chàng",
+            "yǔ",
+            "yāo",
+            "nǚ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "落叶啊落叶，风将吹得你漂荡。叔啊伯啊，你先来唱，我随后接着你。",
+        "t": "落葉啊落葉，風將吹得你漂盪。叔啊伯啊，你先來唱，我隨後接着你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "要",
+            "t": "要"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yāo",
+          "meaning": {
+            "s": "此处为跟着接应。",
+            "t": "此處爲跟着接應。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "漂猶吹也",
+          "s": "漂犹吹也"
+        },
+        "zhuXi": {
+          "t": "興也漂飄同要成也",
+          "s": "兴也漂飘同要成也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

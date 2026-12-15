@@ -1,0 +1,342 @@
+{
+  "id": "048",
+  "num": 48,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "桑中",
+    "t": "桑中"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "桑中",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%A1%91%E4%B8%AD"
+  },
+  "background": {
+    "s": "三章叙在沬地采收时想到相约者。毛序从刺奔立论，单读字面也可见民歌式的约会场景。",
+    "t": "三章敘在沬地採收時想到相約者。毛序從刺奔立論，單讀字面也可見民歌式的約會場景。"
+  },
+  "appreciation": {
+    "s": "三章更换所采、方向和女子名，相约地点和送别地点却不变。反复的地名像歌唱时可辨识的一条路径。",
+    "t": "三章更換所採、方向和女子名，相約地點和送別地點卻不變。反覆的地名像歌唱時可辨識的一條路徑。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "桑中刺奔也衞之公室淫亂男女相奔至于世族",
+      "s": "桑中刺奔也衞之公室淫乱男女相奔至于世族"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "爰采唐矣，沬之鄉矣，云誰之思，美孟姜矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。",
+          "s": "爰采唐矣，沬之乡矣，云谁之思，美孟姜矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "pinyin": [
+            "yuán",
+            "cǎi",
+            "táng",
+            "yǐ",
+            "",
+            "mèi",
+            "zhī",
+            "xiāng",
+            "yǐ",
+            "",
+            "yún",
+            "shuí",
+            "zhī",
+            "sī",
+            "",
+            "měi",
+            "mèng",
+            "jiāng",
+            "yǐ",
+            "",
+            "qī",
+            "wǒ",
+            "hū",
+            "sāng",
+            "zhōng",
+            "",
+            "yāo",
+            "wǒ",
+            "hū",
+            "shàng",
+            "gōng",
+            "",
+            "sòng",
+            "wǒ",
+            "hū",
+            "qí",
+            "zhī",
+            "shàng",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在沬乡采女萝，想的是谁？是美丽的孟姜。她同我约在桑中，在上宫相会，又送我到淇水边。",
+        "t": "在沬鄉采女蘿，想的是誰？是美麗的孟姜。她同我約在桑中，在上宮相會，又送我到淇水邊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "唐",
+            "t": "唐"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "táng",
+          "meaning": {
+            "s": "女萝一类。",
+            "t": "女蘿一類。"
+          }
+        },
+        {
+          "word": {
+            "s": "要",
+            "t": "要"
+          },
+          "lineIndex": 0,
+          "start": 26,
+          "length": 1,
+          "pinyin": "yāo",
+          "meaning": {
+            "s": "相邀。",
+            "t": "相邀。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "爰於也唐蒙菜名沬衞邑",
+          "s": "爰于也唐蒙菜名沬衞邑"
+        },
+        "zhengJian": {
+          "t": "於何采唐必沬之鄉猶言欲為淫亂者必之衞之都惡衞為淫亂之主",
+          "s": "于何采唐必沬之乡犹言欲为淫乱者必之衞之都恶衞为淫乱之主"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "爰采麥矣，沬之北矣，云誰之思，美孟弋矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。",
+          "s": "爰采麦矣，沬之北矣，云谁之思，美孟弋矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "pinyin": [
+            "yuán",
+            "cǎi",
+            "mài",
+            "yǐ",
+            "",
+            "mèi",
+            "zhī",
+            "běi",
+            "yǐ",
+            "",
+            "yún",
+            "shuí",
+            "zhī",
+            "sī",
+            "",
+            "měi",
+            "mèng",
+            "yì",
+            "yǐ",
+            "",
+            "qī",
+            "wǒ",
+            "hū",
+            "sāng",
+            "zhōng",
+            "",
+            "yào",
+            "wǒ",
+            "hū",
+            "shàng",
+            "gōng",
+            "",
+            "sòng",
+            "wǒ",
+            "hū",
+            "qí",
+            "zhī",
+            "shàng",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在沬北采麦，想的是美丽的孟弋。她同我约在桑中，在上宫相会，又送我到淇水边。",
+        "t": "在沬北採麥，想的是美麗的孟弋。她同我約在桑中，在上宮相會，又送我到淇水邊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "弋",
+            "t": "弋"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "古姓。",
+            "t": "古姓。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "弋姓也期我乎桑中",
+          "s": "弋姓也期我乎桑中"
+        },
+        "zhengJian": {
+          "t": "葑蔓菁云誰之思美孟庸矣",
+          "s": "葑蔓菁云谁之思美孟庸矣"
+        },
+        "zhuXi": {
+          "t": "賦也麥穀名秋種夏熟者",
+          "s": "赋也麦谷名秋种夏熟者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "爰采葑矣，沬之東矣，云誰之思，美孟庸矣，期我乎桑中，要我乎上宮，送我乎淇之上矣。",
+          "s": "爰采葑矣，沬之东矣，云谁之思，美孟庸矣，期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+          "pinyin": [
+            "yuán",
+            "cǎi",
+            "fēng",
+            "yǐ",
+            "",
+            "mèi",
+            "zhī",
+            "dōng",
+            "yǐ",
+            "",
+            "yún",
+            "shuí",
+            "zhī",
+            "sī",
+            "",
+            "měi",
+            "mèng",
+            "yōng",
+            "yǐ",
+            "",
+            "qī",
+            "wǒ",
+            "hū",
+            "sāng",
+            "zhōng",
+            "",
+            "yào",
+            "wǒ",
+            "hū",
+            "shàng",
+            "gōng",
+            "",
+            "sòng",
+            "wǒ",
+            "hū",
+            "qí",
+            "zhī",
+            "shàng",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在沬东采芜菁，想的是美丽的孟庸。她同我约在桑中，在上宫相会，又送我到淇水边。",
+        "t": "在沬東採蕪菁，想的是美麗的孟庸。她同我約在桑中，在上宮相會，又送我到淇水邊。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "葑",
+            "t": "葑"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "fēng",
+          "meaning": {
+            "s": "芜菁一类。",
+            "t": "蕪菁一類。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "葑蔓菁云誰之思",
+          "s": "葑蔓菁云谁之思"
+        },
+        "maoZhuan": {
+          "t": "庸姓也期我乎桑中",
+          "s": "庸姓也期我乎桑中"
+        },
+        "zhuXi": {
+          "t": "賦也葑蔓菁也庸未聞疑亦貴族也",
+          "s": "赋也葑蔓菁也庸未闻疑亦贵族也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang",
+    "mai"
+  ]
+}

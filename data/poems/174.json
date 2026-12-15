@@ -1,0 +1,361 @@
+{
+  "id": "174",
+  "num": 174,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "湛露",
+    "t": "湛露"
+  },
+  "themes": [
+    "祝福",
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "湛露",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B9%9B%E9%9C%B2"
+  },
+  "background": {
+    "s": "写宗庙夜宴和宾客的仪容。",
+    "t": "寫宗廟夜宴和賓客的儀容。"
+  },
+  "appreciation": {
+    "s": "从露水未干写到夜饮不散，后半用枝叶果实映衬宾客的品德和礼仪。",
+    "t": "從露水未乾寫到夜飲不散，後半用枝葉果實映襯賓客的品德和禮儀。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "湛露天子燕諸侯也",
+      "s": "湛露天子燕诸侯也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "湛湛露斯，匪陽不晞。",
+          "s": "湛湛露斯，匪阳不晞。",
+          "pinyin": [
+            "zhàn",
+            "zhàn",
+            "lù",
+            "sī",
+            "",
+            "fěi",
+            "yáng",
+            "bù",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "厭厭夜飲，不醉無歸。",
+          "s": "厌厌夜饮，不醉无归。",
+          "pinyin": [
+            "yàn",
+            "yàn",
+            "yè",
+            "yǐn",
+            "",
+            "bú",
+            "zuì",
+            "wú",
+            "guī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "露水浓浓，等日出才干。今夜安乐宴饮，醉了再归。",
+        "t": "露水濃濃，等日出才幹。今夜安樂宴飲，醉了再歸。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "晞",
+            "t": "晞"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "晒干",
+            "t": "曬乾"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也湛湛露茂盛貌陽日也晞乾也露雖湛湛然見陽則乾",
+          "s": "兴也湛湛露茂盛貌阳日也晞干也露虽湛湛然见阳则干"
+        },
+        "zhengJian": {
+          "t": "興者露之在物湛湛然使物柯葉低重喻諸侯受燕爵其儀有似醉之貌諸侯旅酬之則猶然唯天子賜爵則貌變肅敬承命有似露見日而晞也",
+          "s": "兴者露之在物湛湛然使物柯叶低重喻诸侯受燕爵其仪有似醉之貌诸侯旅酬之则犹然唯天子赐爵则貌变肃敬承命有似露见日而晞也"
+        },
+        "zhuXi": {
+          "t": "興也湛湛",
+          "s": "兴也湛湛"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "湛湛露斯，在彼豐草。",
+          "s": "湛湛露斯，在彼丰草。",
+          "pinyin": [
+            "zhàn",
+            "zhàn",
+            "lù",
+            "sī",
+            "",
+            "zài",
+            "bǐ",
+            "fēng",
+            "cǎo",
+            ""
+          ]
+        },
+        {
+          "t": "厭厭夜飲，在宗載考。",
+          "s": "厌厌夜饮，在宗载考。",
+          "pinyin": [
+            "yàn",
+            "yàn",
+            "yè",
+            "yǐn",
+            "",
+            "zài",
+            "zōng",
+            "zǎi",
+            "kǎo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "浓露落在茂草上，夜宴安乐，在宗庙里完成礼事。",
+        "t": "濃露落在茂草上，夜宴安樂，在宗廟裏完成禮事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "宗",
+            "t": "宗"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "zōng",
+          "meaning": {
+            "s": "宗庙",
+            "t": "宗廟"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "豐茂也夜飲必於宗室",
+          "s": "丰茂也夜饮必于宗室"
+        },
+        "zhengJian": {
+          "t": "豐草喻同姓諸侯也載之言則也考成也夜飲之禮在宗室同姓諸侯則成之於庶姓其讓之則止昔者陳敬仲飲桓公酒而樂桓公命以火繼之敬仲曰臣卜其晝未卜其夜於是乃止此之謂不成也",
+          "s": "丰草喻同姓诸侯也载之言则也考成也夜饮之礼在宗室同姓诸侯则成之于庶姓其让之则止昔者陈敬仲饮桓公酒而乐桓公命以火继之敬仲曰臣卜其昼未卜其夜于是乃止此之谓不成也"
+        },
+        "zhuXi": {
+          "t": "興也豐茂也夜飲必於宗室蓋路寢",
+          "s": "兴也丰茂也夜饮必于宗室盖路寝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "湛湛露斯，在彼杞棘。",
+          "s": "湛湛露斯，在彼杞棘。",
+          "pinyin": [
+            "zhàn",
+            "zhàn",
+            "lù",
+            "sī",
+            "",
+            "zài",
+            "bǐ",
+            "qǐ",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "顯允君子，莫不令德。",
+          "s": "显允君子，莫不令德。",
+          "pinyin": [
+            "xiǎn",
+            "yǔn",
+            "jūn",
+            "zǐ",
+            "",
+            "mò",
+            "bú",
+            "lìng",
+            "dé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "浓露落在杞和棘上，显明诚信的君子都有善德。",
+        "t": "濃露落在杞和棘上，顯明誠信的君子都有善德。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "令德",
+            "t": "令德"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "lìng dé",
+          "meaning": {
+            "s": "美德",
+            "t": "美德"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "杞也棘也異類喻庶姓諸侯也令善也無不善其徳言飲酒不至於醉",
+          "s": "杞也棘也异类喻庶姓诸侯也令善也无不善其徳言饮酒不至于醉"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "其桐其椅，其實離離。",
+          "s": "其桐其椅，其实离离。",
+          "pinyin": [
+            "qí",
+            "tóng",
+            "qí",
+            "yǐ",
+            "",
+            "qí",
+            "shí",
+            "lí",
+            "lí",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，莫不令儀。",
+          "s": "岂弟君子，莫不令仪。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "mò",
+            "bú",
+            "lìng",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "桐和椅树果实累累，平易和乐的君子都有美好的仪态。",
+        "t": "桐和椅樹果實累累，平易和樂的君子都有美好的儀態。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "离离",
+            "t": "離離"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "lí lí",
+          "meaning": {
+            "s": "果实下垂成串",
+            "t": "果實下垂成串"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "離離垂也",
+          "s": "离离垂也"
+        },
+        "zhengJian": {
+          "t": "桐也椅也同類而異名喻二王之後也",
+          "s": "桐也椅也同类而异名喻二王之后也"
+        },
+        "zhuXi": {
+          "t": "興也離離垂也令儀言醉而不喪其威儀",
+          "s": "兴也离离垂也令仪言醉而不丧其威仪"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_004.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jimu"
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "043",
+  "num": 43,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "新台",
+    "t": "新臺"
+  },
+  "themes": [
+    "婚姻",
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "新臺",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%96%B0%E8%87%BA"
+  },
+  "background": {
+    "s": "诗中把求美偶与意外遇到丑者相对。毛序以卫宣公筑新台、强取儿媳解释其讽刺对象。",
+    "t": "詩中把求美偶與意外遇到醜者相對。毛序以衛宣公築新臺、強取兒媳解釋其諷刺對象。"
+  },
+  "appreciation": {
+    "s": "两章把鲜亮高台、盛涨河水与求偶落空并置，第三章改用鱼网捕到鸿鸟的反常譬喻，写出期待被夺换。",
+    "t": "兩章把鮮亮高臺、盛漲河水與求偶落空並置，第三章改用魚網捕到鴻鳥的反常譬喻，寫出期待被奪換。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "新臺刺衞宣公也納伋之妻作新臺于河上而要",
+      "s": "新台刺衞宣公也纳伋之妻作新台于河上而要"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "新臺有泚，河水瀰瀰，燕婉之求，蘧篨不鮮。",
+          "s": "新台有泚，河水弥弥，燕婉之求，蘧篨不鲜。",
+          "pinyin": [
+            "xīn",
+            "tái",
+            "yǒu",
+            "cǐ",
+            "",
+            "hé",
+            "shuǐ",
+            "mí",
+            "mí",
+            "",
+            "yàn",
+            "wǎn",
+            "zhī",
+            "qiú",
+            "",
+            "qú",
+            "chú",
+            "bù",
+            "xiān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "新台明耀，河水浩荡。想求和顺美好的配偶，来者却是这样丑陋。",
+        "t": "新臺明耀，河水浩蕩。想求和順美好的配偶，來者卻是這樣醜陋。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "有泚",
+            "t": "有泚"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yǒu cǐ",
+          "meaning": {
+            "s": "鲜明，光亮。",
+            "t": "鮮明，光亮。"
+          }
+        },
+        {
+          "word": {
+            "s": "蘧篨",
+            "t": "蘧篨"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 2,
+          "pinyin": "qú chú",
+          "meaning": {
+            "s": "被讥为丑形或不能俯身的人。",
+            "t": "被譏爲醜形或不能俯身的人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "泚鮮明貌瀰瀰盛貌水所以潔汙穢反于河上而為淫昏之行",
+          "s": "泚鲜明貌弥弥盛貌水所以洁污秽反于河上而为淫昏之行"
+        },
+        "zhuXi": {
+          "t": "賦也泚鮮明也瀰瀰盛也燕安婉順也籧篨不能俯疾之醜者也蓋籧篨本竹席之名人或編",
+          "s": "赋也泚鲜明也弥弥盛也燕安婉顺也籧篨不能俯疾之丑者也盖籧篨本竹席之名人或编"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "新臺有洒，河水浼浼，燕婉之求，蘧篨不殄。",
+          "s": "新台有洒，河水浼浼，燕婉之求，蘧篨不殄。",
+          "pinyin": [
+            "xīn",
+            "tái",
+            "yǒu",
+            "sǎ",
+            "",
+            "hé",
+            "shuǐ",
+            "měi",
+            "měi",
+            "",
+            "yàn",
+            "wǎn",
+            "zhī",
+            "qiú",
+            "",
+            "qú",
+            "chú",
+            "bù",
+            "tiǎn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "新台高峻，河水满涨。想求良偶，遇见那样丑的人，实在没有尽头。",
+        "t": "新臺高峻，河水滿漲。想求良偶，遇見那樣醜的人，實在沒有盡頭。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "浼浼",
+            "t": "浼浼"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "měi měi",
+          "meaning": {
+            "s": "水满而盛。",
+            "t": "水滿而盛。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "洒高峻也浼浼平地也",
+          "s": "洒高峻也浼浼平地也"
+        },
+        "zhuXi": {
+          "t": "賦也洒高峻也浼浼平也殄絶也言其病不已也",
+          "s": "赋也洒高峻也浼浼平也殄绝也言其病不已也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "魚網之設，鴻則離之，燕婉之求，得此戚施。",
+          "s": "鱼网之设，鸿则离之，燕婉之求，得此戚施。",
+          "pinyin": [
+            "yú",
+            "wǎng",
+            "zhī",
+            "shè",
+            "",
+            "hóng",
+            "zé",
+            "lí",
+            "zhī",
+            "",
+            "yàn",
+            "wǎn",
+            "zhī",
+            "qiú",
+            "",
+            "dé",
+            "cǐ",
+            "qī",
+            "shī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "渔网张好，困住的却是一只鸿鸟。本欲求好配偶，倒撞上这样丑拙的人。",
+        "t": "漁網張好，困住的卻是一隻鴻鳥。本欲求好配偶，倒撞上這樣醜拙的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "离",
+            "t": "離"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "lí",
+          "meaning": {
+            "s": "罹，遭遇、被网住。",
+            "t": "罹，遭遇、被網住。"
+          }
+        },
+        {
+          "word": {
+            "s": "戚施",
+            "t": "戚施"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "qī shī",
+          "meaning": {
+            "s": "古时对俯身不能仰起或形貌丑陋者的称呼。",
+            "t": "古時對俯身不能仰起或形貌醜陋者的稱呼。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言所得非所求也",
+          "s": "言所得非所求也"
+        },
+        "zhengJian": {
+          "t": "設魚網者宐得魚鴻乃鳥也反離焉猶齊女以禮來求世子而得宣公",
+          "s": "设鱼网者宐得鱼鸿乃鸟也反离焉犹齐女以礼来求世子而得宣公"
+        },
+        "zhuXi": {
+          "t": "興也鴻鴈之大者離麗也戚施不能仰亦醜疾",
+          "s": "兴也鸿鴈之大者离丽也戚施不能仰亦丑疾"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

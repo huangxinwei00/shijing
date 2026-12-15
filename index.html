@@ -1,10 +1,51 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="离线阅读《诗经》三百零五篇，按主题和意象检索，探索逐章译注，练习背诵与默写。"><link rel="icon" href="assets/images/seal.svg" type="image/svg+xml"><title>诗经 · 三百篇</title><link rel="stylesheet" href="css/base.css"></head>
-<body><header><div class="wrap bar"><a class="brand" href="#home"><b>詩</b>诗经</a>
-<nav><a href="#home">诗经全览</a><a href="#deep">精选精读</a><a href="#mine">我的学习</a></nav>
-<button id="script" title="切换原文字形">简 / 繁</button></div></header>
-<div id="warning" role="alert"></div><main id="main"></main><footer>诗经三百篇　·　<a href="#about">版本与出处</a></footer>
-<template id="poem-card"><article><a><div class="meta"></div><h2></h2><div class="quote"></div><div class="tags"></div></a></article></template>
-<script src="data/poems/book.js"></script><script src="data/annotations/study.js"></script>
-<script src="data/catalog.js"></script><script src="js/storage.js"></script><script src="js/catalog.js"></script><script src="js/reader.js"></script><script src="js/recite.js"></script><script src="js/app.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f3e8">
+<meta name="description" content="阅读诗经三百零五篇，检索译注，按章练习与复习。">
+<title>诗经全览 · 诗经三百篇</title>
+<link rel="icon" href="assets/images/seal.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/v2.css">
+</head>
+<body data-page="index">
+<header><div class="wrap bar"><a class="brand" href="index.html"><b>詩</b>诗经</a>
+<nav aria-label="主导航"><a href="index.html">全览</a><a href="search.html">检索</a><a href="review.html">复习</a><a href="glossary.html">名物</a><a href="study.html">我的学习</a></nav>
+<div class="preferences"><button id="script" type="button" title="切换文字">简 / 繁</button><button id="theme" type="button">深色</button></div></div></header>
+<div id="warning" role="alert"></div>
+<main id="main"><p class="wrap">正在加载诗经…</p></main>
+<footer>诗经三百篇　·　<a href="about.html">版本与出处</a></footer>
+<noscript>请启用 JavaScript 后使用本站。</noscript>
+<template id="local-edition">
+  <header><div class="wrap bar"><a class="brand" href="#home"><b>詩</b>诗经</a>
+  <nav><a href="#home">诗经全览</a><a href="#deep">精选精读</a><a href="#mine">我的学习</a></nav>
+  <button id="script" title="切换原文字形">简 / 繁</button></div></header>
+  <div id="warning" role="alert"></div><main id="main"></main>
+  <footer>诗经三百篇　·　<a href="#about">版本与出处</a></footer>
+  <template id="poem-card"><article><a><div class="meta"></div><h2></h2><div class="quote"></div><div class="tags"></div></a></article></template>
+</template>
+<script>
+  if (location.protocol === 'file:') {
+    // Keep the same file URL so existing local reading records can still be loaded.
+    document.body.removeAttribute('data-page')
+    document.body.replaceChildren(document.getElementById('local-edition').content.cloneNode(true))
+    for (const file of [
+      'data/poems/book.js', 'data/annotations/study.js', 'data/catalog.js',
+      'js/storage.js', 'js/catalog.js', 'js/reader.js', 'js/recite.js', 'js/app.js'
+    ]) {
+      const script = document.createElement('script')
+      script.async = false
+      script.src = file
+      document.body.append(script)
+    }
+  } else {
+    const script = document.createElement('script')
+    script.type = 'module'
+    script.src = 'js/v2.js'
+    document.head.append(script)
+  }
+</script>
+</body></html>

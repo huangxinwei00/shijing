@@ -1,0 +1,328 @@
+{
+  "id": "033",
+  "num": 33,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "雄雉",
+    "t": "雄雉"
+  },
+  "themes": [
+    "爱情",
+    "思念"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "雄雉",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9B%84%E9%9B%89"
+  },
+  "background": {
+    "s": "这首诗写怀念远行君子，讲明相思和行道遥远，未交代二人分离的具体缘由。",
+    "t": "這首詩寫懷念遠行君子，講明相思和行道遙遠，未交代二人分離的具體緣由。"
+  },
+  "appreciation": {
+    "s": "开头两次看雄雉飞，第一章着眼羽翼，第二章转到声音。最后以“不忮不求”转入品行的评价，把思念联系到所敬所爱。",
+    "t": "開頭兩次看雄雉飛，第一章着眼羽翼，第二章轉到聲音。最後以“不忮不求”轉入品行的評價，把思念聯繫到所敬所愛。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "雄雉刺衞宣公也淫亂不恤國事軍旅數起大夫",
+      "s": "雄雉刺衞宣公也淫乱不恤国事军旅数起大夫"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "雄雉于飛，泄泄其羽，我之懷矣，自詒伊阻。",
+          "s": "雄雉于飞，泄泄其羽，我之怀矣，自诒伊阻。",
+          "pinyin": [
+            "xióng",
+            "zhì",
+            "yú",
+            "fēi",
+            "",
+            "yì",
+            "yì",
+            "qí",
+            "yǔ",
+            "",
+            "wǒ",
+            "zhī",
+            "huái",
+            "yǐ",
+            "",
+            "zì",
+            "yí",
+            "yī",
+            "zǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雄野鸡飞起，舒缓拍着羽翅。一想起那个人，我就给自己惹来烦忧。",
+        "t": "雄野雞飛起，舒緩拍着羽翅。一想起那個人，我就給自己惹來煩憂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "泄泄",
+            "t": "泄泄"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yì yì",
+          "meaning": {
+            "s": "飞翔舒展的样子。",
+            "t": "飛翔舒展的樣子。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也雄雉見雌雉飛而鼓其翼泄泄然",
+          "s": "兴也雄雉见雌雉飞而鼓其翼泄泄然"
+        },
+        "zhengJian": {
+          "t": "興者喻宣公整其衣服而起奮訊其形貌志在婦人而已不恤國之政事",
+          "s": "兴者喻宣公整其衣服而起奋讯其形貌志在妇人而已不恤国之政事"
+        },
+        "zhuXi": {
+          "t": "興也雉野雞雄",
+          "s": "兴也雉野鸡雄"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "雄雉于飛，下上其音，展矣君子，實勞我心。",
+          "s": "雄雉于飞，下上其音，展矣君子，实劳我心。",
+          "pinyin": [
+            "xióng",
+            "zhì",
+            "yú",
+            "fēi",
+            "",
+            "xià",
+            "shàng",
+            "qí",
+            "yīn",
+            "",
+            "zhǎn",
+            "yǐ",
+            "jūn",
+            "zǐ",
+            "",
+            "shí",
+            "láo",
+            "wǒ",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "雄野鸡飞起，叫声随之忽低忽高。确实是那位君子，使我心中难安。",
+        "t": "雄野雞飛起，叫聲隨之忽低忽高。確實是那位君子，使我心中難安。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "展",
+            "t": "展"
+          },
+          "lineIndex": 0,
+          "start": 10,
+          "length": 1,
+          "pinyin": "zhǎn",
+          "meaning": {
+            "s": "诚然。",
+            "t": "誠然。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "下上其音興宣公小大其聲怡悦婦人",
+          "s": "下上其音兴宣公小大其声怡悦妇人"
+        },
+        "zhuXi": {
+          "t": "興也下上其音言其飛鳴自得也展誠也言誠又言實所以甚",
+          "s": "兴也下上其音言其飞鸣自得也展诚也言诚又言实所以甚"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "瞻彼日月，悠悠我思，道之云遠，曷云能來。",
+          "s": "瞻彼日月，悠悠我思，道之云远，曷云能来。",
+          "pinyin": [
+            "zhān",
+            "bǐ",
+            "rì",
+            "yuè",
+            "",
+            "yōu",
+            "yōu",
+            "wǒ",
+            "sī",
+            "",
+            "dào",
+            "zhī",
+            "yún",
+            "yuǎn",
+            "",
+            "hé",
+            "yún",
+            "néng",
+            "lái",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "仰望太阳和月亮，我思念不已。路途实在遥远，他什么时候才能回来？",
+        "t": "仰望太陽和月亮，我思念不已。路途實在遙遠，他什麼時候才能回來？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "曷云",
+            "t": "曷云"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 2,
+          "pinyin": "hé yún",
+          "meaning": {
+            "s": "何时、怎么。",
+            "t": "何時、怎麼。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "日月之行迭往迭來今君子獨乆行役而不來使我心悠悠然思之女怨之辭",
+          "s": "日月之行迭往迭来今君子独乆行役而不来使我心悠悠然思之女怨之辞"
+        },
+        "zhuXi": {
+          "t": "賦也悠悠思之長也見日月之徃來而思其君子從役之久也",
+          "s": "赋也悠悠思之长也见日月之徃来而思其君子从役之久也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "百爾君子，不知德行，不忮不求，何用不臧。",
+          "s": "百尔君子，不知德行，不忮不求，何用不臧。",
+          "pinyin": [
+            "bǎi",
+            "ěr",
+            "jūn",
+            "zǐ",
+            "",
+            "bù",
+            "zhī",
+            "dé",
+            "xíng",
+            "",
+            "bú",
+            "zhì",
+            "bù",
+            "qiú",
+            "",
+            "hé",
+            "yòng",
+            "bù",
+            "zāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那些君子们，你们可知真正品行？不嫉害，也不贪求，有什么会做不好呢？",
+        "t": "那些君子們，你們可知真正品行？不嫉害，也不貪求，有什麼會做不好呢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "忮",
+            "t": "忮"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 1,
+          "pinyin": "zhì",
+          "meaning": {
+            "s": "嫉害。",
+            "t": "嫉害。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "爾女也女衆君子我不知人之徳行何如者可謂為徳行而君或有所留或有所遣女怨之故問此焉",
+          "s": "尔女也女众君子我不知人之徳行何如者可谓为徳行而君或有所留或有所遣女怨之故问此焉"
+        },
+        "maoZhuan": {
+          "t": "忮害臧善也",
+          "s": "忮害臧善也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

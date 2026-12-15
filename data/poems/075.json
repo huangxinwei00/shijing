@@ -1,0 +1,324 @@
+{
+  "id": "075",
+  "num": 75,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "缁衣",
+    "t": "緇衣"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "緇衣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B7%87%E8%A1%A3"
+  },
+  "background": {
+    "s": "主人公愿替穿黑衣的人缝补、制衣、授餐。毛序把诗放在好贤敬士的角度读。",
+    "t": "主人公願替穿黑衣的人縫補、製衣、授餐。毛序把詩放在好賢敬士的角度讀。"
+  },
+  "appreciation": {
+    "s": "三章句法几乎相同，“宜”“好”“席”和“为”“造”“作”的小变化让对方总得到周到照应。",
+    "t": "三章句法幾乎相同，“宜”“好”“席”和“爲”“造”“作”的小變化讓對方總得到周到照應。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "緇衣羙武公也父子並為周司徒善於其職國人",
+      "s": "缁衣羙武公也父子并为周司徒善于其职国人"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "緇衣之宜兮，敝，予又改為兮。",
+          "s": "缁衣之宜兮，敝，予又改为兮。",
+          "pinyin": [
+            "zī",
+            "yī",
+            "zhī",
+            "yí",
+            "xī",
+            "",
+            "bì",
+            "",
+            "yǔ",
+            "yòu",
+            "gǎi",
+            "wéi",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "適子之館兮，還，予授子之粲兮。",
+          "s": "适子之馆兮，还，予授子之粲兮。",
+          "pinyin": [
+            "shì",
+            "zǐ",
+            "zhī",
+            "guǎn",
+            "xī",
+            "",
+            "hái",
+            "",
+            "yǔ",
+            "shòu",
+            "zǐ",
+            "zhī",
+            "càn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黑衣穿来合适，穿破了我再替你做。你且去馆舍，回来我还把好饭给你。",
+        "t": "黑衣穿來合適，穿破了我再替你做。你且去館舍，回來我還把好飯給你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "缁",
+            "t": "緇"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "zī",
+          "meaning": {
+            "s": "黑色。",
+            "t": "黑色。"
+          }
+        },
+        {
+          "word": {
+            "s": "粲",
+            "t": "粲"
+          },
+          "lineIndex": 1,
+          "start": 12,
+          "length": 1,
+          "pinyin": "càn",
+          "meaning": {
+            "s": "洁白上等的食物。",
+            "t": "潔白上等的食物。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "緇黑色卿士聽朝之正服也改更也有德君子宜世居卿士之位焉",
+          "s": "缁黑色卿士听朝之正服也改更也有德君子宜世居卿士之位焉"
+        },
+        "zhengJian": {
+          "t": "緇衣者居私朝之服也天子之朝服皮弁服也",
+          "s": "缁衣者居私朝之服也天子之朝服皮弁服也"
+        },
+        "zhuXi": {
+          "t": "賦也緇黑色緇衣卿大夫居私朝之服也宜稱改更適之館舍粲餐也或曰粲粟之精鑿",
+          "s": "赋也缁黑色缁衣卿大夫居私朝之服也宜称改更适之馆舍粲餐也或曰粲粟之精凿"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "緇衣之好兮，敝，予又改造兮。",
+          "s": "缁衣之好兮，敝，予又改造兮。",
+          "pinyin": [
+            "zī",
+            "yī",
+            "zhī",
+            "hǎo",
+            "xī",
+            "",
+            "bì",
+            "",
+            "yǔ",
+            "yòu",
+            "gǎi",
+            "zào",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "適子之館兮，還，予授子之粲兮。",
+          "s": "适子之馆兮，还，予授子之粲兮。",
+          "pinyin": [
+            "shì",
+            "zǐ",
+            "zhī",
+            "guǎn",
+            "xī",
+            "",
+            "hái",
+            "",
+            "yǔ",
+            "shòu",
+            "zǐ",
+            "zhī",
+            "càn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黑衣穿来好看，穿坏了我重新给你造。你且去馆舍，等回来了我还给你美食。",
+        "t": "黑衣穿來好看，穿壞了我重新給你造。你且去館舍，等回來了我還給你美食。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "适",
+            "t": "適"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "到、前往。",
+            "t": "到、前往。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "好猶宜也",
+          "s": "好犹宜也"
+        },
+        "zhengJian": {
+          "t": "造為也適子之館兮還",
+          "s": "造为也适子之馆兮还"
+        },
+        "zhuXi": {
+          "t": "賦也好猶宜也",
+          "s": "赋也好犹宜也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "緇衣之蓆兮，敝，予又改作兮。",
+          "s": "缁衣之席兮，敝，予又改作兮。",
+          "pinyin": [
+            "zī",
+            "yī",
+            "zhī",
+            "xí",
+            "xī",
+            "",
+            "bì",
+            "",
+            "yǔ",
+            "yòu",
+            "gǎi",
+            "zuò",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "適子之館兮，還，予授子之粲兮。",
+          "s": "适子之馆兮，还，予授子之粲兮。",
+          "pinyin": [
+            "shì",
+            "zǐ",
+            "zhī",
+            "guǎn",
+            "xī",
+            "",
+            "hái",
+            "",
+            "yǔ",
+            "shòu",
+            "zǐ",
+            "zhī",
+            "càn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "黑衣穿来宽舒，破了我再给你制一件。你且去馆舍，归来我把精白的米食给你。",
+        "t": "黑衣穿來寬舒，破了我再給你制一件。你且去館舍，歸來我把精白的米食給你。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "席",
+            "t": "蓆"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "xí",
+          "meaning": {
+            "s": "宽大、舒展。",
+            "t": "寬大、舒展。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "作為也適子之館兮還",
+          "s": "作为也适子之馆兮还"
+        },
+        "zhuXi": {
+          "t": "賦也蓆大也程子曰蓆有安舒之義服稱其德則安舒也",
+          "s": "赋也席大也程子曰席有安舒之义服称其德则安舒也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

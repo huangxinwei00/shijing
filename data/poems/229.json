@@ -1,0 +1,688 @@
+{
+  "id": "229",
+  "num": 229,
+  "category": "小雅",
+  "section": "鱼藻之什",
+  "title": {
+    "s": "白华",
+    "t": "白華"
+  },
+  "themes": [
+    "婚姻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "白華_(魚藻之什)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%99%BD%E8%8F%AF_(%E9%AD%9A%E8%97%BB%E4%B9%8B%E4%BB%80)"
+  },
+  "background": {
+    "s": "以孤独者的口吻写关系变迁。",
+    "t": "以孤獨者的口吻寫關係變遷。"
+  },
+  "appreciation": {
+    "s": "白茅束菅，鸳鸯敛翅，景物具有相伴的秩序，与远离自己的对方形成反差。",
+    "t": "白茅束菅，鴛鴦斂翅，景物具有相伴的秩序，與遠離自己的對方形成反差。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "白華周人刺幽后也幽王取申女以為后又得襃",
+      "s": "白华周人刺幽后也幽王取申女以为后又得襃"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "白華菅兮，白茅束兮。",
+          "s": "白华菅兮，白茅束兮。",
+          "pinyin": [
+            "bái",
+            "huá",
+            "jiān",
+            "xī",
+            "",
+            "bái",
+            "máo",
+            "shù",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "之子之遠，俾我獨兮。",
+          "s": "之子之远，俾我独兮。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "zhī",
+            "yuǎn",
+            "",
+            "bǐ",
+            "wǒ",
+            "dú",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白菅用白茅束起。那人远去，剩我独处。",
+        "t": "白菅用白茅束起。那人遠去，剩我獨處。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "菅",
+            "t": "菅"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "jiān",
+          "meaning": {
+            "s": "茅草一类",
+            "t": "茅草一類"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也白華野菅也已漚為菅",
+          "s": "兴也白华野菅也已沤为菅"
+        },
+        "zhengJian": {
+          "t": "之子斤幽王也俾使也王之逺外我不復答耦我意欲使我獨也老而無子曰獨後襃姒譛申后之子宜咎宜咎奔申",
+          "s": "之子斤幽王也俾使也王之逺外我不复答耦我意欲使我独也老而无子曰独后襃姒譛申后之子宜咎宜咎奔申"
+        },
+        "zhuXi": {
+          "t": "比也白華野菅",
+          "s": "比也白华野菅"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "英英白雲，露彼菅茅。",
+          "s": "英英白云，露彼菅茅。",
+          "pinyin": [
+            "yīng",
+            "yīng",
+            "bái",
+            "yún",
+            "",
+            "lù",
+            "bǐ",
+            "jiān",
+            "máo",
+            ""
+          ]
+        },
+        {
+          "t": "天步艱難，之子不猶。",
+          "s": "天步艰难，之子不犹。",
+          "pinyin": [
+            "tiān",
+            "bù",
+            "jiān",
+            "nán",
+            "",
+            "zhī",
+            "zǐ",
+            "bù",
+            "yóu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白云飘动，露落菅茅。时运艰难，那人对我失了常度。",
+        "t": "白雲飄動，露落菅茅。時運艱難，那人對我失了常度。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "天步",
+            "t": "天步"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "tiān bù",
+          "meaning": {
+            "s": "时运",
+            "t": "時運"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "英英白雲貎露亦有雲言天地之氣無㣲不著無不覆養",
+          "s": "英英白云貎露亦有云言天地之气无㣲不着无不覆养"
+        },
+        "zhengJian": {
+          "t": "白雲下露養彼可以為菅之茅使與白華之菅相亂易猶天下妖氣生襃姒使申后見黜天歩艱難",
+          "s": "白云下露养彼可以为菅之茅使与白华之菅相乱易犹天下妖气生襃姒使申后见黜天歩艰难"
+        },
+        "zhuXi": {
+          "t": "比也英英輕明之貌白雲水上輕清",
+          "s": "比也英英轻明之貌白云水上轻清"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "滮池北流，浸彼稻田。",
+          "s": "滮池北流，浸彼稻田。",
+          "pinyin": [
+            "biāo",
+            "chí",
+            "běi",
+            "liú",
+            "",
+            "jìn",
+            "bǐ",
+            "dào",
+            "tián",
+            ""
+          ]
+        },
+        {
+          "t": "嘯歌傷懷，念彼碩人。",
+          "s": "啸歌伤怀，念彼硕人。",
+          "pinyin": [
+            "xiào",
+            "gē",
+            "shāng",
+            "huái",
+            "",
+            "niàn",
+            "bǐ",
+            "shuò",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "滮池北流，灌溉稻田。我长歌悲伤，想念那高大的身影。",
+        "t": "滮池北流，灌溉稻田。我長歌悲傷，想念那高大的身影。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "硕人",
+            "t": "碩人"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "shuò rén",
+          "meaning": {
+            "s": "身材高大的人",
+            "t": "身材高大的人"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "池水之澤浸潤稻田使之生殖喻王無㤙意於申后滮池之不如也豐鎬之間水北流嘯歌傷懐",
+          "s": "池水之泽浸润稻田使之生殖喻王无㤙意于申后滮池之不如也丰镐之间水北流啸歌伤懐"
+        },
+        "zhuXi": {
+          "t": "比也滮流貌北流豐鎬之間水多北流碩人尊",
+          "s": "比也滮流貌北流丰镐之间水多北流硕人尊"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "樵彼桑薪，卬烘于煁。",
+          "s": "樵彼桑薪，卬烘于煁。",
+          "pinyin": [
+            "qiáo",
+            "bǐ",
+            "sāng",
+            "xīn",
+            "",
+            "áng",
+            "hōng",
+            "yú",
+            "chén",
+            ""
+          ]
+        },
+        {
+          "t": "維彼碩人，實勞我心。",
+          "s": "维彼硕人，实劳我心。",
+          "pinyin": [
+            "wéi",
+            "bǐ",
+            "shuò",
+            "rén",
+            "",
+            "shí",
+            "láo",
+            "wǒ",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "砍了桑柴，在无釜的灶上烘烧。那人着实使我内心劳苦。",
+        "t": "砍了桑柴，在無釜的竈上烘燒。那人着實使我內心勞苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "煁",
+            "t": "煁"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "chén",
+          "meaning": {
+            "s": "无釜的灶",
+            "t": "無釜的竈"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "卬我烘燎也煁烓竈也桑薪宜以飬人者也",
+          "s": "卬我烘燎也煁烓灶也桑薪宜以飬人者也"
+        },
+        "zhengJian": {
+          "t": "人之樵取彼桑薪宜以炊饔饎之爨以飬食人桑薪薪之善者也我反以燎於烓竈用炤事物而已喻王始以禮取申后禮儀備今反黜之使為卑賤之事亦猶是",
+          "s": "人之樵取彼桑薪宜以炊饔饎之爨以飬食人桑薪薪之善者也我反以燎于烓灶用炤事物而已喻王始以礼取申后礼仪备今反黜之使为卑贱之事亦犹是"
+        },
+        "zhuXi": {
+          "t": "比也樵采",
+          "s": "比也樵采"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "鼓鍾于宮，聲聞于外。",
+          "s": "鼓钟于宫，声闻于外。",
+          "pinyin": [
+            "gǔ",
+            "zhōng",
+            "yú",
+            "gōng",
+            "",
+            "shēng",
+            "wén",
+            "yú",
+            "wài",
+            ""
+          ]
+        },
+        {
+          "t": "念子懆懆，視我邁邁。",
+          "s": "念子懆懆，视我迈迈。",
+          "pinyin": [
+            "niàn",
+            "zǐ",
+            "cǎo",
+            "cǎo",
+            "",
+            "shì",
+            "wǒ",
+            "mài",
+            "mài",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在宫中击钟，声音传到外面。我焦急想你，你却视我冷淡。",
+        "t": "在宮中擊鐘，聲音傳到外面。我焦急想你，你卻視我冷淡。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "迈迈",
+            "t": "邁邁"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "mài mài",
+          "meaning": {
+            "s": "不顾念的样子",
+            "t": "不顧念的樣子"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "有諸宫中必形見於外",
+          "s": "有诸宫中必形见于外"
+        },
+        "zhengJian": {
+          "t": "王失禮於内而下國聞知而化之王弗能治如鳴",
+          "s": "王失礼于内而下国闻知而化之王弗能治如鸣"
+        },
+        "zhuXi": {
+          "t": "比也懆懆憂貌邁邁不顧也○",
+          "s": "比也懆懆忧貌迈迈不顾也○"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "有鶖在梁，有鶴在林。",
+          "s": "有鹙在梁，有鹤在林。",
+          "pinyin": [
+            "yǒu",
+            "qiū",
+            "zài",
+            "liáng",
+            "",
+            "yǒu",
+            "hè",
+            "zài",
+            "lín",
+            ""
+          ]
+        },
+        {
+          "t": "維彼碩人，實勞我心。",
+          "s": "维彼硕人，实劳我心。",
+          "pinyin": [
+            "wéi",
+            "bǐ",
+            "shuò",
+            "rén",
+            "",
+            "shí",
+            "láo",
+            "wǒ",
+            "xīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "秃鹙停在鱼梁，鹤停在林中。想到那人，我着实忧劳。",
+        "t": "禿鶖停在魚樑，鶴停在林中。想到那人，我着實憂勞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鹙",
+            "t": "鶖"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "qiū",
+          "meaning": {
+            "s": "一种水鸟",
+            "t": "一種水鳥"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鶖秃鶖也",
+          "s": "鹙秃鹙也"
+        },
+        "zhengJian": {
+          "t": "鶖也鶴也皆以魚為美食者也鶖之性貪惡而今在梁鶴絜白而反在林興王飬襃姒而餒申后近惡而逺善",
+          "s": "鹙也鹤也皆以鱼为美食者也鹙之性贪恶而今在梁鹤絜白而反在林兴王飬襃姒而馁申后近恶而逺善"
+        },
+        "zhuXi": {
+          "t": "比也鶖秃鶖也梁魚",
+          "s": "比也鹙秃鹙也梁鱼"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "鴛鴦在梁，戢其左翼。",
+          "s": "鸳鸯在梁，戢其左翼。",
+          "pinyin": [
+            "yuān",
+            "yāng",
+            "zài",
+            "liáng",
+            "",
+            "jí",
+            "qí",
+            "zuǒ",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "之子無良，二三其德。",
+          "s": "之子无良，二三其德。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "wú",
+            "liáng",
+            "",
+            "èr",
+            "sān",
+            "qí",
+            "dé",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸳鸯停在梁上，收起左翅。那人不善，心意反复变化。",
+        "t": "鴛鴦停在樑上，收起左翅。那人不善，心意反覆變化。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "二三",
+            "t": "二三"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "èr sān",
+          "meaning": {
+            "s": "反复无常",
+            "t": "反覆無常"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "戢斂也歛左翼者謂右掩左也鳥之䳄雄不可别者以翼右掩左雄左掩右雌陰陽相下之義也夫婦之道亦以禮義相下以成家道",
+          "s": "戢敛也歛左翼者谓右掩左也鸟之䳄雄不可别者以翼右掩左雄左掩右雌阴阳相下之义也夫妇之道亦以礼义相下以成家道"
+        },
+        "zhuXi": {
+          "t": "比也戢其左翼言不失其常也良善也",
+          "s": "比也戢其左翼言不失其常也良善也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "有扁斯石，履之卑兮。",
+          "s": "有扁斯石，履之卑兮。",
+          "pinyin": [
+            "yǒu",
+            "biǎn",
+            "sī",
+            "shí",
+            "",
+            "lǚ",
+            "zhī",
+            "bēi",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "之子之遠，俾我疧兮。",
+          "s": "之子之远，俾我疧兮。",
+          "pinyin": [
+            "zhī",
+            "zǐ",
+            "zhī",
+            "yuǎn",
+            "",
+            "bǐ",
+            "wǒ",
+            "qí",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "扁平的石块，踩上去仍低。那人远去，使我病苦。",
+        "t": "扁平的石塊，踩上去仍低。那人遠去，使我病苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "疧",
+            "t": "疧"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "病苦",
+            "t": "病苦"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "扁扁乘石貎王乘車履石",
+          "s": "扁扁乘石貎王乘车履石"
+        },
+        "zhengJian": {
+          "t": "王后出入之禮與王同其行登車亦履石申后始時亦然今也黜而卑賤之子之逺俾我疷兮",
+          "s": "王后出入之礼与王同其行登车亦履石申后始时亦然今也黜而卑贱之子之逺俾我疷兮"
+        },
+        "zhuXi": {
+          "t": "比也扁卑貌俾使底",
+          "s": "比也扁卑貌俾使底"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_022.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "084",
+  "num": 84,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "山有扶苏",
+    "t": "山有扶蘇"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "山有扶蘇",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%B1%B1%E6%9C%89%E6%89%B6%E8%98%87"
+  },
+  "background": {
+    "s": "诗用山与湿地的两组景物起头，以没见到期待的人、反见别人的口吻收束。既可读作调笑，也有讽刺的解读。",
+    "t": "詩用山與溼地的兩組景物起頭，以沒見到期待的人、反見別人的口吻收束。既可讀作調笑，也有諷刺的解讀。"
+  },
+  "appreciation": {
+    "s": "前两句整齐舒缓，后两句转为亲昵或不满的称呼，变化只在末端却形成戏剧感。",
+    "t": "前兩句整齊舒緩，後兩句轉爲親暱或不滿的稱呼，變化只在末端卻形成戲劇感。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "山有扶蘇刺忽也所羙非羙然",
+      "s": "山有扶苏刺忽也所羙非羙然"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "山有扶蘇，隰有荷華。",
+          "s": "山有扶苏，隰有荷华。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "fú",
+            "sū",
+            "",
+            "xí",
+            "yǒu",
+            "hé",
+            "huá",
+            ""
+          ]
+        },
+        {
+          "t": "不見子都，乃見狂且。",
+          "s": "不见子都，乃见狂且。",
+          "pinyin": [
+            "bú",
+            "jiàn",
+            "zǐ",
+            "dōu",
+            "",
+            "nǎi",
+            "jiàn",
+            "kuáng",
+            "jū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上有扶苏，低湿地有荷花。没见到俊美的子都，却碰上了狂小子。",
+        "t": "山上有扶蘇，低溼地有荷花。沒見到俊美的子都，卻碰上了狂小子。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "扶苏",
+            "t": "扶蘇"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "fú sū",
+          "meaning": {
+            "s": "树木名，有小木或桑树等解。",
+            "t": "樹木名，有小木或桑樹等解。"
+          }
+        },
+        {
+          "word": {
+            "s": "且",
+            "t": "且"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "jū",
+          "meaning": {
+            "s": "这里可作“呀”一类语气词。",
+            "t": "這裏可作“呀”一類語氣詞。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也扶蘇扶胥小木也荷華扶渠也其華䓿萏言髙下大小各得其宜也",
+          "s": "兴也扶苏扶胥小木也荷华扶渠也其华䓿萏言髙下大小各得其宜也"
+        },
+        "zhengJian": {
+          "t": "興者扶胥之木生於山喻忽置不正之人于上位也荷華生于隰喻忽置有羙德者于下位此言其用臣顛倒失其所也",
+          "s": "兴者扶胥之木生于山喻忽置不正之人于上位也荷华生于隰喻忽置有羙德者于下位此言其用臣颠倒失其所也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "山有橋松，隰有游龍。",
+          "s": "山有桥松，隰有游龙。",
+          "pinyin": [
+            "shān",
+            "yǒu",
+            "qiáo",
+            "sōng",
+            "",
+            "xí",
+            "yǒu",
+            "yóu",
+            "lóng",
+            ""
+          ]
+        },
+        {
+          "t": "不見子充，乃見狡童。",
+          "s": "不见子充，乃见狡童。",
+          "pinyin": [
+            "bú",
+            "jiàn",
+            "zǐ",
+            "chōng",
+            "",
+            "nǎi",
+            "jiàn",
+            "jiǎo",
+            "tóng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "山上有挺拔松树，低地有能蔓延的水荭。没见到盼望的子充，却碰见这个狡黠少年。",
+        "t": "山上有挺拔松樹，低地有能蔓延的水葒。沒見到盼望的子充，卻碰見這個狡黠少年。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "游龙",
+            "t": "游龍"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "yóu lóng",
+          "meaning": {
+            "s": "水荭，草名。",
+            "t": "水葒，草名。"
+          }
+        },
+        {
+          "word": {
+            "s": "狡童",
+            "t": "狡童"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jiǎo tóng",
+          "meaning": {
+            "s": "狡黠或俊俏少年。",
+            "t": "狡黠或俊俏少年。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "松木也龍紅草也",
+          "s": "松木也龙红草也"
+        },
+        "zhengJian": {
+          "t": "游龍猶放縱也橋松在山上喻忽無恩澤於大臣也紅草放縱枝葉於隰中喻忽聽恣小臣此又言養臣顛倒失其所也",
+          "s": "游龙犹放纵也桥松在山上喻忽无恩泽于大臣也红草放纵枝叶于隰中喻忽听恣小臣此又言养臣颠倒失其所也"
+        },
+        "zhuXi": {
+          "t": "興也上竦無枝曰橋亦作喬游枝葉放縱也龍紅草也一名馬蓼葉大而色白",
+          "s": "兴也上竦无枝曰桥亦作乔游枝叶放纵也龙红草也一名马蓼叶大而色白"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "song"
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "id": "239",
+  "num": 239,
+  "category": "大雅",
+  "section": "文王之什",
+  "title": {
+    "s": "旱麓",
+    "t": "旱麓"
+  },
+  "themes": [
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "旱麓",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%97%B1%E9%BA%93"
+  },
+  "background": {
+    "s": "《大雅》中的祝颂篇，兼写自然景物、祭祀与求福。",
+    "t": "《大雅》中的祝頌篇，兼寫自然景物、祭祀與求福。"
+  },
+  "appreciation": {
+    "s": "每章用不同意象引出和乐之德，祭品丰美与行为端正共同解释何以受福。",
+    "t": "每章用不同意象引出和樂之德，祭品豐美與行爲端正共同解釋何以受福。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "旱麓受祖也周之先祖世脩后稷公劉之業大王",
+      "s": "旱麓受祖也周之先祖世修后稷公刘之业大王"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "瞻彼旱麓，榛楛濟濟。",
+          "s": "瞻彼旱麓，榛楛济济。",
+          "pinyin": [
+            "zhān",
+            "bǐ",
+            "hàn",
+            "lù",
+            "",
+            "zhēn",
+            "kǔ",
+            "jì",
+            "jì",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，干祿豈弟。",
+          "s": "岂弟君子，干禄岂弟。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "gān",
+            "lù",
+            "qǐ",
+            "dì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "看那旱山山脚，榛楛繁密。平易和乐的君子，求福仍以和乐的德行为本。",
+        "t": "看那旱山山腳，榛楛繁密。平易和樂的君子，求福仍以和樂的德行爲本。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "旱麓",
+            "t": "旱麓"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "hàn lù",
+          "meaning": {
+            "s": "旱山的山脚。",
+            "t": "旱山的山腳。"
+          }
+        },
+        {
+          "word": {
+            "s": "岂弟",
+            "t": "豈弟"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "kǎi tì",
+          "meaning": {
+            "s": "和乐平易。",
+            "t": "和樂平易。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "旱山名也麓山足也濟濟衆多也",
+          "s": "旱山名也麓山足也济济众多也"
+        },
+        "zhengJian": {
+          "t": "旱山之足林木茂盛者得山雲雨之潤澤也喻周邦之民獨豐樂者被其君德敎",
+          "s": "旱山之足林木茂盛者得山云雨之润泽也喻周邦之民独丰乐者被其君德教"
+        },
+        "zhuXi": {
+          "t": "興也旱山",
+          "s": "兴也旱山"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "瑟彼玉瓚，黃流在中。",
+          "s": "瑟彼玉瓒，黄流在中。",
+          "pinyin": [
+            "sè",
+            "bǐ",
+            "yù",
+            "zàn",
+            "",
+            "huáng",
+            "liú",
+            "zài",
+            "zhōng",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，福祿攸降。",
+          "s": "岂弟君子，福禄攸降。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "fú",
+            "lù",
+            "yōu",
+            "jiàng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "洁美的玉瓒中盛着黄酒。平易和乐的君子，福禄在此降下。",
+        "t": "潔美的玉瓚中盛着黃酒。平易和樂的君子，福祿在此降下。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "玉瓒",
+            "t": "玉瓚"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yù zàn",
+          "meaning": {
+            "s": "祭礼灌酒的玉器。",
+            "t": "祭禮灌酒的玉器。"
+          }
+        },
+        {
+          "word": {
+            "s": "黄流",
+            "t": "黃流"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "huáng liú",
+          "meaning": {
+            "s": "黄色的香酒。",
+            "t": "黃色的香酒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "玉瓚圭瓚也黄金所以飾流鬯也九命然後錫以秬鬯圭瓚",
+          "s": "玉瓒圭瓒也黄金所以饰流鬯也九命然后锡以秬鬯圭瓒"
+        },
+        "zhengJian": {
+          "t": "瑟潔鮮貌黄流秬鬯也圭瓚之状以圭為柄黄金為勺青金為外朱中央矣殷王帝乙之時王季為西伯以功德受此賜",
+          "s": "瑟洁鲜貌黄流秬鬯也圭瓒之状以圭为柄黄金为勺青金为外朱中央矣殷王帝乙之时王季为西伯以功德受此赐"
+        },
+        "zhuXi": {
+          "t": "興也鳶鴟類戾至也李氏曰枹朴子曰鳶之在下無力及至乎上聳身直翅而已蓋鳶之飛全不用",
+          "s": "兴也鸢鸱类戾至也李氏曰枹朴子曰鸢之在下无力及至乎上耸身直翅而已盖鸢之飞全不用"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鳶飛戾天，魚躍于淵。",
+          "s": "鸢飞戾天，鱼跃于渊。",
+          "pinyin": [
+            "yuān",
+            "fēi",
+            "lì",
+            "tiān",
+            "",
+            "yú",
+            "yuè",
+            "yú",
+            "yuān",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，遐不作人。",
+          "s": "岂弟君子，遐不作人。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "xiá",
+            "bú",
+            "zuò",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鹞鹰飞上天空，鱼在深渊跳跃。平易和乐的君子，怎会不振起人才呢？",
+        "t": "鷂鷹飛上天空，魚在深淵跳躍。平易和樂的君子，怎會不振起人才呢？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鸢",
+            "t": "鳶"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "yuān",
+          "meaning": {
+            "s": "鹰类。",
+            "t": "鷹類。"
+          }
+        },
+        {
+          "word": {
+            "s": "戾",
+            "t": "戾"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "lì",
+          "meaning": {
+            "s": "到达。",
+            "t": "到達。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言上下察也",
+          "s": "言上下察也"
+        },
+        "zhengJian": {
+          "t": "鳶鴟之類鳥之貪惡者也飛而至天喻惡人逺去不為民害也魚跳躍于淵中喻民喜得所",
+          "s": "鸢鸱之类鸟之贪恶者也飞而至天喻恶人逺去不为民害也鱼跳跃于渊中喻民喜得所"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "清酒既載，騂牡既備。",
+          "s": "清酒既载，骍牡既备。",
+          "pinyin": [
+            "qīng",
+            "jiǔ",
+            "jì",
+            "zǎi",
+            "",
+            "xīng",
+            "mǔ",
+            "jì",
+            "bèi",
+            ""
+          ]
+        },
+        {
+          "t": "以享以祀，以介景福。",
+          "s": "以享以祀，以介景福。",
+          "pinyin": [
+            "yǐ",
+            "xiǎng",
+            "yǐ",
+            "sì",
+            "",
+            "yǐ",
+            "jiè",
+            "jǐng",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "清酒已经备好，赤色公牛陈设齐全，用来供献祭祀，求得大福。",
+        "t": "清酒已經備好，赤色公牛陳設齊全，用來供獻祭祀，求得大福。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "骍牡",
+            "t": "騂牡"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "xīng mǔ",
+          "meaning": {
+            "s": "赤色公牛。",
+            "t": "赤色公牛。"
+          }
+        },
+        {
+          "word": {
+            "s": "景福",
+            "t": "景福"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jǐng fú",
+          "meaning": {
+            "s": "大福。",
+            "t": "大福。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言年豐畜碩也",
+          "s": "言年丰畜硕也"
+        },
+        "zhengJian": {
+          "t": "既載謂已在尊中也祭祀之事先為清酒其次擇牲故舉二者",
+          "s": "既载谓已在尊中也祭祀之事先为清酒其次择牲故举二者"
+        },
+        "zhuXi": {
+          "t": "賦也載在尊也備全具也承上章言有豈弟之德",
+          "s": "赋也载在尊也备全具也承上章言有岂弟之德"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "瑟彼柞棫，民所燎矣。",
+          "s": "瑟彼柞棫，民所燎矣。",
+          "pinyin": [
+            "sè",
+            "bǐ",
+            "zhà",
+            "yù",
+            "",
+            "mín",
+            "suǒ",
+            "liáo",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，神所勞矣。",
+          "s": "岂弟君子，神所劳矣。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "shén",
+            "suǒ",
+            "láo",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "枝叶繁茂的柞与棫，被百姓用来燎祭。平易和乐的君子，受到神灵的慰劳。",
+        "t": "枝葉繁茂的柞與棫，被百姓用來燎祭。平易和樂的君子，受到神靈的慰勞。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "瑟",
+            "t": "瑟"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "sè",
+          "meaning": {
+            "s": "盛密貌。",
+            "t": "盛密貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "燎",
+            "t": "燎"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "liáo",
+          "meaning": {
+            "s": "焚柴祭祀。",
+            "t": "焚柴祭祀。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "柞棫之所以茂盛者乃人熂燎除其旁草飬治之使無害也",
+          "s": "柞棫之所以茂盛者乃人熂燎除其旁草飬治之使无害也"
+        },
+        "zhuXi": {
+          "t": "興也瑟茂密貌燎爨也或曰熂燎除其旁草使木茂也勞慰撫也",
+          "s": "兴也瑟茂密貌燎爨也或曰熂燎除其旁草使木茂也劳慰抚也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "莫莫葛藟，施于條枚。",
+          "s": "莫莫葛藟，施于条枚。",
+          "pinyin": [
+            "mò",
+            "mò",
+            "gě",
+            "lěi",
+            "",
+            "shī",
+            "yú",
+            "tiáo",
+            "méi",
+            ""
+          ]
+        },
+        {
+          "t": "豈弟君子，求福不回。",
+          "s": "岂弟君子，求福不回。",
+          "pinyin": [
+            "kǎi",
+            "tì",
+            "jūn",
+            "zǐ",
+            "",
+            "qiú",
+            "fú",
+            "bù",
+            "huí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "茂密的葛藤缠绕在粗细树枝上。平易和乐的君子，求福从不走邪曲之道。",
+        "t": "茂密的葛藤纏繞在粗細樹枝上。平易和樂的君子，求福從不走邪曲之道。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "葛藟",
+            "t": "葛藟"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "gě lěi",
+          "meaning": {
+            "s": "葛类藤蔓。",
+            "t": "葛類藤蔓。"
+          }
+        },
+        {
+          "word": {
+            "s": "回",
+            "t": "回"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "huí",
+          "meaning": {
+            "s": "邪曲。",
+            "t": "邪曲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "莫莫施貌",
+          "s": "莫莫施貌"
+        },
+        "zhengJian": {
+          "t": "葛也藟也延蔓於木之枚木而茂盛喻子孫依縁先人之功而起",
+          "s": "葛也藟也延蔓于木之枚木而茂盛喻子孙依縁先人之功而起"
+        },
+        "zhuXi": {
+          "t": "興也莫莫盛貌囘邪也",
+          "s": "兴也莫莫盛貌囘邪也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "se",
+    "ge"
+  ]
+}

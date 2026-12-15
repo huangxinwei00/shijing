@@ -1,0 +1,383 @@
+{
+  "id": "157",
+  "num": 157,
+  "category": "国风",
+  "section": "豳风",
+  "title": {
+    "s": "破斧",
+    "t": "破斧"
+  },
+  "themes": [
+    "战争",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "破斧",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%A0%B4%E6%96%A7"
+  },
+  "background": {
+    "s": "《豳风》并写器物磨损与东征功业，三章以抚恤之语回应从征者的劳苦。",
+    "t": "《豳風》並寫器物磨損與東征功業，三章以撫卹之語回應從徵者的勞苦。"
+  },
+  "appreciation": {
+    "s": "铁器的破缺每章换字，周公东征的反复使劳苦和集体的结果同时留在耳边。",
+    "t": "鐵器的破缺每章換字，周公東征的反覆使勞苦和集體的結果同時留在耳邊。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "破斧美周公也周大夫以惡四國焉",
+      "s": "破斧美周公也周大夫以恶四国焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "既破我斧，又缺我斨。",
+          "s": "既破我斧，又缺我斨。",
+          "pinyin": [
+            "jì",
+            "pò",
+            "wǒ",
+            "fǔ",
+            "",
+            "yòu",
+            "quē",
+            "wǒ",
+            "qiāng",
+            ""
+          ]
+        },
+        {
+          "t": "周公東征，四國是皇。",
+          "s": "周公东征，四国是皇。",
+          "pinyin": [
+            "zhōu",
+            "gōng",
+            "dōng",
+            "zhēng",
+            "",
+            "sì",
+            "guó",
+            "shì",
+            "huáng",
+            ""
+          ]
+        },
+        {
+          "t": "哀我人斯，亦孔之將。",
+          "s": "哀我人斯，亦孔之将。",
+          "pinyin": [
+            "āi",
+            "wǒ",
+            "rén",
+            "sī",
+            "",
+            "yì",
+            "kǒng",
+            "zhī",
+            "jiāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我们的斧劈坏了，方孔的斨也破缺。周公东征使四国归正。他怜恤我们，恩意实在深厚。",
+        "t": "我們的斧劈壞了，方孔的斨也破缺。周公東征使四國歸正。他憐恤我們，恩意實在深厚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "斨",
+            "t": "斨"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "qiāng",
+          "meaning": {
+            "s": "方孔的斧。",
+            "t": "方孔的斧。"
+          }
+        },
+        {
+          "word": {
+            "s": "皇",
+            "t": "皇"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "huáng",
+          "meaning": {
+            "s": "此处取正、匡正之意。",
+            "t": "此處取正、匡正之意。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "隋銎曰斧斧斨民之用也禮義國家之用也",
+          "s": "隋銎曰斧斧斨民之用也礼义国家之用也"
+        },
+        "zhengJian": {
+          "t": "四國流言既破毁我周公又損傷我成王以此二者為大罪",
+          "s": "四国流言既破毁我周公又损伤我成王以此二者为大罪"
+        },
+        "zhuXi": {
+          "t": "賦也隋銎曰斧方銎曰斨征伐之用也四國四方之國也皇匡也將大也○從軍之士以",
+          "s": "赋也隋銎曰斧方銎曰斨征伐之用也四国四方之国也皇匡也将大也○从军之士以"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "既破我斧，又缺我錡。",
+          "s": "既破我斧，又缺我锜。",
+          "pinyin": [
+            "jì",
+            "pò",
+            "wǒ",
+            "fǔ",
+            "",
+            "yòu",
+            "quē",
+            "wǒ",
+            "qí",
+            ""
+          ]
+        },
+        {
+          "t": "周公東征，四國是吪。",
+          "s": "周公东征，四国是吪。",
+          "pinyin": [
+            "zhōu",
+            "gōng",
+            "dōng",
+            "zhēng",
+            "",
+            "sì",
+            "guó",
+            "shì",
+            "é",
+            ""
+          ]
+        },
+        {
+          "t": "哀我人斯，亦孔之嘉。",
+          "s": "哀我人斯，亦孔之嘉。",
+          "pinyin": [
+            "āi",
+            "wǒ",
+            "rén",
+            "sī",
+            "",
+            "yì",
+            "kǒng",
+            "zhī",
+            "jiā",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我们的斧劈坏了，锜也破缺。周公东征使四方变化、安定。他怜惜我们，实在是可称道的事。",
+        "t": "我們的斧劈壞了，錡也破缺。周公東征使四方變化、安定。他憐惜我們，實在是可稱道的事。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "锜",
+            "t": "錡"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "古代凿具。",
+            "t": "古代鑿具。"
+          }
+        },
+        {
+          "word": {
+            "s": "吪",
+            "t": "吪"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "é",
+          "meaning": {
+            "s": "感化。",
+            "t": "感化。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鑿屬曰錡",
+          "s": "凿属曰锜"
+        },
+        "zhengJian": {
+          "t": "嘉善也音義",
+          "s": "嘉善也音义"
+        },
+        "zhuXi": {
+          "t": "賦也錡鑿屬吪化嘉善也",
+          "s": "赋也锜凿属吪化嘉善也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "既破我斧，又缺我銶。",
+          "s": "既破我斧，又缺我𨱇。",
+          "pinyin": [
+            "jì",
+            "pò",
+            "wǒ",
+            "fǔ",
+            "",
+            "yòu",
+            "quē",
+            "wǒ",
+            "qiú",
+            ""
+          ]
+        },
+        {
+          "t": "周公東征，四國是遒。",
+          "s": "周公东征，四国是遒。",
+          "pinyin": [
+            "zhōu",
+            "gōng",
+            "dōng",
+            "zhēng",
+            "",
+            "sì",
+            "guó",
+            "shì",
+            "qiú",
+            ""
+          ]
+        },
+        {
+          "t": "哀我人斯，亦孔之休。",
+          "s": "哀我人斯，亦孔之休。",
+          "pinyin": [
+            "āi",
+            "wǒ",
+            "rén",
+            "sī",
+            "",
+            "yì",
+            "kǒng",
+            "zhī",
+            "xiū",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "我们的斧劈坏了，长斧也破损。周公东征使四方归聚。他怜惜我们，很是美善。",
+        "t": "我們的斧劈壞了，長斧也破損。周公東征使四方歸聚。他憐惜我們，很是美善。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "𨱇",
+            "t": "銶"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "qiú",
+          "meaning": {
+            "s": "斧一类的兵器或器械。",
+            "t": "斧一類的兵器或器械。"
+          }
+        },
+        {
+          "word": {
+            "s": "遒",
+            "t": "遒"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "qiú",
+          "meaning": {
+            "s": "聚合。",
+            "t": "聚合。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "木屬曰銶周",
+          "s": "木属曰𨱇周"
+        },
+        "zhengJian": {
+          "t": "遒斂也哀我人斯",
+          "s": "遒敛也哀我人斯"
+        },
+        "zhuXi": {
+          "t": "賦也銶木屬遒歛而固之也休美也",
+          "s": "赋也𨱇木属遒歛而固之也休美也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_015.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "fu"
+  ]
+}

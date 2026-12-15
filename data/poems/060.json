@@ -1,0 +1,244 @@
+{
+  "id": "060",
+  "num": 60,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "芄兰",
+    "t": "芄蘭"
+  },
+  "themes": [
+    "讽刺"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "芄蘭",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%8A%84%E8%98%AD"
+  },
+  "background": {
+    "s": "诗中童子佩带成年样式的解结器与射箭扳指，说话人却不认可他的能耐或知情。传统亦借以讥幼君。",
+    "t": "詩中童子佩帶成年樣式的解結器與射箭扳指，說話人卻不認可他的能耐或知情。傳統亦藉以譏幼君。"
+  },
+  "appreciation": {
+    "s": "佩饰在两章里成对更换，而拖着带子的仪态不变。能力与外表的距离正是看点。",
+    "t": "佩飾在兩章裏成對更換，而拖着帶子的儀態不變。能力與外表的距離正是看點。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "芄蘭刺惠公也驕而無禮大夫刺之",
+      "s": "芄兰刺惠公也骄而无礼大夫刺之"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "芄蘭之支，童子佩觿，雖則佩觿，能不我知，容兮遂兮，垂帶悸兮。",
+          "s": "芄兰之支，童子佩觿，虽则佩觿，能不我知，容兮遂兮，垂带悸兮。",
+          "pinyin": [
+            "wán",
+            "lán",
+            "zhī",
+            "zhī",
+            "",
+            "tóng",
+            "zǐ",
+            "pèi",
+            "xī",
+            "",
+            "suī",
+            "zé",
+            "pèi",
+            "xī",
+            "",
+            "néng",
+            "bù",
+            "wǒ",
+            "zhī",
+            "",
+            "róng",
+            "xī",
+            "suì",
+            "xī",
+            "",
+            "chuí",
+            "dài",
+            "jì",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "芄兰抽出枝条，童子佩上了角锥。即使佩了角锥，也还不能理解我。他举止悠闲，衣带下垂摇荡。",
+        "t": "芄蘭抽出枝條，童子佩上了角錐。即使佩了角錐，也還不能理解我。他舉止悠閒，衣帶下垂搖盪。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "觿",
+            "t": "觿"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "xī",
+          "meaning": {
+            "s": "用骨或角制成的解结器。",
+            "t": "用骨或角製成的解結器。"
+          }
+        },
+        {
+          "word": {
+            "s": "支",
+            "t": "支"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "zhī",
+          "meaning": {
+            "s": "枝。",
+            "t": "枝。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不自謂無知以驕慢人也",
+          "s": "不自谓无知以骄慢人也"
+        },
+        "zhengJian": {
+          "t": "此幼穉之君雖佩觿與其才能實不如我衆臣之所知為也惠公自謂有才能而驕慢所以見刺",
+          "s": "此幼穉之君虽佩觿与其才能实不如我众臣之所知为也惠公自谓有才能而骄慢所以见刺"
+        },
+        "zhuXi": {
+          "t": "興也芄蘭草一名蘿摩蔓生斷之有白汁可啖支枝同觿錐也以象骨為",
+          "s": "兴也芄兰草一名萝摩蔓生断之有白汁可啖支枝同觿锥也以象骨为"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "芄蘭之葉，童子佩韘，雖則佩韘，能不我甲，容兮遂兮，垂帶悸兮。",
+          "s": "芄兰之叶，童子佩韘，虽则佩韘，能不我甲，容兮遂兮，垂带悸兮。",
+          "pinyin": [
+            "wán",
+            "lán",
+            "zhī",
+            "yè",
+            "",
+            "tóng",
+            "zǐ",
+            "pèi",
+            "shè",
+            "",
+            "suī",
+            "zé",
+            "pèi",
+            "shè",
+            "",
+            "néng",
+            "bù",
+            "wǒ",
+            "jiǎ",
+            "",
+            "róng",
+            "xī",
+            "suì",
+            "xī",
+            "",
+            "chuí",
+            "dài",
+            "jì",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "芄兰长了叶，童子佩上射箭的扳指。虽然佩戴韘，他的能力却没有胜过我。他仍悠然摆着样子，衣带垂得摇摇荡荡。",
+        "t": "芄蘭長了葉，童子佩上射箭的扳指。雖然佩戴韘，他的能力卻沒有勝過我。他仍悠然擺着樣子，衣帶垂得搖搖蕩蕩。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "韘",
+            "t": "韘"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "shè",
+          "meaning": {
+            "s": "射箭用的扳指。",
+            "t": "射箭用的扳指。"
+          }
+        },
+        {
+          "word": {
+            "s": "甲",
+            "t": "甲"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "jiǎ",
+          "meaning": {
+            "s": "胜过或亲狎，历来有不同解释。",
+            "t": "勝過或親狎，歷來有不同解釋。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "此君雖佩韘與其才能實不如我衆臣之所狎習",
+          "s": "此君虽佩韘与其才能实不如我众臣之所狎习"
+        },
+        "maoZhuan": {
+          "t": "韘玦也能射御則帶韘",
+          "s": "韘玦也能射御则带韘"
+        },
+        "zhuXi": {
+          "t": "興也韘決也以象骨為之著右手大指所以鉤弦闓體鄭氏曰沓也即大射所謂朱",
+          "s": "兴也韘决也以象骨为之着右手大指所以钩弦闿体郑氏曰沓也即大射所谓朱"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

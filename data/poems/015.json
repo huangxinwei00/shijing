@@ -1,0 +1,298 @@
+{
+  "id": "015",
+  "num": 15,
+  "category": "国风",
+  "section": "召南",
+  "title": {
+    "s": "采蘋",
+    "t": "采蘋"
+  },
+  "themes": [
+    "农事",
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "采蘋",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%87%87%E8%98%8B"
+  },
+  "background": {
+    "s": "写采苹藻并荐奠于宗室的礼仪。",
+    "t": "寫採蘋藻並薦奠於宗室的禮儀。"
+  },
+  "appreciation": {
+    "s": "连续问句依次带出地点、器具、祭品与执礼者。",
+    "t": "連續問句依次帶出地點、器具、祭品與執禮者。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "采蘋大夫妻能循法度也能循法度則可以承先",
+      "s": "采苹大夫妻能循法度也能循法度则可以承先"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "于以采蘋？",
+          "s": "于以采苹？",
+          "pinyin": [
+            "yú",
+            "yǐ",
+            "cǎi",
+            "píng",
+            ""
+          ]
+        },
+        {
+          "t": "南澗之濱，于以采藻？",
+          "s": "南涧之滨，于以采藻？",
+          "pinyin": [
+            "nán",
+            "jiàn",
+            "zhī",
+            "bīn",
+            "",
+            "yú",
+            "yǐ",
+            "cǎi",
+            "zǎo",
+            ""
+          ]
+        },
+        {
+          "t": "于彼行潦。",
+          "s": "于彼行潦。",
+          "pinyin": [
+            "yú",
+            "bǐ",
+            "xíng",
+            "liáo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在哪里采苹？南涧边。在哪里采水藻？在积水处。",
+        "t": "在哪裏採蘋？南澗邊。在哪裏採水藻？在積水處。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "行潦",
+            "t": "行潦"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "xíng liáo",
+          "meaning": {
+            "s": "雨后积水",
+            "t": "雨後積水"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蘋大蓱也濵厓也藻聚藻也行潦流潦也",
+          "s": "苹大蓱也濵厓也藻聚藻也行潦流潦也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "于以盛之？",
+          "s": "于以盛之？",
+          "pinyin": [
+            "yú",
+            "yǐ",
+            "shèng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "維筐及筥，于以湘之？",
+          "s": "维筐及筥，于以湘之？",
+          "pinyin": [
+            "wéi",
+            "kuāng",
+            "jí",
+            "jǔ",
+            "",
+            "yú",
+            "yǐ",
+            "xiāng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "維錡及釜。",
+          "s": "维锜及釜。",
+          "pinyin": [
+            "wéi",
+            "qí",
+            "jí",
+            "fǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "用筐筥盛装，用有足或无足的锅烹煮。",
+        "t": "用筐筥盛裝，用有足或無足的鍋烹煮。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "锜",
+            "t": "錡"
+          },
+          "lineIndex": 2,
+          "start": 1,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "有足的炊具",
+            "t": "有足的炊具"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "方曰筐圓曰筥湘亨也錡釜屬有足曰錡無足曰釜",
+          "s": "方曰筐圆曰筥湘亨也锜釜属有足曰锜无足曰釜"
+        },
+        "zhengJian": {
+          "t": "亨蘋藻者於魚湆之中是鉶羹之芼",
+          "s": "亨苹藻者于鱼湆之中是铏羹之芼"
+        },
+        "zhuXi": {
+          "t": "賦也方曰筐圓曰筥湘烹也蓋粗熟而淹以為葅也錡釡屬有足曰錡",
+          "s": "赋也方曰筐圆曰筥湘烹也盖粗熟而淹以为葅也锜釡属有足曰锜"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "于以奠之？",
+          "s": "于以奠之？",
+          "pinyin": [
+            "yú",
+            "yǐ",
+            "diàn",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "宗室牖下，誰其尸之？",
+          "s": "宗室牖下，谁其尸之？",
+          "pinyin": [
+            "zōng",
+            "shì",
+            "yǒu",
+            "xià",
+            "",
+            "shuí",
+            "qí",
+            "shī",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "有齊季女。",
+          "s": "有齐季女。",
+          "pinyin": [
+            "yǒu",
+            "qí",
+            "jì",
+            "nǚ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "奠献在宗庙窗下，主持的是恭敬的少女。",
+        "t": "奠獻在宗廟窗下，主持的是恭敬的少女。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "牖",
+            "t": "牖"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "yǒu",
+          "meaning": {
+            "s": "窗",
+            "t": "窗"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "奠置也宗室大宗之廟也大夫士祭於宗廟奠於牖下",
+          "s": "奠置也宗室大宗之庙也大夫士祭于宗庙奠于牖下"
+        },
+        "zhengJian": {
+          "t": "牖下戸牖間之前祭不於室中者凡昏事於女禮設几筵於戸外此其義也與宗子主此祭維君使有司為之",
+          "s": "牖下戸牖间之前祭不于室中者凡昏事于女礼设几筵于戸外此其义也与宗子主此祭维君使有司为之"
+        },
+        "zhuXi": {
+          "t": "賦也奠置也宗室大宗之廟也大夫士祭於",
+          "s": "赋也奠置也宗室大宗之庙也大夫士祭于"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_002.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "ping",
+    "kuang"
+  ]
+}

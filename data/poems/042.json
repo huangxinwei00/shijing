@@ -1,0 +1,288 @@
+{
+  "id": "042",
+  "num": 42,
+  "category": "国风",
+  "section": "邶风",
+  "title": {
+    "s": "静女",
+    "t": "靜女"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "靜女",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9D%9C%E5%A5%B3"
+  },
+  "background": {
+    "s": "城角等待、彤管和牧野的嫩茅，是这首相会歌的三个着眼点。彤管究竟是什么，有不同解释。",
+    "t": "城角等待、彤管和牧野的嫩茅，是這首相會歌的三個着眼點。彤管究竟是什麼，有不同解釋。"
+  },
+  "appreciation": {
+    "s": "从等待时的搔首踟蹰，到接礼物时的喜悦，视线最后落在赠物者身上。“匪女之为美”写出寻常草茎如何因人而珍贵。",
+    "t": "從等待時的搔首踟躕，到接禮物時的喜悅，視線最後落在贈物者身上。“匪女之爲美”寫出尋常草莖如何因人而珍貴。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "靜女刺時也衛君無道夫人無徳",
+      "s": "静女刺时也卫君无道夫人无徳"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "靜女其姝，俟我於城隅，愛而不見，搔首踟躕。",
+          "s": "静女其姝，俟我于城隅，爱而不见，搔首踟蹰。",
+          "pinyin": [
+            "jìng",
+            "nǚ",
+            "qí",
+            "shū",
+            "",
+            "sì",
+            "wǒ",
+            "yú",
+            "chéng",
+            "yú",
+            "",
+            "ài",
+            "ér",
+            "bù",
+            "xiàn",
+            "",
+            "sāo",
+            "shǒu",
+            "chí",
+            "chú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "娴静姑娘很美，约我到城角等候。她藏起身子不出现，我挠头来回走。",
+        "t": "嫺靜姑娘很美，約我到城角等候。她藏起身子不出現，我撓頭來回走。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "爱而不见",
+            "t": "愛而不見"
+          },
+          "lineIndex": 0,
+          "start": 11,
+          "length": 4,
+          "pinyin": "ài ér bù xiàn",
+          "meaning": {
+            "s": "爱可读为薆，指隐藏，见读作显现。",
+            "t": "愛可讀爲薆，指隱藏，見讀作顯現。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "靜貞靜也女徳貞靜而有灋度乃可說也姝美色也俟待也城隅以言髙而不可踰",
+          "s": "静贞静也女徳贞静而有灋度乃可说也姝美色也俟待也城隅以言髙而不可逾"
+        },
+        "zhengJian": {
+          "t": "女徳貞靜然後可畜美色然後可安又能服從待禮而動自防如城隅故可愛也",
+          "s": "女徳贞静然后可畜美色然后可安又能服从待礼而动自防如城隅故可爱也"
+        },
+        "zhuXi": {
+          "t": "賦也靜者閒雅之意姝美色也城隅幽僻之處不見者期而不至也踟躕猶躑躅也此淫奔期㑹之詩也",
+          "s": "赋也静者闲雅之意姝美色也城隅幽僻之处不见者期而不至也踟蹰犹踯躅也此淫奔期㑹之诗也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "靜女其孌，貽我彤管，彤管有煒，說懌女美。",
+          "s": "静女其娈，贻我彤管，彤管有炜，说怿女美。",
+          "pinyin": [
+            "jìng",
+            "nǚ",
+            "qí",
+            "luán",
+            "",
+            "yí",
+            "wǒ",
+            "tóng",
+            "guǎn",
+            "",
+            "tóng",
+            "guǎn",
+            "yǒu",
+            "wěi",
+            "",
+            "yuè",
+            "yì",
+            "nǚ",
+            "měi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "姑娘可爱，赠我一支红管。红管光彩鲜明，我欢喜地夸它美丽。",
+        "t": "姑娘可愛，贈我一支紅管。紅管光彩鮮明，我歡喜地誇它美麗。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "贻",
+            "t": "貽"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "yí",
+          "meaning": {
+            "s": "赠送。",
+            "t": "贈送。"
+          }
+        },
+        {
+          "word": {
+            "s": "说怿",
+            "t": "說懌"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 2,
+          "pinyin": "yuè yì",
+          "meaning": {
+            "s": "喜悦。",
+            "t": "喜悅。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "既有靜徳又有美色又能遺我以古人之灋可以配人君也古者后夫人必有女史彤管之灋史不記過其罪殺之后妃羣妾以禮御於君所女史書其日月授之以環以進退之生子月辰則以金環退之當御者以銀環進之著于左手既御著于右手事無大小記以成灋",
+          "s": "既有静徳又有美色又能遗我以古人之灋可以配人君也古者后夫人必有女史彤管之灋史不记过其罪杀之后妃群妾以礼御于君所女史书其日月授之以环以进退之生子月辰则以金环退之当御者以银环进之着于左手既御着于右手事无大小记以成灋"
+        },
+        "zhengJian": {
+          "t": "彤管筆赤管也",
+          "s": "彤管笔赤管也"
+        },
+        "zhuXi": {
+          "t": "賦也孌好貌於是則見之矣彤管未詳何物蓋相贈以結殷勤之意耳煒赤貌言既得此物而又悦",
+          "s": "赋也娈好貌于是则见之矣彤管未详何物盖相赠以结殷勤之意耳炜赤貌言既得此物而又悦"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "自牧歸荑，洵美且異，匪女之爲美，美人之貽。",
+          "s": "自牧归荑，洵美且异，匪女之为美，美人之贻。",
+          "pinyin": [
+            "zì",
+            "mù",
+            "guī",
+            "tí",
+            "",
+            "xún",
+            "měi",
+            "qiě",
+            "yì",
+            "",
+            "fěi",
+            "nǚ",
+            "zhī",
+            "wèi",
+            "měi",
+            "",
+            "měi",
+            "rén",
+            "zhī",
+            "yí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "她从郊野送给我茅芽，实在美好又特别。并不只是你这茅芽美，这是美人送来的呀。",
+        "t": "她從郊野送給我茅芽，實在美好又特別。並不只是你這茅芽美，這是美人送來的呀。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "荑",
+            "t": "荑"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "tí",
+          "meaning": {
+            "s": "初生的茅芽。",
+            "t": "初生的茅芽。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "非為其徒說美色而已美其人能遺我灋則",
+          "s": "非为其徒说美色而已美其人能遗我灋则"
+        },
+        "zhengJian": {
+          "t": "遺我者遺我以賢妃也",
+          "s": "遗我者遗我以贤妃也"
+        },
+        "zhuXi": {
+          "t": "賦也牧外野也歸亦貽也荑茅之始生者洵信也女指荑而言也言靜女又贈我以荑而其",
+          "s": "赋也牧外野也归亦贻也荑茅之始生者洵信也女指荑而言也言静女又赠我以荑而其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_003.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

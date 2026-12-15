@@ -1,0 +1,498 @@
+{
+  "id": "242",
+  "num": 242,
+  "category": "大雅",
+  "section": "文王之什",
+  "title": {
+    "s": "灵台",
+    "t": "靈臺"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "靈臺",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%9D%88%E8%87%BA"
+  },
+  "background": {
+    "s": "《大雅》写营筑灵台、园囿和水池，也陈列礼乐。",
+    "t": "《大雅》寫營築靈臺、園囿和水池，也陳列禮樂。"
+  },
+  "appreciation": {
+    "s": "由百姓来筑的动势，转向鹿伏、鱼跃，再借钟鼓把静景接到群体活动。",
+    "t": "由百姓來築的動勢，轉向鹿伏、魚躍，再借鐘鼓把靜景接到羣體活動。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "靈臺民始附也文王受命而民樂其有靈德以及",
+      "s": "灵台民始附也文王受命而民乐其有灵德以及"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "經始靈臺，經之營之。",
+          "s": "经始灵台，经之营之。",
+          "pinyin": [
+            "jīng",
+            "shǐ",
+            "líng",
+            "tái",
+            "",
+            "jīng",
+            "zhī",
+            "yíng",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "庶民攻之，不日成之。",
+          "s": "庶民攻之，不日成之。",
+          "pinyin": [
+            "shù",
+            "mín",
+            "gōng",
+            "zhī",
+            "",
+            "bú",
+            "rì",
+            "chéng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "开始规划灵台，度量并营建。百姓合力动工，没有几天便筑成了。",
+        "t": "開始規劃靈臺，度量並營建。百姓合力動工，沒有幾天便築成了。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "经始",
+            "t": "經始"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jīng shǐ",
+          "meaning": {
+            "s": "规划开工。",
+            "t": "規劃開工。"
+          }
+        },
+        {
+          "word": {
+            "s": "攻",
+            "t": "攻"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "gōng",
+          "meaning": {
+            "s": "治作，营建。",
+            "t": "治作，營建。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "神之精明者稱靈四方而髙曰臺經度之也攻作也不日有成也",
+          "s": "神之精明者称灵四方而髙曰台经度之也攻作也不日有成也"
+        },
+        "zhengJian": {
+          "t": "文王應天命度始靈臺之基趾營表其位衆民則築作不設期日而成之言說文王之德勸其事忘已勞也觀臺而曰靈者文王化行似神之精明故以名焉",
+          "s": "文王应天命度始灵台之基趾营表其位众民则筑作不设期日而成之言说文王之德劝其事忘已劳也观台而曰灵者文王化行似神之精明故以名焉"
+        },
+        "zhuXi": {
+          "t": "賦也經度也靈臺文王所作謂之靈者言其倐然而成如神靈之",
+          "s": "赋也经度也灵台文王所作谓之灵者言其倐然而成如神灵之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "經始勿亟，庶民子來。",
+          "s": "经始勿亟，庶民子来。",
+          "pinyin": [
+            "jīng",
+            "shǐ",
+            "wù",
+            "jí",
+            "",
+            "shù",
+            "mín",
+            "zǐ",
+            "lái",
+            ""
+          ]
+        },
+        {
+          "t": "王在靈囿，麀鹿攸伏。",
+          "s": "王在灵囿，麀鹿攸伏。",
+          "pinyin": [
+            "wáng",
+            "zài",
+            "líng",
+            "yòu",
+            "",
+            "yōu",
+            "lù",
+            "yōu",
+            "fú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "开工时叫大家不要急迫，百姓像子弟一般前来。王到了园囿，只见母鹿伏息。",
+        "t": "開工時叫大家不要急迫，百姓像子弟一般前來。王到了園囿，只見母鹿伏息。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "亟",
+            "t": "亟"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "急迫。",
+            "t": "急迫。"
+          }
+        },
+        {
+          "word": {
+            "s": "麀鹿",
+            "t": "麀鹿"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yōu lù",
+          "meaning": {
+            "s": "母鹿。",
+            "t": "母鹿。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "亟急也度始靈臺之基趾非有急成之意衆民各以子成父事而來攻之",
+          "s": "亟急也度始灵台之基趾非有急成之意众民各以子成父事而来攻之"
+        },
+        "maoZhuan": {
+          "t": "囿所以域飬禽獸也天子百里諸侯四十里靈囿言靈道行於囿也麀牝也",
+          "s": "囿所以域飬禽兽也天子百里诸侯四十里灵囿言灵道行于囿也麀牝也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "麀鹿濯濯，白鳥翯翯。",
+          "s": "麀鹿濯濯，白鸟翯翯。",
+          "pinyin": [
+            "yōu",
+            "lù",
+            "zhuó",
+            "zhuó",
+            "",
+            "bái",
+            "niǎo",
+            "hè",
+            "hè",
+            ""
+          ]
+        },
+        {
+          "t": "王在靈沼，於牣魚躍。",
+          "s": "王在灵沼，于牣鱼跃。",
+          "pinyin": [
+            "wáng",
+            "zài",
+            "líng",
+            "zhǎo",
+            "",
+            "yú",
+            "rèn",
+            "yú",
+            "yuè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "母鹿肥润，白鸟洁白。王到灵沼，满池尽是跳跃的鱼。",
+        "t": "母鹿肥潤，白鳥潔白。王到靈沼，滿池盡是跳躍的魚。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "翯翯",
+            "t": "翯翯"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "hè hè",
+          "meaning": {
+            "s": "羽毛亮白貌。",
+            "t": "羽毛亮白貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "牣",
+            "t": "牣"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "rèn",
+          "meaning": {
+            "s": "满。",
+            "t": "滿。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "濯濯娛遊也翯翯肥澤也",
+          "s": "濯濯娱游也翯翯肥泽也"
+        },
+        "zhengJian": {
+          "t": "鳥獸肥盛喜樂言得其所",
+          "s": "鸟兽肥盛喜乐言得其所"
+        },
+        "zhuXi": {
+          "t": "賦也靈囿臺之下有囿所以域養禽獸也麀牝",
+          "s": "赋也灵囿台之下有囿所以域养禽兽也麀牝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "虡業維樅，賁鼓維鏞。",
+          "s": "虡业维枞，贲鼓维镛。",
+          "pinyin": [
+            "jù",
+            "yè",
+            "wéi",
+            "cōng",
+            "",
+            "bēn",
+            "gǔ",
+            "wéi",
+            "yōng",
+            ""
+          ]
+        },
+        {
+          "t": "於論鼓鍾，於樂辟廱。",
+          "s": "于论鼓钟，于乐辟廱。",
+          "pinyin": [
+            "yú",
+            "lùn",
+            "gǔ",
+            "zhōng",
+            "",
+            "yú",
+            "lè",
+            "pì",
+            "yōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "立起钟架与饰板，悬起大鼓和大钟。钟鼓和谐，辟雍之中多么欢乐。",
+        "t": "立起鍾架與飾板，懸起大鼓和大鐘。鐘鼓和諧，辟雍之中多麼歡樂。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "虡",
+            "t": "虡"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "jù",
+          "meaning": {
+            "s": "悬钟磬的立架。",
+            "t": "懸鐘磬的立架。"
+          }
+        },
+        {
+          "word": {
+            "s": "镛",
+            "t": "鏞"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yōng",
+          "meaning": {
+            "s": "大钟。",
+            "t": "大鐘。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "賦也虡植木以懸鐘磬其横者曰栒業栒上大版刻之&KR1667;業如鋸齒者也樅業上懸鐘磬",
+          "s": "赋也虡植木以悬钟磬其横者曰栒业栒上大版刻之&KR1667;业如锯齿者也枞业上悬钟磬"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_006.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "於論鼓鍾，於樂辟廱。",
+          "s": "于论鼓钟，于乐辟廱。",
+          "pinyin": [
+            "yú",
+            "lùn",
+            "gǔ",
+            "zhōng",
+            "",
+            "yú",
+            "lè",
+            "pì",
+            "yōng",
+            ""
+          ]
+        },
+        {
+          "t": "鼉鼓逢逢，矇瞍奏公。",
+          "s": "鼍鼓逢逢，蒙瞍奏公。",
+          "pinyin": [
+            "tuó",
+            "gǔ",
+            "féng",
+            "féng",
+            "",
+            "méng",
+            "sǒu",
+            "zòu",
+            "gōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "钟鼓合奏，辟雍欢乐。鼍皮鼓蓬蓬作响，盲乐师奏出了乐曲。",
+        "t": "鐘鼓合奏，辟雍歡樂。鼉皮鼓蓬蓬作響，盲樂師奏出了樂曲。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鼍鼓",
+            "t": "鼉鼓"
+          },
+          "lineIndex": 1,
+          "start": 0,
+          "length": 2,
+          "pinyin": "tuó gǔ",
+          "meaning": {
+            "s": "相传以鼍皮为面的鼓。",
+            "t": "相傳以鼉皮爲面的鼓。"
+          }
+        },
+        {
+          "word": {
+            "s": "蒙瞍",
+            "t": "矇瞍"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "méng sǒu",
+          "meaning": {
+            "s": "盲乐师。",
+            "t": "盲樂師。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "鼉魚屬逢逢和也有眸子而無見曰矇無眸子曰瞍公事也",
+          "s": "鼍鱼属逢逢和也有眸子而无见曰蒙无眸子曰瞍公事也"
+        },
+        "zhengJian": {
+          "t": "凡聲使瞽矇為之",
+          "s": "凡声使瞽蒙为之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_023.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "lu"
+  ]
+}

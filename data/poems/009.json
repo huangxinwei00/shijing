@@ -1,0 +1,320 @@
+{
+  "id": "009",
+  "num": 9,
+  "category": "国风",
+  "section": "周南",
+  "title": {
+    "s": "汉广",
+    "t": "漢廣"
+  },
+  "themes": [
+    "爱情",
+    "追寻"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "漢廣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%BC%A2%E5%BB%A3"
+  },
+  "background": {
+    "s": "诗中人隔着汉水追慕游女。",
+    "t": "詩中人隔着漢水追慕遊女。"
+  },
+  "appreciation": {
+    "s": "采薪和喂马把愿望写得具体，反复出现的江汉又使它落空。",
+    "t": "採薪和餵馬把願望寫得具體，反覆出現的江漢又使它落空。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "漢廣徳廣所及也文王之道被于南國美化行乎",
+      "s": "汉广徳广所及也文王之道被于南国美化行乎"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "南有喬木，不可休息；",
+          "s": "南有乔木，不可休息；",
+          "pinyin": [
+            "nán",
+            "yǒu",
+            "qiáo",
+            "mù",
+            "",
+            "bù",
+            "kě",
+            "xiū",
+            "xi",
+            ""
+          ]
+        },
+        {
+          "t": "漢有游女，不可求思，漢之廣矣，不可泳思，江之永矣，不可方思。",
+          "s": "汉有游女，不可求思，汉之广矣，不可泳思，江之永矣，不可方思。",
+          "pinyin": [
+            "hàn",
+            "yǒu",
+            "yóu",
+            "nǚ",
+            "",
+            "bù",
+            "kě",
+            "qiú",
+            "sī",
+            "",
+            "hàn",
+            "zhī",
+            "guǎng",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "yǒng",
+            "sī",
+            "",
+            "jiāng",
+            "zhī",
+            "yǒng",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "fāng",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南方有高树却不能歇息，汉水边有游女却难以求得。汉水宽得游不过，江水漫长难以乘筏渡。",
+        "t": "南方有高樹卻不能歇息，漢水邊有遊女卻難以求得。漢水寬得遊不過，江水漫長難以乘筏渡。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "方",
+            "t": "方"
+          },
+          "lineIndex": 1,
+          "start": 27,
+          "length": 1,
+          "pinyin": "fāng",
+          "meaning": {
+            "s": "乘筏渡水",
+            "t": "乘筏渡水"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也南方之木美喬上竦也思辭也漢上游女無求思者",
+          "s": "兴也南方之木美乔上竦也思辞也汉上游女无求思者"
+        },
+        "zhengJian": {
+          "t": "不可者本有可道也木以高其枝葉之故故人不得就而止息也興者喻賢女雖出游流水之上人無欲求犯禮者亦由貞潔使之然",
+          "s": "不可者本有可道也木以高其枝叶之故故人不得就而止息也兴者喻贤女虽出游流水之上人无欲求犯礼者亦由贞洁使之然"
+        },
+        "zhuXi": {
+          "t": "賦也遵循",
+          "s": "赋也遵循"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_001.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "翹翹錯薪，言刈其楚，之子于歸，言秣其馬，漢之廣矣，不可泳思，江之永矣，不可方思。",
+          "s": "翘翘错薪，言刈其楚，之子于归，言秣其马，汉之广矣，不可泳思，江之永矣，不可方思。",
+          "pinyin": [
+            "qiào",
+            "qiào",
+            "cuò",
+            "xīn",
+            "",
+            "yán",
+            "yì",
+            "qí",
+            "chǔ",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yán",
+            "mò",
+            "qí",
+            "mǎ",
+            "",
+            "hàn",
+            "zhī",
+            "guǎng",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "yǒng",
+            "sī",
+            "",
+            "jiāng",
+            "zhī",
+            "yǒng",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "fāng",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在杂木中割荆条。若那女子出嫁，我愿替她喂马。汉江仍太宽长，游不过也渡不得。",
+        "t": "在雜木中割荊條。若那女子出嫁，我願替她餵馬。漢江仍太寬長，遊不過也渡不得。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "秣",
+            "t": "秣"
+          },
+          "lineIndex": 0,
+          "start": 16,
+          "length": 1,
+          "pinyin": "mò",
+          "meaning": {
+            "s": "喂马",
+            "t": "餵馬"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "翹翹薪貌錯雜也",
+          "s": "翘翘薪貌错杂也"
+        },
+        "zhengJian": {
+          "t": "楚雜薪之中尤翹翹者我欲刈取之以喻衆女皆貞潔我又欲取其尤高潔者",
+          "s": "楚杂薪之中尤翘翘者我欲刈取之以喻众女皆贞洁我又欲取其尤高洁者"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "翹翹錯薪，言刈其蔞，之子于歸，言秣其駒，漢之廣矣，不可泳思，江之永矣，不可方思。",
+          "s": "翘翘错薪，言刈其蒌，之子于归，言秣其驹，汉之广矣，不可泳思，江之永矣，不可方思。",
+          "pinyin": [
+            "qiào",
+            "qiào",
+            "cuò",
+            "xīn",
+            "",
+            "yán",
+            "yì",
+            "qí",
+            "lóu",
+            "",
+            "zhī",
+            "zǐ",
+            "yú",
+            "guī",
+            "",
+            "yán",
+            "mò",
+            "qí",
+            "jū",
+            "",
+            "hàn",
+            "zhī",
+            "guǎng",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "yǒng",
+            "sī",
+            "",
+            "jiāng",
+            "zhī",
+            "yǒng",
+            "yǐ",
+            "",
+            "bù",
+            "kě",
+            "fāng",
+            "sī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在杂木中割蒌蒿。若那女子出嫁，我愿替她喂小马。江汉仍隔在前头。",
+        "t": "在雜木中割蔞蒿。若那女子出嫁，我願替她喂小馬。江漢仍隔在前頭。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蒌",
+            "t": "蔞"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lóu",
+          "meaning": {
+            "s": "蒌蒿",
+            "t": "蔞蒿"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蔞草中之翹翹然",
+          "s": "蒌草中之翘翘然"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_001.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

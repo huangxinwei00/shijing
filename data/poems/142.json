@@ -1,0 +1,217 @@
+{
+  "id": "142",
+  "num": 142,
+  "category": "国风",
+  "section": "陈风",
+  "title": {
+    "s": "防有鹊巢",
+    "t": "防有鵲巢"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "防有鵲巢",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%98%B2%E6%9C%89%E9%B5%B2%E5%B7%A2"
+  },
+  "background": {
+    "s": "《陈风》写惧怕所爱慕之人受到离间，语气以猜问为主。",
+    "t": "《陳風》寫懼怕所愛慕之人受到離間，語氣以猜問爲主。"
+  },
+  "appreciation": {
+    "s": "鹊巢、花草、堂砖形成静景，两次“谁侜予美”才将内心不安揭开。",
+    "t": "鵲巢、花草、堂磚形成靜景，兩次“誰侜予美”纔將內心不安揭開。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "防有鵲巢憂䜛賊也宣公多信䜛君子憂懼焉",
+      "s": "防有鹊巢忧䜛贼也宣公多信䜛君子忧惧焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "防有鵲巢，邛有旨苕。",
+          "s": "防有鹊巢，邛有旨苕。",
+          "pinyin": [
+            "fáng",
+            "yǒu",
+            "què",
+            "cháo",
+            "",
+            "qióng",
+            "yǒu",
+            "zhǐ",
+            "tiáo",
+            ""
+          ]
+        },
+        {
+          "t": "誰侜予美，心焉忉忉。",
+          "s": "谁侜予美，心焉忉忉。",
+          "pinyin": [
+            "shuí",
+            "zhōu",
+            "yǔ",
+            "měi",
+            "",
+            "xīn",
+            "yān",
+            "dāo",
+            "dāo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "堤上有鹊的巢，山丘有美好的苕草。是谁欺蒙、离间我所爱的人？我的心为此忧苦。",
+        "t": "堤上有鵲的巢，山丘有美好的苕草。是誰欺矇、離間我所愛的人？我的心爲此憂苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "苕",
+            "t": "苕"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tiáo",
+          "meaning": {
+            "s": "开花的草本，名物有异说。",
+            "t": "開花的草本，名物有異說。"
+          }
+        },
+        {
+          "word": {
+            "s": "侜",
+            "t": "侜"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "zhōu",
+          "meaning": {
+            "s": "欺骗、离间。",
+            "t": "欺騙、離間。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "侜張誣也",
+          "s": "侜张诬也"
+        },
+        "zhengJian": {
+          "t": "誰誰䜛人也女衆䜛人誰侜張誑欺我所美之人乎使我心忉忉然所美謂宣公也",
+          "s": "谁谁䜛人也女众䜛人谁侜张诳欺我所美之人乎使我心忉忉然所美谓宣公也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "中唐有甓，邛有旨鷊。",
+          "s": "中唐有甓，邛有旨鹝。",
+          "pinyin": [
+            "zhōng",
+            "táng",
+            "yǒu",
+            "pì",
+            "",
+            "qióng",
+            "yǒu",
+            "zhǐ",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "誰侜予美，心焉惕惕。",
+          "s": "谁侜予美，心焉惕惕。",
+          "pinyin": [
+            "shuí",
+            "zhōu",
+            "yǔ",
+            "měi",
+            "",
+            "xīn",
+            "yān",
+            "tì",
+            "tì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "堂中铺着砖，山丘有好看的鹝草。是谁挑唆我爱的人？我的心惴惴不安。",
+        "t": "堂中鋪着磚，山丘有好看的鷊草。是誰挑唆我愛的人？我的心惴惴不安。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "甓",
+            "t": "甓"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "pì",
+          "meaning": {
+            "s": "砖。",
+            "t": "磚。"
+          }
+        },
+        {
+          "word": {
+            "s": "惕惕",
+            "t": "惕惕"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "tì tì",
+          "meaning": {
+            "s": "惶恐貌。",
+            "t": "惶恐貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "惕惕猶忉忉也",
+          "s": "惕惕犹忉忉也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_012.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "que"
+  ]
+}

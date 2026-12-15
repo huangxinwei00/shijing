@@ -1,0 +1,441 @@
+{
+  "id": "180",
+  "num": 180,
+  "category": "小雅",
+  "section": "南有嘉鱼之什",
+  "title": {
+    "s": "吉日",
+    "t": "吉日"
+  },
+  "themes": [
+    "礼乐",
+    "狩猎"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "吉日",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%90%89%E6%97%A5"
+  },
+  "background": {
+    "s": "以择吉、祭祷和田猎为叙事线索。",
+    "t": "以擇吉、祭禱和田獵爲敘事線索。"
+  },
+  "appreciation": {
+    "s": "先择日整车，继而驱兽，末章把猎获带回宴饮之用。",
+    "t": "先擇日整車，繼而驅獸，末章把獵獲帶回宴飲之用。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "吉日美宣王田也能滇微接下無不自盡以奉其",
+      "s": "吉日美宣王田也能滇微接下无不自尽以奉其"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "吉日維戊，既伯既禱。",
+          "s": "吉日维戊，既伯既祷。",
+          "pinyin": [
+            "jí",
+            "rì",
+            "wéi",
+            "wù",
+            "",
+            "jì",
+            "bó",
+            "jì",
+            "dǎo",
+            ""
+          ]
+        },
+        {
+          "t": "田車既好，四牡孔阜。",
+          "s": "田车既好，四牡孔阜。",
+          "pinyin": [
+            "tián",
+            "chē",
+            "jì",
+            "hǎo",
+            "",
+            "sì",
+            "mǔ",
+            "kǒng",
+            "fù",
+            ""
+          ]
+        },
+        {
+          "t": "升彼大阜，從其羣醜。",
+          "s": "升彼大阜，从其群丑。",
+          "pinyin": [
+            "shēng",
+            "bǐ",
+            "dà",
+            "fù",
+            "",
+            "cóng",
+            "qí",
+            "qún",
+            "chǒu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "吉日逢戊，祭祷马祖。车马整好，登上大丘追逐兽群。",
+        "t": "吉日逢戊，祭禱馬祖。車馬整好，登上大丘追逐獸羣。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "群丑",
+            "t": "羣醜"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "qún chǒu",
+          "meaning": {
+            "s": "成群的兽类",
+            "t": "成羣的獸類"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "維戊順類乘牡也伯馬祖也重物愼微將用馬力必先為之禱其祖禱禱獲也",
+          "s": "维戊顺类乘牡也伯马祖也重物愼微将用马力必先为之祷其祖祷祷获也"
+        },
+        "zhengJian": {
+          "t": "戊剛日也故乘牡為順類也",
+          "s": "戊刚日也故乘牡为顺类也"
+        },
+        "zhuXi": {
+          "t": "賦也戊剛日也伯馬祖也謂天駟房星之神也醜衆也謂禽獸",
+          "s": "赋也戊刚日也伯马祖也谓天驷房星之神也丑众也谓禽兽"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "吉日庚午，既差我馬。",
+          "s": "吉日庚午，既差我马。",
+          "pinyin": [
+            "jí",
+            "rì",
+            "gēng",
+            "wǔ",
+            "",
+            "jì",
+            "chà",
+            "wǒ",
+            "mǎ",
+            ""
+          ]
+        },
+        {
+          "t": "獸之所同，麀鹿麌麌。",
+          "s": "兽之所同，麀鹿麌麌。",
+          "pinyin": [
+            "shòu",
+            "zhī",
+            "suǒ",
+            "tóng",
+            "",
+            "yōu",
+            "lù",
+            "yǔ",
+            "yǔ",
+            ""
+          ]
+        },
+        {
+          "t": "漆沮之從，天子之所。",
+          "s": "漆沮之从，天子之所。",
+          "pinyin": [
+            "qī",
+            "jǔ",
+            "zhī",
+            "cóng",
+            "",
+            "tiān",
+            "zǐ",
+            "zhī",
+            "suǒ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "庚午也是吉日，已选定良马。野兽聚于漆沮一带，母鹿很多，那里是天子狩猎的地方。",
+        "t": "庚午也是吉日，已選定良馬。野獸聚於漆沮一帶，母鹿很多，那裏是天子狩獵的地方。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "麀鹿",
+            "t": "麀鹿"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "yōu lù",
+          "meaning": {
+            "s": "母鹿",
+            "t": "母鹿"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "外事以剛日差擇也",
+          "s": "外事以刚日差择也"
+        },
+        "zhengJian": {
+          "t": "同猶聚也麕牡曰麌麌復麌言多也",
+          "s": "同犹聚也麕牡曰麌麌复麌言多也"
+        },
+        "zhuXi": {
+          "t": "賦也庚午亦剛日也",
+          "s": "赋也庚午亦刚日也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "瞻彼中原，其祁孔有。",
+          "s": "瞻彼中原，其祁孔有。",
+          "pinyin": [
+            "zhān",
+            "bǐ",
+            "zhōng",
+            "yuán",
+            "",
+            "qí",
+            "qí",
+            "kǒng",
+            "yǒu",
+            ""
+          ]
+        },
+        {
+          "t": "儦儦俟俟，或羣或友。",
+          "s": "儦儦俟俟，或群或友。",
+          "pinyin": [
+            "biāo",
+            "biāo",
+            "sì",
+            "sì",
+            "",
+            "huò",
+            "qún",
+            "huò",
+            "yǒu",
+            ""
+          ]
+        },
+        {
+          "t": "悉率左右，以燕天子。",
+          "s": "悉率左右，以燕天子。",
+          "pinyin": [
+            "xī",
+            "lǜ",
+            "zuǒ",
+            "yòu",
+            "",
+            "yǐ",
+            "yàn",
+            "tiān",
+            "zǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "遥看原野，兽类很多，有的成群有的结伴。左右人都来驱赶，以娱天子。",
+        "t": "遙看原野，獸類很多，有的成羣有的結伴。左右人都來驅趕，以娛天子。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "中原",
+            "t": "中原"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "zhōng yuán",
+          "meaning": {
+            "s": "原野之中",
+            "t": "原野之中"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "祁當作麎麎麋牝也中原之野甚有之",
+          "s": "祁当作麎麎麋牝也中原之野甚有之"
+        },
+        "maoZhuan": {
+          "t": "趨則儦儦行則俟俟獸三曰羣二曰友",
+          "s": "趋则儦儦行则俟俟兽三曰群二曰友"
+        },
+        "zhuXi": {
+          "t": "賦也中原原中也祁大也趣則儦儦行則俟俟獸三曰羣二曰友燕樂也○言從王者視彼禽獸",
+          "s": "赋也中原原中也祁大也趣则儦儦行则俟俟兽三曰群二曰友燕乐也○言从王者视彼禽兽"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "既張我弓，既挾我矢。",
+          "s": "既张我弓，既挟我矢。",
+          "pinyin": [
+            "jì",
+            "zhāng",
+            "wǒ",
+            "gōng",
+            "",
+            "jì",
+            "xié",
+            "wǒ",
+            "shǐ",
+            ""
+          ]
+        },
+        {
+          "t": "發彼小豝，殪此大兕。",
+          "s": "发彼小豝，殪此大兕。",
+          "pinyin": [
+            "fā",
+            "bǐ",
+            "xiǎo",
+            "bā",
+            "",
+            "yì",
+            "cǐ",
+            "dà",
+            "sì",
+            ""
+          ]
+        },
+        {
+          "t": "以御賓客，且以酌醴。",
+          "s": "以御宾客，且以酌醴。",
+          "pinyin": [
+            "yǐ",
+            "yù",
+            "bīn",
+            "kè",
+            "",
+            "qiě",
+            "yǐ",
+            "zhuó",
+            "lǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "张弓搭箭，射中小野猪又打倒大兕。用猎获招待宾客，再斟甜酒。",
+        "t": "張弓搭箭，射中小野豬又打倒大兕。用獵獲招待賓客，再斟甜酒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "醴",
+            "t": "醴"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "lǐ",
+          "meaning": {
+            "s": "甜酒",
+            "t": "甜酒"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "殪壹發而死言能中微而制大也",
+          "s": "殪壹发而死言能中微而制大也"
+        },
+        "zhengJian": {
+          "t": "豕牝曰豝以御賔客",
+          "s": "豕牝曰豝以御賔客"
+        },
+        "zhuXi": {
+          "t": "賦也發發矢也豕牝曰豝",
+          "s": "赋也发发矢也豕牝曰豝"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_017.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "mashou",
+    "lu",
+    "gong"
+  ]
+}

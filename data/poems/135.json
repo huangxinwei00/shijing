@@ -1,0 +1,244 @@
+{
+  "id": "135",
+  "num": 135,
+  "category": "国风",
+  "section": "秦风",
+  "title": {
+    "s": "权舆",
+    "t": "權輿"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "權輿",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%AC%8A%E8%BC%BF"
+  },
+  "background": {
+    "s": "《秦风》通过食宿今昔对照，写受到的礼遇逐渐减薄。",
+    "t": "《秦風》通過食宿今昔對照，寫受到的禮遇逐漸減薄。"
+  },
+  "appreciation": {
+    "s": "回答都落在“不承权舆”上，使每章的细小差别汇成对有始无终的叹息。",
+    "t": "回答都落在“不承權輿”上，使每章的細小差別匯成對有始無終的嘆息。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "權輿刺康公也忘先君之舊臣與賢者有始而無",
+      "s": "权舆刺康公也忘先君之旧臣与贤者有始而无"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "於我乎，夏屋渠渠，今也每食無餘。",
+          "s": "于我乎，夏屋渠渠，今也每食无余。",
+          "pinyin": [
+            "yú",
+            "wǒ",
+            "hū",
+            "",
+            "xià",
+            "wū",
+            "qú",
+            "qú",
+            "",
+            "jīn",
+            "yě",
+            "měi",
+            "shí",
+            "wú",
+            "yú",
+            ""
+          ]
+        },
+        {
+          "t": "於嗟乎！",
+          "s": "于嗟乎！",
+          "pinyin": [
+            "xū",
+            "jiē",
+            "hū",
+            ""
+          ]
+        },
+        {
+          "t": "不承權輿。",
+          "s": "不承权舆。",
+          "pinyin": [
+            "bù",
+            "chéng",
+            "quán",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从前待我，屋舍宽大，如今一餐吃过竟没有余食。唉，怎能接续开头的厚意！",
+        "t": "從前待我，屋舍寬大，如今一餐喫過竟沒有餘食。唉，怎能接續開頭的厚意！"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "渠渠",
+            "t": "渠渠"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "qú qú",
+          "meaning": {
+            "s": "宽大貌。",
+            "t": "寬大貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "权舆",
+            "t": "權輿"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "quán yú",
+          "meaning": {
+            "s": "开始。",
+            "t": "開始。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "屋具也渠渠猶勤勤也言君始於我厚設禮食大具以食我其意勤勤然令也毎食無餘箋云此言君今遇我薄其食我纔足耳于嗟乎",
+          "s": "屋具也渠渠犹勤勤也言君始于我厚设礼食大具以食我其意勤勤然令也毎食无余笺云此言君今遇我薄其食我才足耳于嗟乎"
+        },
+        "zhuXi": {
+          "t": "賦也夏大也渠渠深廣貌承繼也權輿始也○此言其君始有渠渠之夏屋以待賢者而其後禮意寖衰供億",
+          "s": "赋也夏大也渠渠深广貌承继也权舆始也○此言其君始有渠渠之夏屋以待贤者而其后礼意寖衰供亿"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "於我乎，每食四簋，今也每食不飽。",
+          "s": "于我乎，每食四簋，今也每食不饱。",
+          "pinyin": [
+            "yú",
+            "wǒ",
+            "hū",
+            "",
+            "měi",
+            "shí",
+            "sì",
+            "guǐ",
+            "",
+            "jīn",
+            "yě",
+            "měi",
+            "shí",
+            "bù",
+            "bǎo",
+            ""
+          ]
+        },
+        {
+          "t": "於嗟乎！",
+          "s": "于嗟乎！",
+          "pinyin": [
+            "xū",
+            "jiē",
+            "hū",
+            ""
+          ]
+        },
+        {
+          "t": "不承權輿。",
+          "s": "不承权舆。",
+          "pinyin": [
+            "bù",
+            "chéng",
+            "quán",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "从前待我，每餐摆四簋饭食，如今一餐却吃不饱。唉，怎么不能把开头的好意延续下来？",
+        "t": "從前待我，每餐擺四簋飯食，如今一餐卻喫不飽。唉，怎麼不能把開頭的好意延續下來？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "四簋",
+            "t": "四簋"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "sì guǐ",
+          "meaning": {
+            "s": "四件盛食器，也指较丰的食礼。",
+            "t": "四件盛食器，也指較豐的食禮。"
+          }
+        },
+        {
+          "word": {
+            "s": "承",
+            "t": "承"
+          },
+          "lineIndex": 2,
+          "start": 1,
+          "length": 1,
+          "pinyin": "chéng",
+          "meaning": {
+            "s": "继承、延续。",
+            "t": "繼承、延續。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "四簋黍稷稻梁",
+          "s": "四簋黍稷稻梁"
+        },
+        "zhuXi": {
+          "t": "賦也簋瓦器容斗二升方曰簠",
+          "s": "赋也簋瓦器容斗二升方曰簠"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_011.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

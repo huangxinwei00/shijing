@@ -1,0 +1,313 @@
+{
+  "id": "149",
+  "num": 149,
+  "category": "国风",
+  "section": "桧风",
+  "title": {
+    "s": "匪风",
+    "t": "匪風"
+  },
+  "themes": [
+    "思念",
+    "思乡",
+    "行役"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "匪風",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8C%AA%E9%A2%A8"
+  },
+  "background": {
+    "s": "《桧风》写回望周道和托西归者传信，怀周、思归等理解并存。",
+    "t": "《檜風》寫回望周道和托西歸者傳信，懷周、思歸等理解並存。"
+  },
+  "appreciation": {
+    "s": "风与车都有迅疾的声音，惊与愁却指向远方，末章从远眺转为一件可托付的事。",
+    "t": "風與車都有迅疾的聲音，驚與愁卻指向遠方，末章從遠眺轉爲一件可託付的事。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "匪風思周道也國小政亂憂及禍難而思周道焉",
+      "s": "匪风思周道也国小政乱忧及祸难而思周道焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "匪風發兮，匪車偈兮。",
+          "s": "匪风发兮，匪车偈兮。",
+          "pinyin": [
+            "fěi",
+            "fēng",
+            "fā",
+            "xī",
+            "",
+            "fěi",
+            "chē",
+            "jì",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "顧瞻周道，中心怛兮。",
+          "s": "顾瞻周道，中心怛兮。",
+          "pinyin": [
+            "gù",
+            "zhān",
+            "zhōu",
+            "dào",
+            "",
+            "zhōng",
+            "xīn",
+            "dá",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "那风刮得猛，车跑得急，我的念头却在回望周道，心里为此惊伤。",
+        "t": "那風颳得猛，車跑得急，我的念頭卻在回望周道，心裏爲此驚傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "偈",
+            "t": "偈"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "jì",
+          "meaning": {
+            "s": "疾驰貌。",
+            "t": "疾馳貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "怛",
+            "t": "怛"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "dá",
+          "meaning": {
+            "s": "惊伤。",
+            "t": "驚傷。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "發發飄風非有道之風偈偈疾驅非有道之車",
+          "s": "发发飘风非有道之风偈偈疾驱非有道之车"
+        },
+        "zhengJian": {
+          "t": "周道周之政令也廻首曰顧",
+          "s": "周道周之政令也廻首曰顾"
+        },
+        "zhuXi": {
+          "t": "賦也發飄揚貌偈疾驅貌周道適周之路也怛傷也○周室衰微賢人憂歎而作此詩言常時風發而車偈則",
+          "s": "赋也发飘扬貌偈疾驱貌周道适周之路也怛伤也○周室衰微贤人忧叹而作此诗言常时风发而车偈则"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "匪風飄兮，匪車嘌兮。",
+          "s": "匪风飘兮，匪车嘌兮。",
+          "pinyin": [
+            "fěi",
+            "fēng",
+            "piāo",
+            "xī",
+            "",
+            "fěi",
+            "chē",
+            "piào",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "顧瞻周道，中心弔兮。",
+          "s": "顾瞻周道，中心吊兮。",
+          "pinyin": [
+            "gù",
+            "zhān",
+            "zhōu",
+            "dào",
+            "",
+            "zhōng",
+            "xīn",
+            "diào",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "风吹得旋急，车辆飞驶，我回头看通向周的大道，心里忧伤。",
+        "t": "風吹得旋急，車輛飛駛，我回頭看通向周的大道，心裏憂傷。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "嘌",
+            "t": "嘌"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "piào",
+          "meaning": {
+            "s": "轻疾貌。",
+            "t": "輕疾貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "吊",
+            "t": "弔"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "diào",
+          "meaning": {
+            "s": "伤悲。",
+            "t": "傷悲。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "廻風為飄嘌嘌無節度也",
+          "s": "廻风为飘嘌嘌无节度也"
+        },
+        "zhuXi": {
+          "t": "賦也回風曰飄",
+          "s": "赋也回风曰飘"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "誰能亨魚，溉之釜鬵。",
+          "s": "谁能亨鱼，溉之釜鬵。",
+          "pinyin": [
+            "shuí",
+            "néng",
+            "hēng",
+            "yú",
+            "",
+            "gài",
+            "zhī",
+            "fǔ",
+            "xín",
+            ""
+          ]
+        },
+        {
+          "t": "誰將西歸，懷之好音。",
+          "s": "谁将西归，怀之好音。",
+          "pinyin": [
+            "shuí",
+            "jiāng",
+            "xī",
+            "guī",
+            "",
+            "huái",
+            "zhī",
+            "hǎo",
+            "yīn",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁能把鱼煮好？我愿替他洗涤炊具。谁将向西归去？愿托他捎来好消息。",
+        "t": "誰能把魚煮好？我願替他洗滌炊具。誰將向西歸去？願托他捎來好消息。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "亨",
+            "t": "亨"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "hēng",
+          "meaning": {
+            "s": "煮。",
+            "t": "煮。"
+          }
+        },
+        {
+          "word": {
+            "s": "釜鬵",
+            "t": "釜鬵"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "fǔ xín",
+          "meaning": {
+            "s": "两种炊器。",
+            "t": "兩種炊器。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhuXi": {
+          "t": "興也溉滌也鬵釜屬西歸歸於周也○",
+          "s": "兴也溉涤也鬵釜属西归归于周也○"
+        }
+      },
+      "classicalSources": {
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

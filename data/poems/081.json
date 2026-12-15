@@ -1,0 +1,233 @@
+{
+  "id": "081",
+  "num": 81,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "遵大路",
+    "t": "遵大路"
+  },
+  "themes": [
+    "爱情"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "遵大路",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%81%B5%E5%A4%A7%E8%B7%AF"
+  },
+  "background": {
+    "s": "说话人追着沿大道前去的人，先扯袖，后拉手，愿对方念旧好。",
+    "t": "說話人追着沿大道前去的人，先扯袖，後拉手，願對方念舊好。"
+  },
+  "appreciation": {
+    "s": "同一条路上的两个小动作由衣袖转到手，距离被一点点拉近。两章相似的请求仍没有得到对方的回应。",
+    "t": "同一條路上的兩個小動作由衣袖轉到手，距離被一點點拉近。兩章相似的請求仍沒有得到對方的回應。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "遵大路思君子也莊公失道君子去之國人思望",
+      "s": "遵大路思君子也庄公失道君子去之国人思望"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "遵大路兮，摻執子之袪兮。",
+          "s": "遵大路兮，掺执子之袪兮。",
+          "pinyin": [
+            "zūn",
+            "dà",
+            "lù",
+            "xī",
+            "",
+            "shǎn",
+            "zhí",
+            "zǐ",
+            "zhī",
+            "qū",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "無我惡兮，不寁故也。",
+          "s": "无我恶兮，不寁故也。",
+          "pinyin": [
+            "wú",
+            "wǒ",
+            "è",
+            "xī",
+            "",
+            "bù",
+            "zǎn",
+            "gù",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "沿着大道走啊，我拉住你的袖口。别嫌恶我，不要匆匆断了旧交。",
+        "t": "沿着大道走啊，我拉住你的袖口。別嫌惡我，不要匆匆斷了舊交。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "掺",
+            "t": "摻"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "shǎn",
+          "meaning": {
+            "s": "执持。",
+            "t": "執持。"
+          }
+        },
+        {
+          "word": {
+            "s": "袪",
+            "t": "袪"
+          },
+          "lineIndex": 0,
+          "start": 9,
+          "length": 1,
+          "pinyin": "qū",
+          "meaning": {
+            "s": "衣袖口。",
+            "t": "衣袖口。"
+          }
+        },
+        {
+          "word": {
+            "s": "寁",
+            "t": "寁"
+          },
+          "lineIndex": 1,
+          "start": 6,
+          "length": 1,
+          "pinyin": "zǎn",
+          "meaning": {
+            "s": "迅速。",
+            "t": "迅速。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "遵循路道掺擥袪袂也",
+          "s": "遵循路道掺擥袪袂也"
+        },
+        "zhengJian": {
+          "t": "思望君子於道中見之則欲擥持其袂而留之",
+          "s": "思望君子于道中见之则欲擥持其袂而留之"
+        },
+        "zhuXi": {
+          "t": "賦也遵循摻擥袪袂寁速故舊也○滛婦為人所棄故於其去也擥其袪而留之曰子無惡我",
+          "s": "赋也遵循掺擥袪袂寁速故旧也○滛妇为人所弃故于其去也擥其袪而留之曰子无恶我"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "遵大路兮，摻執子之手兮。",
+          "s": "遵大路兮，掺执子之手兮。",
+          "pinyin": [
+            "zūn",
+            "dà",
+            "lù",
+            "xī",
+            "",
+            "chān",
+            "zhí",
+            "zǐ",
+            "zhī",
+            "shǒu",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "無我魗兮，不寁好也。",
+          "s": "无我魗兮，不寁好也。",
+          "pinyin": [
+            "wú",
+            "wǒ",
+            "chǒu",
+            "xī",
+            "",
+            "bù",
+            "jié",
+            "hǎo",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "沿着大道走啊，我握住你的手。别以我为丑，不要这样轻易抛舍昔日情好。",
+        "t": "沿着大道走啊，我握住你的手。別以我爲醜，不要這樣輕易拋舍昔日情好。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "魗",
+            "t": "魗"
+          },
+          "lineIndex": 1,
+          "start": 2,
+          "length": 1,
+          "pinyin": "chǒu",
+          "meaning": {
+            "s": "厌弃，一说丑。",
+            "t": "厭棄，一說醜。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "言執手者思望之甚",
+          "s": "言执手者思望之甚"
+        },
+        "zhuXi": {
+          "t": "賦也魗與",
+          "s": "赋也魗与"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

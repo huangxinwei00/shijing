@@ -1,0 +1,325 @@
+{
+  "id": "080",
+  "num": 80,
+  "category": "国风",
+  "section": "郑风",
+  "title": {
+    "s": "羔裘",
+    "t": "羔裘"
+  },
+  "themes": [
+    "礼乐"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "羔裘_(鄭風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%BE%94%E8%A3%98_(%E9%84%AD%E9%A2%A8)"
+  },
+  "background": {
+    "s": "这首是郑风《羔裘》，咏着羔皮礼衣的一位善守正道的人。它与桧风、唐风同名诗正文不同。",
+    "t": "這首是鄭風《羔裘》，詠着羔皮禮衣的一位善守正道的人。它與檜風、唐風同名詩正文不同。"
+  },
+  "appreciation": {
+    "s": "湿润光泽、豹皮饰、色泽和袖口逐层写服饰。每章下一半落回品质，由衣识人。",
+    "t": "溼潤光澤、豹皮飾、色澤和袖口逐層寫服飾。每章下一半落回品質，由衣識人。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "羔裘刺朝也言古之君子以風其朝焉",
+      "s": "羔裘刺朝也言古之君子以风其朝焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "羔裘如濡，洵直且侯。",
+          "s": "羔裘如濡，洵直且侯。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "rú",
+            "rú",
+            "",
+            "xún",
+            "zhí",
+            "qiě",
+            "hóu",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，舍命不渝。",
+          "s": "彼其之子，舍命不渝。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "shě",
+            "mìng",
+            "bù",
+            "yú",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔裘柔润似被水沾过，穿者确实正直美好。那个人哪，可以立誓舍命而不改其节。",
+        "t": "羔裘柔潤似被水沾過，穿者確實正直美好。那個人哪，可以立誓捨命而不改其節。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "濡",
+            "t": "濡"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "rú",
+          "meaning": {
+            "s": "润泽貌。",
+            "t": "潤澤貌。"
+          }
+        },
+        {
+          "word": {
+            "s": "渝",
+            "t": "渝"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yú",
+          "meaning": {
+            "s": "改变。",
+            "t": "改變。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "如濡潤澤也洵均侯君也",
+          "s": "如濡润泽也洵均侯君也"
+        },
+        "zhengJian": {
+          "t": "緇衣羔裘諸侯之朝服也言古朝廷之臣皆忠直且君也君者言正其衣冠尊其瞻視儼然人望而畏之",
+          "s": "缁衣羔裘诸侯之朝服也言古朝廷之臣皆忠直且君也君者言正其衣冠尊其瞻视俨然人望而畏之"
+        },
+        "zhuXi": {
+          "t": "賦也羔裘大夫服也如濡潤澤也洵信直順侯美也其語助辭",
+          "s": "赋也羔裘大夫服也如濡润泽也洵信直顺侯美也其语助辞"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "羔裘豹飾，孔武有力。",
+          "s": "羔裘豹饰，孔武有力。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "bào",
+            "shì",
+            "",
+            "kǒng",
+            "wǔ",
+            "yǒu",
+            "lì",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，邦之司直。",
+          "s": "彼其之子，邦之司直。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bāng",
+            "zhī",
+            "sī",
+            "zhí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔裘用豹皮镶饰，那个人勇武强健，是邦国执掌正直法度的人。",
+        "t": "羔裘用豹皮鑲飾，那個人勇武強健，是邦國執掌正直法度的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "孔",
+            "t": "孔"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "kǒng",
+          "meaning": {
+            "s": "很、甚。",
+            "t": "很、甚。"
+          }
+        },
+        {
+          "word": {
+            "s": "司直",
+            "t": "司直"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 2,
+          "pinyin": "sī zhí",
+          "meaning": {
+            "s": "纠正枉曲的人。",
+            "t": "糾正枉曲的人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "豹飾緣以豹皮也孔甚也",
+          "s": "豹饰缘以豹皮也孔甚也"
+        },
+        "zhuXi": {
+          "t": "賦也飾緣袖也禮君用純物臣下之故羔裘而以豹皮為飾也孔甚也豹甚武而有力故服其所飾",
+          "s": "赋也饰缘袖也礼君用纯物臣下之故羔裘而以豹皮为饰也孔甚也豹甚武而有力故服其所饰"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "羔裘晏兮，三英粲兮。",
+          "s": "羔裘晏兮，三英粲兮。",
+          "pinyin": [
+            "gāo",
+            "qiú",
+            "yàn",
+            "xī",
+            "",
+            "sān",
+            "yīng",
+            "càn",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "彼其之子，邦之彥兮。",
+          "s": "彼其之子，邦之彦兮。",
+          "pinyin": [
+            "bǐ",
+            "qí",
+            "zhī",
+            "zǐ",
+            "",
+            "bāng",
+            "zhī",
+            "yàn",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "羔裘鲜而润泽，三行装饰光亮。那个人哪，是国家中出众的贤士。",
+        "t": "羔裘鮮而潤澤，三行裝飾光亮。那個人哪，是國家中出衆的賢士。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "晏",
+            "t": "晏"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 1,
+          "pinyin": "yàn",
+          "meaning": {
+            "s": "色泽鲜美。",
+            "t": "色澤鮮美。"
+          }
+        },
+        {
+          "word": {
+            "s": "彦",
+            "t": "彥"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yàn",
+          "meaning": {
+            "s": "才德出众的人。",
+            "t": "才德出衆的人。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "晏鮮盛貌三英三德也",
+          "s": "晏鲜盛貌三英三德也"
+        },
+        "zhengJian": {
+          "t": "三德剛克柔克正直也粲衆意",
+          "s": "三德刚克柔克正直也粲众意"
+        },
+        "zhuXi": {
+          "t": "賦也晏鮮盛也三英裘飾也未詳其制粲光明也彦者士之美稱",
+          "s": "赋也晏鲜盛也三英裘饰也未详其制粲光明也彦者士之美称"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_007.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

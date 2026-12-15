@@ -1,0 +1,312 @@
+{
+  "id": "147",
+  "num": 147,
+  "category": "国风",
+  "section": "桧风",
+  "title": {
+    "s": "素冠",
+    "t": "素冠"
+  },
+  "themes": [
+    "祭祀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "素冠",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%B4%A0%E5%86%A0"
+  },
+  "background": {
+    "s": "《桧风》借素色衣冠描写一位哀瘦的人，古注多从丧礼理解这些物件。",
+    "t": "《檜風》借素色衣冠描寫一位哀瘦的人，古注多從喪禮理解這些物件。"
+  },
+  "appreciation": {
+    "s": "衣饰由冠及衣、再到蔽膝，所见越来越具体，说话者也从自身伤悲转到愿同归。",
+    "t": "衣飾由冠及衣、再到蔽膝，所見越來越具體，說話者也從自身傷悲轉到願同歸。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "素冠刺不能三年也",
+      "s": "素冠刺不能三年也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "庶見素冠兮，棘人欒欒兮，勞心慱慱兮。",
+          "s": "庶见素冠兮，棘人栾栾兮，劳心慱慱兮。",
+          "pinyin": [
+            "shù",
+            "jiàn",
+            "sù",
+            "guān",
+            "xī",
+            "",
+            "jí",
+            "rén",
+            "luán",
+            "luán",
+            "xī",
+            "",
+            "láo",
+            "xīn",
+            "tuán",
+            "tuán",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "但愿能见戴素冠的人，他因悲病而瘦削。我也忧心萦回。",
+        "t": "但願能見戴素冠的人，他因悲病而瘦削。我也憂心縈迴。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "棘人",
+            "t": "棘人"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "jí rén",
+          "meaning": {
+            "s": "形容哀苦的人。",
+            "t": "形容哀苦的人。"
+          }
+        },
+        {
+          "word": {
+            "s": "栾栾",
+            "t": "欒欒"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 2,
+          "pinyin": "luán luán",
+          "meaning": {
+            "s": "瘦削貌。",
+            "t": "瘦削貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "庶幸也素冠練冠也棘急也欒欒瘠貎",
+          "s": "庶幸也素冠练冠也棘急也栾栾瘠貎"
+        },
+        "zhengJian": {
+          "t": "喪禮既祥祭而縞冠素紕時人皆解緩無三年之恩於其父母而廢其喪禮故覬幸一見素冠急於哀戚之人形貎欒欒然膄瘠也",
+          "s": "丧礼既祥祭而缟冠素纰时人皆解缓无三年之恩于其父母而废其丧礼故觊幸一见素冠急于哀戚之人形貎栾栾然膄瘠也"
+        },
+        "zhuXi": {
+          "t": "賦也庶幸也縞冠素",
+          "s": "赋也庶幸也缟冠素"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "庶見素衣兮，我心傷悲兮，聊與子同歸兮。",
+          "s": "庶见素衣兮，我心伤悲兮，聊与子同归兮。",
+          "pinyin": [
+            "shù",
+            "jiàn",
+            "sù",
+            "yī",
+            "xī",
+            "",
+            "wǒ",
+            "xīn",
+            "shāng",
+            "bēi",
+            "xī",
+            "",
+            "liáo",
+            "yǔ",
+            "zǐ",
+            "tóng",
+            "guī",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "但愿见到穿素衣的人，我心酸悲，姑且愿与你一同归去。",
+        "t": "但願見到穿素衣的人，我心酸悲，姑且願與你一同歸去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "聊",
+            "t": "聊"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 1,
+          "pinyin": "liáo",
+          "meaning": {
+            "s": "姑且。",
+            "t": "姑且。"
+          }
+        },
+        {
+          "word": {
+            "s": "素衣",
+            "t": "素衣"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "sù yī",
+          "meaning": {
+            "s": "无华饰的白衣。",
+            "t": "無華飾的白衣。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "願見有禮之人與之同歸",
+          "s": "愿见有礼之人与之同归"
+        },
+        "zhengJian": {
+          "t": "聊猶且也且與子同歸欲之其家觀其居處",
+          "s": "聊犹且也且与子同归欲之其家观其居处"
+        },
+        "zhuXi": {
+          "t": "賦也素冠則素衣矣與子",
+          "s": "赋也素冠则素衣矣与子"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "庶見素韠兮，我心蘊結兮，聊與子如一兮。",
+          "s": "庶见素𫖒兮，我心蕴结兮，聊与子如一兮。",
+          "pinyin": [
+            "shù",
+            "jiàn",
+            "sù",
+            "bì",
+            "xī",
+            "",
+            "wǒ",
+            "xīn",
+            "yùn",
+            "jié",
+            "xī",
+            "",
+            "liáo",
+            "yǔ",
+            "zǐ",
+            "rú",
+            "yī",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "但愿见着素色蔽膝，我心忧结不散，愿与你合为一心。",
+        "t": "但願見着素色蔽膝，我心憂結不散，願與你合爲一心。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "𫖒",
+            "t": "韠"
+          },
+          "lineIndex": 0,
+          "start": 3,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "蔽膝。",
+            "t": "蔽膝。"
+          }
+        },
+        {
+          "word": {
+            "s": "蕴结",
+            "t": "蘊結"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 2,
+          "pinyin": "yùn jié",
+          "meaning": {
+            "s": "郁结。",
+            "t": "鬱結。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "祥祭朝服素韠者韠從裳色",
+          "s": "祥祭朝服素韠者韠从裳色"
+        },
+        "maoZhuan": {
+          "t": "子夏三年之喪畢見於夫子援琴而絃衎衎而樂作而曰先王制禮不敢不及夫子曰君子也閔子騫三年之喪畢見於夫子援琴而絃切切而哀作而日先王制禮不敢過也夫子曰君子也子路曰敢問何謂也夫子曰子夏哀己盡能引而致之於禮故曰君子也閔子騫哀未盡能自割以禮故曰君子也夫三年之喪賢者之所輕不肖者之所勉",
+          "s": "子夏三年之丧毕见于夫子援琴而弦衎衎而乐作而曰先王制礼不敢不及夫子曰君子也闵子骞三年之丧毕见于夫子援琴而弦切切而哀作而日先王制礼不敢过也夫子曰君子也子路曰敢问何谓也夫子曰子夏哀己尽能引而致之于礼故曰君子也闵子骞哀未尽能自割以礼故曰君子也夫三年之丧贤者之所轻不肖者之所勉"
+        },
+        "zhuXi": {
+          "t": "賦也韠蔽膝也以韋為之冕服謂之韍其餘曰韠韠從裳色素衣素裳則素韠矣蘊結思",
+          "s": "赋也韠蔽膝也以韦为之冕服谓之韨其余曰韠韠从裳色素衣素裳则素韠矣蕴结思"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_013.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "jimu"
+  ]
+}

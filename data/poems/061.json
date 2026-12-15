@@ -1,0 +1,204 @@
+{
+  "id": "061",
+  "num": 61,
+  "category": "国风",
+  "section": "卫风",
+  "title": {
+    "s": "河广",
+    "t": "河廣"
+  },
+  "themes": [
+    "思念",
+    "思乡"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "河廣",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%B2%B3%E5%BB%A3"
+  },
+  "background": {
+    "s": "说话人隔黄河而望宋国。是卫地客子思归，还是另一离别处境，诗中语焉不详。",
+    "t": "說話人隔黃河而望宋國。是衛地客子思歸，還是另一離別處境，詩中語焉不詳。"
+  },
+  "appreciation": {
+    "s": "问河广却说一苇可渡，问宋远却说踮脚可望，夸张以缩短物理距离，写心已经先行。",
+    "t": "問河廣卻說一葦可渡，問宋遠卻說踮腳可望，誇張以縮短物理距離，寫心已經先行。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "河廣宋襄公母歸于衛思而不止故作是詩也",
+      "s": "河广宋襄公母归于卫思而不止故作是诗也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "誰謂河廣，一葦杭之，誰謂宋遠，跂予望之。",
+          "s": "谁谓河广，一苇杭之，谁谓宋远，跂予望之。",
+          "pinyin": [
+            "shuí",
+            "wèi",
+            "hé",
+            "guǎng",
+            "",
+            "yì",
+            "wěi",
+            "háng",
+            "zhī",
+            "",
+            "shuí",
+            "wèi",
+            "sòng",
+            "yuǎn",
+            "",
+            "qǐ",
+            "yǔ",
+            "wàng",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁说黄河很宽？一束芦苇就能渡。谁说宋国遥远？我踮起脚便能望见。",
+        "t": "誰說黃河很寬？一束蘆葦就能渡。誰說宋國遙遠？我踮起腳便能望見。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "杭",
+            "t": "杭"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 1,
+          "pinyin": "háng",
+          "meaning": {
+            "s": "通“航”，渡河。",
+            "t": "通“航”，渡河。"
+          }
+        },
+        {
+          "word": {
+            "s": "跂",
+            "t": "跂"
+          },
+          "lineIndex": 0,
+          "start": 15,
+          "length": 1,
+          "pinyin": "qǐ",
+          "meaning": {
+            "s": "踮脚。",
+            "t": "踮腳。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "誰謂河水廣與一葦加之則可以渡之喻狭也今我之不渡直自不往耳非為其廣誰謂宋逺",
+          "s": "谁谓河水广与一苇加之则可以渡之喻狭也今我之不渡直自不往耳非为其广谁谓宋逺"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "誰謂河廣，曾不容刀，誰謂宋遠，曾不崇朝。",
+          "s": "谁谓河广，曾不容刀，谁谓宋远，曾不崇朝。",
+          "pinyin": [
+            "shuí",
+            "wèi",
+            "hé",
+            "guǎng",
+            "",
+            "céng",
+            "bù",
+            "róng",
+            "dāo",
+            "",
+            "shuí",
+            "wèi",
+            "sòng",
+            "yuǎn",
+            "",
+            "céng",
+            "bù",
+            "chóng",
+            "cháo",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "谁说黄河很宽？窄得容不下一只小船。谁说宋国很远？不到一个早晨就能抵达。",
+        "t": "誰說黃河很寬？窄得容不下一隻小船。誰說宋國很遠？不到一個早晨就能抵達。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "刀",
+            "t": "刀"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "dāo",
+          "meaning": {
+            "s": "通“舠”，小船。",
+            "t": "通“舠”，小船。"
+          }
+        },
+        {
+          "word": {
+            "s": "崇朝",
+            "t": "崇朝"
+          },
+          "lineIndex": 0,
+          "start": 17,
+          "length": 2,
+          "pinyin": "chóng cháo",
+          "meaning": {
+            "s": "整个早晨。",
+            "t": "整個早晨。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "不容刀亦喻狭小舩曰刀誰謂宋逺",
+          "s": "不容刀亦喻狭小舩曰刀谁谓宋逺"
+        },
+        "zhuXi": {
+          "t": "賦也小船曰刀不容",
+          "s": "赋也小船曰刀不容"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_005.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

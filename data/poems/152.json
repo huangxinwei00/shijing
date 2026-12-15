@@ -1,0 +1,490 @@
+{
+  "id": "152",
+  "num": 152,
+  "category": "国风",
+  "section": "曹风",
+  "title": {
+    "s": "鸤鸠",
+    "t": "鳲鳩"
+  },
+  "themes": [
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": false,
+    "wikisource": "鳲鳩",
+    "url": "https://github.com/chinese-poetry/chinese-poetry/blob/master/诗经/shijing.json"
+  },
+  "background": {
+    "s": "《曹风》借鸤鸠与雏鸟赞美君子行为有常、为人表率。",
+    "t": "《曹風》借鳲鳩與雛鳥讚美君子行爲有常、爲人表率。"
+  },
+  "appreciation": {
+    "s": "雏鸟停栖之树不断改变，鸤鸠始终在桑，映照君子仪度之“一”。",
+    "t": "雛鳥停棲之樹不斷改變，鳲鳩始終在桑，映照君子儀度之“一”。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鳲鳩刺不壹也在位無君子用心之不壹也",
+      "s": "鸤鸠刺不壹也在位无君子用心之不壹也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鳲鳩在桑，其子七兮。",
+          "s": "鸤鸠在桑，其子七兮。",
+          "pinyin": [
+            "shī",
+            "jiū",
+            "zài",
+            "sāng",
+            "",
+            "qí",
+            "zǐ",
+            "qī",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，其儀一兮。",
+          "s": "淑人君子，其仪一兮。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "qí",
+            "yí",
+            "yì",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "其儀一兮，心如結兮。",
+          "s": "其仪一兮，心如结兮。",
+          "pinyin": [
+            "qí",
+            "yí",
+            "yì",
+            "xī",
+            "",
+            "xīn",
+            "rú",
+            "jié",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸤鸠在桑树上，它有七只雏鸟。善良的君子仪态始终如一，内心坚定，好像打了结。",
+        "t": "鳲鳩在桑樹上，它有七隻雛鳥。善良的君子儀態始終如一，內心堅定，好像打了結。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鸤鸠",
+            "t": "鳲鳩"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "shī jiū",
+          "meaning": {
+            "s": "古书的一种鸟名，名物有异说。",
+            "t": "古書的一種鳥名，名物有異說。"
+          }
+        },
+        {
+          "word": {
+            "s": "一",
+            "t": "一"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "yì",
+          "meaning": {
+            "s": "一致不变。",
+            "t": "一致不變。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也鳲鳩秸鞠也鳲鳩之飬其子朝従上下莫従下上平均如一",
+          "s": "兴也鸤鸠秸鞠也鸤鸠之飬其子朝従上下莫従下上平均如一"
+        },
+        "zhengJian": {
+          "t": "興者喻人君之徳當均一扵下也以刺今在位之人不如鳲鳩",
+          "s": "兴者喻人君之徳当均一扵下也以刺今在位之人不如鸤鸠"
+        },
+        "zhuXi": {
+          "t": "興也鳲鳩秸鞠也亦名戴勝今之布穀也飼子朝從上下暮從下上平均如一也如",
+          "s": "兴也鸤鸠秸鞠也亦名戴胜今之布谷也饲子朝从上下暮从下上平均如一也如"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鳲鳩在桑，其子在梅。",
+          "s": "鸤鸠在桑，其子在梅。",
+          "pinyin": [
+            "shī",
+            "jiū",
+            "zài",
+            "sāng",
+            "",
+            "qí",
+            "zǐ",
+            "zài",
+            "méi",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，其帶伊絲。",
+          "s": "淑人君子，其带伊丝。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "qí",
+            "dài",
+            "yī",
+            "sī",
+            ""
+          ]
+        },
+        {
+          "t": "其帶伊絲，其弁伊騏。",
+          "s": "其带伊丝，其弁伊骐。",
+          "pinyin": [
+            "qí",
+            "dài",
+            "yī",
+            "sī",
+            "",
+            "qí",
+            "biàn",
+            "yī",
+            "qí",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸤鸠在桑树，雏鸟飞上梅枝。善良的君子以丝为衣带，以青黑之色为礼冠。",
+        "t": "鳲鳩在桑樹，雛鳥飛上梅枝。善良的君子以絲爲衣帶，以青黑之色爲禮冠。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "弁",
+            "t": "弁"
+          },
+          "lineIndex": 2,
+          "start": 6,
+          "length": 1,
+          "pinyin": "biàn",
+          "meaning": {
+            "s": "古代冠名。",
+            "t": "古代冠名。"
+          }
+        },
+        {
+          "word": {
+            "s": "骐",
+            "t": "騏"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "古注多释为青黑色。",
+            "t": "古注多釋爲青黑色。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "飛在梅也",
+          "s": "飞在梅也"
+        },
+        "zhengJian": {
+          "t": "其帶伊絲謂大帶也大帶用素絲有雜色飾焉騏當作&KR0722;以玉為之言此帶弁者刺不稱其服",
+          "s": "其带伊丝谓大带也大带用素丝有杂色饰焉骐当作&KR0722;以玉为之言此带弁者刺不称其服"
+        },
+        "zhuXi": {
+          "t": "興也鳲鳩常言在桑其子每章異",
+          "s": "兴也鸤鸠常言在桑其子每章异"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "鳲鳩在桑，其子在棘。",
+          "s": "鸤鸠在桑，其子在棘。",
+          "pinyin": [
+            "shī",
+            "jiū",
+            "zài",
+            "sāng",
+            "",
+            "qí",
+            "zǐ",
+            "zài",
+            "jí",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，其儀不忒。",
+          "s": "淑人君子，其仪不忒。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "qí",
+            "yí",
+            "bú",
+            "tè",
+            ""
+          ]
+        },
+        {
+          "t": "其儀不忒，正是四國。",
+          "s": "其仪不忒，正是四国。",
+          "pinyin": [
+            "qí",
+            "yí",
+            "bú",
+            "tè",
+            "",
+            "zhèng",
+            "shì",
+            "sì",
+            "guó",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸤鸠在桑上，雏鸟来到荆棘。善良的君子仪态没有差误，以此端正四方诸国。",
+        "t": "鳲鳩在桑上，雛鳥來到荊棘。善良的君子儀態沒有差誤，以此端正四方諸國。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "忒",
+            "t": "忒"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "tè",
+          "meaning": {
+            "s": "差误。",
+            "t": "差誤。"
+          }
+        },
+        {
+          "word": {
+            "s": "正",
+            "t": "正"
+          },
+          "lineIndex": 2,
+          "start": 5,
+          "length": 1,
+          "pinyin": "zhèng",
+          "meaning": {
+            "s": "端正，作表率。",
+            "t": "端正，作表率。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "忒疑也其儀不忒",
+          "s": "忒疑也其仪不忒"
+        },
+        "zhengJian": {
+          "t": "執義不疑則可為四國之長言任為侯伯",
+          "s": "执义不疑则可为四国之长言任为侯伯"
+        },
+        "zhuXi": {
+          "t": "興也有常度而其心一故儀不忒儀不忒則足以正四",
+          "s": "兴也有常度而其心一故仪不忒仪不忒则足以正四"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "鳲鳩在桑，其子在榛。",
+          "s": "鸤鸠在桑，其子在榛。",
+          "pinyin": [
+            "shī",
+            "jiū",
+            "zài",
+            "sāng",
+            "",
+            "qí",
+            "zǐ",
+            "zài",
+            "zhēn",
+            ""
+          ]
+        },
+        {
+          "t": "淑人君子，正是國人，正是國人。",
+          "s": "淑人君子，正是国人，正是国人。",
+          "pinyin": [
+            "shū",
+            "rén",
+            "jūn",
+            "zǐ",
+            "",
+            "zhèng",
+            "shì",
+            "guó",
+            "rén",
+            "",
+            "zhèng",
+            "shì",
+            "guó",
+            "rén",
+            ""
+          ]
+        },
+        {
+          "t": "胡不萬年？",
+          "s": "胡不万年？",
+          "pinyin": [
+            "hú",
+            "bú",
+            "wàn",
+            "nián",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸤鸠在桑上，雏鸟在榛枝。善良的君子端正本国人民，人民有了表率，愿他万年长寿。",
+        "t": "鳲鳩在桑上，雛鳥在榛枝。善良的君子端正本國人民，人民有了表率，願他萬年長壽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "榛",
+            "t": "榛"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhēn",
+          "meaning": {
+            "s": "榛树。",
+            "t": "榛樹。"
+          }
+        },
+        {
+          "word": {
+            "s": "胡",
+            "t": "胡"
+          },
+          "lineIndex": 2,
+          "start": 0,
+          "length": 1,
+          "pinyin": "hú",
+          "meaning": {
+            "s": "何。",
+            "t": "何。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "正長也能長人則人欲其夀考",
+          "s": "正长也能长人则人欲其夀考"
+        },
+        "zhuXi": {
+          "t": "興也儀不忒故能正國",
+          "s": "兴也仪不忒故能正国"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_014.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang",
+    "shi",
+    "mei",
+    "jimu"
+  ]
+}

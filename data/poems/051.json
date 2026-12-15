@@ -1,0 +1,283 @@
+{
+  "id": "051",
+  "num": 51,
+  "category": "国风",
+  "section": "鄘风",
+  "title": {
+    "s": "蝃蝀",
+    "t": "蝃蝀"
+  },
+  "themes": [
+    "婚姻",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "蝃蝀",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E8%9D%83%E8%9D%80"
+  },
+  "background": {
+    "s": "诗借虹与婚嫁相连，质问不守婚姻成规的人。传统礼俗判断与现代伦理阅读可以分开看。",
+    "t": "詩借虹與婚嫁相連，質問不守婚姻成規的人。傳統禮俗判斷與現代倫理閱讀可以分開看。"
+  },
+  "appreciation": {
+    "s": "前两章天象与远亲反复出现，末章省去起兴直指当事人，责备因而显得突兀而尖锐。",
+    "t": "前兩章天象與遠親反覆出現，末章省去起興直指當事人，責備因而顯得突兀而尖銳。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "蝃蝀止奔也衞文公能以道化其民淫奔之恥國",
+      "s": "蝃𬟽止奔也衞文公能以道化其民淫奔之耻国"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "蝃蝀在東，莫之敢指，女子有行，遠父母兄弟。",
+          "s": "蝃𬟽在东，莫之敢指，女子有行，远父母兄弟。",
+          "pinyin": [
+            "dì",
+            "dōng",
+            "zài",
+            "dōng",
+            "",
+            "mò",
+            "zhī",
+            "gǎn",
+            "zhǐ",
+            "",
+            "nǚ",
+            "zǐ",
+            "yǒu",
+            "xíng",
+            "",
+            "yuǎn",
+            "fù",
+            "mǔ",
+            "xiōng",
+            "dì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "东边出现彩虹，无人敢指点。女子出嫁，要远离父母兄弟。",
+        "t": "東邊出現彩虹，無人敢指點。女子出嫁，要遠離父母兄弟。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "蝃",
+            "t": "蝃"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "dì",
+          "meaning": {
+            "s": "彩虹名“蝃蝀”的首字。",
+            "t": "彩虹名“蝃蝀”的首字。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "蝃蝀虹也夫婦過禮則虹氣盛君子見戒而懼諱之莫",
+          "s": "蝃𬟽虹也夫妇过礼则虹气盛君子见戒而惧讳之莫"
+        },
+        "zhengJian": {
+          "t": "虹天氣之戒尚無敢指者況淫奔之女誰敢視之",
+          "s": "虹天气之戒尚无敢指者况淫奔之女谁敢视之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "朝隮于西，崇朝其雨，女子有行，遠兄弟父母。",
+          "s": "朝𬯀于西，崇朝其雨，女子有行，远兄弟父母。",
+          "pinyin": [
+            "cháo",
+            "jī",
+            "yú",
+            "xī",
+            "",
+            "chóng",
+            "cháo",
+            "qí",
+            "yǔ",
+            "",
+            "nǚ",
+            "zǐ",
+            "yǒu",
+            "xíng",
+            "",
+            "yuǎn",
+            "xiōng",
+            "dì",
+            "fù",
+            "mǔ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "清晨西边升起虹气，整个早晨下雨。女子出嫁，要远离兄弟父母。",
+        "t": "清晨西邊升起虹氣，整個早晨下雨。女子出嫁，要遠離兄弟父母。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "崇朝",
+            "t": "崇朝"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "chóng cháo",
+          "meaning": {
+            "s": "从天明到早饭时。",
+            "t": "從天明到早飯時。"
+          }
+        },
+        {
+          "word": {
+            "s": "𬯀",
+            "t": "隮"
+          },
+          "lineIndex": 0,
+          "start": 1,
+          "length": 1,
+          "pinyin": "jī",
+          "meaning": {
+            "s": "指日旁之气或虹。",
+            "t": "指日旁之氣或虹。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "隮升崇終也從旦至食時為終朝",
+          "s": "𬯀升崇终也从旦至食时为终朝"
+        },
+        "zhengJian": {
+          "t": "朝有升氣於西方終其朝則雨氣應自然以言婦人生而有適人之道亦性自然",
+          "s": "朝有升气于西方终其朝则雨气应自然以言妇人生而有适人之道亦性自然"
+        },
+        "zhuXi": {
+          "t": "比也隮升也周禮十煇九曰隮注以為虹蓋忽然而見",
+          "s": "比也𬯀升也周礼十煇九曰𬯀注以为虹盖忽然而见"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "乃如之人也，懷昏姻也，大無信也，不知命也。",
+          "s": "乃如之人也，怀昏姻也，大无信也，不知命也。",
+          "pinyin": [
+            "nǎi",
+            "rú",
+            "zhī",
+            "rén",
+            "yě",
+            "",
+            "huái",
+            "hūn",
+            "yīn",
+            "yě",
+            "",
+            "dà",
+            "wú",
+            "xìn",
+            "yě",
+            "",
+            "bù",
+            "zhī",
+            "mìng",
+            "yě",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "像这样的女子，满心想着婚嫁，却全不守信，也不知道听从应有的婚约。",
+        "t": "像這樣的女子，滿心想着婚嫁，卻全不守信，也不知道聽從應有的婚約。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "命",
+            "t": "命"
+          },
+          "lineIndex": 0,
+          "start": 18,
+          "length": 1,
+          "pinyin": "mìng",
+          "meaning": {
+            "s": "婚命或礼命。",
+            "t": "婚命或禮命。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "不待命也",
+          "s": "不待命也"
+        },
+        "zhengJian": {
+          "t": "淫奔之女大無貞潔之信又不知婚姻當待父母之命惡之也",
+          "s": "淫奔之女大无贞洁之信又不知婚姻当待父母之命恶之也"
+        },
+        "zhuXi": {
+          "t": "賦也乃如之人指淫奔者而言昏姻謂男女之欲程子曰女子以不自失",
+          "s": "赋也乃如之人指淫奔者而言昏姻谓男女之欲程子曰女子以不自失"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_004.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_002.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

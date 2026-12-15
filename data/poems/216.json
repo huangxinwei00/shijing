@@ -1,0 +1,351 @@
+{
+  "id": "216",
+  "num": 216,
+  "category": "小雅",
+  "section": "甫田之什",
+  "title": {
+    "s": "鸳鸯",
+    "t": "鴛鴦"
+  },
+  "themes": [
+    "祝福",
+    "宴饮"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "鴛鴦",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E9%B4%9B%E9%B4%A6"
+  },
+  "background": {
+    "s": "以水鸟和厩马起祝寿之辞。底本章断与另一些选本不同。",
+    "t": "以水鳥和廄馬起祝壽之辭。底本章斷與另一些選本不同。"
+  },
+  "appreciation": {
+    "s": "罗网、歇翼、喂马是动作各异的图景，福禄之祝贯穿其间。",
+    "t": "羅網、歇翼、餵馬是動作各異的圖景，福祿之祝貫穿其間。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "鴛鴦刺幽王也思古明王交於萬物有道自奉養",
+      "s": "鸳鸯刺幽王也思古明王交于万物有道自奉养"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "鴛鴦于飛，畢之羅之。",
+          "s": "鸳鸯于飞，毕之罗之。",
+          "pinyin": [
+            "yuān",
+            "yāng",
+            "yú",
+            "fēi",
+            "",
+            "bì",
+            "zhī",
+            "luó",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，福祿宜之。",
+          "s": "君子万年，福禄宜之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "fú",
+            "lù",
+            "yí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸳鸯飞着，用网捕捉。祝君子长寿，福禄与他相称。",
+        "t": "鴛鴦飛着，用網捕捉。祝君子長壽，福祿與他相稱。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "毕",
+            "t": "畢"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "bì",
+          "meaning": {
+            "s": "有柄的网",
+            "t": "有柄的網"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也鴛鴦匹鳥太平之時交於萬物有道取之以時於其飛乃畢掩而羅之",
+          "s": "兴也鸳鸯匹鸟太平之时交于万物有道取之以时于其飞乃毕掩而罗之"
+        },
+        "zhengJian": {
+          "t": "匹鳥言其止則相耦飛則為雙性馴耦也此交萬物之實也而言興者廣其義也獺祭魚而後漁豺祭獸而後田此亦皆其將縱散時也",
+          "s": "匹鸟言其止则相耦飞则为双性驯耦也此交万物之实也而言兴者广其义也獭祭鱼而后渔豺祭兽而后田此亦皆其将纵散时也"
+        },
+        "zhuXi": {
+          "t": "興也鴛鴦匹鳥",
+          "s": "兴也鸳鸯匹鸟"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "鴛鴦在梁，戢其左翼。",
+          "s": "鸳鸯在梁，戢其左翼。",
+          "pinyin": [
+            "yuān",
+            "yāng",
+            "zài",
+            "liáng",
+            "",
+            "jí",
+            "qí",
+            "zuǒ",
+            "yì",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，",
+          "s": "君子万年，",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "鸳鸯停在鱼梁上，收敛左翅。祝君子长寿。",
+        "t": "鴛鴦停在魚樑上，收斂左翅。祝君子長壽。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "戢",
+            "t": "戢"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 1,
+          "pinyin": "jí",
+          "meaning": {
+            "s": "收敛",
+            "t": "收斂"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "言休息也",
+          "s": "言休息也"
+        },
+        "zhengJian": {
+          "t": "梁石絶水之梁戢斂也鴛鴦休息於梁明王之時人不驚駭斂其左翼以右翼掩之自若無恐懼",
+          "s": "梁石绝水之梁戢敛也鸳鸯休息于梁明王之时人不惊骇敛其左翼以右翼掩之自若无恐惧"
+        },
+        "zhuXi": {
+          "t": "興也石絶水為梁戢斂也張子曰禽鳥並棲一正一倒",
+          "s": "兴也石绝水为梁戢敛也张子曰禽鸟并栖一正一倒"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "宜其遐福。",
+          "s": "宜其遐福。",
+          "pinyin": [
+            "yí",
+            "qí",
+            "xiá",
+            "fú",
+            ""
+          ]
+        },
+        {
+          "t": "乘馬在廏，摧之秣之。",
+          "s": "乘马在廏，摧之秣之。",
+          "pinyin": [
+            "chéng",
+            "mǎ",
+            "zài",
+            "jiù",
+            "",
+            "cuī",
+            "zhī",
+            "mò",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，福祿艾之。",
+          "s": "君子万年，福禄艾之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "fú",
+            "lù",
+            "ài",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "愿长久的福与他相宜。驾车的马在厩里，喂它铡草和粮食。愿福禄奉养长寿的君子。",
+        "t": "願長久的福與他相宜。駕車的馬在廄裏，餵它鍘草和糧食。願福祿奉養長壽的君子。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "遐福",
+            "t": "遐福"
+          },
+          "lineIndex": 0,
+          "start": 2,
+          "length": 2,
+          "pinyin": "xiá fú",
+          "meaning": {
+            "s": "长久之福",
+            "t": "長久之福"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "明王愛國用自奉養之節如此故宜久為福禄所養也",
+          "s": "明王爱国用自奉养之节如此故宜久为福禄所养也"
+        },
+        "maoZhuan": {
+          "t": "摧莝也秣粟也",
+          "s": "摧莝也秣粟也"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_021.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "乘馬在廏，秣之摧之。",
+          "s": "乘马在廏，秣之摧之。",
+          "pinyin": [
+            "chéng",
+            "mǎ",
+            "zài",
+            "jiù",
+            "",
+            "mò",
+            "zhī",
+            "cuī",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "君子萬年，福祿綏之。",
+          "s": "君子万年，福禄绥之。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "wàn",
+            "nián",
+            "",
+            "fú",
+            "lù",
+            "suí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "驾车的马在厩里，喂它粮草。祝君子长寿，福禄使他安稳。",
+        "t": "駕車的馬在廄裏，餵它糧草。祝君子長壽，福祿使他安穩。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "绥",
+            "t": "綏"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "suí",
+          "meaning": {
+            "s": "安",
+            "t": "安"
+          }
+        }
+      ],
+      "classicalNotes": {},
+      "classicalSources": {}
+    }
+  ],
+  "glossaryIds": [
+    "mashou"
+  ]
+}

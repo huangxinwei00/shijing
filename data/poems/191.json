@@ -1,0 +1,1164 @@
+{
+  "id": "191",
+  "num": 191,
+  "category": "小雅",
+  "section": "节南山之什",
+  "title": {
+    "s": "节南山",
+    "t": "節南山"
+  },
+  "themes": [
+    "讽刺",
+    "劝诫"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "節南山",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E7%AF%80%E5%8D%97%E5%B1%B1"
+  },
+  "background": {
+    "s": "小雅中有明确署名的谏刺诗。末章说家父作诵，诗中所责的是执政的师尹及其用人。",
+    "t": "小雅中有明確署名的諫刺詩。末章說家父作誦，詩中所責的是執政的師尹及其用人。"
+  },
+  "appreciation": {
+    "s": "节节高山连起前两章，把执政者的显赫与百姓的注目并置。驾车欲行却找不到道路，喻示担忧国政的人既不得离去也无路进言。",
+    "t": "節節高山連起前兩章，把執政者的顯赫與百姓的注目並置。駕車欲行卻找不到道路，喻示擔憂國政的人既不得離去也無路進言。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "節南山家父刺幽王也",
+      "s": "节南山家父刺幽王也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "節彼南山，維石巖巖。",
+          "s": "节彼南山，维石岩岩。",
+          "pinyin": [
+            "jié",
+            "bǐ",
+            "nán",
+            "shān",
+            "",
+            "wéi",
+            "shí",
+            "yán",
+            "yán",
+            ""
+          ]
+        },
+        {
+          "t": "赫赫師尹，民具爾瞻。",
+          "s": "赫赫师尹，民具尔瞻。",
+          "pinyin": [
+            "hè",
+            "hè",
+            "shī",
+            "yǐn",
+            "",
+            "mín",
+            "jù",
+            "ěr",
+            "zhān",
+            ""
+          ]
+        },
+        {
+          "t": "憂心如惔，不敢戲談。",
+          "s": "忧心如惔，不敢戏谈。",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "rú",
+            "tán",
+            "",
+            "bù",
+            "gǎn",
+            "xì",
+            "tán",
+            ""
+          ]
+        },
+        {
+          "t": "國既卒斬，何用不監！",
+          "s": "国既卒斩，何用不监！",
+          "pinyin": [
+            "guó",
+            "jì",
+            "zú",
+            "zhǎn",
+            "",
+            "hé",
+            "yòng",
+            "bù",
+            "jiān",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山高峻，岩石层层。地位显赫的师尹，人民都望着你。我忧心如灼，却不敢轻易说话。邦国快断送了，为何还不审察？",
+        "t": "南山高峻，岩石層層。地位顯赫的師尹，人民都望着你。我憂心如灼，卻不敢輕易說話。邦國快斷送了，爲何還不審察？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "节",
+            "t": "節"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 1,
+          "pinyin": "jié",
+          "meaning": {
+            "s": "高峻。",
+            "t": "高峻。"
+          }
+        },
+        {
+          "word": {
+            "s": "惔",
+            "t": "惔"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "tán",
+          "meaning": {
+            "s": "火烧。",
+            "t": "火燒。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也節髙峻貌巖巖積石貌",
+          "s": "兴也节髙峻貌岩岩积石貌"
+        },
+        "zhengJian": {
+          "t": "興者喻三公之位人所尊嚴",
+          "s": "兴者喻三公之位人所尊严"
+        },
+        "zhuXi": {
+          "t": "興也有實其猗未詳其義傳曰實满猗長也箋云猗倚也言草木",
+          "s": "兴也有实其猗未详其义传曰实满猗长也笺云猗倚也言草木"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "節彼南山，有實其猗。",
+          "s": "节彼南山，有实其猗。",
+          "pinyin": [
+            "jié",
+            "bǐ",
+            "nán",
+            "shān",
+            "",
+            "yǒu",
+            "shí",
+            "qí",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "赫赫師尹，不平謂何？",
+          "s": "赫赫师尹，不平谓何？",
+          "pinyin": [
+            "hè",
+            "hè",
+            "shī",
+            "yǐn",
+            "",
+            "bù",
+            "píng",
+            "wèi",
+            "hé",
+            ""
+          ]
+        },
+        {
+          "t": "天方薦瘥，喪亂弘多。",
+          "s": "天方荐瘥，丧乱弘多。",
+          "pinyin": [
+            "tiān",
+            "fāng",
+            "jiàn",
+            "cuó",
+            "",
+            "sāng",
+            "luàn",
+            "hóng",
+            "duō",
+            ""
+          ]
+        },
+        {
+          "t": "民言無嘉，憯莫懲嗟。",
+          "s": "民言无嘉，憯莫惩嗟。",
+          "pinyin": [
+            "mín",
+            "yán",
+            "wú",
+            "jiā",
+            "",
+            "cǎn",
+            "mò",
+            "chéng",
+            "jiē",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "南山高峻，山坡绵亘。显赫的师尹，为何施政不平？上天连降灾病，丧乱多得很，百姓没有好话可说，竟没有人惩戒并感叹。",
+        "t": "南山高峻，山坡綿亙。顯赫的師尹，爲何施政不平？上天連降災病，喪亂多得很，百姓沒有好話可說，竟沒有人懲戒並感嘆。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "猗",
+            "t": "猗"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "yǐ",
+          "meaning": {
+            "s": "山坡。",
+            "t": "山坡。"
+          }
+        },
+        {
+          "word": {
+            "s": "荐瘥",
+            "t": "薦瘥"
+          },
+          "lineIndex": 2,
+          "start": 2,
+          "length": 2,
+          "pinyin": "jiàn cuó",
+          "meaning": {
+            "s": "屡次降下疾疫。",
+            "t": "屢次降下疾疫。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "實滿猗長也",
+          "s": "实满猗长也"
+        },
+        "zhengJian": {
+          "t": "猗倚也言南山既能髙峻又以草木平滿其旁倚之畎谷使之齊均也",
+          "s": "猗倚也言南山既能髙峻又以草木平满其旁倚之畎谷使之齐均也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "尹氏大師，維周之氐。",
+          "s": "尹氏大师，维周之氐。",
+          "pinyin": [
+            "yǐn",
+            "shì",
+            "dà",
+            "shī",
+            "",
+            "wéi",
+            "zhōu",
+            "zhī",
+            "dǐ",
+            ""
+          ]
+        },
+        {
+          "t": "秉國之均，四方是維。",
+          "s": "秉国之均，四方是维。",
+          "pinyin": [
+            "bǐng",
+            "guó",
+            "zhī",
+            "jūn",
+            "",
+            "sì",
+            "fāng",
+            "shì",
+            "wéi",
+            ""
+          ]
+        },
+        {
+          "t": "天子是毗，俾民不迷。",
+          "s": "天子是毗，俾民不迷。",
+          "pinyin": [
+            "tiān",
+            "zǐ",
+            "shì",
+            "pí",
+            "",
+            "bǐ",
+            "mín",
+            "bù",
+            "mí",
+            ""
+          ]
+        },
+        {
+          "t": "不弔昊天，不宜空我師。",
+          "s": "不吊昊天，不宜空我师。",
+          "pinyin": [
+            "bú",
+            "diào",
+            "hào",
+            "tiān",
+            "",
+            "bù",
+            "yí",
+            "kōng",
+            "wǒ",
+            "shī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "尹氏太师，是周的根基。手执国政的平准，维系四方；必须辅佐天子，使民众不迷惑。无情的上天啊，不应让人民走到一无所有。",
+        "t": "尹氏太師，是周的根基。手執國政的平準，維繫四方；必須輔佐天子，使民衆不迷惑。無情的上天啊，不應讓人民走到一無所有。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "氐",
+            "t": "氐"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 1,
+          "pinyin": "dǐ",
+          "meaning": {
+            "s": "根本。",
+            "t": "根本。"
+          }
+        },
+        {
+          "word": {
+            "s": "毗",
+            "t": "毗"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "pí",
+          "meaning": {
+            "s": "辅佐。",
+            "t": "輔佐。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "弔至空窮也",
+          "s": "吊至空穷也"
+        },
+        "zhengJian": {
+          "t": "至猶善也不善乎昊天愬之也不宜使此人居尊官困窮我之衆民也",
+          "s": "至犹善也不善乎昊天愬之也不宜使此人居尊官困穷我之众民也"
+        },
+        "zhuXi": {
+          "t": "賦也氐本均平維持毗輔弔",
+          "s": "赋也氐本均平维持毗辅吊"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "lines": [
+        {
+          "t": "弗躬弗親，庶民弗信；",
+          "s": "弗躬弗亲，庶民弗信；",
+          "pinyin": [
+            "fú",
+            "gōng",
+            "fú",
+            "qīn",
+            "",
+            "shù",
+            "mín",
+            "fú",
+            "xìn",
+            ""
+          ]
+        },
+        {
+          "t": "弗問弗仕，勿罔君子？",
+          "s": "弗问弗仕，勿罔君子？",
+          "pinyin": [
+            "fú",
+            "wèn",
+            "fú",
+            "shì",
+            "",
+            "wù",
+            "wǎng",
+            "jūn",
+            "zǐ",
+            ""
+          ]
+        },
+        {
+          "t": "式夷式已，無小人殆。",
+          "s": "式夷式已，无小人殆。",
+          "pinyin": [
+            "shì",
+            "yí",
+            "shì",
+            "yǐ",
+            "",
+            "wú",
+            "xiǎo",
+            "rén",
+            "dài",
+            ""
+          ]
+        },
+        {
+          "t": "瑣瑣姻亞，則無膴仕。",
+          "s": "琐琐姻亚，则无膴仕。",
+          "pinyin": [
+            "suǒ",
+            "suǒ",
+            "yīn",
+            "yà",
+            "",
+            "zé",
+            "wú",
+            "wǔ",
+            "shì",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "事情不亲自参与，百姓就不信；不考察便不应使人出仕，别欺罔君子。用人公平，停止失当之举，莫让坏人造成危险。琐细的姻亲党羽，不应占居厚禄之位。",
+        "t": "事情不親自參與，百姓就不信；不考察便不應使人出仕，別欺罔君子。用人公平，停止失當之舉，莫讓壞人造成危險。瑣細的姻親黨羽，不應占居厚祿之位。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "膴仕",
+            "t": "膴仕"
+          },
+          "lineIndex": 3,
+          "start": 7,
+          "length": 2,
+          "pinyin": "wǔ shì",
+          "meaning": {
+            "s": "厚禄高位。",
+            "t": "厚祿高位。"
+          }
+        },
+        {
+          "word": {
+            "s": "姻亚",
+            "t": "姻亞"
+          },
+          "lineIndex": 3,
+          "start": 2,
+          "length": 2,
+          "pinyin": "yīn yà",
+          "meaning": {
+            "s": "姻亲。",
+            "t": "姻親。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "式用夷平也用平則已無以小人之言至扵危殆也",
+          "s": "式用夷平也用平则已无以小人之言至扵危殆也"
+        },
+        "zhengJian": {
+          "t": "殆近也為政當用平正之人用䏻紀理其事也無小人近",
+          "s": "殆近也为政当用平正之人用䏻纪理其事也无小人近"
+        },
+        "zhuXi": {
+          "t": "賦也仕事罔欺也君",
+          "s": "赋也仕事罔欺也君"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "lines": [
+        {
+          "t": "昊天不傭，降此鞠訩。",
+          "s": "昊天不佣，降此鞠讻。",
+          "pinyin": [
+            "hào",
+            "tiān",
+            "bù",
+            "yōng",
+            "",
+            "jiàng",
+            "cǐ",
+            "jū",
+            "xiōng",
+            ""
+          ]
+        },
+        {
+          "t": "昊天不惠，降此大戾。",
+          "s": "昊天不惠，降此大戾。",
+          "pinyin": [
+            "hào",
+            "tiān",
+            "bú",
+            "huì",
+            "",
+            "jiàng",
+            "cǐ",
+            "dà",
+            "lì",
+            ""
+          ]
+        },
+        {
+          "t": "君子如屆，俾民心闋。",
+          "s": "君子如届，俾民心阕。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "rú",
+            "jiè",
+            "",
+            "bǐ",
+            "mín",
+            "xīn",
+            "què",
+            ""
+          ]
+        },
+        {
+          "t": "君子如夷，惡怒是違。",
+          "s": "君子如夷，恶怒是违。",
+          "pinyin": [
+            "jūn",
+            "zǐ",
+            "rú",
+            "yí",
+            "",
+            "è",
+            "nù",
+            "shì",
+            "wéi",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "天不公平，降下大争乱；天不施惠，降下大灾害。上位者若能尽职，让百姓心中的怨愤停止；若能公平，恶意和愤怒便可远离。",
+        "t": "天不公平，降下大爭亂；天不施惠，降下大災害。上位者若能盡職，讓百姓心中的怨憤停止；若能公平，惡意和憤怒便可遠離。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "鞠讻",
+            "t": "鞠訩"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "jū xiōng",
+          "meaning": {
+            "s": "大祸乱、大争执。",
+            "t": "大禍亂、大爭執。"
+          }
+        },
+        {
+          "word": {
+            "s": "阕",
+            "t": "闋"
+          },
+          "lineIndex": 2,
+          "start": 8,
+          "length": 1,
+          "pinyin": "què",
+          "meaning": {
+            "s": "止息。",
+            "t": "止息。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "屆極闋息夷易違去也",
+          "s": "届极阕息夷易违去也"
+        },
+        "zhengJian": {
+          "t": "屆至也君子斥在位者如行至誠之道則民鞠訩之心息如行平易之政則民乖争之情去言民之失由扵上可反復也",
+          "s": "届至也君子斥在位者如行至诚之道则民鞠讻之心息如行平易之政则民乖争之情去言民之失由扵上可反复也"
+        },
+        "zhuXi": {
+          "t": "賦也傭均鞠窮訩亂戾乖屆至闋息違逺也○言昊天不均而降此窮極",
+          "s": "赋也佣均鞠穷讻乱戾乖届至阕息违逺也○言昊天不均而降此穷极"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "lines": [
+        {
+          "t": "不弔昊天，亂靡有定。",
+          "s": "不吊昊天，乱靡有定。",
+          "pinyin": [
+            "bú",
+            "diào",
+            "hào",
+            "tiān",
+            "",
+            "luàn",
+            "mí",
+            "yǒu",
+            "dìng",
+            ""
+          ]
+        },
+        {
+          "t": "式月斯生，俾民不寧。",
+          "s": "式月斯生，俾民不宁。",
+          "pinyin": [
+            "shì",
+            "yuè",
+            "sī",
+            "shēng",
+            "",
+            "bǐ",
+            "mín",
+            "bù",
+            "níng",
+            ""
+          ]
+        },
+        {
+          "t": "憂心如酲，誰秉國成？",
+          "s": "忧心如酲，谁秉国成？",
+          "pinyin": [
+            "yōu",
+            "xīn",
+            "rú",
+            "chéng",
+            "",
+            "shuí",
+            "bǐng",
+            "guó",
+            "chéng",
+            ""
+          ]
+        },
+        {
+          "t": "不自為政，卒勞百姓。",
+          "s": "不自为政，卒劳百姓。",
+          "pinyin": [
+            "bú",
+            "zì",
+            "wéi",
+            "zhèng",
+            "",
+            "zú",
+            "láo",
+            "bǎi",
+            "xìng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "上天不体恤，祸乱没有停止。每月都添新乱，使人民不安。忧心像醉后昏沉，谁真正掌握国家政事？当政者不自行治理，最终使百姓劳苦。",
+        "t": "上天不體恤，禍亂沒有停止。每月都添新亂，使人民不安。憂心像醉後昏沉，誰真正掌握國家政事？當政者不自行治理，最終使百姓勞苦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "酲",
+            "t": "酲"
+          },
+          "lineIndex": 2,
+          "start": 3,
+          "length": 1,
+          "pinyin": "chéng",
+          "meaning": {
+            "s": "酒病，醉后的不适。",
+            "t": "酒病，醉後的不適。"
+          }
+        },
+        {
+          "word": {
+            "s": "国成",
+            "t": "國成"
+          },
+          "lineIndex": 2,
+          "start": 7,
+          "length": 2,
+          "pinyin": "guó chéng",
+          "meaning": {
+            "s": "国之成法或政事。",
+            "t": "國之成法或政事。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "病酒曰酲成平也",
+          "s": "病酒曰酲成平也"
+        },
+        "zhengJian": {
+          "t": "卒終也昊天不自出政教則終窮苦百姓欲使昊天出圗書有所授命民乃得安",
+          "s": "卒终也昊天不自出政教则终穷苦百姓欲使昊天出圗书有所授命民乃得安"
+        },
+        "zhuXi": {
+          "t": "賦也酒病曰酲成平卒終也○蘇氏曰天不之恤故亂未有所止而禍患與",
+          "s": "赋也酒病曰酲成平卒终也○苏氏曰天不之恤故乱未有所止而祸患与"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "lines": [
+        {
+          "t": "駕彼四牡，四牡項領。",
+          "s": "驾彼四牡，四牡项领。",
+          "pinyin": [
+            "jià",
+            "bǐ",
+            "sì",
+            "mǔ",
+            "",
+            "sì",
+            "mǔ",
+            "xiàng",
+            "lǐng",
+            ""
+          ]
+        },
+        {
+          "t": "我瞻四方，蹙蹙靡所騁。",
+          "s": "我瞻四方，蹙蹙靡所骋。",
+          "pinyin": [
+            "wǒ",
+            "zhān",
+            "sì",
+            "fāng",
+            "",
+            "cù",
+            "cù",
+            "mí",
+            "suǒ",
+            "chěng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "驾起那四匹雄马，它们颈项肥长。我四顾天下，处处局促，没有可驰之路。",
+        "t": "駕起那四匹雄馬，它們頸項肥長。我四顧天下，處處侷促，沒有可馳之路。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "项领",
+            "t": "項領"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "xiàng lǐng",
+          "meaning": {
+            "s": "脖颈肥大。",
+            "t": "脖頸肥大。"
+          }
+        },
+        {
+          "word": {
+            "s": "蹙蹙",
+            "t": "蹙蹙"
+          },
+          "lineIndex": 1,
+          "start": 5,
+          "length": 2,
+          "pinyin": "cù cù",
+          "meaning": {
+            "s": "迫促窄狭。",
+            "t": "迫促窄狹。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "蹙蹙縮小之貌我視四方土地日見侵削扵夷狄蹙蹙然雖欲馳騁無所之也",
+          "s": "蹙蹙缩小之貌我视四方土地日见侵削扵夷狄蹙蹙然虽欲驰骋无所之也"
+        },
+        "zhuXi": {
+          "t": "賦也茂盛相視懌悦也○言方盛其惡以相加則視",
+          "s": "赋也茂盛相视怿悦也○言方盛其恶以相加则视"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "lines": [
+        {
+          "t": "方茂爾惡，相爾矛矣。",
+          "s": "方茂尔恶，相尔矛矣。",
+          "pinyin": [
+            "fāng",
+            "mào",
+            "ěr",
+            "è",
+            "",
+            "xiāng",
+            "ěr",
+            "máo",
+            "yǐ",
+            ""
+          ]
+        },
+        {
+          "t": "既夷既懌，如相醻矣。",
+          "s": "既夷既怿，如相醻矣。",
+          "pinyin": [
+            "jì",
+            "yí",
+            "jì",
+            "yì",
+            "",
+            "rú",
+            "xiāng",
+            "chóu",
+            "yǐ",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "彼此增长恶意的时候，你们都握着矛相对；一旦和悦起来，又仿佛在互相敬酒。",
+        "t": "彼此增長惡意的時候，你們都握着矛相對；一旦和悅起來，又彷彿在互相敬酒。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "方茂尔恶",
+            "t": "方茂爾惡"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 4,
+          "pinyin": "fāng mào ěr è",
+          "meaning": {
+            "s": "正在助长你们的恶意。",
+            "t": "正在助長你們的惡意。"
+          }
+        },
+        {
+          "word": {
+            "s": "醻",
+            "t": "醻"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "chóu",
+          "meaning": {
+            "s": "以酒相酬，通“酬”。",
+            "t": "以酒相酬，通“酬”。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "相視也方争訟自勉扵惡之時則視女矛矣言欲戰鬬相殺傷矣",
+          "s": "相视也方争讼自勉扵恶之时则视女矛矣言欲战鬬相杀伤矣"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        }
+      }
+    },
+    {
+      "index": 8,
+      "lines": [
+        {
+          "t": "昊天不平，我王不寧。",
+          "s": "昊天不平，我王不宁。",
+          "pinyin": [
+            "hào",
+            "tiān",
+            "bù",
+            "píng",
+            "",
+            "wǒ",
+            "wáng",
+            "bù",
+            "níng",
+            ""
+          ]
+        },
+        {
+          "t": "不懲其心，覆怨其正。",
+          "s": "不惩其心，覆怨其正。",
+          "pinyin": [
+            "bù",
+            "chéng",
+            "qí",
+            "xīn",
+            "",
+            "fù",
+            "yuàn",
+            "qí",
+            "zhèng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "上天不平，周王不得安宁。不收敛自己的心思，反而怨恨纠正过错的人。",
+        "t": "上天不平，周王不得安寧。不收斂自己的心思，反而怨恨糾正過錯的人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "惩",
+            "t": "懲"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "chéng",
+          "meaning": {
+            "s": "检戒、收敛。",
+            "t": "檢戒、收斂。"
+          }
+        },
+        {
+          "word": {
+            "s": "正",
+            "t": "正"
+          },
+          "lineIndex": 1,
+          "start": 8,
+          "length": 1,
+          "pinyin": "zhèng",
+          "meaning": {
+            "s": "规正，亦可指直谏者。",
+            "t": "規正，亦可指直諫者。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "昊天乎師尹為政不平使我王不得安寜女不懲止女之邪心而反怨憎其正也",
+          "s": "昊天乎师尹为政不平使我王不得安寜女不惩止女之邪心而反怨憎其正也"
+        },
+        "zhuXi": {
+          "t": "賦也尹氏之不平若天使之故曰",
+          "s": "赋也尹氏之不平若天使之故曰"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    },
+    {
+      "index": 9,
+      "lines": [
+        {
+          "t": "家父作誦，以究王訩。",
+          "s": "家父作诵，以究王讻。",
+          "pinyin": [
+            "jiā",
+            "fǔ",
+            "zuò",
+            "sòng",
+            "",
+            "yǐ",
+            "jiū",
+            "wáng",
+            "xiōng",
+            ""
+          ]
+        },
+        {
+          "t": "式訛爾心，以畜萬邦。",
+          "s": "式讹尔心，以畜万邦。",
+          "pinyin": [
+            "shì",
+            "é",
+            "ěr",
+            "xīn",
+            "",
+            "yǐ",
+            "chù",
+            "wàn",
+            "bāng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "家父作这篇诗，追究王政之乱。希望你改变心志，善养天下诸邦。",
+        "t": "家父作這篇詩，追究王政之亂。希望你改變心志，善養天下諸邦。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "家父",
+            "t": "家父"
+          },
+          "lineIndex": 0,
+          "start": 0,
+          "length": 2,
+          "pinyin": "jiā fǔ",
+          "meaning": {
+            "s": "诗中的作者署称。",
+            "t": "詩中的作者署稱。"
+          }
+        },
+        {
+          "word": {
+            "s": "讹",
+            "t": "訛"
+          },
+          "lineIndex": 1,
+          "start": 1,
+          "length": 1,
+          "pinyin": "é",
+          "meaning": {
+            "s": "改变。",
+            "t": "改變。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "家父大夫也",
+          "s": "家父大夫也"
+        },
+        "zhengJian": {
+          "t": "究窮也大夫家父作此詩而為王誦之以窮極王之政所以致多訟之本意",
+          "s": "究穷也大夫家父作此诗而为王诵之以穷极王之政所以致多讼之本意"
+        },
+        "zhuXi": {
+          "t": "賦也家氏父字周",
+          "s": "赋也家氏父字周"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_019.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_005.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

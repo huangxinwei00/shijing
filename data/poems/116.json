@@ -1,0 +1,284 @@
+{
+  "id": "116",
+  "num": 116,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "扬之水",
+    "t": "揚之水"
+  },
+  "themes": [
+    "战争",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "揚之水_(唐風)",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%8F%9A%E4%B9%8B%E6%B0%B4_(%E5%94%90%E9%A2%A8)"
+  },
+  "background": {
+    "s": "写水边会合、随人而行以及守密。毛序将其与唐晋内争联系。",
+    "t": "寫水邊會合、隨人而行以及守密。毛序將其與唐晉內爭聯繫。"
+  },
+  "appreciation": {
+    "s": "前两章色彩鲜明，结尾从相见之乐骤然转成不敢告人的话，留下局势紧张的意味。",
+    "t": "前兩章色彩鮮明，結尾從相見之樂驟然轉成不敢告人的話，留下局勢緊張的意味。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "揚之水刺晉昭公也昭公分國以封沃沃盛强昭",
+      "s": "扬之水刺晋昭公也昭公分国以封沃沃盛强昭"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "揚之水，白石鑿鑿，素衣朱襮，從子於沃，既見君子，云何不樂。",
+          "s": "扬之水，白石凿凿，素衣朱襮，从子于沃，既见君子，云何不乐。",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bái",
+            "shí",
+            "záo",
+            "záo",
+            "",
+            "sù",
+            "yī",
+            "zhū",
+            "bó",
+            "",
+            "cóng",
+            "zǐ",
+            "yú",
+            "wò",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yún",
+            "hé",
+            "bú",
+            "lè",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "水激石白。穿白衣红领，随着你前往沃地。既已见到君子，怎能不欢乐？",
+        "t": "水激石白。穿白衣紅領，隨着你前往沃地。既已見到君子，怎能不歡樂？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "襮",
+            "t": "襮"
+          },
+          "lineIndex": 0,
+          "start": 12,
+          "length": 1,
+          "pinyin": "bó",
+          "meaning": {
+            "s": "衣领外缘",
+            "t": "衣領外緣"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "襮領也諸侯繡黼丹朱中衣沃曲沃也",
+          "s": "襮领也诸侯绣黼丹朱中衣沃曲沃也"
+        },
+        "zhengJian": {
+          "t": "繡當為綃綃黼丹朱中衣中衣以綃黼為領丹朱為純也國人欲進此服去從桓叔",
+          "s": "绣当为绡绡黼丹朱中衣中衣以绡黼为领丹朱为纯也国人欲进此服去从桓叔"
+        },
+        "zhuXi": {
+          "t": "比也鑿鑿巉巖貌襮領也諸侯之服繡黼領而丹朱純也子指桓叔也",
+          "s": "比也凿凿巉岩貌襮领也诸侯之服绣黼领而丹朱纯也子指桓叔也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "揚之水，白石皓皓，素衣朱繡，從子於鵠，既見君子，云何其憂。",
+          "s": "扬之水，白石皓皓，素衣朱绣，从子于鹄，既见君子，云何其忧。",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bái",
+            "shí",
+            "hào",
+            "hào",
+            "",
+            "sù",
+            "yī",
+            "zhū",
+            "xiù",
+            "",
+            "cóng",
+            "zǐ",
+            "yú",
+            "hú",
+            "",
+            "jì",
+            "jiàn",
+            "jūn",
+            "zǐ",
+            "",
+            "yún",
+            "hé",
+            "qí",
+            "yōu",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "白石光洁，穿白衣红绣，跟你到鹄地。既见君子，又有什么可忧？",
+        "t": "白石光潔，穿白衣紅繡，跟你到鵠地。既見君子，又有什麼可憂？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "皓皓",
+            "t": "皓皓"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "hào hào",
+          "meaning": {
+            "s": "洁白光亮",
+            "t": "潔白光亮"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "繡黼也鵠曲沃邑也",
+          "s": "绣黼也鹄曲沃邑也"
+        },
+        "zhuXi": {
+          "t": "比也朱繡即朱襮也鵠曲沃邑也",
+          "s": "比也朱绣即朱襮也鹄曲沃邑也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "lines": [
+        {
+          "t": "揚之水，白石粼粼，我聞有命，不敢以告人！",
+          "s": "扬之水，白石粼粼，我闻有命，不敢以告人！",
+          "pinyin": [
+            "yáng",
+            "zhī",
+            "shuǐ",
+            "",
+            "bái",
+            "shí",
+            "lín",
+            "lín",
+            "",
+            "wǒ",
+            "wén",
+            "yǒu",
+            "mìng",
+            "",
+            "bù",
+            "gǎn",
+            "yǐ",
+            "gào",
+            "rén",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "流水激扬，白石有光。我听说有命令，却不敢把它告诉别人。",
+        "t": "流水激揚，白石有光。我聽說有命令，卻不敢把它告訴別人。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "粼粼",
+            "t": "粼粼"
+          },
+          "lineIndex": 0,
+          "start": 6,
+          "length": 2,
+          "pinyin": "lín lín",
+          "meaning": {
+            "s": "清亮貌",
+            "t": "清亮貌"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "聞曲沃有善政命",
+          "s": "闻曲沃有善政命"
+        },
+        "zhengJian": {
+          "t": "不敢以告人而去者畏昭公謂已動民心",
+          "s": "不敢以告人而去者畏昭公谓已动民心"
+        },
+        "zhuXi": {
+          "t": "比也粼粼水清石見之貌聞其",
+          "s": "比也粼粼水清石见之貌闻其"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

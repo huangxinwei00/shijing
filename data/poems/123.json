@@ -1,0 +1,233 @@
+{
+  "id": "123",
+  "num": 123,
+  "category": "国风",
+  "section": "唐风",
+  "title": {
+    "s": "有杕之杜",
+    "t": "有杕之杜"
+  },
+  "themes": [
+    "咏怀"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "有杕之杜",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%9C%89%E6%9D%95%E4%B9%8B%E6%9D%9C"
+  },
+  "background": {
+    "s": "路旁独立孤梨引出对君子来访的期待。",
+    "t": "路旁獨立孤梨引出對君子來訪的期待。"
+  },
+  "appreciation": {
+    "s": "两章由树的位置转到恳请相访，饮食之问显出待客的愿望。",
+    "t": "兩章由樹的位置轉到懇請相訪，飲食之問顯出待客的願望。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "有杕之杜刺晉武公也武公寡特兼其宗族而不",
+      "s": "有杕之杜刺晋武公也武公寡特兼其宗族而不"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "有杕之杜，生于道左。",
+          "s": "有杕之杜，生于道左。",
+          "pinyin": [
+            "yǒu",
+            "dì",
+            "zhī",
+            "dù",
+            "",
+            "shēng",
+            "yú",
+            "dào",
+            "zuǒ",
+            ""
+          ]
+        },
+        {
+          "t": "彼君子兮，噬肯適我。",
+          "s": "彼君子兮，噬肯适我。",
+          "pinyin": [
+            "bǐ",
+            "jūn",
+            "zǐ",
+            "xī",
+            "",
+            "shì",
+            "kěn",
+            "shì",
+            "wǒ",
+            ""
+          ]
+        },
+        {
+          "t": "中心好之，曷飲食之。",
+          "s": "中心好之，曷饮食之。",
+          "pinyin": [
+            "zhōng",
+            "xīn",
+            "hǎo",
+            "zhī",
+            "",
+            "hé",
+            "yǐn",
+            "shí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "孤梨长在路左。那位君子肯来到我这儿吗？我心里喜欢他，该怎样设饮食款待？",
+        "t": "孤梨長在路左。那位君子肯來到我這兒嗎？我心裏喜歡他，該怎樣設飲食款待？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "适",
+            "t": "適"
+          },
+          "lineIndex": 1,
+          "start": 7,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "往、到",
+            "t": "往、到"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "興也道左之陽人所宜休息也",
+          "s": "兴也道左之阳人所宜休息也"
+        },
+        "zhengJian": {
+          "t": "道左道東也日之熱恒在日中之後道東之杜人所宜休息也今人不休息者以其特生隂寡也興者喻武公初兼其宗族不求賢者與之在位君子不歸似乎特生之杜然",
+          "s": "道左道东也日之热恒在日中之后道东之杜人所宜休息也今人不休息者以其特生隂寡也兴者喻武公初兼其宗族不求贤者与之在位君子不归似乎特生之杜然"
+        },
+        "zhuXi": {
+          "t": "比也左東也噬發語辭曷何也○此人好賢而恐不足以致之故言此杕然之",
+          "s": "比也左东也噬发语辞曷何也○此人好贤而恐不足以致之故言此杕然之"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "有杕之杜，生于道周。",
+          "s": "有杕之杜，生于道周。",
+          "pinyin": [
+            "yǒu",
+            "dì",
+            "zhī",
+            "dù",
+            "",
+            "shēng",
+            "yú",
+            "dào",
+            "zhōu",
+            ""
+          ]
+        },
+        {
+          "t": "彼君子兮，噬肯來遊。",
+          "s": "彼君子兮，噬肯来游。",
+          "pinyin": [
+            "bǐ",
+            "jūn",
+            "zǐ",
+            "xī",
+            "",
+            "shì",
+            "kěn",
+            "lái",
+            "yóu",
+            ""
+          ]
+        },
+        {
+          "t": "中心好之，曷飲食之。",
+          "s": "中心好之，曷饮食之。",
+          "pinyin": [
+            "zhōng",
+            "xīn",
+            "hǎo",
+            "zhī",
+            "",
+            "hé",
+            "yǐn",
+            "shí",
+            "zhī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "孤梨长在道路转弯处。那位君子可肯来游？我心里喜欢他，该怎样设宴款待？",
+        "t": "孤梨長在道路轉彎處。那位君子可肯來遊？我心裏喜歡他，該怎樣設宴款待？"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "道周",
+            "t": "道周"
+          },
+          "lineIndex": 0,
+          "start": 7,
+          "length": 2,
+          "pinyin": "dào zhōu",
+          "meaning": {
+            "s": "道路弯折处",
+            "t": "道路彎折處"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "周曲也彼君子兮",
+          "s": "周曲也彼君子兮"
+        },
+        "zhuXi": {
+          "t": "比也周曲也",
+          "s": "比也周曲也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_010.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

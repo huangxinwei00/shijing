@@ -1,0 +1,182 @@
+{
+  "id": "285",
+  "num": 285,
+  "category": "颂",
+  "section": "周颂·臣工之什",
+  "title": {
+    "s": "武",
+    "t": "武"
+  },
+  "themes": [
+    "战争",
+    "历史"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "武",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E6%AD%A6"
+  },
+  "background": {
+    "s": "《武》与颂扬克商功业的礼乐传统相关。短章将文王创业和武王继业合叙。",
+    "t": "《武》與頌揚克商功業的禮樂傳統相關。短章將文王創業和武王繼業合敘。"
+  },
+  "appreciation": {
+    "s": "开头赞武王，随后回溯文王，到“嗣武”重新返回克商。这样的顺序把战绩交代为父子两代事业的延续。",
+    "t": "開頭贊武王，隨後回溯文王，到“嗣武”重新返回克商。這樣的順序把戰績交代爲父子兩代事業的延續。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "武奏大武也",
+      "s": "武奏大武也"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "於皇武王，無競維烈。",
+          "s": "于皇武王，无竞维烈。",
+          "pinyin": [
+            "yú",
+            "huáng",
+            "wǔ",
+            "wáng",
+            "",
+            "wú",
+            "jìng",
+            "wéi",
+            "liè",
+            ""
+          ]
+        },
+        {
+          "t": "允文文王，克開厥後。",
+          "s": "允文文王，克开厥后。",
+          "pinyin": [
+            "yǔn",
+            "wén",
+            "wén",
+            "wáng",
+            "",
+            "kè",
+            "kāi",
+            "jué",
+            "hòu",
+            ""
+          ]
+        },
+        {
+          "t": "嗣武受之。",
+          "s": "嗣武受之。",
+          "pinyin": [
+            "sì",
+            "wǔ",
+            "shòu",
+            "zhī",
+            ""
+          ]
+        },
+        {
+          "t": "勝殷遏劉，耆定爾功。",
+          "s": "胜殷遏刘，耆定尔功。",
+          "pinyin": [
+            "shèng",
+            "yīn",
+            "è",
+            "liú",
+            "",
+            "qí",
+            "dìng",
+            "ěr",
+            "gōng",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "伟大的武王，功业无可相比。深具文德的文王，能为后代打开道路。继位的武王承担起来，战胜殷商，制止杀戮，终于奠定了你的功勋。",
+        "t": "偉大的武王，功業無可相比。深具文德的文王，能爲後代打開道路。繼位的武王承擔起來，戰勝殷商，制止殺戮，終於奠定了你的功勳。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "无竞",
+            "t": "無競"
+          },
+          "lineIndex": 0,
+          "start": 5,
+          "length": 2,
+          "pinyin": "wú jìng",
+          "meaning": {
+            "s": "无人与之比强。",
+            "t": "無人與之比強。"
+          }
+        },
+        {
+          "word": {
+            "s": "遏刘",
+            "t": "遏劉"
+          },
+          "lineIndex": 3,
+          "start": 2,
+          "length": 2,
+          "pinyin": "è liú",
+          "meaning": {
+            "s": "遏止杀戮。",
+            "t": "遏止殺戮。"
+          }
+        },
+        {
+          "word": {
+            "s": "耆",
+            "t": "耆"
+          },
+          "lineIndex": 3,
+          "start": 5,
+          "length": 1,
+          "pinyin": "qí",
+          "meaning": {
+            "s": "传统有致、成等训释。",
+            "t": "傳統有致、成等訓釋。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "zhengJian": {
+          "t": "皇君也於乎君哉武王也無彊乎其克商之功業言其彊也信有文德哉文王也能開其子孫之基緒",
+          "s": "皇君也於乎君哉武王也无彊乎其克商之功业言其彊也信有文德哉文王也能开其子孙之基绪"
+        },
+        "maoZhuan": {
+          "t": "武迹劉殺耆致也",
+          "s": "武迹刘杀耆致也"
+        },
+        "zhuXi": {
+          "t": "賦也於歎辭皇大遏止劉殺耆致也○周公象武王之功為大",
+          "s": "赋也于叹辞皇大遏止刘杀耆致也○周公象武王之功为大"
+        }
+      },
+      "classicalSources": {
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+        },
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_027.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_008.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": []
+}

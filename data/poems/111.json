@@ -1,0 +1,206 @@
+{
+  "id": "111",
+  "num": 111,
+  "category": "国风",
+  "section": "魏风",
+  "title": {
+    "s": "十亩之间",
+    "t": "十畝之間"
+  },
+  "themes": [
+    "农事"
+  ],
+  "reviewed": false,
+  "contentStatus": "draft",
+  "source": {
+    "wiki": true,
+    "wikisource": "十畝之間",
+    "url": "https://zh.wikisource.org/wiki/詩經/%E5%8D%81%E7%95%9D%E4%B9%8B%E9%96%93"
+  },
+  "background": {
+    "s": "两章写桑园劳动者相约一起回去。这里只见同劳同归的场景，没有明确身份和历史事件。",
+    "t": "兩章寫桑園勞動者相約一起回去。這裏只見同勞同歸的場景，沒有明確身份和歷史事件。"
+  },
+  "appreciation": {
+    "s": "空间从十亩之间写到十亩之外，闲闲、泄泄和还、逝互相应答，成为轻快近乎对唱的音步。",
+    "t": "空間從十畝之間寫到十畝之外，閒閒、泄泄和還、逝互相應答，成爲輕快近乎對唱的音步。"
+  },
+  "variantNotes": {
+    "s": "",
+    "t": ""
+  },
+  "prefaces": {
+    "maoXu": {
+      "t": "十畝之間刺時也言其國削小民無所居焉",
+      "s": "十亩之间刺时也言其国削小民无所居焉"
+    }
+  },
+  "sourceNotes": {
+    "maoXu": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "lines": [
+        {
+          "t": "十畝之間兮，桑者閑閑兮。",
+          "s": "十亩之间兮，桑者闲闲兮。",
+          "pinyin": [
+            "shí",
+            "mǔ",
+            "zhī",
+            "jiān",
+            "xī",
+            "",
+            "sāng",
+            "zhě",
+            "xián",
+            "xián",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "行與子還兮。",
+          "s": "行与子还兮。",
+          "pinyin": [
+            "xíng",
+            "yǔ",
+            "zǐ",
+            "hái",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在十亩之内，采桑人从容自在。走罢，和你一同回家。",
+        "t": "在十畝之內，採桑人從容自在。走罷，和你一同回家。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "闲闲",
+            "t": "閑閑"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 2,
+          "pinyin": "xián xián",
+          "meaning": {
+            "s": "宽舒从容貌。",
+            "t": "寬舒從容貌。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "閑閑然男女無别徃來之貌",
+          "s": "闲闲然男女无别徃来之貌"
+        },
+        "zhengJian": {
+          "t": "古者一夫百畝今十畝之間徃來者閑閑然削小之甚",
+          "s": "古者一夫百亩今十亩之间徃来者闲闲然削小之甚"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhengJian": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "lines": [
+        {
+          "t": "十畝之外兮，桑者泄泄兮。",
+          "s": "十亩之外兮，桑者泄泄兮。",
+          "pinyin": [
+            "shí",
+            "mǔ",
+            "zhī",
+            "wài",
+            "xī",
+            "",
+            "sāng",
+            "zhě",
+            "yì",
+            "yì",
+            "xī",
+            ""
+          ]
+        },
+        {
+          "t": "行與子逝兮。",
+          "s": "行与子逝兮。",
+          "pinyin": [
+            "xíng",
+            "yǔ",
+            "zǐ",
+            "shì",
+            "xī",
+            ""
+          ]
+        }
+      ],
+      "translation": {
+        "s": "在十亩之外，采桑人和乐轻快。走罢，和你一道回去。",
+        "t": "在十畝之外，採桑人和樂輕快。走罷，和你一道回去。"
+      },
+      "notes": [
+        {
+          "word": {
+            "s": "泄泄",
+            "t": "泄泄"
+          },
+          "lineIndex": 0,
+          "start": 8,
+          "length": 2,
+          "pinyin": "yì yì",
+          "meaning": {
+            "s": "舒散和乐。",
+            "t": "舒散和樂。"
+          }
+        },
+        {
+          "word": {
+            "s": "逝",
+            "t": "逝"
+          },
+          "lineIndex": 1,
+          "start": 3,
+          "length": 1,
+          "pinyin": "shì",
+          "meaning": {
+            "s": "往。",
+            "t": "往。"
+          }
+        }
+      ],
+      "classicalNotes": {
+        "maoZhuan": {
+          "t": "泄泄多人之貌",
+          "s": "泄泄多人之貌"
+        },
+        "zhuXi": {
+          "t": "賦也十畝之外鄰圃也泄泄猶閑閑也逝往也",
+          "s": "赋也十亩之外邻圃也泄泄犹闲闲也逝往也"
+        }
+      },
+      "classicalSources": {
+        "maoZhuan": {
+          "url": "https://github.com/kanripo/KR1c0004/blob/d01a775bf0a6e97ca0893d269eb13bef4b58ba3d/KR1c0004_009.txt"
+        },
+        "zhuXi": {
+          "url": "https://github.com/kanripo/KR1c0015/blob/d6a5f29d25d8e56f9062fd7652b46956070c5f5a/KR1c0015_003.txt"
+        }
+      }
+    }
+  ],
+  "glossaryIds": [
+    "sang"
+  ]
+}
