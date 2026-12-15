@@ -18,10 +18,14 @@ async function sendCommand(type, onProgress) {
   if (!registration) throw new Error('当前浏览器或站点无法使用离线缓存。');
   if (!registration.active) {
     await new Promise((resolve, reject) => {
-      const timer = setTimeout(() => reject(new Error('离线组件未就绪。请联网刷新后重试。')), 15_000);
+      let timedOut = false;
+      const timer = setTimeout(() => {
+        timedOut = true;
+        reject(new Error('离线组件未就绪。请联网刷新后重试。'));
+      }, 15_000);
       navigator.serviceWorker.ready.then(() => {
         clearTimeout(timer);
-        resolve();
+        if (!timedOut) resolve();
       });
     });
   }

@@ -2,8 +2,12 @@ import {loadPoem} from '../core/data.js'
 import {compare} from '../core/recite.js'
 
 let disposeSpeech
+let flushNote
+window.addEventListener('pagehide', () => flushNote?.())
 
 export async function renderPoem(ui) {
+  flushNote?.()
+  flushNote = undefined
   disposeSpeech?.()
   disposeSpeech = undefined
   const {params, store, panel, text, escape, formString, status, link} = ui
@@ -40,7 +44,7 @@ export async function renderPoem(ui) {
     <div class="actions sticky chapter-controls">
       <a class="primary" href="${link(id,n,mode==='read'?'recite':'read')}">${mode==='read'?'背诵练习':'返回阅读'}</a>
       <button id="add-review">加入复习</button><button id="favorite">${record.star?'取消收藏':'收藏'}</button>
-      ${mode==='read'?'<button id="pinyin">拼音</button><button id="vertical">横竖排</button><label>字号 <select id="font"><option value="sm">小</option><option value="md">中</option><option value="lg">大</option></select></label>':''}
+      ${mode==='read'?'<button id="pinyin">拼音</button><button id="vertical">横竖排</button><label>字号 <select id="font"><option value="sm">小</option><option value="md">中</option><option value="lg">大</option><option value="xl">特大</option></select></label>':''}
     </div>
     <section class="chapter v2-chapter"><div>
     <h2>第 ${n+1} 章</h2>
@@ -50,7 +54,7 @@ export async function renderPoem(ui) {
     <details><summary>古代注疏</summary>${preface}${classical||'<p>本章古注待整理。</p>'}</details></aside>`:''}</section>
     ${mode==='read'?`<details><summary>背景与赏析</summary>${content('背景',poem.background)}${content('赏析',poem.appreciation)}${content('异说与训诂',poem.variantNotes)}${!ui.hasText(poem.background)&&!ui.hasText(poem.appreciation)?'<p>本篇背景与赏析待整理。</p>':''}</details>
     ${gloss.length?'<a href="glossary.html?poem='+id+'">查阅本篇名物 ›</a>':''}
-    <p><a href="${sourceUrl}">查阅原文底本</a></p><label for="note">学习笔记</label><textarea id="note"></textarea>`:''}
+    <p><a href="${sourceUrl}">查阅原文底本</a></p><label for="note">学习笔记</label><textarea id="note" maxlength="20000"></textarea>`:''}
     <label>掌握程度 <select id="progress">${['未学习','学习中','已掌握'].map((s,i)=>`<option value="${i}">${s}</option>`).join('')}</select></label>
     <dialog id="word-note"><div></div><form method="dialog"><button>关闭</button></form></dialog>`)
   $('#progress').value = record.state
@@ -110,12 +114,18 @@ export async function renderPoem(ui) {
     const note = $('#note')
     let baseNote = record.note
     note.value = baseNote
-    note.oninput = () => {
+    // Debounce writes so each keystroke does not serialize the whole store.
+    let noteTimer
+    const saveNote = () => {
+      clearTimeout(noteTimer)
       const value = note.value
       if (baseNote === value) return
       store.updateRecord(id,{note:value},{baseNote})
       baseNote = value
     }
+    note.oninput = () => { clearTimeout(noteTimer); noteTimer = setTimeout(saveNote, 400) }
+    note.onblur = saveNote
+    flushNote = saveNote
     $('#pinyin').onclick = async () => {await store.setPrefs({showPinyin:!store.data.prefs.showPinyin});verse()}
     $('#vertical').onclick = async () => {await store.setPrefs({vertical:!store.data.prefs.vertical});verse()}
     $('#font').value = prefs.fontSize

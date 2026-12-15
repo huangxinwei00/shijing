@@ -1,8 +1,9 @@
 // Bump this version when publishing changed shell files or book data.
-const VERSION = 'v2.0.1';
+const VERSION = 'v2.0.2';
 const prefix = 'shijing:' + self.registration.scope + ':';
 const shellCache = prefix + 'shell:' + VERSION;
-const bookCache = prefix + 'book:' + VERSION;
+// The book cache outlives shell upgrades; activate migrates older versioned caches.
+const bookCache = prefix + 'book';
 const scope = new URL(self.registration.scope);
 const absolute = (path) => new URL(path, scope).href;
 const pages = ['index', 'poem', 'review', 'glossary', 'search', 'study', 'about', 'offline']
@@ -37,7 +38,18 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const name of await caches.keys()) {
+    const names = await caches.keys();
+    // Carry already-downloaded book files across shell version upgrades.
+    const target = await caches.open(bookCache);
+    for (const name of names) {
+      if (!name.startsWith(prefix + 'book:') || name === bookCache) continue;
+      const legacy = await caches.open(name);
+      for (const request of await legacy.keys()) {
+        const response = await legacy.match(request);
+        if (response && !(await target.match(request.url))) await target.put(request.url, response);
+      }
+    }
+    for (const name of names) {
       if (name.startsWith(prefix) && name !== shellCache && name !== bookCache) {
         await caches.delete(name);
       }
@@ -46,8 +58,11 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
-function unavailable(request) {
+async function unavailable(request) {
   if (request.mode === 'navigate') {
+    // The precached local edition stays fully usable offline.
+    const offline = await (await caches.open(shellCache)).match(absolute('offline.html'));
+    if (offline) return offline;
     return new Response(
       '<!doctype html><html lang="zh-CN"><meta charset="utf-8">' +
       '<title>诗经 · 离线</title><p>当前页面尚未缓存。请联网后重试。</p></html>',

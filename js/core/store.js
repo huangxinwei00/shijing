@@ -3,6 +3,7 @@ import { newReview, schedule, validDate } from './sm2.js'
 
 export const STORAGE_KEY = 'shijing-v2'
 const LEGACY_KEY = 'shijing-v1'
+const BACKUP_LIMIT = 5
 const emptyRecord = Object.freeze({
   star: false, note: '', state: 0, pos: 0, practicePos: null, updatedAt: 0,
 })
@@ -129,8 +130,22 @@ export async function createStore(catalog, options = {}) {
     return task
   }
 
+  // Keep a bounded number of backups per label so they cannot fill the quota.
+  function pruneBackups(label) {
+    const storage = getStorage()
+    const prefix = `${STORAGE_KEY}-${label}-`
+    const names = []
+    for (let i = 0; i < storage.length; i++) {
+      const name = storage.key(i)
+      if (name?.startsWith(prefix)) names.push(name)
+    }
+    names.sort().reverse()
+    for (const name of names.slice(BACKUP_LIMIT - 1)) storage.removeItem(name)
+  }
+
   function archive(raw, label) {
     const storage = getStorage()
+    pruneBackups(label)
     const suffix = globalThis.crypto?.randomUUID?.() ?? Math.random().toString(36).slice(2)
     const name = `${STORAGE_KEY}-${label}-${Date.now()}-${suffix}`
     storage.setItem(name, raw)
@@ -257,8 +272,9 @@ export async function createStore(catalog, options = {}) {
   }
 
   async function importBackup(raw) {
+    if (typeof raw !== 'string') throw new TypeError('备份数据不完整或格式无效')
     const { data: next, damaged } = decode(raw, chapterCounts)
-    if (typeof raw !== 'string' || damaged) throw new TypeError('备份数据不完整或格式无效')
+    if (damaged) throw new TypeError('备份数据不完整或格式无效')
     await serial(() => {
       try {
         const storage = getStorage()

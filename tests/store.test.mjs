@@ -14,6 +14,7 @@ class MemoryStorage {
   key(index) { return [...this.#entries.keys()][index] ?? null }
   getItem(key) { return this.#entries.get(key) ?? null }
   setItem(key, value) { this.#entries.set(key, String(value)) }
+  removeItem(key) { this.#entries.delete(key) }
 }
 
 function options(storage = new MemoryStorage(), locks = null) {
@@ -101,4 +102,14 @@ test('章级复习独立保存，重复添加保留进度', async () => {
   assert.throws(() => reopened.addReview(1, 9))
   await reopened.removeReview(1, 0)
   assert.deepEqual(Object.keys(reopened.data.srs), ['001:1'])
+})
+
+test('备份按类别限量保留，非字符串导入直接拒绝', async () => {
+  const o = options()
+  const store = await createStore(catalog, o)
+  for (let i = 0; i < 7; i++) await store.importBackup(JSON.stringify(defaultV1()))
+  assert.equal(store.backups().filter(x => x.name.includes('-before-import-')).length, 5)
+  await assert.rejects(store.importBackup(null))
+  await assert.rejects(store.importBackup({ version: 2 }))
+  assert.equal(store.getRecord('001').note, '兴')
 })
